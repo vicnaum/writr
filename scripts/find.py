@@ -15,6 +15,8 @@ FULL = DATA / "archive-full"
 ARCH = FULL if (FULL / "phrasings.jsonl").exists() else DATA / "archive"
 FILES = {"principles": "principles", "lines": "phrasings", "examples": "examples"}
 args = sys.argv[1:]
+if not args or "--help" in args or "-h" in args:
+    sys.exit(__doc__)
 
 
 def opt(name, default=None):
@@ -27,6 +29,10 @@ def opt(name, default=None):
 
 
 kind, moment, lang, n = opt("--kind"), opt("--moment"), opt("--lang"), int(opt("--n", 12))
+MOMENTS = set(re.search(r"Moments: (.*?)\nNeeds", __doc__, re.S)[1].split())
+for name, v, ok in (("--kind", kind, {*FILES, "books"}), ("--moment", moment, MOMENTS), ("--lang", lang, {"en", "ru", "pl"})):
+    if v and v not in ok:
+        sys.exit(f"{name} {v}: unknown. Use one of: {' '.join(sorted(ok))}")
 load = lambda k: [json.loads(l) for l in open(ARCH / f"{FILES[k]}.jsonl", encoding="utf-8")]
 ids = [a for a in args if re.fullmatch(r"[PLE]\d{4}", a)]
 if ids:
@@ -42,9 +48,9 @@ words = [w.lower()[:max(4, len(w) - 2)] for w in " ".join(args).split() if len(w
 
 def rank(texts):
     """idf-weighted count of matched word beginnings -> [(score, index)], best first"""
-    low = [t.lower() for t in texts]
-    df = {w: sum(w in t for t in low) for w in words}
-    sc = [sum(math.log(1 + len(low) / df[w]) for w in words if df[w] and w in t) for t in low]
+    low = [" " + re.sub(r"\W+", " ", t.lower()) for t in texts]  # so that ' late' matches late, not template
+    df = {w: sum(" " + w in t for t in low) for w in words}
+    sc = [sum(math.log(1 + len(low) / df[w]) for w in words if df[w] and " " + w in t) for t in low]
     return sorted(((s, i) for i, s in enumerate(sc) if s or not words), key=lambda x: (-x[0], x[1]))[:n]
 
 
@@ -67,8 +73,8 @@ for k in ([kind] if kind else ["lines", "principles", "examples"] + (["books"] i
             print(f"- [{P[i][0]}] {P[i][1][:900]}")
         continue
     rows = [r for r in load(k) if (not moment or moment in (r.get("moments") or [r.get("moment")])) and (not lang or k != "lines" or r.get("lang") == lang)]
-    print(f"\n== {k} ({len(rows)} in scope) ==")
-    for s, i in rank([" ".join(str(v) for key, v in r.items() if key not in ("id", "unit", "chapter") and v) for r in rows]):
+    print(f"\n== {k} ({len(rows)} in scope) ==" + ("  few Polish lines have a source: search in English or Russian too" if lang == "pl" and k == "lines" else ""))
+    for s, i in rank([" ".join(str(r[f]) for f in ("line", "use_when", "adapted", "instead", "claim", "how", "term", "situation", "lesson", "what_happened", "before", "after") if r.get(f)) for r in rows]):
         r = rows[i]
         t = f"{r['id']} [{r['title']}] "
         if k == "lines":

@@ -15,14 +15,15 @@ substance. Paths are relative to this folder (`~/.claude/skills/writr/`).
 `$WRITR_HOME` (if unset: `~/.writr/`) holds everything personal. Never write private data into the skill folder.
 
 ```
-profile.md              name and signature per language, who they write to, native and weaker languages, recurring slips
+profile.md              name and signature, he / she forms for Polish and Russian, languages, who they write to, recurring slips
 lessons.md              the user's corrections - they outrank STYLE.md
 recipients/<name>.md    one note per recipient: language, form of address, what works, what is still open
 emails/*.md             the user's own good mails, as examples of their voice (optional)
 ```
 
-If `profile.md` doesn't exist: write the message first, then ask in one short question for name and signature, languages and
-typical recipients, and save the answer there.
+If `profile.md` doesn't exist: write the message first, then add one short question after the output: signature, masculine or
+feminine forms (*wdzięczny / wdzięczna*, *рад / рада*), languages, typical recipients. Save the answer there. Until you know, use
+forms that fit both. The lines in the chapters are masculine: adapt them.
 
 ## Before writing (every time)
 
@@ -47,7 +48,7 @@ typical recipients, and save the answer there.
 | `chapters/12-first-contact.md` | writing to strangers, introductions, pitches |
 | `chapters/13-editing.md` | cutting, clear sentences, words to avoid in EN / RU / PL |
 
-Need more? `python3 scripts/find.py --moment deadline --lang en "late supplier delivery"` searches the archive (4,400
+Need more? `python3 scripts/find.py --moment deadline --lang en "reply friday"` searches the archive (4,400
 principles, 4,900 lines, 1,650 examples), and the books themselves if they're installed.
 
 ## Ask or write?
