@@ -43,18 +43,62 @@ corrections and your recipients in a private folder outside this repo.
 A line with an id like `[L0123]` is the author's own wording; everything without an id is ours. How it was built and tested:
 [DESIGN.md](DESIGN.md).
 
-**Books:** Ильяхов, Сарычева: *Новые правила деловой переписки*, *Пиши, сокращай 2025*, *Текст по полочкам* · Ury: *Getting Past No*,
-*The Power of a Positive No* · Fisher, Ury, Patton: *Getting to Yes* · Voss: *Never Split the Difference* · Stone, Patton, Heen:
-*Difficult Conversations* · *Crucial Conversations* · *Crucial Accountability* · Jefferson Fisher: *The Next Conversation* · Tannen:
-*Talking from 9 to 5* · Rogers, Lasky-Fink: *Writing for Busy Readers* · Gaertner-Johnston: *Business Writing with Heart* · Garner: *HBR
-Guide to Better Business Writing* · Berger: *Magic Words* · Phil M. Jones: *Exactly What to Say* · Heinrichs: *Thank You for Arguing* ·
-Luntz: *Words That Work* · Cialdini: *Pre-Suasion*, *Yes!* (with Goldstein and Martin) · Rosenberg: *Nonviolent Communication*, *Living
-Nonviolent Communication* · VandeHei, Allen, Schwartz: *Smart Brevity* · Meyer: *Setting the Table* · Pinker: *The Sense of Style* ·
-Zinsser: *On Writing Well* · Нора Галь: *Слово живое и мертвое* · Чуковский: *Живой как жизнь*
+**Books**
 
-**Also:** Ilyakhov's YouTube playlist and Telegram channel on business letters, The Black Swan Group, Dr. Grace Lee, Exactly What to Say,
-*Think Fast, Talk Smart*, The Jefferson Fisher Podcast, Science of People, Chesterfield's *Letters to His Son*, the Tarasov school, Polish
-plain-language guides, and Christopher Elliott's complaint guides.
+*Business letters and messages*
+- *Новые правила деловой переписки* (Ильяхов, Сарычева)
+- *Текст по полочкам* (Ильяхов)
+- *Business Writing with Heart* (Gaertner-Johnston)
+- *HBR Guide to Better Business Writing* (Garner)
+- *Writing for Busy Readers* (Rogers, Lasky-Fink)
+- *Smart Brevity* (VandeHei, Allen, Schwartz)
+
+*Negotiation and saying no*
+- *Getting to Yes* (Fisher, Ury, Patton)
+- *Getting Past No* (Ury)
+- *The Power of a Positive No* (Ury)
+- *Never Split the Difference* (Voss)
+
+*Hard conversations*
+- *Difficult Conversations* (Stone, Patton, Heen)
+- *Crucial Conversations* (Grenny, Patterson, McMillan, Switzler, Gregory)
+- *Crucial Accountability* (Grenny, Patterson and others)
+- *The Next Conversation* (Jefferson Fisher)
+- *Nonviolent Communication* (Rosenberg)
+- *Living Nonviolent Communication* (Rosenberg)
+- *Talking from 9 to 5* (Tannen)
+
+*Persuasion and word choice*
+- *Magic Words* (Berger)
+- *Exactly What to Say* (Phil M. Jones)
+- *Thank You for Arguing* (Heinrichs)
+- *Words That Work* (Luntz)
+- *Pre-Suasion* (Cialdini)
+- *Yes! 50 Scientifically Proven Ways to Be Persuasive* (Goldstein, Martin, Cialdini)
+- *Setting the Table* (Meyer), for the hospitality voice
+
+*Clear style*
+- *Пиши, сокращай 2025* (Ильяхов, Сарычева)
+- *Слово живое и мертвое* (Нора Галь)
+- *Живой как жизнь* (Чуковский)
+- *The Sense of Style* (Pinker)
+- *On Writing Well* (Zinsser)
+
+**Channels and podcasts**
+- Максим Ильяхов: YouTube playlist and Telegram channel on business letters
+- The Black Swan Group (Chris Voss and team)
+- Dr. Grace Lee
+- Exactly What to Say (Phil M. Jones)
+- *Think Fast, Talk Smart* (Matt Abrahams)
+- The Jefferson Fisher Podcast
+- Science of People (Vanessa Van Edwards)
+- Talks by Jonah Berger, Todd Rogers and William Ury
+
+**Other**
+- Lord Chesterfield, *Letters to His Son*
+- The Tarasov school of management struggle
+- Polish plain-language and email guides
+- Complaint-letter guides (Christopher Elliott and others)
 
 **No book or transcript text is in this repo.** It holds synthesized rules, our own wording, and short quotes (45 words or fewer) for
 commentary and reference. Full texts stay local, in git-ignored folders.
@@ -70,8 +114,12 @@ Only Python 3 is needed. `setup.sh` checks the tools, creates the private folder
 
 ## Your private folder
 
-`~/.writr/` (or `$WRITR_HOME`): `profile.md` (name, signature, languages), `lessons.md` (your corrections, which outrank the style
-guide), `recipients/` (a note per person or company), `emails/` (optional: a few of your own good mails, so that it sounds like you).
+It lives in `~/.writr/` (or `$WRITR_HOME`), outside the repo:
+
+- `profile.md`: name, signature, languages
+- `lessons.md`: your corrections, which outrank the style guide
+- `recipients/`: a note per person or company
+- `emails/`: optional, a few of your own good mails, so that it sounds like you
 
 ## Plugging in the books (optional)
 
