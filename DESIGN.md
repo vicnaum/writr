@@ -1,0 +1,55 @@
+# Design
+
+## The idea
+
+Most polite-mail advice fails in one of two ways: it is warm and can be ignored, or firm and offends. The old maxim *suaviter in
+modo, fortiter in re* asks for both at once. Two findings shape the skill:
+
+- **Soften around the ask, never inside it.** Softened points get dropped, above all by people who'd rather not act (Deborah
+  Tannen, *Talking from 9 to 5*).
+- **The danger of this style is giving away the substance while being nice.** In our first blind test the skill lost to the same
+  model without it, for exactly this reason. Hence "The fist check" in `STYLE.md`, done before any polishing of the tone.
+
+## Why chapters and not a big canon
+
+The sister project careermaxxr coaches on open questions and searches a canon of 2,655 entries. A ten-line mail needs something
+else: a few sharp rules and ready wording for one kind of situation, read right before writing. So:
+
+| Layer | Read when |
+|---|---|
+| `STYLE.md` | always: the law, the fist check, 15 moves, skeleton, ladder of three rungs, decisions where authors disagree |
+| `chapters/` | one or two per message: 8-14 rules, lines in EN / RU / PL, avoid -> instead, worked messages, checks |
+| `data/archive/` | on demand, with `scripts/find.py` |
+| books | on demand, if installed |
+| the private folder | always: corrections outrank everything else |
+
+`scripts/lint.py` does what a model is bad at: counting words, questions and bare orders, finding a missing date, long dashes,
+blame words, and typical slips of people writing Polish as a foreign language.
+
+## Attribution
+
+In chapters, a line with an id (`[L0123]`) is the author's own wording, machine-checked against the source text. A line without an
+id is ours: translated, adapted or new. Rules cite principle ids (`[P0123]`). `python3 scripts/find.py P0123` shows the source.
+
+## How it was built
+
+Run once by the author, with the copyrighted inputs present locally.
+
+1. **Convert the books:** `build/convert_books.py` (pandoc, calibre, poppler; `pdf_columns.py` rebuilds side-by-side examples).
+   Sample letters that exist only as pictures were read from contact sheets (`picture_sheets.py`).
+2. **Fetch** video captions (`fetch_videos.py`, list in `videos.txt`) and a few web texts (`convert_texts.py`).
+3. **Split** into reading units (`make_units.py`, `resplit_big.py`, `make_units_cmx.py`).
+4. **Extract:** one Claude Opus agent per 2-4 units, brief in `extract-prompt.md`: principles, lines, examples. `check_extract.py`
+   checks every quote against the source. 192 units gave 4,394 principles, 4,923 lines, 1,653 examples.
+5. **Gather:** `gather.py` gives ids, marks author's wording vs ours, and writes one input file per chapter.
+   `publish_archive.py` makes the public archive with short quotes only.
+6. **Write the chapters:** one agent per chapter, brief in `chapter-prompt.md`; `check_chapter.py` verifies ids and wording.
+7. **Language check** of all Polish and Russian lines by a separate agent (104 corrections). The Polish hasn't been checked by a
+   native speaker yet: corrections are very welcome.
+8. **Blind tests:** `build/eval/`.
+
+## Known limits
+
+- Polish rests on a handful of guides; most Polish lines are ours.
+- No legal content: deadlines, consumer rights and contract law are out of scope.
+- Tests and judges use the same model family; treat the scores as a hint.

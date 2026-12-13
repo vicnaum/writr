@@ -1,0 +1,26 @@
+# --- copyrighted full text: NEVER commit ---
+books-src/
+data/books/
+data/texts/
+data/archive-full/
+sources/
+build/units/
+build/extract/
+build/chapters/
+build/ocr/
+*.zip
+
+# --- personal data never lives here, but just in case ---
+personal/
+lessons.md
+recipients/
+profile.md
+
+# --- local helpers and scratch ---
+build/local/
+build/eval/out/
+artifacts/
+.scratch/
+worktrees/
+__pycache__/
+.DS_Store

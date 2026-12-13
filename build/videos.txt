@@ -1,0 +1,10 @@
+# channel lang: video ids. Hand-picked by title for writing, firmness, questions, saying no, bad news, chasing people.
+ilyakhov ru: xn0Snu38L2g ln2nJLaWm0E mF-Mfq82dG8 dFMK2PLQm54 m448QOsaBtY u9U3YCsoErE h_VckK4h_Ps CsZgP5-nbNw FQXrrULGGRI Tnm0-ho_nyI E1MWhW219Rg xMNsYR9zoHg 5bh5lYEpZAQ 7V_EgO1vRgI maCdZ5cXeFM lRpv4N-r310 Km2fAnRPc0c x6Wh6sj7Jvg P-ek3GPQvB0 Ws8IKzW1XLs q0qgILj3HTM e6LmBAKwWQw UQYm0FSqhoc 8ylFEs9udXc 6BjNPYipFds lW-jt4A-v1Y LODCD7OsRHw vSp0MT2Z_WM qUJsBwTB3qg YvFU0EPECVE IzrfMxq6lGw r9tv1vLHWec DlMRyEfETGQ w4qTpc7mE_k hUrUZMaWkV8 7Fkg7sAsjW0 8QohgcakhXI 0FDaFNHzJdQ mrdcfMWC8hQ ugncHC0TZmg e1trX9sqlpM FUxdqYctG7Y CCHpl_bFTjc AJiwGkteAls BfeFvJBhct4 C3Ai5McLtrI LXC8LBDAEbM If1EazClhxY
+blackswan en: 7OqEGgBb4YY a1R3PhnLYnU A3ME7bhVVBU EeNOxeq_uS0 I7dROF2uEZw 9lLaBwwmLZw WbDeQEHL1QY VRnEL-ozrik bIYzB9BddxI c05UAXgainA _3YjumgSteU NXvoJs6xZ5Y WiuIHvF1EB0 0zEIZRDz4oU uaAvX-61zv8 bjkTuUulxGI GBJiffqusmo 5E8Q5kTPr5k 8OvOb1MDQik PKGf2IDFfak XuMsG-PoIPE ZG0S-4oNNuI WsTxZ-OEKrM GvT5slDqb-M MEP_t-yWxic 7RPFYK0N0SU g6WstpCWfiU vwscfo3lDRQ YdR5VcUrXJk
+gracelee en: PF4KQCnJ4w8 gtwTX5TGK2I vH9l88cBw2M x36QEtXyGlY uPHBAUWEZu4 BQQcIrD1pmU 62tOh3v_dpA GRZCkQWMdXk si6CBY3eKrU kP7gjsh8Jww aQgheGODIqs 5bGahSxke-c xwKc0aAKKiE zqdFvZwNwnQ Fzi4T94QCjw
+ewts en: tw70lU0Kr4o M26viHhbEzI 7ZfWbE2LOAQ 3wqji2vo5uw ICSeBBQ8Uho Cpvjj2ASJpw aWY5hAGisZ8 qws9mGu3-tA VQZRhWGy7aQ H9-tGsWZhPI vZ4WhK8mMoE 86rd9k744Ig 65jGzi-uKpM HLVzEHGLF7Y ooJ-gWS9yeg ZLusFeHsc54 ry7H2pEg104 kG3yIyomf-w Vr1FTzNkcEM
+tfts en: 6ImLtkCzaKs 3XLMmTnW-9E VQTsDsPNSTw jPOHtk0e07g t6KDsnhYUpQ ejXanr7gUGE i--q7YixNjQ hfl89lUzF3c 2zwaIrkUsko JBew1_ECnzk H0rJdmIqRvY LJZXBcBKnOE bFQJDpPwnmE 0OiM2YeU2iM -ywklx7mkpQ O8OytB6LfXo ojTkvNsipQY ycrvzNVAut4 wYNkhwOH5WE lD6-IWzF7kI dPpMKq9Hz_Y
+jfisher en: XPpL_NbkFlA 60VBpFRsARA
+authors en: MCkRsoAXXCI PYiZfGwKrZk 1IcnRJsAOIU OvrW-jTVCvE Hc6yi_FtoNo Tw5OKbGcUIU
+sciencepeople en: V_biYYgIDLk ciTDW24wsrs qB0eu-10Rxc
+elliott en: Jbswr9fIDYc
