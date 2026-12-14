@@ -12,6 +12,48 @@
 - **01.14** In a quick exchange, drop the frame. On the same day put the name into the first sentence and go on. After a few days' break, greet again. In chat, greeting and matter ... - `chapters/01-opening.md` lines 72-75
 - **01.8** In a group, greet by name those who must act. Names in the greeting hand out the task; people in copy can relax. For more than three, use a simple hello and name each ... - `chapters/01-opening.md` lines 41-44
 
+## Canon (79 entries touch this situation; the most important)
+
+- **T02.016** Follow the reader's level of formality, not your taste (core): Decide the level of formality before drafting, by what this reader expects and is used to, even against your own taste. Too stiff and too casual can both read as rude.
+- **T01.028** Take length and formality from their mails (core): Look at how this person or this place writes, and lean toward their length, formality, directness and channel before you work on your arguments. Judge the person, not the nationality or the ...
+- **T02.007** Check the name letter by letter before sending (core): Before sending, check the recipient's name letter by letter against their own signature. A wrong name is one of the few nearly fatal mistakes in business mail.
+- **T02.063** No 'thanks in advance' (core): Don't end a request with 'thanks in advance'. Thank after the help, and say for what.
+- **T02.076** End on the outcome you want, not on a threat (core): Choose the last sentence with as much care as the first. Decide how the reader should feel at the end, and close with the good outcome you hope for or a line useful for the next contact, ...
+- **T01.066** Be in touch and useful before you need anything (core): Build the relationship in small matters, long before the one difficult request: a short thanks, good news, something they once told you, a useful fact or favour, with no request in it.
+- **T02.034** Cut 'I hope you are well' and other run-ups (core): Delete an opening that would fit any letter: the stock pleasantry, the truth everybody knows, the official formula. Open with the matter, or with a line that could only be written to this ...
+- **T09.014** End the no with a real next chance (core): After a refusal come closer instead of stepping back: limit the no to this case and close with one sincere line about good cooperation ahead.
+- **T01.034** Be polite with time saved, not bows (core): Politeness is respect for the reader's time and for them as an equal: short, calm and useful. More polite words can make a message more irritating; a plain 'please' and 'thank you' are ...
+- **T04.009** Ask about one concrete thing, not 'is everything OK?' (core): An empty general question gets an empty answer. Ask about one concrete thing you noticed or need to know, or leave the question out.
+- **T02.020** Polish: choose the greeting by distance and status: In Polish choose the greeting by distance and status, and keep the whole mail in that style: a letter-like frame for an official, first or high-status contact, a plain everyday frame for ...
+- **T12.037** Many readers? One line for each, signed by you: When the same news or greeting goes to many people, don't paste one text. Write as one named person to another and add at least one sentence that is true only for this reader.
+- **T01.064** No chummy or cute words with outsiders: Use familiar, slangy or cute words only where you already have an easy relationship. With everybody else they break into personal space, above all next to a serious subject.
+- **T02.078** Offer further help on a named topic: Close with an invitation that names the topic and, if it fits, the person, instead of 'if you have any questions, do not hesitate' or 'I hope this answers your question'.
+- **T02.008** In a group mail, greet by name those who must act: In a group message name the people who must do something, instead of opening with 'Colleagues'. Those in copy who aren't named see that nothing is required.
+- **T02.009** Use the form of name they use, or ask: Address people the way they introduced themselves: full name, short name, with title or without. If you aren't sure, don't guess: ask, or use a neutral greeting.
+- **T02.021** Polish: 'Z poważaniem' or 'Pozdrawiam', matching the greeting: A Polish sign-off either bows ('Z poważaniem', 'Z wyrazami szacunku') or hugs ('Pozdrawiam', 'Z pozdrowieniami'). Choose it at the level of the greeting, and don't end an official letter ...
+- **T04.025** Request, no or apology written? Don't explain on: Once the facts are given and the ask, the no or the apology is written, close the message.
+- **T12.041** Greet in the first mail, not in ping-pong: Start a first message with a short greeting and the name. Drop it once the exchange becomes quick back-and-forth, and bring it back after a few days' break.
+- **T01.056** Swap loaded courtesy phrases for neutral ones: If a polite formula irritates some readers, use the neutral version, even if you are formally right. Typical cases: 'thanks in advance', 'I have heard you', 'please take into account', ...
+- **T01.062** Be courteous without faking friendship: Give people you do not like the normal courtesy, and stop before any warmth you do not feel.
+- **T02.010** Name unknown? Address the role, guess nothing: Find out the name of the person you write to. If you can't, address the role. Never guess title, position or sex, and avoid 'Dear Sir' and 'To whom it may concern'.
+- **T02.012** Name everyone in a message in the same form: Use the form of address they use for you, and refer to all people in one message in the same way. What shows power is the asymmetry, not the formality.
+- **T02.013** Sign with your full name on every channel: Use your real first name and surname in the sender field, the signature and every work messenger.
+
+## Cases
+
+- E0602 Dear Boris, I have long admired your work (A): Copy the name from the person's own signature or site, and read the template once aloud as if you were the one who gets it. Write that you know their work only if you ... - `data/cases/T02.md` lines 5-29
+- E0828 The teacher who was looking forward to the end (A): For a goodbye or a thank-you, take one scene only the two of you know, one honest admission and one good thing you have said about them to others. Leave out every ... - `data/cases/T01.md` lines 161-187
+- E1159 You're welcome, says the publicity assistant (A): When a client or partner thanks you, check who really did whom the favour. If they did their part well, thank them back for exactly that, instead of accepting their ... - `data/cases/T02.md` lines 410-434
+- E1515 Austin's holiday, stolen and given back (A): Take one noun from their last message and ask about that. If you must say something about yourself, give it one clause and hand the word back. - `data/cases/T04.md` lines 538-561
+- E1488 The donor who said no to every project (A): After the second cool answer stop offering. Put the hesitation into one calm sentence and wait. If you can't solve it today, end with what matters to them, said in their ... - `data/cases/T04.md` lines 682-705
+- E0615 Elvira's weekend and the glass of good wine (A): State the unwelcome ask and its cost in the first lines, ask how much time it needs, and say what you give for it. Strike every compliment that stands there to make a no ... - `data/cases/T10.md` lines 366-389
+- E0597 The only guest who ordered the cream soup (A): Say no with the true reason, also if it is money. Then answer the need behind the complaint: two or three substitutes, each with a word on how close it comes to what ... - `data/cases/T10.md` lines 755-778
+- E1636 The washing poem that taught honesty (A): Before you send praise, ask whether the sentence would also fit someone else's work. If so, replace it with one thing from this work and what it did in your house or ... - `data/cases/T11.md` lines 405-429
+- E0661 Valery applies and Shura presses delete (A): In a first mail to a stranger use the name she uses, say in one line why you write to her, and show one piece of work. Talk about money when she has seen a reason to pay ... - `data/cases/T12.md` lines 349-372
+- E0519 "You're dead to me" - and the sister asks her to repeat it (A): Don't answer the insult, let it stand for a moment. Then say once where you stop and what the other can still accept today, and close with one warm sentence that is true. - `data/cases/T09.md` lines 442-465
+- E0596 The tenth New Year greeting of the day (B): Before a holiday greeting, look for one real thing this person did for you this year. If you find it, write that in two sentences and stop. If you don't, send nothing. - `data/cases/T01.md` lines 81-106
+- E0755 So much politeness over setting up the mail (B): When you ask a colleague you don't know, say who you are, what you need and who sent you. Then ask how it is best done, and leave room for 'that's not me'. One 'please' ... - `data/cases/T01.md` lines 107-134
+
 ## Where in the books
 
 - *piekot-mejle*, Tomasz Piekot (Pracownia Prostej Polszczyzny): Jak pisać eleganckie, a jak proste mejle: `data/books/piekot-mejle.md` lines 1-425
@@ -39,7 +81,7 @@
 - *kubrak-grzecznosc*, J. Kubrak: Grzeczność w języku: `data/books/kubrak-grzecznosc.md` lines 1-77
   - Do not open an email with a bare 'Witam'. (P2127, line 30)
 
-## Examples
+## Short examples
 
 - E0602 (story; Новые правила деловой переписки) A festival organiser invites Sergey Borisov to the jury, calls him "Boris" and claims to have long followed his work. Lesson: A wrong name makes every compliment false. Check the name and rewrite the template before flattering anyone.
 - E0776 (before-after; Деловая переписка (Telegram), pictures) An assistant ends a message that explains how to get to the office. Lesson: Swap formula wishes for one specific offer of help with one working number.
@@ -55,39 +97,6 @@
 - E0907 (message; The Power of a Positive No) Churchill signs the letter to the Japanese ambassador that declares war on Japan. Lesson: The hardest possible content keeps its full courtesy: politeness takes nothing away from firmness.
 - E1096 (story; Слово живое и мертвое) A taxi driver with forty years at the wheel describes how young passengers address him. Lesson: A trendy familiar address can read as disrespect. Neutral courtesy is safer with strangers.
 - E1178 (story; Talking from 9 to 5) A new employee calls his boss and starts straight with what he needs, so as not to waste her time. Lesson: Efficiency meant as consideration can look rude; one greeting line prevents it.
-
-## Principles
-
-- P0006 (Business Writing with Heart) Greet by name in a first email; drop the greeting once the exchange becomes quick back-and-forth.
-- P2922 (Talking from 9 to 5) Use the same form of address they use for you; what shows power is the asymmetry, not the formality.
-- P0170 (Business Writing with Heart) Keep to the same form of address with a person; do not switch between first name and title.
-- P0171 (Business Writing with Heart) Find out the name of the person you write to; if you cannot, use the role, never 'Dear Sir' or 'To whom it may concern'.
-- P0172 (Business Writing with Heart) Do not drop the greeting, or open with only the name: it sounds cold, also in a short text message.
-- P1013 (Деловая переписка (Telegram)) Check the recipient's name before sending, especially when the surname looks like a first name.
-- P1047 (Деловая переписка (Telegram)) Address by name only those who must act; do not open with 'Colleagues'.
-- P1577 (Новые правила деловой переписки) Punctuate and style the greeting the way the reader is used to, not the way you consider correct.
-- P1584 (Новые правила деловой переписки) Address people exactly the way they introduced themselves: full name, short name or name with patronymic.
-- P1599 (Новые правила деловой переписки) Address a group by names or with a simple hello, not with "Colleagues".
-- P1608 (Новые правила деловой переписки) Adapt formality to the particular reader, even against your own principles, and ask if you are not sure.
-- P1692 (Новые правила деловой переписки) If you do not know the addressee's name, or are not sure of it, do not guess: use a neutral greeting or the form they use themselves.
-- P1778 (On Writing Well (30th anniversary ed.)) When you have given the facts and made your point, stop.
-- P1929 (Деловая переписка (Telegram), pictures) Greet by name the people who must act, and keep those who only need to know in copy.
-- P2130 (Polish email and plain-language guides) Do not add a surname or a first name to 'Szanowny Panie / Szanowna Pani'.
-- P2131 (Polish email and plain-language guides) The form of address goes in the vocative, with the title after Pan declined and the title after Pani left unchanged.
-- P2134 (Polish email and plain-language guides) After the greeting use a comma and start the next line with a small letter; with an exclamation mark start with a capital.
-- P2135 (Polish email and plain-language guides) Put no comma or full stop after the Polish closing formula.
-- P2136 (Polish email and plain-language guides) Match the sign-off to the greeting at the same level of formality.
-- P2150 (Polish email and plain-language guides) Capitalise the reader's title in the form of address, but write your own position in small letters.
-- P2153 (Polish email and plain-language guides) Keep your own formal register even when the more senior person writes casually.
-- P2264 (The Power of a Positive No) Close a refusal or a firm message with a picture of good future cooperation.
-- P2924 (Talking from 9 to 5) A sudden change in how you address someone is itself a message of displeasure or distance.
-- P3088 (Текст по полочкам) Set the formality by the greeting and the pronoun.
-- P3437 (Words That Work) Call people what they themselves prefer to be called, and if unsure, be more specific.
-- P3662 (Writing for Busy Readers) Open with one warm, personal sentence, and only one, before the point.
-- P4027 (Максим Ильяхов (YouTube): Деловая переписка) Close an answer with an offer to help on a named topic instead of 'I hope this answers your question'.
-- P4094 (Максим Ильяхов (YouTube): Деловая переписка) In a work chat never send a greeting as a separate message; greet inside the message that carries the matter.
-- P4110 (Максим Ильяхов (YouTube): Деловая переписка) Drop closing lines such as 'I look forward to your feedback' when the message already asks clear questions.
-- P4153 (Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы») In Russian, choose capital 'Вы' or lowercase 'вы' by what the reader is used to, not by principle.
 
 ## Lines
 

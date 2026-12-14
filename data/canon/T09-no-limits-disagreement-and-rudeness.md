@@ -32,12 +32,14 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Say.**
 - EN: I've got your message and want to answer it properly. You'll have my reply by noon tomorrow.
-- RU: Ваше письмо у меня. Хочу ответить на него по существу, ответ пришлю завтра до полудня.
+- RU: Спасибо за письмо. Хочу ответить на него по существу, ответ пришлю завтра до полудня.
 - PL: Mam Państwa wiadomość i chcę odpowiedzieć na nią rzetelnie. Odpowiedź wyślę jutro do południa.
 
 **Instead of.** OK, since you want it that way, let me tell you a few things about yourself.
 
-**Where the sources differ.** The advice to wait (Business Writing with Heart, Difficult Conversations, Business Writing with Heart) pulls against the advice not to leave people without an answer. The Black Swan Group joins them: acknowledge now, answer the substance later.
+**Where the sources differ.** Business Writing with Heart and Difficult Conversations advise waiting; Business Writing with Heart also says not to leave people without an answer. The Black Swan Group joins the two, and Business Writing with Heart allows the same if a quick sign of life is needed: acknowledge now, answer the substance later.
+
+See also T13.007, T13.158, T11.072, T06.014. Contradictions: R23 in RECONCILIATION.md. Cases: E1246, E0485, E0251, E0507, E0086, E0085.
 
 **Sources.** The Power of a Positive No (2); Business Writing with Heart (2); Letters to His Son (letters on suaviter in modo); Getting Past No; Never Split the Difference; The Next Conversation; Nonviolent Communication (3rd ed.); Thank You for Arguing (4th ed.); Getting to Yes; The Jefferson Fisher Podcast; Dr. Grace Lee (YouTube); Difficult Conversations; The Black Swan Group (YouTube); Complaint-letter guides; HBR Guide to Better Business Writing; Текст по полочкам. Evidence: assertion 9, first-hand 7, anecdote 2. Also called: go to the balcony, save as draft, only one person can be angry at a time, zone of regret, ignition phase and cooling phase.
 
@@ -64,9 +66,11 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 **Say.**
 - EN: Thanks for the quick reply. Do I read your 'ok' correctly: I can order the samples today?
 - RU: Спасибо за быстрый ответ. Верно ли я понимаю ваше «ок»: образцы можно заказывать уже сегодня?
-- PL: Dziękuję za szybką odpowiedź. Czy dobrze rozumiem Pana 'ok', że próbki mogę zamówić już dzisiaj?
+- PL: Dziękuję za szybką odpowiedź. Czy dobrze rozumiem Pana „ok”, że próbki mogę zamówić już dzisiaj?
 
 **Instead of.** 'Interesting'? What's that supposed to mean?
+
+Cases: E0530.
 
 **Sources.** Difficult Conversations (2); Getting to Yes; The Next Conversation. Evidence: assertion 4. Also called: question your attributions, positive intent, don't deduce their intentions from your fears, Technology compounds the challenge.
 
@@ -96,7 +100,9 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** If you don't like it, you could at least say so openly.
 
-**Where the sources differ.** The Next Conversation and The Jefferson Fisher Podcast (both Jefferson Fisher) ask directly about the intent, also in the words 'What do you mean by that?'; Difficult Conversations (Difficult Conversations) first names what can't be told and a possible cause on one's own side. In writing the second way has less edge.
+**Where the sources differ.** Jefferson Fisher asks directly: in The Next Conversation whether it was meant that way ('Did you mean for that to sound short?'), in The Jefferson Fisher Podcast 'What do you mean by that?'. Difficult Conversations says what you can't tell and names a possible cause on your own side. Our reading: in writing the second way has less edge.
+
+See also T13.140. Cases: E0250, E1589.
 
 **Sources.** Difficult Conversations; The Next Conversation; The Jefferson Fisher Podcast. Evidence: first-hand 2, assertion 1. Also called: Question of intent.
 
@@ -126,6 +132,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** I'm rather surprised by the tone of your message.
 
+Cases: E1165, E1211, E0096, E0150.
+
 **Sources.** Talking from 9 to 5 (2); Business Writing with Heart. Evidence: first-hand 1, anecdote 1, research 1. Also called: ritual opposition.
 
 > Missing the ritual nature of verbal opposition, they are likely to take such challenges as personal attacks.
@@ -154,6 +162,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** There's no point in talking to you.
 
+See also T08.008.
+
 **Sources.** Think Fast, Talk Smart (podcast). Evidence: assertion 1.
 
 > you can still walk away gracefully you don't have to slam the door
@@ -177,7 +187,9 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** I'd like some kind of compensation, whatever you think is fair.
 
-**Where the sources differ.** Dr. Grace Lee wants the limit stated plainly, Getting Past No wants the lower aims kept in your notes. A limit on what you accept as conduct is said; a fallback in a bargain is not.
+**Where the sources differ.** Dr. Grace Lee wants the limit stated plainly, Getting Past No wants the lower aims kept in your notes. Our reading: say the limit on what conduct you accept; keep your fallback in a bargain to yourself.
+
+Contradictions: R33 in RECONCILIATION.md.
 
 **Sources.** Dr. Grace Lee (YouTube); Getting Past No. Evidence: assertion 1, first-hand 1. Also called: three proposals, trip wire.
 
@@ -204,6 +216,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - PL: Mój ostatni mail zabrzmiał ostrzej, niż miał zabrzmieć. Pytanie jest proste: którego dnia będzie gotowe zestawienie?
 
 **Instead of.** I see you've decided to be unfriendly as well.
+
+Cases: E0880, E0026.
 
 **Sources.** Crucial Conversations. Evidence: first-hand 1. Also called: downward spiral.
 
@@ -277,9 +291,11 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 **Say.**
 - EN: Could you take over the reply to Mr Lange today? The facts: the pump came on 4 May, it leaks, and we can promise him a new one by Friday.
 - RU: Сможете сегодня ответить господину Ланге вместо меня? Факты: насос пришёл 4 мая, он протекает, новый мы можем обещать ему к пятнице.
-- PL: Czy może Pani dziś odpisać panu Lange za mnie? Fakty: pompa przyszła 4 maja, przecieka, a nową możemy mu obiecać do piątku.
+- PL: Czy może Pani dziś odpisać panu Langemu za mnie? Fakty: pompa przyszła 4 maja, przecieka, a nową możemy mu dostarczyć do piątku.
 
 **Instead of.** I can't stand this man, you deal with him.
+
+Cases: E0750, E1272.
 
 **Sources.** Talking from 9 to 5. Evidence: anecdote 1.
 
@@ -298,7 +314,7 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **How.** 1) Greet or thank. 2) Say no in a sentence of its own: 'We won't be...', 'I can't approve this', or a fact that settles the matter, such as 'the product comes only as a package'. 3) Close with a wish or a word of goodwill. Add a short reason or another way if needed. Test: could a hopeful reader still answer 'great, then let's...'? If so, the plain sentence is missing.
 
-**Limits.** The gentleness should be flexibility, not servility. In some cultures a direct 'no' is considered rude; then use the fact that settles it, but keep the test.
+**Limits.** The gentleness should be flexibility, not servility. In some cultures a direct 'no' is considered rude, but an indirect refusal confuses people from a different culture. So if you replace the 'no' with a fact that settles it, do the test above with special care.
 
 **When.**
 - I thanked the agency so nicely for their offer that they sent me a contract to sign.
@@ -316,6 +332,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 **Instead of.** Thank you so much, it's a wonderful idea and we truly appreciate it, let's see how things develop.
 
 **Where the sources differ.** Letters to His Son asks for the most warmth in refusals, Author talks warns that the same warmth can hide the no. Business Writing with Heart wants the refusal itself in words, The Power of a Positive No accepts a fact that settles it. The test decides: if someone who wants a yes could read a yes, the plain sentence is needed.
+
+See also T11.017, T09.035. Cases: E0069, E0062, E0068, E0064.
 
 **Sources.** Business Writing with Heart (2); Letters to His Son (letters on suaviter in modo); Author talks: Berger, Rogers, Ury; The Power of a Positive No. Evidence: anecdote 3, first-hand 1, assertion 1. Also called: the parts of a no message, gilding the pill (douceur), saying No without 'No', The parts of a no message, Gilding the pill (douceur).
 
@@ -345,6 +363,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** You can't just skip testing, that's irresponsible.
 
+Cases: E0909, E0958, E0890.
+
 **Sources.** The Power of a Positive No (4). Evidence: first-hand 2, anecdote 1, assertion 1. Also called: Positive No (Yes! - No. - Yes?), Uncover your Yes.
 
 > In contrast to an ordinary No which begins with No and ends with No, a Positive No begins with Yes and ends with Yes.
@@ -371,6 +391,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Let me think about it, I'll get back to you at some point.
 
+Cases: E0062, E0069, E0523.
+
 **Sources.** Business Writing with Heart; The Next Conversation; The Power of a Positive No. Evidence: anecdote 1, assertion 1, first-hand 1. Also called: the gift of No.
 
 > Recognize that what the person making the request really wants is an answer.
@@ -396,12 +418,14 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Say.**
 - EN: This order has gone to another company. I'd be glad to see your offer for the autumn one, and I'll call you in August about the details.
-- RU: Этот заказ достался другой компании. На осенний мы очень ждём вашего предложения: в августе позвоню вам с деталями.
-- PL: To zamówienie trafiło do innej firmy. Bardzo liczymy na Państwa ofertę na jesienne: w sierpniu zadzwonię ze szczegółami.
+- RU: Этот заказ достался другой компании. На осенний заказ очень ждём вашего предложения: в августе позвоню, чтобы обсудить детали.
+- PL: To zamówienie trafiło do innej firmy. Bardzo liczymy na Państwa ofertę na zamówienie jesienne: w sierpniu zadzwonię ze szczegółami.
 
 **Instead of.** Unfortunately your offer was not selected. Regards
 
-**Where the sources differ.** Difficult Conversations (T09.015) warns against hints at a reconsideration that won't happen. The relationship may stay open even where the decision doesn't.
+**Where the sources differ.** The Black Swan Group closes a final no with a line that you look forward to finding a way later; Difficult Conversations (T09.015) warns against hints at a reconsideration that won't happen. Our reading: the relationship may stay open even where the decision doesn't.
+
+See also T09.179. Contradictions: R20 in RECONCILIATION.md. Cases: E0957, E1497, E0923, E1501, E1499.
 
 **Sources.** The Power of a Positive No (3); The Black Swan Group (YouTube). Evidence: first-hand 2, anecdote 1, assertion 1. Also called: open door, end on a positive note, Reach out to the other, Open door, End on a positive note.
 
@@ -428,12 +452,14 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Say.**
 - EN: Your machine fits our line very well. This year's budget is spent, so not yet; may I call you in January, when the new one opens?
-- RU: Ваш станок отлично подходит для нашей линии. Бюджет этого года израсходован, поэтому пока нет; можно позвонить вам в январе, когда откроется новый?
+- RU: Ваш станок отлично подходит для нашей линии. Бюджет этого года израсходован, поэтому пока нет; можно позвонить вам в январе, когда появится новый?
 - PL: Państwa maszyna bardzo dobrze pasuje do naszej linii. Tegoroczny budżet jest już wykorzystany, więc jeszcze nie teraz. Czy mogę zadzwonić w styczniu, gdy ruszy nowy?
 
 **Instead of.** Let's see, maybe we'll come back to it at some point.
 
-**Where the sources differ.** The Black Swan Group (T09.014) and The Power of a Positive No (T09.014) advise an open door after a no, Difficult Conversations warns against false hope. Both hold: the door is left open only where it truly is.
+**Where the sources differ.** The Black Swan Group (T09.014) advises an open door after a final no, Difficult Conversations warns against false hope. The Power of a Positive No names the condition: 'not now' only when a later yes is really possible.
+
+Contradictions: R20 in RECONCILIATION.md. Cases: E0909.
 
 **Sources.** The Power of a Positive No; Setting the Table; Difficult Conversations. Evidence: anecdote 2, first-hand 1. Also called: not yet, not now, Not now, The Identity Conversation.
 
@@ -480,7 +506,7 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 **Say.**
 - EN: Good morning, Olga, I enjoyed reading the plan, above all the part about the yard. I'm against the fence on the south side, because it takes the light from our kitchen; shall we look at the other variants on Saturday?
 - RU: Доброе утро, Ольга, план читается с удовольствием, особенно часть про двор. С забором на южной стороне я не соглашусь, он закроет свет в нашей кухне; посмотрим вместе другие варианты в субботу?
-- PL: Dzień dobry, Pani Olgo, plan czyta się z przyjemnością, zwłaszcza część o podwórku. Na płot od południa się nie zgadzam, bo zabierze światło w naszej kuchni; czy obejrzymy w sobotę inne warianty?
+- PL: Dzień dobry, Pani Olgo, plan czyta się z przyjemnością, zwłaszcza część o podwórku. Na płot od południa się nie zgadzam, bo zabierze nam światło w kuchni; czy obejrzymy w sobotę inne warianty?
 
 **Instead of.** I do not agree to the fence. Regards
 
@@ -509,6 +535,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - PL: Moduł rezerwacji nie wejdzie do tego etapu w ustalonej cenie. Dzięki Państwa uwagom pierwsza wersja jest wyraźnie lepsza i chętnie będę dalej tak pracować.
 
 **Instead of.** You always want something extra, and this time I have to say no.
+
+Cases: E0897, E0899.
 
 **Sources.** The Power of a Positive No (2). Evidence: assertion 1, first-hand 1. Also called: dual message.
 
@@ -540,6 +568,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Where the sources differ.** Новые правила деловой переписки (T10.026) forbids 'sorry' and 'unfortunately' when you state your own rule, because regret about your own choice is untrue. Decide by truth: regret the effect on them if you feel it, and state your own rule plainly.
 
+Contradictions: R21 in RECONCILIATION.md.
+
 **Sources.** The Black Swan Group (YouTube) (3). Evidence: first-hand 3. Also called: accusation audit before assertion, email softeners.
 
 > if you put any one of these skills out there completely naked the chances that it's gonna backfire on you in the moment is that much higher
@@ -565,6 +595,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - PL: Sprawdziliśmy wszystkie trzy magazyny i wiem, że liczył Pan na inną odpowiedź. Tej części już się nie produkuje, więc tego modelu nie naprawimy.
 
 **Instead of.** Not available.
+
+Cases: E1478, E1506, E0063.
 
 **Sources.** Setting the Table; The Black Swan Group (YouTube). Evidence: first-hand 2. Also called: Accusation audit.
 
@@ -594,7 +626,9 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** No can do.
 
-**Where the sources differ.** The Next Conversation puts the no first; Business Writing with Heart (T09.011) and Letters to His Son (T09.011) (entry on the plain no) open warmly. For a light invitation the no can come first, for a refusal that hurts the warm line does.
+**Where the sources differ.** The Next Conversation puts the no first, and means this for simple invitations and social offers. Business Writing with Heart (T09.011) starts with a neutral or positive line, Letters to His Son (T09.011) with a kind one. Our reading: for a light invitation the no can come first, for a refusal that hurts the warm line does.
+
+Contradictions: R19 in RECONCILIATION.md. Cases: E0523, E0066, E0016.
 
 **Sources.** The Next Conversation; Business Writing with Heart. Evidence: assertion 2. Also called: Say no, show gratitude, show kindness.
 
@@ -650,6 +684,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** We didn't choose you because you were cheap.
 
+Cases: E1039, E1161.
+
 **Sources.** The Sense of Style. Evidence: assertion 1. Also called: scope of negation.
 
 > Never write a sentence of the form “X not Y because Z,” such as Dave is not evil because he did what he was told.
@@ -679,12 +715,14 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Say.**
 - EN: I won't be recommending the course: I only put my name to methods I've worked with myself.
-- RU: Рекомендовать курс я не буду: своим именем поддерживаю только методы, с которыми работаю на практике.
-- PL: Nie podejmę się polecania tego kursu: podpisuję się tylko pod metodami, które znam z własnej praktyki.
+- RU: Рекомендовать курс я не буду: своим именем ручаюсь только за методы, с которыми работаю на практике.
+- PL: Nie będę polecać tego kursu: podpisuję się tylko pod metodami, które znam z własnej praktyki.
 
 **Instead of.** I can't, because the car is broken, and I'm a bit ill, and besides my mother is visiting, and...
 
-**Where the sources differ.** The Power of a Positive No puts the reason before the refusal, Пиши, сокращай 2025 (T09.035) and The Next Conversation (T09.021) put the no first. If a delayed no would look like a brush-off, the no goes first.
+**Where the sources differ.** The Power of a Positive No puts the reason before the refusal, though it also lets you reorder the parts. Пиши, сокращай 2025 (T09.035) and The Next Conversation (T09.021) put the no first; the former because a refusal buried under explanations looks like a brush-off. Our reading: if the reason would delay the no, the no goes first.
+
+See also T05.134. Contradictions: R19 in RECONCILIATION.md. Cases: E0062, E0909, E0016, E0411, E0919, E0910.
 
 **Sources.** The Power of a Positive No (5); Talking from 9 to 5; Living Nonviolent Communication; Business Writing with Heart; HBR Guide to Better Business Writing; The Next Conversation. Evidence: assertion 5, anecdote 3, research 1, first-hand 1. Also called: crystallize your Yes, explain your No, No is a complete sentence, Explain your No, the three great gifts of No.
 
@@ -716,7 +754,9 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Unfortunately I have to cancel remote Fridays, that's the policy.
 
-**Where the sources differ.** Magic Words (T09.026) wants the no to come from an outside constraint. The facts decide: if a real constraint stops you, name it; if you chose, say that you chose.
+**Where the sources differ.** Magic Words (T09.026) wants the no to come from a real outside constraint and not from your unwillingness; Nonviolent Communication wants you to own the decision. Our reading: the facts decide - if a real constraint stops you, name it; if you chose, say that you chose.
+
+Contradictions: R21 in RECONCILIATION.md. Cases: E0541, E0918, E0582, E1489.
 
 **Sources.** Nonviolent Communication (3rd ed.); Новые правила деловой переписки; The Power of a Positive No; Words That Work. Evidence: first-hand 3, anecdote 1. Also called: denial of responsibility, Amtssprache, office talk.
 
@@ -729,7 +769,7 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Why.** An inability calls for empathy and a search for another way, an unwillingness calls for pressure. 'Deny' sounds like an act against a person; in opinion polls people judged 'not giving' and 'denying' very differently, although the result was the same.
 
-**How.** 'I can't [X], because [constraint]', with the constraint named concretely: the supplier's price list, the inspection date, the law, the capacity. Then stop.
+**How.** 'I can't [X], because [constraint]', with the constraint named concretely and in a few words: the supplier's price list, the inspection date, the law, the capacity.
 
 **Limits.** Only when the constraint exists; an invented one is spin. The result is the same, so the no must still be clear, and if a real right is being refused, say so plainly. The difference was measured in polls about policy, not in letters.
 
@@ -748,7 +788,9 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Your request to keep the old price has been denied.
 
-**Where the sources differ.** One source uses 'I can't' as a tactic to win empathy (Voss); we allow it only as a fact. Use 'can't' for a real constraint, 'I've decided' for your own choice, 'we don't' for a standing rule.
+**Where the sources differ.** Never Split the Difference uses 'I can't' as a tactic to win empathy; our style allows it only as a fact. Our rule: 'can't' for a real constraint, 'I've decided' for your own choice, 'we don't' for a standing rule.
+
+Contradictions: R21 in RECONCILIATION.md. Cases: E0510, E1362.
 
 **Sources.** Words That Work (2); Magic Words; Never Split the Difference. Evidence: research 2, assertion 1, first-hand 1. Also called: not giving vs denying.
 
@@ -778,6 +820,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** I demand that you stick to this, because I've decided so.
 
+Cases: E0316, E0321.
+
 **Sources.** Getting to Yes; The Power of a Positive No; Words That Work. Evidence: assertion 1, anecdote 1, research 1. Also called: face-saving, invoke shared standards, Face-saving, Invoke shared standards, Rule of law.
 
 > Instead of just telling one party, “You win,” and telling the other, “You lose,” she explains how her decision is consistent with principle, law, and precedent.
@@ -801,10 +845,12 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Say.**
 - EN: The groups stay at eight, because that is what gives every child time to speak. There is a free place on Wednesday at 5 pm - shall I keep it for you until Friday?
-- RU: В группе остаётся восемь детей: только так каждый успевает поговорить. Есть место в среду в 17:00 - подержать его для вас до пятницы?
-- PL: Grupa pozostaje ośmioosobowa, bo dzięki temu każde dziecko ma czas mówić. W środę o 17:00 jest wolne miejsce - czy zatrzymać je dla Państwa do piątku?
+- RU: В группах по-прежнему будет по восемь детей: только так каждый успевает поговорить. Есть место в среду в 17:00 - подержать его для вас до пятницы?
+- PL: Grupa pozostaje ośmioosobowa, bo dzięki temu każde dziecko ma czas, żeby się wypowiedzieć. W środę o 17:00 jest wolne miejsce - czy zatrzymać je dla Państwa do piątku?
 
 **Instead of.** Unfortunately this is against our policy.
+
+Contradictions: R19 in RECONCILIATION.md. Cases: E0918, E0894, E0919, E1222.
 
 **Sources.** The Power of a Positive No (2); Thank You for Arguing (4th ed.). Evidence: anecdote 2, assertion 1. Also called: We-statement, rhetorical fouls.
 
@@ -836,6 +882,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Where the sources differ.** The 'don't' evidence (Magic Words) is about resisting your own temptations. For turning down other people's requests the same source recommends 'can't'. Ury (The Power of a Positive No) does use the rule with others. A real rule of yours: 'don't'. A real outside limit: 'can't'.
 
+Contradictions: R21 in RECONCILIATION.md.
+
 **Sources.** The Power of a Positive No; Magic Words. Evidence: assertion 1, research 1. Also called: I have a policy, change can'ts to don'ts.
 
 > you are signaling that your No is not a one-time message but an ongoing practice to which you have given a lot of thought.
@@ -857,10 +905,12 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Say.**
 - EN: Thank you for thinking of me for the catalogue. I've promised two clients to finish their projects by the end of June, and I'm not taking on anything new before then.
-- RU: Спасибо, что подумали обо мне для каталога. До конца июня у меня обязательства перед двумя клиентами, и до этого времени новых заказов я не беру.
+- RU: Спасибо, что вспомнили обо мне, когда готовили каталог. До конца июня у меня обязательства перед двумя клиентами, и до этого времени новых заказов я не беру.
 - PL: Dziękuję, że pomyśleli Państwo o mnie przy katalogu. Mam zobowiązania wobec dwóch klientów do końca czerwca i do tego czasu nie biorę nowych zleceń.
 
 **Instead of.** I'm awfully busy at the moment, sorry.
+
+Cases: E0739.
 
 **Sources.** The Power of a Positive No. Evidence: anecdote 1. Also called: I have another commitment.
 
@@ -883,10 +933,12 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Say.**
 - EN: Thank you for coming to us first. For Saturday I'd rather decline than bring you a cake that was made in a hurry.
-- RU: Спасибо, что обратились сначала к нам. На субботу лучше откажусь, чем привезу вам торт, сделанный в спешке.
-- PL: Dziękuję, że zwrócili się Państwo najpierw do nas. Na sobotę wolę odmówić, niż przywieźć tort zrobiony w pośpiechu.
+- RU: Спасибо, что обратились сначала к нам. Лучше откажусь от заказа на субботу, чем привезу вам торт, сделанный в спешке.
+- PL: Dziękuję, że zwrócili się Państwo najpierw do nas. Wolę nie przyjąć zamówienia na sobotę, niż przywieźć Państwu tort zrobiony w pośpiechu.
 
 **Instead of.** We'll try to squeeze it in somehow and see how it goes.
+
+Cases: E0925.
 
 **Sources.** The Power of a Positive No. Evidence: anecdote 1. Also called: I prefer to decline rather than do a poor job.
 
@@ -911,10 +963,12 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Say.**
 - EN: I'd like this settled quickly too. My lawyer's advice is not to sign any statement before she has read it, so I'll send it to her today.
-- RU: Мне тоже хочется решить всё быстро. Юрист советует ничего не подписывать, пока она не прочтёт документ, поэтому сегодня же отправлю его ей.
+- RU: Мне тоже хочется решить всё быстро. Юрист советует мне ничего не подписывать, не показав документ, поэтому сегодня же отправлю его на проверку.
 - PL: Mnie też zależy na szybkim załatwieniu sprawy. Moja prawniczka radzi, żeby niczego nie podpisywać, zanim tego nie przeczyta, więc dziś jej to wyślę.
 
 **Instead of.** Why should I sign this? Do you take me for a fool?
+
+Cases: E0104.
 
 **Sources.** Pre-Suasion. Evidence: assertion 1.
 
@@ -944,6 +998,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Regarding Anna, there's nothing really to say at the moment.
 
+Cases: E1151.
+
 **Sources.** Smart Brevity. Evidence: first-hand 1.
 
 > We stay silent on those two out of respect for individual privacy.
@@ -968,7 +1024,7 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 **Say.**
 - EN: If I took work after the deadline, what would I say to the 24 students who handed theirs in on Friday? What I can offer is the second date, 20 June.
 - RU: Если принять работу после срока, что мне сказать двадцати четырём студентам, которые сдали её в пятницу? Могу предложить вторую дату - 20 июня.
-- PL: Gdyby przyjąć pracę po terminie, co mam powiedzieć 24 studentom, którzy oddali ją w piątek? Mogę zaproponować drugi termin, 20 czerwca.
+- PL: Jeśli przyjmę pracę po terminie, co powiem 24 studentom, którzy oddali ją w piątek? Mogę zaproponować drugi termin, 20 czerwca.
 
 **Instead of.** Do you think rules are for others? Do you think you're special?
 
@@ -1000,13 +1056,15 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - The rules don't let me refund a ticket, but I can move it to another day.
 
 **Say.**
-- EN: We can't bake the cake for Saturday: all 12 orders for that day are taken. Two things would work: collection on Friday evening, or the bakery on Mill Street, who still have places.
-- RU: На субботу испечь торт не сможем: все 12 заказов на этот день уже заняты. Есть два варианта: забрать торт в пятницу вечером или заказать в пекарне на Садовой, там ещё есть места.
-- PL: Nie upieczemy tortu na sobotę: wszystkie 12 zamówień na ten dzień jest już zajętych. Są dwie możliwości: odbiór w piątek wieczorem albo cukiernia na Młyńskiej, która ma jeszcze miejsca.
+- EN: We can't bake the cake for Saturday: all 12 slots for that day are taken. Two things would work: collection on Friday evening, or the bakery on Mill Street, which still has room.
+- RU: На субботу испечь торт не сможем: на этот день у нас уже 12 заказов, больше не успеем. Есть два варианта: забрать торт в пятницу вечером или заказать в пекарне на Садовой, там ещё принимают заказы.
+- PL: Nie upieczemy tortu na sobotę: na ten dzień mamy już komplet, 12 zamówień. Są dwie możliwości: odbiór w piątek wieczorem albo cukiernia na Młyńskiej, która przyjmuje jeszcze zamówienia.
 
 **Instead of.** Due to the high number of orders and our production process we are unfortunately unable to...
 
-**Where the sources differ.** Новые правила деловой переписки gives thanks, regret and reason before the options; Пиши, сокращай 2025 wants the no in line one and the justification last. The Power of a Positive No says never to end on what you won't do, Never Split the Difference (T03.050) and The Next Conversation (T03.050) leave the limit alone. Offer a way when you want them to reach their goal, not when the point is closed.
+**Where the sources differ.** Новые правила деловой переписки gives thanks, regret and reason before the options; Пиши, сокращай 2025 wants the no in line one and the justification last. The Power of a Positive No says never to end on what you won't do, but admits that sometimes a plain no is complete. Never Split the Difference (T03.050) attaches no alternative to a point that is not up for discussion, and The Next Conversation (T03.050) states a boundary and stops. Our reading: offer a way when you want them to reach their goal, not when the point is closed.
+
+See also T08.094, T08.070, T11.070, T09.011. Contradictions: R20 in RECONCILIATION.md. Cases: E1246, E1249, E0379, E0597, E1055, E0839.
 
 **Sources.** The Power of a Positive No (3); Текст по полочкам (2); Setting the Table (2); Пиши, сокращай 2025; Новые правила деловой переписки; Words That Work. Evidence: assertion 5, first-hand 4, anecdote 1. Also called: when refusing, offer a solution, agent, not gatekeeper, the second Yes, When refusing, offer a solution, Propose a Yes?.
 
@@ -1038,6 +1096,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** That's impossible.
 
+See also T05.196, T08.101. Cases: E0454, E1497, E0455, E0137.
+
 **Sources.** Never Split the Difference (4). Evidence: first-hand 4. Also called: calibrated questions, gentle how/no, Calibrated questions, Gentle how/no.
 
 > A gentle How/No invites collaboration and leaves your counterpart with a feeling of having been treated with respect.
@@ -1066,6 +1126,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Unfortunately we don't have the capacity.
 
+See also T08.094. Cases: E0379, E0918, E0674, E0383, E1077, E1076.
+
 **Sources.** Setting the Table; HBR Guide to Better Business Writing. Evidence: first-hand 1, assertion 1. Also called: Counteroffer.
 
 > I said, “No thanks.” That message would sound offensive to those guests of ours who chose to use other charge cards. But I made a counteroffer.
@@ -1092,9 +1154,11 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 **Say.**
 - EN: The keys are yours as soon as the transfer is in our account, usually the next working day.
 - RU: Ключи будут ваши, как только деньги поступят на счёт, обычно это следующий рабочий день.
-- PL: Klucze będą Państwa, gdy tylko przelew wpłynie na nasze konto, zwykle następnego dnia roboczego.
+- PL: Klucze przekażemy Państwu, gdy tylko przelew wpłynie na nasze konto, zwykle następnego dnia roboczego.
 
 **Instead of.** You cannot collect the keys until you have paid.
+
+**The main entry for this idea is T08.070.** Contradictions: R20 in RECONCILIATION.md.
 
 **Sources.** Business Writing with Heart (2); The Power of a Positive No; Максим Ильяхов (YouTube): Деловая переписка. Evidence: assertion 3, first-hand 1. Also called: reframe your No as a Yes, Reframe your No as a Yes.
 
@@ -1125,6 +1189,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - PL: Całych czterdziestu stron nie da się dobrze przetłumaczyć do piątku. Dziesięć stron na Pana spotkanie mogę przesłać w piątek, a resztę w następną środę. Czy tak może być?
 
 **Instead of.** Your inability to plan is not my emergency.
+
+Cases: E0929, E0864.
 
 **Sources.** The Power of a Positive No; Setting the Table; Максим Ильяхов (YouTube): Деловая переписка. Evidence: assertion 1, first-hand 1, anecdote 1. Also called: Later.
 
@@ -1158,6 +1224,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Where the sources differ.** The Voss sources (Never Split the Difference, The Black Swan Group) use a sharp question that has to be answered with 'no'. Our style turns it into a shared statement and keeps only the open question.
 
+Cases: E0466, E0432, E1592.
+
 **Sources.** Magic Words; Never Split the Difference; The Black Swan Group (YouTube). Evidence: anecdote 2, assertion 1. Also called: no-oriented question.
 
 > You can’t do both things, but by making it clear what the external constraint is, you give the other person the opportunity to decide which thing is more important.
@@ -1181,10 +1249,12 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Say.**
 - EN: I can't finish the slides tonight. The version with the figures will be with you by 9 tomorrow, two hours before the board, and Ola can add the charts by 10.
-- RU: Сегодня вечером презентацию закончить не смогу. Версия с цифрами будет у вас завтра к 9, за два часа до совета, а Оля до 10 добавит графики.
-- PL: Dziś wieczorem nie skończę prezentacji. Wersję z liczbami prześlę jutro do 9, dwie godziny przed zarządem, a Ola do 10 doda wykresy.
+- RU: Сегодня вечером презентацию закончить не смогу. Версия с цифрами будет у вас завтра к 9, за два часа до заседания правления, а Оля до 10 добавит графики.
+- PL: Dziś wieczorem nie skończę prezentacji. Wersję z liczbami prześlę jutro do 9, dwie godziny przed posiedzeniem zarządu, a Ola do 10 doda wykresy.
 
 **Instead of.** I can't, I already have too much on my plate.
+
+See also T05.195.
 
 **Sources.** Author talks: Berger, Rogers, Ury. Evidence: assertion 1. Also called: The third step: Yes? (proposal).
 
@@ -1212,6 +1282,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** No, thank you, not interested.
 
+See also T04.091.
+
 **Sources.** Getting to Yes; Nonviolent Communication (3rd ed.). Evidence: anecdote 1, first-hand 1.
 
 > I’m discouraged with that idea, too. I want to show that there are other ways of solving differences in school without kicking people out.
@@ -1238,6 +1310,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** That is a completely unreasonable demand at this stage.
 
+Cases: E0916, E0720, E1320.
+
 **Sources.** The Power of a Positive No. Evidence: assertion 1.
 
 > It is more effective just to present the facts and let the other draw their own conclusions.
@@ -1261,7 +1335,7 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Say.**
 - EN: Thank you for your trust. Your hopes are very high, and I'm afraid of disappointing you, so here is what I can do for sure: ten lessons, the exam topics, and one mock exam in May.
-- RU: Спасибо за доверие. Вижу, что ожидания очень высокие, и боюсь их не оправдать, поэтому вот что могу точно: десять занятий, экзаменационные темы и один пробный экзамен в мае.
+- RU: Спасибо за доверие. Вижу, что ожидания очень высокие, и боюсь их не оправдать, поэтому вот что могу обещать точно: десять занятий, экзаменационные темы и один пробный экзамен в мае.
 - PL: Dziękuję za zaufanie. Widzę, że oczekiwania są bardzo wysokie, i nie chcę Państwa zawieść, dlatego piszę, co mogę zrobić na pewno: dziesięć lekcji, tematy egzaminacyjne i jeden egzamin próbny w maju.
 
 **Instead of.** Don't worry, we'll manage it somehow!
@@ -1288,9 +1362,11 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 **Say.**
 - EN: Yes, getting the permit takes about two weeks, and I know your opening date is close. I can fill in the application today, so that all you need to do is sign it.
 - RU: Да, разрешение оформляют около двух недель, а до вашего открытия осталось немного. Могу сегодня же заполнить заявление, вам останется только подписать.
-- PL: Tak, pozwolenie trwa około dwóch tygodni, a termin otwarcia jest blisko. Mogę dziś wypełnić wniosek, Państwu pozostanie tylko podpis.
+- PL: Tak, uzyskanie pozwolenia trwa około dwóch tygodni, a termin otwarcia jest blisko. Mogę dziś wypełnić wniosek, Państwu pozostanie tylko podpis.
 
 **Instead of.** I'm afraid rules are rules, however long it takes.
+
+Cases: E0474, E0461.
 
 **Sources.** Business Writing with Heart. Evidence: assertion 1.
 
@@ -1313,10 +1389,12 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Say.**
 - EN: The safety report stays at the start, because everyone on site relies on it, and your topic can have 15 minutes right after it. Would that suit you?
-- RU: Отчёт по безопасности остаётся первым пунктом, на него опирается вся площадка, а сразу после него у вас будет 15 минут на вашу тему. Подойдёт?
-- PL: Raport o bezpieczeństwie zostaje na początku, bo opiera się na nim cała budowa, a zaraz po nim ma Pan 15 minut na swój temat. Czy to Panu odpowiada?
+- RU: Отчёт по безопасности остаётся первым пунктом, он нужен всем на площадке, а сразу после него у вас будет 15 минут на вашу тему. Подойдёт?
+- PL: Raport o bezpieczeństwie zostaje na początku, bo potrzebują go wszyscy na budowie, a zaraz po nim ma Pan 15 minut na swój temat. Czy to Panu odpowiada?
 
 **Instead of.** Rules are rules.
+
+Cases: E0001, E0002, E1373.
 
 **Sources.** Business Writing with Heart. Evidence: first-hand 1.
 
@@ -1344,6 +1422,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** You know that this is against the rules, don't you?
 
+Cases: E0066, E0065, E0064, E0739.
+
 **Sources.** Business Writing with Heart. Evidence: assertion 1.
 
 > The purpose of the message is to say no — not to teach Casey about ethics.
@@ -1369,6 +1449,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - PL: Nie mam wątpliwości, że nikt nie poprosi o zmianę dat w raporcie. Jeśli jednak do tego dojdzie, nie podpiszę go.
 
 **Instead of.** I refuse to take part in your fraud.
+
+Cases: E0103, E0559.
 
 **Sources.** Letters to His Son (letters on suaviter in modo). Evidence: anecdote 1.
 
@@ -1400,11 +1482,13 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 **Say.**
 - EN: You're right that the deposit is a large sum at once. My answer stays the same: I hand over the keys once the full 3,000 is in the account.
 - RU: Вы правы, для одного платежа залог - большая сумма. Мой ответ прежний: ключи передаю после поступления всех 3000 на счёт.
-- PL: To prawda, kaucja to duża kwota na raz. Moja odpowiedź się nie zmienia: klucze przekazuję po wpłacie całych 3000 zł.
+- PL: To prawda, kaucja to duża kwota jak na jednorazową wpłatę. Moja odpowiedź się nie zmienia: klucze przekazuję po wpłacie całych 3000 zł.
 
 **Instead of.** How many times do I have to repeat that I don't work at weekends?
 
-**Where the sources differ.** The Next Conversation repeats the refusal without any reason or warmth; Business Writing with Heart and The Power of a Positive No keep the understanding and the same offer in every reply. Distance decides: a relationship worth keeping needs the warm line.
+**Where the sources differ.** The Next Conversation repeats the short refusal without a reason and admits that this sounds colder. Business Writing with Heart repeats the same no with the same offer and grants what is true in the objection; The Power of a Positive No repeats the limit with understanding. Our reading: a relationship worth keeping needs the warm line.
+
+Contradictions: R19 in RECONCILIATION.md. Cases: E0067, E0922, E0939, E0941, E0945, E0946.
 
 **Sources.** The Power of a Positive No (7); Business Writing with Heart; The Next Conversation. Evidence: assertion 4, anecdote 3, first-hand 2. Also called: anchor phrase, intentional repetition, empathize without sympathizing, curve of acceptance, Oh? So? No..
 
@@ -1435,6 +1519,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - PL: Dziękuję za nową umowę. Przeczytam ją uważnie i odpowiem w poniedziałek.
 
 **Instead of.** Fine, all right, let's do it your way.
+
+See also T05.072, T08.100. Cases: E0961, E0271, E0227, E1068.
 
 **Sources.** Getting Past No; Difficult Conversations; The Power of a Positive No. Evidence: first-hand 1, assertion 1, anecdote 1. Also called: accommodate, Accommodate.
 
@@ -1490,7 +1576,9 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** We can't, because the budget is tight, the manager is away and the old contract is complicated.
 
-**Where the sources differ.** Most sources want a reason in the no (Business Writing with Heart (T09.038), The Power of a Positive No (T09.028)). The reader decides: with one who disputes each detail, the limit stands alone.
+**Where the sources differ.** Business Writing with Heart (T09.038) gives one factual reason when you decline, and The Power of a Positive No (T09.028) explains a refused exception by what the rule gives the other side. But The Power of a Positive No also says to strip a refusal to its essentials, because a pushy reader attacks the side details. Our reading: with someone who disputes each detail, the limit stands alone.
+
+Contradictions: R19 in RECONCILIATION.md. Cases: E0996.
 
 **Sources.** The Power of a Positive No. Evidence: assertion 1. Also called: Anchor phrase.
 
@@ -1519,6 +1607,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - PL: Dziękuję za miłe słowa o projekcie. Dodatkowej strony nie ma w ofercie z 4 maja, jutro mogę przesłać jej wycenę.
 
 **Instead of.** I can see that you are trying to make me feel guilty.
+
+See also T08.102. Cases: E0274, E0939.
 
 **Sources.** Getting Past No; The Power of a Positive No. Evidence: first-hand 1, assertion 1. Also called: name the game.
 
@@ -1550,6 +1640,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Oh, you're too kind! Well, for you I can make an exception...
 
+Cases: E0939, E0102, E0726.
+
 **Sources.** Letters to His Son (letters on suaviter in modo); Talking from 9 to 5. Evidence: assertion 1, first-hand 1.
 
 > A yielding, timid meekness is always abused and insulted by the unjust and the unfeeling; but when sustained by the 'fortiter in re', is always respected, commonly successful.
@@ -1577,6 +1669,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - PL: Oczywiście, oto numer do dyrekcji: 600 100 200. Sprawa rabatu jest już z dyrekcją omówiona, więc spodziewam się tej samej odpowiedzi.
 
 **Instead of.** Go ahead and complain, see if I care.
+
+Cases: E0902, E0279.
 
 **Sources.** Getting Past No; The Power of a Positive No. Evidence: assertion 2. Also called: neutralize their attacks, take away their stick.
 
@@ -1638,6 +1732,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** I would have thought it's obvious that one doesn't call people on a Sunday.
 
+See also T03.050, T09.059. Contradictions: R33 in RECONCILIATION.md. Cases: E1061.
+
 **Sources.** Dr. Grace Lee (YouTube); Setting the Table. Evidence: assertion 1, first-hand 1. Also called: communicating boundaries.
 
 > It was time for me to become even more precise in describing what kind of managers we’d hire, and even more articulate in communicating what was expected of them.
@@ -1665,6 +1761,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - PL: Dobrze się nam współpracuje, dlatego napiszę otwarcie: dostawy po umówionym dniu nie są dla nas do przyjęcia. Czy mogę prosić o potwierdzenie, że następna dotrze 14 maja?
 
 **Instead of.** No worries about the delay, these things happen, whenever it suits you!
+
+Cases: E0519, E0895.
 
 **Sources.** Never Split the Difference; The Next Conversation; Nonviolent Communication (3rd ed.). Evidence: first-hand 2, assertion 1. Also called: playing nice vs playing soft.
 
@@ -1694,7 +1792,9 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Stop dumping tasks on me in the corridor!
 
-**Where the sources differ.** Never Split the Difference and The Next Conversation use 'I', The Power of a Positive No the impersonal rule. A standard that everybody shares can carry the sentence; where it would lecture, the 'I' form is better.
+**Where the sources differ.** Never Split the Difference and The Next Conversation put the limit in an 'I' sentence; The Power of a Positive No makes the rule the subject ('X is not allowed here'). The Power of a Positive No names the exception itself: where the rule could sound like a lecture, switch to 'this doesn't work for me'.
+
+See also T03.050, T09.057. Cases: E0501.
 
 **Sources.** Never Split the Difference; The Next Conversation; The Power of a Positive No. Evidence: first-hand 1, assertion 1, anecdote 1. Also called: 'I' message, the manual, That is not OK.
 
@@ -1705,7 +1805,7 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Rule.** The first time something becomes too much, say what you can and cannot do. Don't agree and then sulk, go curt, or keep helping while you complain.
 
-**Why.** People take 'sure, no problem' at face value and stop asking. The unspoken no turns into resentment and half-truths like 'I'm really busy', and the others feel it without learning what is wrong. Many would have preferred a plain no.
+**Why.** People take 'sure, no problem' at face value and stop asking. The unspoken no turns into resentment and half-truths like 'I'm really busy', and the others feel it without learning what is wrong. They may well prefer a plain no.
 
 **How.** Put it in the first reply: what does not work for you, and another option or another person who can help. If you have been doing it for a while, write one calm sentence that you will stop and from when. Leave out the list of your past sacrifices.
 
@@ -1721,6 +1821,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - PL: Raport za czerwiec jeszcze przygotuję, ale od lipca nie będę się już tym zajmować. Szablon dobrze zna Anna z księgowości.
 
 **Instead of.** Sure, no problem, I'll somehow squeeze it in, as always.
+
+Cases: E0428, E0157.
 
 **Sources.** Difficult Conversations; Crucial Conversations; Living Nonviolent Communication. Evidence: anecdote 2, assertion 1. Also called: sellout.
 
@@ -1747,6 +1849,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - PL: Czy podczas rozmów z klientem może Pan poczekać z uzupełnieniami, aż skończę swoją część?
 
 **Instead of.** Stop doing that, you know exactly what I mean.
+
+See also T11.038. Cases: E1132.
 
 **Sources.** The Power of a Positive No. Evidence: assertion 1.
 
@@ -1776,6 +1880,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** I'm so sorry to bother you, but I was sort of hoping that maybe I could see the calculation.
 
+Cases: E0366, E0749.
+
 **Sources.** Letters to His Son (letters on suaviter in modo); Words That Work. Evidence: assertion 2. Also called: the right to.
 
 > He must modestly, but resolutely, assert his own rights and privileges.
@@ -1798,11 +1904,13 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 **Say.**
 - EN: I'd be glad if the drafts came to me first: that way the board gets one version with all the remarks in it.
 - RU: Мне будет очень удобно, если черновики сначала будут приходить ко мне: тогда правление получит одну версию со всеми правками.
-- PL: Ucieszy mnie, jeśli projekty będą trafiać najpierw do mnie: zarząd dostanie wtedy jedną wersję ze wszystkimi uwagami.
+- PL: Najlepiej będzie, jeśli wersje robocze będą trafiać najpierw do mnie: zarząd dostanie wtedy jedną wersję ze wszystkimi uwagami.
 
 **Instead of.** As far as I remember, I told you to send the drafts to me.
 
-**Where the sources differ.** This is for habits and preferences. For what is owed STYLE.md wants an ask with a day, not a wish.
+**Where the sources differ.** Новые правила деловой переписки recommends the wish for correcting someone in general. Our decision: use it for habits and preferences; what is owed gets an ask with a day.
+
+Cases: E0606.
 
 **Sources.** Новые правила деловой переписки. Evidence: assertion 1. Also called: вежливо поправить без претензий.
 
@@ -1834,6 +1942,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Can't you see how busy I am?
 
+Cases: E1174, E0561.
+
 **Sources.** Difficult Conversations; Talking from 9 to 5; Nonviolent Communication (3rd ed.). Evidence: first-hand 2, anecdote 1. Also called: screaming nonviolently.
 
 > It’ll only take five seconds, and it’ll save me from getting frustrated with you for not listening.
@@ -1860,7 +1970,9 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** How many times do I have to remind you?
 
-**Where the sources differ.** STYLE.md counts a pattern as a fact, to be named once with dates from the third message on. This source leaves the repetition out. Small everyday slips: leave it out. A matter that is being avoided: name it once.
+**Where the sources differ.** Setting the Table leaves out any line about how often this has happened. Our style counts a pattern as a fact, to be named once with dates from the third message on. Our decision: leave it out for small everyday slips, name it once when a matter is being avoided.
+
+Contradictions: R24 in RECONCILIATION.md.
 
 **Sources.** Setting the Table. Evidence: anecdote 1. Also called: saltshaker theory.
 
@@ -1887,6 +1999,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - PL: W tę sobotę nie mogę wziąć zmiany. Od czerwca mogę brać jedną sobotę w miesiącu, jeśli będę o tym wiedzieć do 20. dnia poprzedniego miesiąca.
 
 **Instead of.** This is the last straw. Last March you did it, in May you did it, and at Christmas too.
+
+Cases: E0895.
 
 **Sources.** Letters to His Son (letters on suaviter in modo); The Power of a Positive No. Evidence: assertion 1, anecdote 1. Also called: three-A trap.
 
@@ -1918,6 +2032,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** It's always about you and your plans.
 
+Cases: E0235, E0162, E0163, E0349, E0151.
+
 **Sources.** Getting to Yes; Difficult Conversations; Crucial Conversations. Evidence: assertion 2, first-hand 1. Also called: name the dynamic, negotiating the rules of the game, mutual purpose, Name the Dynamic, Mutual Purpose.
 
 > So naming the dynamic is probably best thought of as something to try when nothing else has worked.
@@ -1940,7 +2056,7 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 **Say.**
 - EN: Until now we have also accepted expense reports after the 5th. From 1 June only reports that arrive by the 5th will be paid the same month; will that work for everybody?
 - RU: До сих пор мы принимали отчёты о расходах и после 5-го числа. С 1 июня в том же месяце оплачиваются только отчёты, пришедшие до 5-го. Всем ли это подходит?
-- PL: Do tej pory przyjmowaliśmy rozliczenia wydatków także po 5. dniu miesiąca. Od 1 czerwca w tym samym miesiącu wypłacimy tylko te, które wpłyną do 5. Czy wszystkim to odpowiada?
+- PL: Do tej pory przyjmowaliśmy rozliczenia wydatków także po 5. dniu miesiąca. Od 1 czerwca w tym samym miesiącu wypłacimy pieniądze tylko za te, które wpłyną do piątego. Czy wszystkim to odpowiada?
 
 **Instead of.** Your report is late again, and this is unacceptable.
 
@@ -1972,6 +2088,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Don't worry, nothing will change between us.
 
+Cases: E1613.
+
 **Sources.** Think Fast, Talk Smart (podcast) (2). Evidence: first-hand 2. Also called: contracting for grace, boundary conversation.
 
 > can we agree that in those moments we will step back and we will allow ourselves a little a little Grace
@@ -1996,9 +2114,11 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 **Say.**
 - EN: I've moved the first draft to 5 May, so that you have two full weeks for corrections before the printer needs it.
 - RU: Первый черновик жду к 5 мая: это моё решение, чтобы у вас было две полные недели на правки до сдачи в типографию.
-- PL: To moja decyzja: pierwszy szkic jest na 5 maja, żeby miała Pani dwa pełne tygodnie na poprawki przed drukiem.
+- PL: To moja decyzja: termin pierwszego szkicu to 5 maja, żeby miała Pani dwa pełne tygodnie na poprawki przed drukiem.
 
 **Instead of.** It has been decided that drafts are due earlier.
+
+Cases: E1193, E1198, E0729, E0889.
 
 **Sources.** Talking from 9 to 5. Evidence: research 1. Also called: going "on record".
 
@@ -2026,6 +2146,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** I can't believe you showed it to others without asking me.
 
+Cases: E1189.
+
 **Sources.** Dr. Grace Lee (YouTube). Evidence: assertion 1. Also called: intellectual boundaries.
 
 > do they have your permission to share it with other people as is or do they have your permission to use it in their own presentations
@@ -2051,6 +2173,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - PL: Zapytam Martę, czy mogę przekazać jej numer, i dam Panu znać jutro do południa.
 
 **Instead of.** Sure, here's her private number, call her any time.
+
+See also T12.026.
 
 **Sources.** Деловая переписка (Telegram). Evidence: assertion 1. Also called: Не делитесь контактом без предварительного согласия.
 
@@ -2080,7 +2204,9 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Hurry! Last places, offer ends tonight!
 
-**Where the sources differ.** Pre-Suasion says any limit raises the perceived value; Yes! 50 Scientifically Proven Ways to Be Persuasive accept the effect only when the limit or the source is real. What decides is whether the limit is true; our style sides with Yes! 50 Scientifically Proven Ways to Be Persuasive.
+**Where the sources differ.** Pre-Suasion describes the effect: readers take any limit as a sign that the thing is worth more. Yes! 50 Scientifically Proven Ways to Be Persuasive recommends using it only where the rarity is genuine and the information true. Our style sides with Yes! 50 Scientifically Proven Ways to Be Persuasive.
+
+Cases: E1462.
 
 **Sources.** Yes! 50 Scientifically Proven Ways to Be Persuasive (2); Pre-Suasion. Evidence: research 3. Also called: scarcity, scarcity principle, exclusivity of information.
 
@@ -2111,10 +2237,12 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Say.**
 - EN: Thank you for comparing the two suppliers; the table with the failure rates helped me most. I have decided on the second one, because it can deliver from May, and the technical details stay with you, as you know them better than I do.
-- RU: Спасибо за сравнение двух поставщиков, больше всего помогла таблица с отказами. Моё решение - второй, потому что он готов поставлять с мая, а технические детали остаются за вами: вы знаете их лучше меня.
-- PL: Dziękuję za porównanie obu dostawców, najbardziej pomogła mi tabela z awaryjnością. Wybieram drugiego, bo może dostarczać od maja, a szczegóły techniczne zostają po Pana stronie, bo zna je Pan lepiej ode mnie.
+- RU: Спасибо за сравнение двух поставщиков, больше всего помогла таблица с отказами. Выбираю второго, потому что он готов поставлять с мая, а технические детали остаются за вами: вы знаете их лучше меня.
+- PL: Dziękuję za porównanie obu dostawców, najbardziej pomogła mi tabela z awaryjnością. Wybieram drugiego, bo może dostarczać od maja, a szczegóły techniczne zostawiam Panu: zna je Pan lepiej ode mnie.
 
 **Instead of.** I'm sure you'll agree this is best for everyone.
+
+See also T10.068, T10.044. Cases: E1388, E1531.
 
 **Sources.** Difficult Conversations; Words That Work; The Next Conversation. Evidence: assertion 1, first-hand 1, anecdote 1. Also called: the buck stops with me, The buck will stop with me.
 
@@ -2144,6 +2272,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** You simply can't accept that I'm the boss here.
 
+Cases: E1198.
+
 **Sources.** Talking from 9 to 5 (2). Evidence: research 1, anecdote 1.
 
 > What it comes down to is that you don’t accept my right to make this decision, after considering your point of view and everyone else’s.
@@ -2169,6 +2299,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - PL: Gratuluję narodzin córki! Tak, czynsz za czerwiec można zapłacić w dwóch częściach: połowę do 5., a połowę do 20. czerwca.
 
 **Instead of.** Well, I suppose we can make an exception this once, although it is against our rules.
+
+See also T08.072. Cases: E0380, E0381, E0726.
 
 **Sources.** HBR Guide to Better Business Writing. Evidence: assertion 1.
 
@@ -2196,6 +2328,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** We never give reductions.
 
+Cases: E1285, E1232.
+
 **Sources.** Thank You for Arguing (4th ed.). Evidence: anecdote 1.
 
 > GOOD PARENT: All right, that’s legitimate. We’ll let you stay up a half hour later.
@@ -2219,10 +2353,12 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Say.**
 - EN: Your explanation about the pipes convinced me: they will last another ten years. So let's do without the replacement and renew only the valves.
-- RU: Ваше объяснение про трубы убедительно: они прослужат ещё лет десять. Значит, обойдёмся без замены и обновим только вентили.
-- PL: Przekonało mnie Pana wyjaśnienie o rurach: wytrzymają jeszcze dziesięć lat. Zrezygnujmy więc z wymiany i odnówmy tylko zawory.
+- RU: Ваше объяснение про трубы убедительно: они прослужат ещё лет десять. Значит, трубы оставляем и меняем только вентили.
+- PL: Przekonało mnie Pana wyjaśnienie o rurach: wytrzymają jeszcze dziesięć lat. Zostawmy więc rury i wymieńmy tylko zawory.
 
 **Instead of.** Fine, have it your way.
+
+See also T05.163.
 
 **Sources.** Getting to Yes; Thank You for Arguing (4th ed.). Evidence: assertion 2.
 
@@ -2252,7 +2388,9 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Fine, have it your way, but don't say I didn't warn you.
 
-**Where the sources differ.** Getting Past No (T08.087) and Getting to Yes (T08.090) (in the entries on pressure and on the relationship) say that giving in teaches people to push. It is different here because the point is small and you give it freely, not to end the discomfort.
+**Where the sources differ.** Getting Past No (T08.087) warns against giving in just to end the discomfort, because it rewards bad behaviour; Getting to Yes (T08.090) warns against buying a good relationship with concessions on substance. Thank You for Arguing means a small matter where the relationship counts more than getting your way. Our reading: they don't collide as long as the point is small and you give it freely.
+
+See also T08.119. Contradictions: R27 in RECONCILIATION.md. Cases: E1305.
 
 **Sources.** Thank You for Arguing (4th ed.). Evidence: anecdote 1.
 
@@ -2304,7 +2442,7 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 **Say.**
 - EN: The decision is made for Marek's plan, and I'm on board with it. I can take over the talks with the printer, so that he has his hands free for the launch.
 - RU: Решение принято в пользу плана Марека, и я его поддерживаю. Могу взять на себя переговоры с типографией, чтобы у него освободились руки для запуска.
-- PL: Zapadła decyzja za planem Marka i w pełni ją popieram. Mogę przejąć rozmowy z drukarnią, żeby on miał wolne ręce do startu.
+- PL: Zapadła decyzja na korzyść planu Marka i w pełni ją popieram. Mogę przejąć rozmowy z drukarnią, żeby Marek mógł skupić się na starcie.
 
 **Instead of.** What a brilliant decision, I was secretly for it all along!
 
@@ -2323,7 +2461,7 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Why.** A person who says no is afraid of your reaction. Once understood, they can hear your disappointment and may even help. If the warmth disappears after a no, they conclude that your respect was a reward for saying yes, and read all your later asks that way.
 
-**How.** 1) Thank them for the straight answer and name their constraint. 2) Say what it means for you, in a fact. 3) Ask about another way or date. Never in the opposite order, and without blame or guilt.
+**How.** 1) Thank them for the straight answer and name their constraint; if you don't know it, ask what stands in the way. 2) Say what it means for you, in a fact. 3) Ask about another way or date. Never in the opposite order, and without blame or guilt.
 
 **Limits.** This doesn't mean giving up your own needs. Where safety is at risk and there is no time to talk, you may have to act against their no. People used to coercion, or writing to someone with power over them, may hear a demand even in a careful request.
 
@@ -2336,9 +2474,11 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 **Say.**
 - EN: Of course, you need to be with your father now. The event is on the 20th and we have no photographer yet: is there someone you'd recommend?
 - RU: Конечно, сейчас вам нужно быть с отцом. Мероприятие 20-го, и фотографа у нас пока нет: кого бы вы могли посоветовать?
-- PL: Oczywiście, teraz najważniejszy jest Pana ojciec. Wydarzenie jest 20. i nie mamy jeszcze fotografa: czy może Pan kogoś polecić?
+- PL: Oczywiście, teraz najważniejszy jest Pana ojciec. Wydarzenie odbędzie się dwudziestego, a nie mamy jeszcze fotografa: czy może Pan kogoś polecić?
 
 **Instead of.** Great, so what am I supposed to do now?
+
+See also T04.090, T09.084. Cases: E0549, E0411, E0427, E0558.
 
 **Sources.** Living Nonviolent Communication (2); Nonviolent Communication (3rd ed.). Evidence: first-hand 3. Also called: Request vs demand.
 
@@ -2370,6 +2510,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** I assume nobody has a problem with this?
 
+See also T05.117, T04.011, T04.093, T04.113. Cases: E0249.
+
 **Sources.** Crucial Conversations (3); Yes! 50 Scientifically Proven Ways to Be Persuasive; The Black Swan Group (YouTube); Getting Past No. Evidence: assertion 3, first-hand 2, research 1. Also called: encourage testing, no-oriented question, authentic dissenter vs devil's advocate, Encourage testing, Pool of shared meaning.
 
 > *the only limit to how strongly you can express your opinion is your willingness to be equally vigorous in encouraging others to challenge it.*
@@ -2397,6 +2539,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - PL: Dziękuję za informację, rozumiem, że w tym roku budżet idzie na przeprowadzkę. Czy mogę wrócić do tematu w styczniu, po zatwierdzeniu nowego planu?
 
 **Instead of.** I see. I guess our work means nothing to you.
+
+See also T04.090, T09.082, T08.080. Cases: E1478, E0411, E1323.
 
 **Sources.** Living Nonviolent Communication; Exactly What to Say (YouTube); Thank You for Arguing (4th ed.). Evidence: first-hand 1, assertion 1, anecdote 1. Also called: Changing the audience.
 
@@ -2426,6 +2570,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** I'm sure you won't say no to me!
 
+See also T05.080, T05.094. Contradictions: R05 in RECONCILIATION.md. Cases: E0674, E1582, E0467, E0412, E0741.
+
 **Sources.** Never Split the Difference; Новые правила деловой переписки; Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы». Evidence: first-hand 2, assertion 1. Also called: The right to veto, Право на «нет».
 
 > Отдавая власть в руки адресата, мы делаем его
@@ -2451,6 +2597,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - PL: Na poniedziałek przygotowuję dwie wersje strony. Co na pewno Państwu nie odpowiada: jakiś kolor, styl, cena?
 
 **Instead of.** Please describe exactly what you are looking for.
+
+Cases: E0467, E1386, E1362.
 
 **Sources.** Never Split the Difference; Exactly What to Say (YouTube). Evidence: assertion 2.
 
@@ -2506,6 +2654,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Then do it yourself if you know better.
 
+Cases: E1373.
+
 **Sources.** Words That Work. Evidence: anecdote 1.
 
 > And I said, “Tell you what I’ll do, Bill. You ﬁnd it, you call me and tell me ‘Norman, this is every bit as good,’
@@ -2540,7 +2690,9 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Yeah, but you have to understand that most people want it.
 
-**Where the sources differ.** Getting Past No offers 'You have a point there' and The Power of a Positive No 'It is a valid point' as acknowledgement; Crucial Conversations and Words That Work only name how it looks from their side. Say 'valid' only if you mean it. Never Split the Difference wants one line for results-driven readers, Never Split the Difference asks about their goal first: the reader's patience decides the length.
+**Where the sources differ.** Getting Past No offers 'You have a point there' and The Power of a Positive No 'It is a valid point' as acknowledgement; Crucial Conversations and Words That Work only name how it looks from their side. Our decision: say 'valid' only if you mean it.
+
+See also T09.090, T10.068, T10.078, T09.097. Cases: E0185, E0240, E0356, E1449, E0285, E0554.
 
 **Sources.** Never Split the Difference (4); Getting to Yes (3); Difficult Conversations (2); Nonviolent Communication (3rd ed.) (2); Getting Past No (2); Living Nonviolent Communication (2); The Next Conversation (2); Think Fast, Talk Smart (podcast); Yes! 50 Scientifically Proven Ways to Be Persuasive; Crucial Conversations; The Power of a Positive No; Words That Work; Crucial Accountability (3rd ed.). Evidence: assertion 10, first-hand 7, research 3, anecdote 3. Also called: acknowledge without conceding, respecting is not conceding, tactical empathy, make their case for them, Tactical empathy.
 
@@ -2568,11 +2720,13 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 **Say.**
 - EN: You're right, two days' notice was short. The pipe can't wait, though: the fitter will come on Thursday at 10.
 - RU: Вы правы, предупредить за два дня - это поздно. Но труба ждать не может: мастер придёт в четверг в 10.
-- PL: Ma Pan rację, dwa dni to krótkie uprzedzenie. Rura nie może jednak czekać: hydraulik przyjdzie w czwartek o 10.
+- PL: Ma Pan rację, informacja dwa dni przed wizytą to późno. Rura nie może jednak czekać: hydraulik przyjdzie w czwartek o 10.
 
 **Instead of.** Ad 1: not true. Ad 2: see my previous email. Ad 3: wrong again.
 
-**Where the sources differ.** Thank You for Arguing treats the concession as a tactic to take from the opponent; Difficult Conversations and Thank You for Arguing mean an honest admission. We concede only what we accept as true.
+**Where the sources differ.** Thank You for Arguing treats the concession as a tactic for using the opponent's point; Difficult Conversations means an honest admission of the part that is true. Our decision: concede only what we accept as true.
+
+See also T09.089, T09.154, T09.091, T09.093. Contradictions: R27 in RECONCILIATION.md. Cases: E0529, E0282, E0241, E0067, E0285, E1338.
 
 **Sources.** Thank You for Arguing (4th ed.) (4); Difficult Conversations (2); Talking from 9 to 5 (2); Words That Work; Dr. Grace Lee (YouTube); Pre-Suasion; The Next Conversation; Getting Past No; The Power of a Positive No. Evidence: assertion 6, first-hand 5, research 2, anecdote 1. Also called: concession, step to their side, fallacy of antecedent, Rule Three: credibility, I can appreciate that.
 
@@ -2597,12 +2751,14 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Say.**
 - EN: We agree on the new structure and on the start in September. One point is still open for me, the support team split between two managers: could it stay together?
-- RU: С новой структурой и стартом в сентябре я полностью за. Открытым для меня остаётся один пункт, поддержка под двумя руководителями: может ли она остаться одной командой?
-- PL: Zgadzamy się co do nowej struktury i startu we wrześniu. Otwarta pozostaje dla mnie jedna rzecz, podział zespołu wsparcia między dwie osoby kierujące: czy zespół może zostać w całości?
+- RU: С новой структурой и стартом в сентябре я полностью за. Сомнения вызывает одно: поддержку делят между двумя руководителями. Может ли она остаться одной командой?
+- PL: Zgadzamy się co do nowej struktury i startu we wrześniu. Mam jedną wątpliwość: podział zespołu wsparcia między dwóch kierowników. Czy zespół może zostać w całości?
 
 **Instead of.** I can't agree with this reorganisation.
 
-**Where the sources differ.** Getting Past No quotes a senator who says 'I agree with you' at ninety-nine percent disagreement; the same source says elsewhere that agreement must not suppress differences. Only the honest version is meant here.
+**Where the sources differ.** Getting Past No quotes a senator who says 'I agree with you' at ninety-nine percent disagreement; the same book says elsewhere that agreement must not suppress differences. Our decision: state only the part you do agree with.
+
+See also T09.090, T09.092, T04.073. Cases: E1326, E1532.
 
 **Sources.** Crucial Conversations; Getting Past No; Thank You for Arguing (4th ed.). Evidence: assertion 2, anecdote 1. Also called: violent agreement, agree without conceding, division.
 
@@ -2631,6 +2787,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - PL: Wspólnie chcemy, żeby sklep był gotowy na Wielkanoc, a nowa osoba rzeczywiście by nas odciążyła. Myślę, że bezpieczniej będzie zatrudnić ją w maju, gdy wpłyną pieniądze za pierwsze zamówienia.
 
 **Instead of.** I completely disagree that we should hire now.
+
+See also T09.091.
 
 **Sources.** Think Fast, Talk Smart (podcast) (2). Evidence: research 2. Also called: conversational receptiveness, HEAR, reframing to the positive.
 
@@ -2662,7 +2820,7 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** I understand your situation, but an invoice is an invoice.
 
-**Where the sources differ.** The Power of a Positive No and Difficult Conversations tie both halves together with 'and'; The Next Conversation (T09.089) and Living Nonviolent Communication (T09.089) prefer two separate sentences. Either works, both avoid 'but'.
+See also T09.090, T03.074, T04.063. Cases: E1593, E0285, E0941, E1340, E0234, E1270.
 
 **Sources.** The Power of a Positive No (2); Difficult Conversations (2); Thank You for Arguing (4th ed.) (2); Getting Past No; Think Fast, Talk Smart (podcast). Evidence: assertion 6, first-hand 1, anecdote 1. Also called: yes, and, the And Stance, Yes...And, both/and, You-Me And.
 
@@ -2694,6 +2852,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Don't take it personally, but this is a bad idea.
 
+Cases: E0905.
+
 **Sources.** The Power of a Positive No; Difficult Conversations; Letters to His Son (letters on suaviter in modo). Evidence: anecdote 1, assertion 1, first-hand 1. Also called: raising identity issues explicitly.
 
 > If saying No will create tension in your relationship, it is helpful to begin by affirming that relationship.
@@ -2717,10 +2877,12 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Say.**
 - EN: We seem to see the scope differently, and I may have missed something. Before I send my view, could you describe what it includes from your side?
-- RU: Похоже, мы по-разному понимаем объём работ, и, возможно, мне известно не всё. Прежде чем пришлю своё видение, сможете описать, что в него входит с вашей точки зрения?
-- PL: Wygląda na to, że inaczej rozumiemy zakres prac, i możliwe, że coś mi umknęło. Zanim prześlę swoje zdanie, czy może Pan opisać, co według Pana obejmuje?
+- RU: Похоже, мы по-разному понимаем объём работ, и, возможно, мне известно не всё. Прежде чем я изложу свою версию, расскажите, пожалуйста, что, на ваш взгляд, в него входит?
+- PL: Wygląda na to, że inaczej rozumiemy zakres prac, i możliwe, że coś mi umknęło. Zanim przedstawię swoje zdanie: czy może Pan opisać, co według Pana ten zakres obejmuje?
 
 **Instead of.** You have misunderstood the scope. Let me explain it again.
+
+See also T07.002, T09.096, T04.105.
 
 **Sources.** Dr. Grace Lee (YouTube) (2). Evidence: first-hand 2.
 
@@ -2750,6 +2912,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** The facts are clear and there is nothing to discuss.
 
+See also T09.095. Cases: E0439, E0211, E1319, E1371.
+
 **Sources.** Magic Words; Difficult Conversations. Evidence: research 1, assertion 1. Also called: Know when to express doubt.
 
 > Expressing doubt about one’s own view acknowledges that conflicting beliefs are valid, making the other side feel validated and more willing to listen.
@@ -2774,9 +2938,11 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 **Say.**
 - EN: You want every hour before the fair to count, and my way does cost us one day now. Skipping the test could cost a week in June, so could we test just the payment part tomorrow?
 - RU: Вам важно, чтобы до выставки каждый час шёл в дело, а мой вариант действительно стоит нам одного дня сейчас. Но пропуск теста может стоить недели в июне, поэтому предлагаю завтра проверить только оплату.
-- PL: Zależy Pani/Panu, żeby przed targami liczyła się każda godzina, a moja wersja rzeczywiście kosztuje nas teraz jeden dzień. Pominięcie testu może jednak kosztować tydzień w czerwcu, więc proponuję jutro sprawdzić samą płatność.
+- PL: Zależy Pani, żeby przed targami liczyła się każda godzina, a moja wersja rzeczywiście kosztuje nas teraz jeden dzień. Pominięcie testu może jednak kosztować tydzień w czerwcu, więc proponuję jutro sprawdzić samą płatność.
 
 **Instead of.** I disagree, quality is more important than your hours.
+
+See also T09.089, T09.100. Cases: E0936.
 
 **Sources.** Dr. Grace Lee (YouTube) (2). Evidence: assertion 2. Also called: give value to their values, perception (PCRA framework).
 
@@ -2804,9 +2970,11 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 **Say.**
 - EN: The cheaper hosting would save us 400 a month, and that's a strong argument. What decided it for me is support: they answer on weekdays only, and half our orders come in at weekends.
 - RU: Дешёвый хостинг экономил бы нам 400 в месяц, и это сильный довод. Решающей для меня стала поддержка: она работает только по будням, а половина заказов приходит в выходные.
-- PL: Tańszy hosting dałby nam 400 zł oszczędności miesięcznie i to mocny argument. Przeważyło dla mnie wsparcie: działa tylko w dni robocze, a połowa zamówień wpada w weekendy.
+- PL: Tańszy hosting dałby nam 400 zł oszczędności miesięcznie, a to mocny argument. Zdecydowało jednak wsparcie: działa tylko w dni robocze, a połowa zamówień wpada w weekendy.
 
 **Instead of.** This reform will create total chaos, let's leave everything as it is.
+
+Cases: E1322, E1321.
 
 **Sources.** Thank You for Arguing (4th ed.) (3); Words That Work (2). Evidence: assertion 3, first-hand 2. Also called: reluctant conclusion, do no harm, unintended consequences.
 
@@ -2832,9 +3000,11 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 **Say.**
 - EN: Waiting for the full figures made sense. The result is that the client had no answer on Thursday, the day they were deciding, and the order for 12,000 went elsewhere.
 - RU: Дождаться полных цифр было логично. В итоге в четверг, когда клиент принимал решение, ответа у него не было, и заказ на 12 000 ушёл к другим.
-- PL: Czekanie na pełne dane miało sens. Skutek jest taki, że w czwartek, kiedy klient podejmował decyzję, nie miał od nas odpowiedzi i zamówienie na 12 000 trafiło do innej firmy.
+- PL: Czekanie na pełne dane miało sens. Skutek jest taki, że w czwartek, kiedy klient podejmował decyzję, nie miał od nas odpowiedzi i zamówienie na 12 000 zł trafiło do innej firmy.
 
 **Instead of.** Your explanation doesn't change the fact that you lost us the client.
+
+Cases: E1256.
 
 **Sources.** Текст по полочкам. Evidence: assertion 1.
 
@@ -2864,6 +3034,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Thank you for the lecture on morality.
 
+See also T09.097. Cases: E1303, E1304.
+
 **Sources.** Thank You for Arguing (4th ed.). Evidence: assertion 1. Also called: concession.
 
 > It’s another form of concession: grant the moral issue and restate your proposal in highly moral terms. Then it helps to restore the debate to the future tense
@@ -2885,10 +3057,12 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Say.**
 - EN: Your article on small shops gave me the best explanation of rents I've read so far. One point looks different from where I stand: in our street the shops closed because of parking, not because of online trade.
-- RU: В вашей статье о маленьких магазинах лучшее объяснение арендных ставок, какое мне попадалось. Одно с моего места выглядит иначе: на нашей улице магазины закрылись из-за парковки, а не из-за онлайн-торговли.
+- RU: В вашей статье о маленьких магазинах лучшее объяснение арендных ставок, какое мне попадалось. Одно мне видится иначе: на нашей улице магазины закрылись из-за парковки, а не из-за онлайн-торговли.
 - PL: W Pani artykule o małych sklepach jest najlepsze wyjaśnienie czynszów, na jakie udało mi się trafić. Jedną rzecz widzę inaczej: na naszej ulicy sklepy zamknęły się przez brak parkingu, a nie przez handel w sieci.
 
 **Instead of.** Nice article, but you're wrong about online trade.
+
+Cases: E1336.
 
 **Sources.** Thank You for Arguing (4th ed.). Evidence: anecdote 1.
 
@@ -2920,11 +3094,13 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 **Say.**
 - EN: I see the timing differently. The old product still brings a third of the orders, so I'd keep it until the new one has sold for a full season.
 - RU: Про сроки у меня другой взгляд. Старый продукт до сих пор даёт треть заказов, поэтому лучше сохранить его, пока новый не продержится в продаже целый сезон.
-- PL: W kwestii terminu mam inne spojrzenie. Stary produkt to nadal jedna trzecia zamówień, więc lepiej zostawić go, aż nowy przepracuje pełny sezon.
+- PL: W kwestii terminu mam inne zdanie. Stary produkt to nadal jedna trzecia zamówień, więc lepiej zostawić go, dopóki nowy nie będzie w sprzedaży przez pełny sezon.
 
 **Instead of.** I completely disagree, that's just wrong.
 
-**Where the sources differ.** Author talks and Crucial Conversations recommend 'I think' on a judgement; Words That Work says thoughts sound random and wants 'we believe'. The point decides: an open judgement gets 'I think', a fixed principle doesn't.
+**Where the sources differ.** Author talks puts 'I think' or 'to me' on a judgement, Crucial Conversations 'in my opinion' or 'I am certain'. Words That Work says thoughts sound random and wants 'we believe' or 'as a matter of principle', but for the few points that really are principles. Our reading: an open judgement gets 'I think', a fixed principle doesn't.
+
+See also T03.037, T13.117, T05.007. Contradictions: R04 in RECONCILIATION.md. Cases: E0170, E0074, E1392.
 
 **Sources.** The Next Conversation (2); Business Writing with Heart; Thank You for Arguing (4th ed.); Crucial Conversations; Author talks: Berger, Rogers, Ury; Words That Work; The Sense of Style; Talking from 9 to 5. Evidence: assertion 7, first-hand 1, research 1. Also called: disagreeing with discretion, personal hedges, Use your vantage point, Disagreeing with discretion, talk tentatively.
 
@@ -2958,6 +3134,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Where the sources differ.** Voss (Never Split the Difference) also treats well-timed offence as a tactic. Our style doesn't stage offence.
 
+See also T01.045, T11.019. Cases: E1246, E0573, E0501, E0711.
+
 **Sources.** Smart Brevity; Writing for Busy Readers; HBR Guide; Crucial Accountability; Business Writing with Heart (pictures); Never Split the Difference; Business Writing with Heart. Evidence: assertion 2, research 1. Also called: disagreeing with discretion, strategic umbrage, Disagreeing with discretion.
 
 > Suggests rather than states unequivocally. Depersonalizes.
@@ -2988,6 +3166,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** It's not fair that I always do everything while he does nothing.
 
+Cases: E0632, E0631, E0389, E1305.
+
 **Sources.** Деловая переписка (Telegram) (2); Новые правила деловой переписки (2); Thank You for Arguing (4th ed.) (2). Evidence: assertion 5, first-hand 1. Also called: the Advantageous vs Right and Wrong, польза для дела, Следите за аргументами, причинно-следственные связи, чувство несправедливости.
 
 > А лучше всего вообще сосредоточиться на причинно-следственных связях: «Если сделать так, результат будет такой».
@@ -3011,10 +3191,12 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Say.**
 - EN: We seem to understand 'finished' differently: for you it's the tested version, for us it was the delivered one. I'd like to hear how you see it, tell you how we got there, and agree on one meaning.
-- RU: Похоже, мы по-разному понимаем слово «готово»: для вас это проверенная версия, для нас была сданная. Хочу услышать, как это видите вы, рассказать, как это выглядело у нас, и договориться об одном значении.
-- PL: Wygląda na to, że inaczej rozumiemy słowo „gotowe”: dla Państwa to wersja przetestowana, dla nas była to wersja oddana. Chcę poznać Państwa spojrzenie, opisać nasze i ustalić jedno znaczenie.
+- RU: Похоже, мы по-разному понимаем слово «готово»: для вас это проверенная версия, для нас была сданная. Хочу услышать вас, рассказать, как это выглядело у нас, и договориться, что мы впредь называем готовым.
+- PL: Wygląda na to, że inaczej rozumiemy słowo „gotowe”: dla Państwa to wersja przetestowana, dla nas była to wersja oddana. Chcę poznać Państwa spojrzenie, opisać nasze i ustalić wspólną definicję.
 
 **Instead of.** You are once again changing what we agreed.
+
+See also T09.129. Cases: E0239, E0211, E0214.
 
 **Sources.** Difficult Conversations (4); Crucial Accountability (3rd ed.). Evidence: first-hand 2, assertion 2, anecdote 1. Also called: Third Story, hazardous half minute.
 
@@ -3040,11 +3222,13 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - The client calls our design ugly, and I'm about to defend my taste for a page.
 
 **Say.**
-- EN: You remember it as my job to order the tiles, I remember it as yours, and we probably won't settle that. The question is how we get them here by 15 May: shall I call the shop today, and you move the tiler?
-- RU: Вам помнится, что заказ плитки был за мной, мне - что за вами, и это мы вряд ли выясним. Вопрос в том, как получить её до 15 мая: я сегодня звоню в магазин, а вы переносите плиточника?
-- PL: Państwo pamiętają, że płytki były po mojej stronie, ja pamiętam odwrotnie i pewnie tego nie rozstrzygniemy. Pytanie brzmi, jak zdążyć przed 15 maja: czy ja dziś dzwonię do sklepu, a Państwo przesuną glazurnika?
+- EN: You remember it as my job to order the tiles, I remember it as yours, and we probably won't settle that. The question is how we get them here by 15 May: shall I call the shop today, and you reschedule the tiler?
+- RU: Вам помнится, что заказ плитки был за мной, мне - что за вами, и это мы вряд ли выясним. Вопрос в том, как получить её до 15 мая: я сегодня звоню в магазин, а вы договариваетесь с плиточником о новом дне?
+- PL: Państwo pamiętają, że zamówienie płytek było po mojej stronie, ja pamiętam odwrotnie i pewnie tego nie rozstrzygniemy. Pytanie brzmi, jak zdążyć przed 15 maja: czy ja dziś zadzwonię do sklepu, a Państwo umówią glazurnika na inny dzień?
 
 **Instead of.** No, I'm absolutely certain that ordering them was your job.
+
+**The main entry for this idea is T07.023.**
 
 **Sources.** Thank You for Arguing (4th ed.) (4); Difficult Conversations. Evidence: assertion 5. Also called: switching to the future tense, arguing the inarguable, switch tenses, spot the inarguable.
 
@@ -3076,6 +3260,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** We simply never get along, so there's no point in discussing it.
 
+Cases: E0509, E1490.
+
 **Sources.** Dr. Grace Lee (YouTube); Think Fast, Talk Smart (podcast); Getting to Yes. Evidence: first-hand 2, assertion 1. Also called: second-order agreement, three-pronged approach (internal, external, strategy), Second-order agreement.
 
 > you have to really think what is at issue here right are we disagreeing about the goal of this project are we disagreeing about status who actually gets to make the call
@@ -3101,6 +3287,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - PL: Obie strony widzą, że dostawy są około dziewiątej zamiast o ósmej, a dla mnie ta godzina to dwie osoby, które codziennie czekają. Co po Państwa stronie utrudnia dostawę o ósmej?
 
 **Instead of.** Here are another five examples that prove you're late.
+
+Cases: E0191, E0342.
 
 **Sources.** Difficult Conversations (2). Evidence: assertion 2. Also called: The truth assumption.
 
@@ -3130,6 +3318,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** This will never work, we need a completely different plan.
 
+Cases: E1593, E0072.
+
 **Sources.** Dr. Grace Lee (YouTube); Think Fast, Talk Smart (podcast). Evidence: assertion 1, first-hand 1. Also called: Respond strategically (CLEAR), Conception (PCRA).
 
 > I thought of a way we could implement his desired course of action while modifying it to satisfy my concerns
@@ -3155,6 +3345,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - PL: Ma Pani rację, to zdanie było za ciężkie. W krótkiej wersji zniknął termin, więc proponuję trzecią: „Złóż wniosek do 30 czerwca, to zajmie dziesięć minut”.
 
 **Instead of.** Please restore my version, yours is incorrect.
+
+Cases: E0723, E0109, E1632.
 
 **Sources.** On Writing Well (30th anniversary ed.); Слово живое и мертвое. Evidence: first-hand 2. Also called: negotiation and trust.
 
@@ -3184,6 +3376,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** We are not paying this, full stop.
 
+See also T05.156. Cases: E0336.
+
 **Sources.** Difficult Conversations; Getting to Yes. Evidence: assertion 1, anecdote 1. Also called: say what would persuade you, our concern is fairness, Say What Would Persuade You.
 
 > Being open to persuasion is a powerful stance to have. It allows you to be honest and firm about your current views, and to listen to theirs.
@@ -3209,6 +3403,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - EN: I understand that a bigger office matters to you, and I'm still not convinced that we can carry the rent. What am I missing?
 - RU: Понимаю, что офис побольше для вас важен, но пока не вижу, как мы потянем такую аренду. Чего я не учитываю?
 - PL: Rozumiem, że większe biuro jest dla Pana ważne, ale nadal nie widzę, jak mielibyśmy udźwignąć taki czynsz. Czego nie biorę pod uwagę?
+
+See also T05.160. Cases: E0504.
 
 **Sources.** Difficult Conversations. Evidence: assertion 1. Also called: It Takes Two to Agree.
 
@@ -3238,6 +3434,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Here are another six studies which show that you are wrong about the logo.
 
+Cases: E1287, E0361.
+
 **Sources.** Thank You for Arguing (4th ed.) (2); The Black Swan Group (YouTube). Evidence: anecdote 2, assertion 1. Also called: babbling, virtue as identity.
 
 > An unpersuadable audience tends to repeat the same rationale over and over. Is it a good rationale? Doesn’t matter.
@@ -3263,10 +3461,12 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Say.**
 - EN: We'd like quiet hours from ten to six in the building, so that tenants can sleep and you don't get calls at night. What do you think of starting on 1 June?
-- RU: Нам хотелось бы, чтобы с десяти вечера до шести утра в доме было тихо: жильцы высыпаются, а вам не звонят по ночам. Что вы думаете о том, чтобы начать с 1 июня?
-- PL: Zależy nam na ciszy w budynku od 22 do 6: mieszkańcy się wysypiają, a Państwo nie odbierają nocnych telefonów. Co Państwo myślą o starcie od 1 czerwca?
+- RU: Нам хотелось бы, чтобы с десяти вечера до шести утра в доме было тихо: жильцы смогут высыпаться, а вам не будут звонить по ночам. Что вы думаете о том, чтобы начать с 1 июня?
+- PL: Zależy nam na ciszy w budynku od 22 do 6: mieszkańcy będą się wysypiać, a Państwo nie będą odbierać nocnych telefonów. Co Państwo na to, żeby zacząć od 1 czerwca?
 
 **Instead of.** We strongly object to the constant noise and the way this building is managed.
+
+See also T05.050.
 
 **Sources.** Words That Work (3); Thank You for Arguing (4th ed.); Difficult Conversations. Evidence: assertion 3, first-hand 2. Also called: the best warrior is a happy warrior, language of request.
 
@@ -3298,6 +3498,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Reply all: this date is wrong, please check before you post.
 
+Cases: E1459, E1457.
+
 **Sources.** Talking from 9 to 5; Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: assertion 1, first-hand 1. Also called: public commitment.
 
 > some people may feel they will lose face if they back down, so they will fight for their position even if they can see value in a different one
@@ -3322,9 +3524,11 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 **Say.**
 - EN: The choice of vendor is yours, and I know the budget is tight. Before you sign, I want to make sure you have seen that this company reported two data leaks last year.
 - RU: Выбор поставщика за вами, и я понимаю, что бюджет ограничен. До подписания важно, чтобы вы знали: в прошлом году эта компания сообщала о двух утечках данных.
-- PL: Wybór dostawcy należy do Pani/Pana i wiem, że budżet jest napięty. Przed podpisaniem chcę mieć pewność, że ta informacja dotarła: w zeszłym roku ta firma zgłosiła dwa wycieki danych.
+- PL: Wybór dostawcy należy do Pani i wiem, że budżet jest napięty. Przed podpisaniem chcę mieć pewność, że ta informacja do Pani dotarła: w zeszłym roku ta firma zgłosiła dwa wycieki danych.
 
 **Instead of.** I don't think you have thought this decision through.
+
+See also T05.201.
 
 **Sources.** Difficult Conversations; Getting Past No. Evidence: assertion 2. Also called: acknowledge their authority and competence.
 
@@ -3349,10 +3553,12 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Say.**
 - EN: When Marek gets tasks directly, the release on 14 May starts to slip. Could you check with me first whenever something would take him away from it?
-- RU: Когда Марек получает задачи напрямую, релиз 14 мая начинает сдвигаться. Могли бы вы сначала связываться со мной, если что-то отвлечёт его от релиза?
-- PL: Gdy Marek dostaje zadania bezpośrednio, wydanie z 14 maja zaczyna się przesuwać. Czy może Pan najpierw dać mi znać, gdy coś miałoby go od tego oderwać?
+- RU: Когда Марек получает задачи напрямую, релиз 14 мая начинает сдвигаться. Могли бы вы сначала обращаться ко мне, если новая задача отвлекает его от релиза?
+- PL: Gdy Marek dostaje zadania bezpośrednio, premiera planowana na 14 maja zaczyna się opóźniać. Czy może Pan najpierw dać mi znać, gdy coś miałoby go od niej oderwać?
 
 **Instead of.** You can't just give tasks to my people without asking me.
+
+Cases: E1191.
 
 **Sources.** Talking from 9 to 5 (2). Evidence: anecdote 2.
 
@@ -3379,6 +3585,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - PL: Mam jedno spostrzeżenie o poniedziałkowych spotkaniach, bo coś na nich spowalnia zespół. Czy mogę się nim podzielić?
 
 **Instead of.** Don't take this personally, but...
+
+See also T04.106. Cases: E0125, E0124.
 
 **Sources.** Crucial Accountability (3rd ed.); Dr. Grace Lee (YouTube). Evidence: assertion 2. Also called: the buffer.
 
@@ -3408,6 +3616,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Please find below my 14 comments on why this won't work.
 
+Cases: E0072, E0071, E0073.
+
 **Sources.** Business Writing with Heart. Evidence: assertion 1.
 
 > Whenever you can, share details in person or on the phone rather than in writing.
@@ -3436,6 +3646,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Those who are against progress should finally understand...
 
+See also T09.121, T05.193. Cases: E1532.
+
 **Sources.** Thank You for Arguing (4th ed.); Words That Work. Evidence: research 1, first-hand 1.
 
 > Take advantage of this by restating the opinions of the earlier speakers, including opponents. The uncertain audience can be as vulnerable as the half-persuaded one.
@@ -3459,10 +3671,12 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Say.**
 - EN: The developer's letter is attached in full; in short, he sees the cracks as normal settling. Our surveyor measured 6 mm in March and 9 mm in June, so could I ask for your vote on Thursday for an independent report?
-- RU: Письмо застройщика прилагаю целиком; коротко, он считает трещины обычной усадкой. Наш эксперт намерил 6 мм в марте и 9 мм в июне, поэтому прошу в четверг проголосовать за независимую экспертизу.
-- PL: Pismo dewelopera załączam w całości; w skrócie, uważa on pęknięcia za zwykłe osiadanie. Nasz rzeczoznawca zmierzył 6 mm w marcu i 9 mm w czerwcu, dlatego proszę w czwartek o głos za niezależną ekspertyzą.
+- RU: Письмо застройщика прилагаю целиком; если коротко, он считает трещины обычной усадкой. Наш эксперт намерил 6 мм в марте и 9 мм в июне, поэтому прошу в четверг проголосовать за независимую экспертизу.
+- PL: Pismo dewelopera załączam w całości; w skrócie: uważa on pęknięcia za zwykłe osiadanie. Nasz rzeczoznawca zmierzył 6 mm w marcu i 9 mm w czerwcu, dlatego proszę, żeby w czwartek zagłosowali Państwo za niezależną ekspertyzą.
 
 **Instead of.** The developer keeps telling his usual stories, which I won't even go into.
+
+See also T09.120. Cases: E1383.
 
 **Sources.** The Sense of Style; Words That Work. Evidence: assertion 1, first-hand 1. Also called: divide-and-conquer, you have a right to hear all sides.
 
@@ -3486,7 +3700,7 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 **Say.**
 - EN: You and I read the change request differently, and we are the two who have to settle it. What would a solution look like that we could both sign?
 - RU: Мы с вами по-разному понимаем этот запрос на изменения, и решать его нам двоим. Каким могло бы быть решение, под которым подпишемся мы оба?
-- PL: Różnie rozumiemy ten wniosek o zmianę, a rozstrzygnięcie należy do nas. Jak mogłoby wyglądać rozwiązanie, pod którym podpisze się każda ze stron?
+- PL: Różnie rozumiemy ten wniosek o zmianę, a rozstrzygnięcie należy do Pana i do mnie. Jak mogłoby wyglądać rozwiązanie, pod którym podpisze się każda ze stron?
 
 **Instead of.** As everyone in copy can see, your position is untenable.
 
@@ -3511,8 +3725,10 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Say.**
 - EN: I'm writing for six flats on the third and fourth floor: since 3 November the radiators on the stairs have been cold. When can we expect a technician?
-- RU: Пишу от имени шести квартир на третьем и четвертом этажах: с 3 ноября батареи на лестнице холодные. Когда нам ждать мастера?
+- RU: Пишу от имени шести квартир на третьем и четвёртом этажах: с 3 ноября батареи на лестнице холодные. Когда нам ждать мастера?
 - PL: Piszę w imieniu sześciu mieszkań z trzeciego i czwartego piętra: od 3 listopada kaloryfery na klatce są zimne. Kiedy możemy spodziewać się technika?
+
+Cases: E0420.
 
 **Sources.** The Power of a Positive No. Evidence: anecdote 1. Also called: Winning coalition.
 
@@ -3540,6 +3756,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Hi all, the fee is due Friday, except for Mrs Wolska, who can't afford it.
 
+Cases: E1199.
+
 **Sources.** Talking from 9 to 5. Evidence: anecdote 1.
 
 > What bothered her was my singling her out for special treatment.
@@ -3565,6 +3783,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - PL: W piątek karetka nie mogła podjechać pod klatkę C, bo na drodze pożarowej stały dwa samochody. Pani Hanna z trzeciego piętra prosi, żeby ten przejazd był wolny także w nocy.
 
 **Instead of.** I would like to remind everyone that decent people respect their neighbours.
+
+Cases: E1391.
 
 **Sources.** Words That Work. Evidence: anecdote 1.
 
@@ -3594,6 +3814,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Am I really the only one who sees that this can't work?
 
+Cases: E0212.
+
 **Sources.** Talking from 9 to 5. Evidence: first-hand 1.
 
 > he attributed what he was saying to someone else (“what Ted was saying earlier”), and he hedged (“I suppose,” “I guess”)
@@ -3617,8 +3839,10 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Say.**
 - EN: I hereby lodge a formal protest with the Ministry of Tiny Changes! This one will be in by 4, the next one gets tomorrow's date.
-- RU: Заявляю официальный протест в Министерство мелких правок! Эта будет готова к 16:00, следующая - уже завтра.
+- RU: Заявляю официальный протест Министерству мелких правок! Эта будет готова к 16:00, следующая - уже завтра.
 - PL: Składam oficjalny protest do Ministerstwa Drobnych Poprawek! Ta będzie gotowa do 16:00, następna już jutro.
+
+Cases: E1203.
 
 **Sources.** Talking from 9 to 5. Evidence: research 1.
 
@@ -3654,7 +3878,9 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** How dare you claim I never told you! Check your inbox for once.
 
-**Where the sources differ.** One source says never let anything pass; our style limits this to what matters. Cialdini (Pre-Suasion) wants to show that the other side is unreliable, so that later claims weaken too; we correct the fact and leave the conclusion to the reader.
+**Where the sources differ.** Words That Work says never to let anything pass; our style limits this to what matters. Cialdini (Pre-Suasion) wants to show that the other side is unreliable, so that later claims weaken too; we correct the fact and leave the conclusion to the reader.
+
+See also T09.157, T09.154. Contradictions: R11 in RECONCILIATION.md. Cases: E0976, E0508.
 
 **Sources.** Words That Work; The Next Conversation; Setting the Table; Pre-Suasion; Thank You for Arguing (4th ed.). Evidence: first-hand 3, research 1, anecdote 1. Also called: a charge made is a charge believed, loaded question, counterargument, A charge made is a charge believed, truthiness.
 
@@ -3684,6 +3910,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** That's not true, you were here twice.
 
+See also T02.038, T09.105. Cases: E0319.
+
 **Sources.** Crucial Conversations; Getting to Yes. Evidence: assertion 2. Also called: Compare (ABC path), Discuss each other's perceptions.
 
 > rather than suggesting that the *other person* is wrong, suggest that you differ.
@@ -3711,6 +3939,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - PL: W umowie na marzec jest 12 sprzątań, w rejestrze 7. Jak będzie w kwietniu?
 
 **Instead of.** It's obvious that you're neglecting us.
+
+See also T03.028. Cases: E0916, E1437.
 
 **Sources.** Words That Work (2). Evidence: anecdote 1, first-hand 1. Also called: Show, don't tell.
 
@@ -3742,6 +3972,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** That is nonsense and you know it.
 
+See also T04.100.
+
 **Sources.** Thank You for Arguing (4th ed.); Talking from 9 to 5. Evidence: assertion 1, anecdote 1. Also called: ritual challenge, aggressive interest.
 
 > ask him to (a) define every term, (b) provide details—statistics and trends are best, and (c) give sources for his information. Try not to look sarcastic. Express genuine curiosity.
@@ -3767,12 +3999,14 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Say.**
 - EN: I put that badly: I did not mean to question your work. I'm asking about the receipts because the bank wants them by Friday to release the next payment.
-- RU: Вопрос прозвучал неудачно, простите: сомневаться в вашей работе я не собираюсь. Чеки нужны банку до пятницы, чтобы он перечислил следующий платёж.
+- RU: Вопрос прозвучал неудачно, простите: у меня и в мыслях не было ставить под сомнение вашу работу. Чеки нужны банку до пятницы, чтобы он перечислил следующий платёж.
 - PL: Niefortunnie to zabrzmiało, przepraszam: nie podważam Pana pracy. Pytam o rachunki, bo bank potrzebuje ich do piątku, żeby wypłacić kolejną transzę.
 
 **Instead of.** No need to get so worked up, it was just a question.
 
-**Where the sources differ.** Crucial Conversations warns against apologising for a view; Crucial Accountability and the Russian guide apologise quickly. What you regret decides: the wording yes, the issue no. The Sense of Style (T02.037) and Never Split the Difference (T02.037) warn that denying a suspicion nobody had plants it.
+**Where the sources differ.** Crucial Conversations says never to apologise for holding a view; Новые правила деловой переписки apologises quickly, but for how you asked. Crucial Accountability repairs without an apology: say what you did not mean, then restate why you raised it. Our reading: be sorry for the wording, not for the issue. The Sense of Style (T02.037) and Never Split the Difference (T02.037) warn against denying a suspicion that nobody has raised.
+
+See also T13.115, T10.024. Cases: E0528, E0160.
 
 **Sources.** Crucial Conversations (2); Crucial Accountability (3rd ed.); Новые правила деловой переписки. Evidence: assertion 4. Also called: contrasting, Contrasting (curative), Извинения - сила.
 
@@ -3798,9 +4032,11 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 **Say.**
 - EN: The parking place is right under your windows, so it's natural to think it comes with the flat. It is rented separately, though, at 200 a month.
 - RU: Парковочное место прямо под вашими окнами, и логично думать, что оно относится к квартире. Но сдаётся оно отдельно, за 200 в месяц.
-- PL: Miejsce parkingowe jest tuż pod Państwa oknami, więc naturalnie wydaje się, że należy do mieszkania. Wynajmujemy je jednak osobno, za 200 zł miesięcznie.
+- PL: Miejsce parkingowe jest tuż pod Państwa oknami, więc łatwo założyć, że należy do mieszkania. Wynajmujemy je jednak osobno, za 200 zł miesięcznie.
 
 **Instead of.** The parking place is of course not included, as stated in the lease.
+
+Cases: E1038.
 
 **Sources.** The Sense of Style. Evidence: research 1. Also called: You might think ... But no.
 
@@ -3830,7 +4066,9 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** It isn't a delay, what you mean is a change in the schedule.
 
-**Where the sources differ.** Other sources advise replacing a label (Thank You for Arguing (T09.135), Thank You for Arguing (T09.135)). Take their word when it's fair or only a matter of taste; replace it when it is unfair to somebody or points to the wrong solution.
+**Where the sources differ.** Thank You for Arguing advises both: accept their word and ask how to solve it, or replace a label that is unfair (T09.135). Talking from 9 to 5 wants their word kept, with your aspect beside it. Our reading: take their word when it's fair or only a matter of taste; replace it when it is unfair to somebody or points to the wrong solution.
+
+Cases: E1295, E0732.
 
 **Sources.** Thank You for Arguing (4th ed.); Talking from 9 to 5. Evidence: assertion 1, anecdote 1. Also called: accepting the terms.
 
@@ -3860,7 +4098,7 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** He is not careless, you just don't understand how we work.
 
-**Where the sources differ.** See the opposite advice, to accept their word (Thank You for Arguing (T09.134), Talking from 9 to 5 (T09.134)): that fits when the word is fair enough to work with.
+**Where the sources differ.** Thank You for Arguing also gives the opposite advice, to accept their word and go on to the solution (T09.134), and Talking from 9 to 5 (T09.134) warns against translating their point into your own word. Our reading: keep their word when it is fair enough to work with, replace it when it is unfair.
 
 **Sources.** Thank You for Arguing (4th ed.) (2). Evidence: assertion 2. Also called: term changing, 'no-yes' sentence, redefiner.
 
@@ -3892,6 +4130,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** That's not true, our process is not slow at all.
 
+Cases: E1365, E1295.
+
 **Sources.** Thank You for Arguing (4th ed.); Words That Work. Evidence: assertion 1, anecdote 1. Also called: definition jujitsu, concession.
 
 > Better to use concession—employ your opponent’s language—than to deny it. “Sure” trumps “No, it’s not.”
@@ -3917,6 +4157,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - PL: W sprawie funduszu remontowego: to 25 zł miesięcznie od mieszkania, pierwsza praca to dach we wrześniu. Która z dwóch ofert bardziej Państwu odpowiada?
 
 **Instead of.** It's not a punishment tax! You are the ones who are ruining this building.
+
+Cases: E1390.
 
 **Sources.** Words That Work. Evidence: research 1. Also called: Death tax.
 
@@ -3944,6 +4186,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** I think you are reading too much into one word.
 
+Cases: E1306, E1277.
+
 **Sources.** Thank You for Arguing (4th ed.). Evidence: assertion 1. Also called: concession.
 
 > “I’m sorry. How would you have put it?” Instead of getting defensive, you put your own words in her mouth.
@@ -3968,9 +4212,11 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 **Say.**
 - EN: In the leaflet 'must be switched off' has become 'should be switched off'. That makes a safety rule sound like advice. Could you restore 'must' before it goes to print tomorrow?
 - RU: В листовке «необходимо отключить» превратилось в «рекомендуется отключить». Правило безопасности стало звучать как совет. Сможете вернуть «необходимо» до завтрашней печати?
-- PL: W ulotce 'należy wyłączyć' zmieniło się w 'zaleca się wyłączyć'. Zasada bezpieczeństwa brzmi teraz jak rada. Czy przed jutrzejszym drukiem możemy wrócić do 'należy'?
+- PL: W ulotce „należy wyłączyć” zmieniło się w „zaleca się wyłączyć”. Zasada bezpieczeństwa brzmi teraz jak rada. Czy przed jutrzejszym drukiem możemy wrócić do „należy”?
 
 **Instead of.** Please stop ruining my texts.
+
+Cases: E0723, E1127.
 
 **Sources.** On Writing Well (30th anniversary ed.). Evidence: first-hand 1.
 
@@ -3995,7 +4241,7 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Say.**
 - EN: Yes, that is how we agreed it. In addition, we settled that corrections after 1 June are billed by the hour.
-- RU: Да, так мы и договорились. И в дополнение: правки после 1 июня оплачиваются по часам.
+- RU: Да, так мы и договорились. И в дополнение: правки после 1 июня оплачиваются почасово.
 - PL: Tak, dokładnie tak ustaliliśmy. Dodam jeszcze jeden punkt: poprawki po 1 czerwca są rozliczane godzinowo.
 
 **Instead of.** You forgot to mention the hourly rate.
@@ -4034,6 +4280,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Congratulations, you have once again found a way to miss the date.
 
+See also T13.142, T11.008. Cases: E0121, E0115, E0375, E0037, E0070, E0071.
+
 **Sources.** Crucial Accountability (3rd ed.) (2); Business Writing with Heart; HBR Guide to Better Business Writing; On Writing Well (30th anniversary ed.); Thank You for Arguing (4th ed.); Crucial Conversations. Evidence: assertion 5, first-hand 2. Also called: silence or violence, silent resentment, silent resentment / brutal honesty, talk it out or act it out.
 
 > Sarcasm expresses contempt and superiority. It doesn’t shame people into compliance. Rather, it’s a surefire way of irritating and alienating them.
@@ -4064,6 +4312,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** That's a false dilemma, and your own mail from Monday proves me right.
 
+**The main entry for this idea is T01.002.**
+
 **Sources.** Thank You for Arguing (4th ed.) (3); Crucial Conversations; Exactly What to Say; Getting Past No; The Next Conversation; The Power of a Positive No. Evidence: assertion 6, anecdote 2. Also called: What do I really want?, never win an argument, the goal, Never win an argument, keep your eyes on the prize.
 
 > To win a deliberative argument, don’t try to outscore your opponent. Try instead to get your way.
@@ -4088,9 +4338,11 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 **Say.**
 - EN: Our agreement is that sessions cancelled less than 24 hours ahead are paid, so today's hour is on the May invoice. Would Thursday at 5 suit you for the next one?
 - RU: По нашей договорённости занятие, отменённое меньше чем за сутки, оплачивается, поэтому сегодняшний час войдёт в счёт за май. Следующее занятие удобно в четверг в 17:00?
-- PL: Zgodnie z naszą umową zajęcia odwołane później niż 24 godziny wcześniej są płatne, więc dzisiejsza godzina znajdzie się na fakturze za maj. Czy na następne pasuje czwartek o 17:00?
+- PL: Zgodnie z naszą umową zajęcia odwołane na mniej niż 24 godziny przed terminem są płatne, więc dzisiejsza godzina znajdzie się na fakturze za maj. Czy na następne zajęcia pasuje czwartek o 17:00?
 
 **Instead of.** I'm surprised you would do this. You need to learn to respect other people's time.
+
+Cases: E0666, E0069, E0074, E0068, E0614, E0413.
 
 **Sources.** Business Writing with Heart (2); The Sense of Style; Новые правила деловой переписки. Evidence: assertion 2, anecdote 1, research 1. Also called: teaching, shaming, Не учить жизни, labeling, teaching, shaming.
 
@@ -4122,6 +4374,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Your offer is absurd and your position is extreme.
 
+Cases: E1605, E0566.
+
 **Sources.** Nonviolent Communication (3rd ed.); Thank You for Arguing (4th ed.); Words That Work; Think Fast, Talk Smart (podcast); Difficult Conversations; The Next Conversation. Evidence: assertion 3, first-hand 1, research 1, anecdote 1. Also called: negative attribution, conflict spiral, extremist detector.
 
 > Most audiences don’t appreciate being labeled as extremists. Usually when a persuader labels his opponent as extreme simply because she disagrees with him, he’s probably the extreme one.
@@ -4131,7 +4385,7 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Rule.** Remove sentences that only display your insight, your effort, your wit or your rank against theirs, such as how long you've been in the business.
 
-**Why.** Readers want to know what happened and what is wanted. 'I know this business too' implies that you know better, and the guard goes up; one such line can undo an hour of goodwill.
+**Why.** Readers want to know what happened and what is wanted. 'I've been in this business a long time too' implies that they aren't the only one who knows it and were showing off, and the guard goes up; one such line can undo an hour of goodwill.
 
 **How.** Look for years, titles, learned or clever asides and half a page of how disappointed you are. Ask of each: does it help the reader act? If it only shows you, cut it and put a fact or a question in its place.
 
@@ -4149,6 +4403,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - PL: Dziękuję za opis planowanego montażu. Która ściana będzie dźwigać ciężar kotła?
 
 **Instead of.** I've been in this business for twenty years too, you know.
+
+See also T05.092. Cases: E1500.
 
 **Sources.** On Writing Well (30th anniversary ed.) (2); The Black Swan Group (YouTube) (2); Dr. Grace Lee (YouTube). Evidence: assertion 2, first-hand 2, anecdote 1. Also called: you are not the story, be yourself, write to impact, not to impress.
 
@@ -4176,7 +4432,9 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** I can see that you're upset and confused right now, so let's calm down first.
 
-**Where the sources differ.** Thank You for Arguing (T10.077) asks to acknowledge the feeling first when the reader is upset. The safe way to do both is to name the event or your own part in it, and leave the emotion unnamed.
+**Where the sources differ.** Деловая переписка says that guessing at their feelings angers people more; Thank You for Arguing (T10.077) asks to acknowledge the feeling first when the reader is upset. Our reading: to do both, name the event or your own part in it, and leave the emotion unnamed.
+
+Contradictions: R18 in RECONCILIATION.md. Cases: E0801, E0744.
 
 **Sources.** Деловая переписка (Telegram). Evidence: assertion 1. Also called: Не нарушать границ.
 
@@ -4198,11 +4456,13 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - I wrote to my ex at midnight and the last line was the one that felt best.
 
 **Say.**
-- EN: I look forward to your suggestion for a date by Wednesday.
-- RU: Жду от вас предложение по дате до среды.
-- PL: Czekam na Państwa propozycję terminu do środy.
+- EN: I look forward to hearing from you by Wednesday with a suggested date.
+- RU: До среды жду от вас предложение по дате.
+- PL: Do środy czekam na Państwa propozycję terminu.
 
 **Instead of.** I hope that at least this time you'll manage to read to the end.
+
+See also T01.002. Cases: E1472.
 
 **Sources.** The Black Swan Group (YouTube); Think Fast, Talk Smart (podcast). Evidence: first-hand 2. Also called: parting shot, a letter lingers.
 
@@ -4231,6 +4491,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - PL: Będę o 10.15 zamiast o 10.00. Wiem, że ma Pan napięty poranek, więc zacznijmy od Pana sprawy.
 
 **Instead of.** Running late, no stress!
+
+Cases: E0530, E1529, E1105, E1212, E1104.
 
 **Sources.** Слово живое и мертвое; Talking from 9 to 5; Dr. Grace Lee (YouTube). Evidence: first-hand 1, research 1, anecdote 1. Also called: polysemy of status and connection, hierarchy of values.
 
@@ -4262,11 +4524,13 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 **Say.**
 - EN: You need to know for certain when the machine arrives, because your team is waiting for it. It leaves our warehouse on Tuesday, and I'll send you the driver's number that morning.
 - RU: Вам важно точно знать, когда придёт станок: вас ждёт целая бригада. Он выезжает со склада во вторник, утром пришлю вам номер водителя.
-- PL: Potrzebują Państwo pewnej daty dostawy maszyny, bo czeka na nią cała ekipa. Wyjeżdża z magazynu we wtorek, a rano prześlę numer do kierowcy.
+- PL: Muszą Państwo dokładnie wiedzieć, kiedy dotrze maszyna, bo czeka na nią cała ekipa. Wyjeżdża z magazynu we wtorek, a rano prześlę numer do kierowcy.
 
 **Instead of.** Your tone is unacceptable, and we are certainly not incompetent.
 
-**Where the sources differ.** Thank You for Arguing (T10.077) asks to acknowledge the feeling first, the entry on speaking of your own act warns against naming their emotions. Name the need or the event, not the feeling.
+**Where the sources differ.** Thank You for Arguing (T10.077) asks to acknowledge the feeling first; Деловая переписка (T09.146) warns against guessing at the other person's feelings. Our decision: name the need or the event, not the feeling.
+
+See also T09.151. Contradictions: R18, R28 in RECONCILIATION.md. Cases: E0469, E0460.
 
 **Sources.** Nonviolent Communication (3rd ed.) (2); Never Split the Difference; Dr. Grace Lee (YouTube); Crucial Conversations; The Next Conversation. Evidence: assertion 4, first-hand 2. Also called: bad delivery has content nonetheless, listening for feelings and needs, presenting behavior vs underlying feeling, safety, discernment.
 
@@ -4293,10 +4557,12 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Say.**
 - EN: I can see how much hangs on the opening on 20 May. What has to be ready by then at the latest, and can we go through that list tomorrow at 10?
-- RU: Вижу, как много зависит от открытия 20 мая. Что к этому дню должно быть готово в первую очередь, и можем ли мы завтра в 10:00 пройти этот список вместе?
-- PL: Widzę, jak wiele zależy od otwarcia 20 maja. Co musi być wtedy gotowe w pierwszej kolejności i czy możemy przejść tę listę razem jutro o 10:00?
+- RU: Вижу, как много зависит от открытия 20 мая. Что к этому дню должно быть готово в первую очередь, и можем ли мы завтра в 10:00 вместе пройтись по этому списку?
+- PL: Widzę, jak wiele zależy od otwarcia 20 maja. Co musi być wtedy gotowe w pierwszej kolejności i czy możemy razem przejrzeć tę listę jutro o 10:00?
 
 **Instead of.** You came to me too late, so don't blame me for the delay!
+
+Cases: E0485, E0273, E1593, E0343, E0937, E0272.
 
 **Sources.** The Power of a Positive No (3); Getting to Yes (2); Getting Past No; Thank You for Arguing (4th ed.); Never Split the Difference. Evidence: first-hand 4, assertion 3, anecdote 1. Also called: negotiation jujitsu, the power of not reacting, recast an attack on you as an attack on the problem, don't yield, don't attack, striking back.
 
@@ -4326,6 +4592,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** I'm not incompetent, and I won't be spoken to like that over an address.
 
+See also T12.057, T09.149, T10.079. Cases: E0087, E1339, E0232, E1594.
+
 **Sources.** Business Writing with Heart; Getting Past No; Difficult Conversations; Thank You for Arguing (4th ed.). Evidence: assertion 2, first-hand 2. Also called: reframing, reframe an attack on you as an attack on the problem.
 
 > You have the power to choose which claim you want to address.
@@ -4354,7 +4622,9 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Wow. I find that comment really hurtful, after everything I've done for this team.
 
-**Where the sources differ.** The Next Conversation allows quoting their words back neutrally, Thank You for Arguing and The Black Swan Group want no mention of the attack. The Power of a Positive No (T09.153) goes further and names the limit when the tone itself is the issue. One jab: no mention. A pattern that blocks the work: name it.
+**Where the sources differ.** The Next Conversation allows quoting their words back neutrally; Thank You for Arguing wants no mention of the insult, and The Black Swan Group no remark about the tone even with someone who is always rude. The Power of a Positive No (T09.153) answers insulting behaviour with 'this does not work for me'. Our decision: one jab gets no mention; a pattern that blocks the work gets named.
+
+Contradictions: R28 in RECONCILIATION.md. Cases: E0519, E0274, E1510, E0279.
 
 **Sources.** The Next Conversation; Thank You for Arguing (4th ed.); Talking from 9 to 5; The Black Swan Group (YouTube); Getting Past No. Evidence: assertion 2, first-hand 2, anecdote 1. Also called: hot buttons, emotional refusal, dopamine.
 
@@ -4386,7 +4656,9 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** You are being extremely unprofessional and should be ashamed of yourself.
 
-**Where the sources differ.** Thank You for Arguing (T09.152) and The Black Swan Group (T09.152) advise no mention of the tone at all, The Power of a Positive No and this move name it. A single jab is best left alone; when it hits something private, repeats or blocks the work, name the limit once.
+**Where the sources differ.** Thank You for Arguing advises both: no mention when someone baits you (T09.152), one firm sentence when an attack crosses a line. The Black Swan Group (T09.152) makes no remark about the tone even with someone who is always rude; The Power of a Positive No names the limit. Our decision: leave a single jab alone; name the limit once when it hits something private, repeats or blocks the work.
+
+Contradictions: R28 in RECONCILIATION.md. Cases: E1303.
 
 **Sources.** Thank You for Arguing (4th ed.); The Power of a Positive No. Evidence: assertion 2. Also called: It's not OK for me, strategic anger.
 
@@ -4413,12 +4685,14 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Say.**
 - EN: Yes, the second stage finished nine days late, and you heard about it too late. From today you get the status every Friday; on the quality of the work I see it differently and would like to show you the test results.
-- RU: Да, второй этап закончился на девять дней позже, и сообщить вам об этом следовало раньше. С этой недели статус будет приходить к вам каждую пятницу. Качество работ мы оцениваем иначе и готовы показать результаты испытаний.
-- PL: Tak, drugi etap skończył się dziewięć dni później i dowiedział się Pan o tym za późno. Od tego tygodnia status będzie przychodził w każdy piątek. Jakość prac widzimy inaczej i chętnie pokażemy wyniki testów.
+- RU: Да, второй этап закончился на девять дней позже срока, и сообщить вам об этом следовало раньше. С этой недели статус будет приходить к вам каждую пятницу. Качество работ мы оцениваем иначе и готовы показать результаты испытаний.
+- PL: Tak, drugi etap skończył się dziewięć dni po terminie i dowiedział się Pan o tym za późno. Od tego tygodnia status będzie przychodził w każdy piątek. Jakość prac oceniamy inaczej i chętnie pokażemy wyniki testów.
 
 **Instead of.** The project was not a disaster, and I don't accept that word.
 
-**Where the sources differ.** Thank You for Arguing suggests admitting the milder opposite ('I wasn't as clear as I should have been'): tactful for a small thing, spin for a serious fault. Thank You for Arguing also teaches redefining the charge when the facts are against you; that is spin, and we don't use it.
+**Where the sources differ.** Thank You for Arguing suggests admitting the milder opposite ('I wasn't as clear as I should have been'), and redefining the charge when the facts are against you, though it calls that a weaker and riskier step than facts. Our decision: the milder wording is tactful for a small thing but spin for a serious fault; redefining the charge is spin too, and we don't use it.
+
+See also T09.090, T09.128. Cases: E1339, E0180, E0286, E1587, E1338, E0542.
 
 **Sources.** Thank You for Arguing (4th ed.) (3); Crucial Conversations (2); Nonviolent Communication (3rd ed.); The Jefferson Fisher Podcast. Evidence: first-hand 3, assertion 3, anecdote 1. Also called: CURE: engage, concession under attack, litotes, stance (status theory).
 
@@ -4450,6 +4724,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** That is simply not true. I informed you on the 5th and again on the 9th.
 
+See also T04.086. Cases: E0502, E0239.
+
 **Sources.** Difficult Conversations; Crucial Conversations; The Next Conversation. Evidence: anecdote 1, assertion 1, first-hand 1. Also called: every sentence has a history, Path to Action, the person you see isn't the person you're talking to.
 
 > That’s normal, and you don’t need to defend yourself right now. You can later, if you feel you need to.
@@ -4476,11 +4752,13 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 **Say.**
 - EN: The order went out on 6 March, and the supplier confirmed it the same day. I can see this matters to you, and I'd be glad to go through it together: would tomorrow at 10 suit you?
 - RU: Заказ ушёл 6 марта, поставщик подтвердил его в тот же день. Вижу, что для вас это важно, и охотно разберу всё вместе с вами: завтра в 10:00 подойдёт?
-- PL: Zamówienie wyszło 6 marca i tego samego dnia dostawca je potwierdził. Widzę, że to dla Pana ważne, i chętnie przejdę przez to razem z Panem - czy jutro o 10 będzie dobrze?
+- PL: Zamówienie wyszło 6 marca i tego samego dnia dostawca je potwierdził. Widzę, że to dla Pana ważne, i chętnie omówię to z Panem - czy jutro o 10 będzie dobrze?
 
 **Instead of.** Since you've chosen to make this public, let me tell everyone what really happened.
 
-**Where the sources differ.** Getting to Yes says to write to the person who decides with you and not to the gallery. With someone you must settle the matter with, write to them; with an attacker who performs, write for the readers.
+**Where the sources differ.** Getting to Yes says to write to the person who has to decide, not to the audience in copy; Thank You for Arguing says to answer a bully for the onlookers. Our reading: with someone you must settle the matter with, write to them; with an attacker who performs, write for the readers.
+
+Cases: E1367, E1308, E1312, E0801, E1277.
 
 **Sources.** Thank You for Arguing (4th ed.) (2); Words That Work. Evidence: assertion 2, first-hand 1. Also called: audience targeting, virtue pose.
 
@@ -4510,6 +4788,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** I'm so sorry, you're right, I should have seen it coming.
 
+See also T10.071, T09.128.
+
 **Sources.** Talking from 9 to 5. Evidence: first-hand 1.
 
 > I was an easier target. My “open” manner left me open to attack.
@@ -4535,6 +4815,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - PL: To prawda, zależy mi, żeby czynsz pokrywał koszty, i to jest jeden z powodów. Drugi: podobne mieszkania na naszej ulicy kosztują 1400-1500 zł, a Pani płaci 1150 zł - czy możemy razem spojrzeć na te liczby?
 
 **Instead of.** I only ever have your best interests at heart.
+
+Cases: E0336, E0209.
 
 **Sources.** Difficult Conversations; Getting to Yes. Evidence: anecdote 2. Also called: your intentions are complex.
 
@@ -4562,6 +4844,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** As we have explained several times, the kitchen follows all the rules.
 
+Cases: E1367.
+
 **Sources.** Words That Work. Evidence: assertion 1.
 
 > Unless and until you say something to break the rhythm of a negative story, it will continue.
@@ -4588,7 +4872,7 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** If you read our messages more carefully, you wouldn't have to shout.
 
-**Where the sources differ.** STYLE.md limits 'admitting any real fault': a checkable fact may be confirmed, but with money, damage or liability in dispute no statement of fault goes into writing.
+**Where the sources differ.** HBR Guide to Better Business Writing answers an accusing reader fairly, 'admitting any real fault'. Our decision: a checkable fact may be confirmed, but with money, damage or liability in dispute no statement of fault goes into writing.
 
 **Sources.** HBR Guide to Better Business Writing. Evidence: assertion 1. Also called: be your best self.
 
@@ -4644,6 +4928,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** If you are suggesting that I never have time for my work, that is simply not true.
 
+Cases: E1213.
+
 **Sources.** Talking from 9 to 5; Thank You for Arguing (4th ed.). Evidence: anecdote 1, first-hand 1. Also called: concession to innuendo.
 
 > As though this were not an attempt to frighten me, I calmly asked
@@ -4672,6 +4958,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** As I've now said for the fourth time, you clearly weren't even there!
 
+Cases: E0421, E0511.
+
 **Sources.** The Jefferson Fisher Podcast; The Next Conversation; Living Nonviolent Communication. Evidence: first-hand 2, assertion 1. Also called: long pauses are mirrors.
 
 > this is why I said what I said >> and then leave it there. I purposely never got into arguments in the comment section or via DMs or anything.
@@ -4698,6 +4986,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** I only meant to be helpful. Nobody has ever minded before.
 
+Cases: E1214, E1396.
+
 **Sources.** Talking from 9 to 5. Evidence: assertion 1.
 
 > those who are told they should stop doing something they thought was harmless (or even well intentioned) should not take offense but realize such differences in sensibilities are unavoidable
@@ -4720,9 +5010,11 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 **Say.**
 - EN: Yes, the holiday plan has bothered me a little. 'Furious' is more than I'd say, but I would have liked to be asked before it went out.
 - RU: Да, график отпусков меня немного задел. «В ярости» - это сильно сказано, но мне бы хотелось, чтобы меня спросили до рассылки.
-- PL: Tak, plan urlopów trochę mnie dotknął. 'Wściekłość' to za duże słowo, szkoda mi tylko, że nie było rozmowy, zanim plan poszedł do wszystkich.
+- PL: Tak, plan urlopów trochę mnie dotknął. „Wściekłość” to za mocne słowo, szkoda mi tylko, że nie było rozmowy, zanim plan poszedł do wszystkich.
 
 **Instead of.** No, no, everything is perfectly fine, I have no idea where you got that from.
+
+Cases: E1588.
 
 **Sources.** The Jefferson Fisher Podcast. Evidence: first-hand 1.
 
@@ -4756,7 +5048,9 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Let me explain my position once more, point by point.
 
-**Where the sources differ.** Difficult Conversations and Текст по полочкам want the conflict off the page. Business Writing with Heart (T09.119) notes that going on record may need the details in writing, and Текст по полочкам (T07.033) prefers a calm letter for officials and support staff. With people you work or live with: call, then a short recap. With an office or where you need proof: write.
+**Where the sources differ.** Difficult Conversations and Текст по полочкам want the conflict off the page. Business Writing with Heart (T09.119) notes that going on record may need the details in writing, and Текст по полочкам (T07.033) prefers a calm letter for officials and support staff. Our rule: with people you work or live with, call and then send a short recap; with an office, or where you need proof, write.
+
+See also T06.012. Contradictions: R22 in RECONCILIATION.md. Cases: E0251, E1239, E0394.
 
 **Sources.** Difficult Conversations; Текст по полочкам. Evidence: assertion 2. Also called: использовать голос (use the voice).
 
@@ -4771,7 +5065,7 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **How.** One line for theirs: 'That matters too, I'll write to you about it tomorrow.' One line for yours, with the question still open. Then really come back to theirs. If you do switch, announce that too.
 
-**Limits.** If the new issue is more serious or the person is overwhelmed, deal with it first and park your own.
+**Limits.** If the new issue is more serious or the person is overwhelmed, deal with it first and park your own. If their complaint came first, settle it before you raise yours.
 
 **When.**
 - I asked about the missing deposit, and the landlord replied with a complaint about my bike in the hall.
@@ -4788,7 +5082,7 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Don't change the subject.
 
-**Where the sources differ.** When their complaint came first, the order turns round: settle theirs before you raise yours (T09.169).
+See also T06.070. Cases: E0149, E0119, E0528.
 
 **Sources.** Crucial Accountability (3rd ed.) (2); Crucial Conversations; Thank You for Arguing (4th ed.); Talking from 9 to 5; The Next Conversation. Evidence: assertion 5, research 1. Also called: bookmark, acknowledge, then hold, red herring, red herring / straw man, Acknowledge, then hold.
 
@@ -4816,11 +5110,13 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 **Say.**
 - EN: Let's stop here for today, with one question open: who covers the extra 2,000. How would a call on Tuesday at 10 be, just the two of us?
 - RU: Давайте на сегодня остановимся, открытым остаётся один вопрос: кто покрывает дополнительные 2000. Удобно ли вам созвониться во вторник в 10:00, один на один?
-- PL: Zatrzymajmy się na dziś, otwarte zostaje jedno pytanie: kto pokrywa dodatkowe 2000 zł. Czy pasuje Pani/Panu rozmowa we wtorek o 10:00, w cztery oczy?
+- PL: Zatrzymajmy się na dziś, do rozstrzygnięcia zostaje jedno pytanie: kto pokrywa dodatkowe 2000 zł. Czy pasuje Pani rozmowa we wtorek o 10:00, w cztery oczy?
 
 **Instead of.** I don't want to make things worse, so let's just leave it.
 
-**Where the sources differ.** Here silence may count as agreement to a pause. It never counts as agreement to a standard or an obligation: for those get an active yes.
+**Where the sources differ.** Текст по полочкам lets silence count as agreement to the pause. Our decision: silence never counts as agreement to a standard or an obligation; for those get an active yes.
+
+Cases: E1239, E0118, E1240, E0321, E0560.
 
 **Sources.** Never Split the Difference; Dr. Grace Lee (YouTube); Living Nonviolent Communication; Текст по полочкам. Evidence: first-hand 2, assertion 2. Also called: time-out.
 
@@ -4848,6 +5144,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Actually, you were two weeks late with your materials yourself.
 
+Cases: E0192, E1610.
+
 **Sources.** Деловая переписка (Telegram), pictures. Evidence: assertion 1. Also called: Вообще-то.
 
 > Плохо: отвечать претензией на претензию, переводить стрелки. Хорошо: сначала разобраться с текущей претензией, потом отдельно разбираться со встречной. Не менять тему во время спора.
@@ -4874,6 +5172,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Can we please stop this nonsense and get back to what I asked?
 
+Cases: E0521.
+
 **Sources.** The Next Conversation; Smart Brevity. Evidence: assertion 2. Also called: Boundaries of presence, purpose and integrity.
 
 > If they raise past issues or attack your character, correct the focus. This is a boundary of purpose.
@@ -4897,10 +5197,12 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Say.**
 - EN: This is Anna from 8 Lipowa Street: on 12 March we agreed on 4,500 PLN for the garage roof, and you wanted to wait for dry weather. Is that still valid, and when could you start?
-- RU: Это Анна, Липовая, 8: 12 марта мы договорились о 4500 злотых за крышу гаража, и вы хотели дождаться сухой погоды. Это ещё в силе и когда сможете начать?
+- RU: Это Анна, Липовая, 8: 12 марта мы договорились о 4500 злотых за крышу гаража, и вы хотели дождаться сухой погоды. Договорённость ещё в силе? Когда сможете начать?
 - PL: Tu Anna z Lipowej 8: 12 marca ustaliliśmy 4500 zł za dach garażu i chciał Pan poczekać na suchą pogodę. Czy to nadal aktualne i kiedy może Pan zacząć?
 
 **Instead of.** Hi, so what about our matter? See below.
+
+Cases: E1235, E1234.
 
 **Sources.** Текст по полочкам; Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы»; Writing for Busy Readers. Evidence: first-hand 2, research 1. Also called: Восстанавливайте контекст.
 
@@ -4926,9 +5228,11 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 **Say.**
 - EN: One thing about my messages: when I answer 'ok', I'm between two meetings and happy with it. If something I write ever sounds sharp, tell me right away.
 - RU: Одно пояснение о моих сообщениях: короткое «ок» значит, что всё хорошо, а я между двумя встречами. Если что-то прозвучит резко, сразу скажите мне.
-- PL: Jedna rzecz o moich wiadomościach: krótkie ok znaczy, że wszystko gra, a ja jestem między spotkaniami. Jeśli coś zabrzmi ostro, proszę mi od razu powiedzieć.
+- PL: Jeszcze słowo o moich wiadomościach: krótkie „ok” znaczy, że wszystko gra, a ja jestem między spotkaniami. Jeśli coś zabrzmi ostro, proszę mi od razu powiedzieć.
 
 **Instead of.** Why are you always so touchy about my messages?
+
+Cases: E1165, E0507.
 
 **Sources.** Talking from 9 to 5. Evidence: anecdote 1. Also called: meta-communication.
 
@@ -4953,6 +5257,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - EN: Our exchange last week ended without an answer to the main question: who pays for the second delivery. I'd like us to settle it well; could we talk on Tuesday?
 - RU: Наша переписка на прошлой неделе оборвалась, а главный вопрос остался: кто платит за вторую доставку. Мне важно решить его по-хорошему; сможем поговорить во вторник?
 - PL: Nasza wymiana maili z zeszłego tygodnia urwała się, a główne pytanie zostało: kto płaci za drugą dostawę. Zależy mi na dobrym rozwiązaniu; czy możemy porozmawiać we wtorek?
+
+See also T04.105. Cases: E0239.
 
 **Sources.** Never Split the Difference. Evidence: anecdote 1.
 
@@ -4984,6 +5290,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Since you leave me no other choice, I'm writing again about the fence.
 
+See also T05.095. Cases: E0898.
+
 **Sources.** The Power of a Positive No; Getting to Yes. Evidence: anecdote 2. Also called: surprise them with recognition, act inconsistently with their perceptions, Surprise them with recognition.
 
 > One of the greatest powers you have is the power to surprise the other with a gesture of recognition.
@@ -5012,6 +5320,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** (in the group chat) Maybe check the facts before you shout at people.
 
+See also T11.046. Cases: E1186.
+
 **Sources.** Talking from 9 to 5. Evidence: anecdote 1.
 
 > She simply walked away and explained later—in private—what she was doing and why; he immediately understood and apologized.
@@ -5038,6 +5348,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** I have already agreed to everything, so I don't see why you are still angry.
 
+Cases: E0172.
+
 **Sources.** Crucial Conversations. Evidence: assertion 1. Also called: be patient.
 
 > So be patient while the chemistry catches up with the electricity.
@@ -5061,6 +5373,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - EN: Good, so the repair is settled for Monday. How is your knee after the operation?
 - RU: Хорошо, значит, ремонт в понедельник. Как ваше колено после операции?
 - PL: Dobrze, czyli naprawa w poniedziałek. Jak Pana kolano po operacji?
+
+Cases: E1203, E0445, E1241, E0981.
 
 **Sources.** Talking from 9 to 5. Evidence: research 1. Also called: small talk.
 
@@ -5090,6 +5404,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Any thoughts on the season?
 
+Cases: E1537, E1535.
+
 **Sources.** Dr. Grace Lee (YouTube). Evidence: first-hand 1.
 
 > you give an example so that you can receive a more clear and concise answer
@@ -5118,6 +5434,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** Since you clearly don't care about our business, we're done here.
 
+See also T09.014. Cases: E0237, E1474, E1341, E1343, E1344, E0238.
+
 **Sources.** Difficult Conversations; Thank You for Arguing (4th ed.); The Black Swan Group (YouTube). Evidence: anecdote 1, assertion 1, first-hand 1. Also called: Consider Your Alternatives, send them home in a limousine.
 
 > I want them to return my email when I call them again
@@ -5144,6 +5462,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 
 **Instead of.** We're so sorry, of course we'll make an exception for you!
 
+Cases: E0614.
+
 **Sources.** Новые правила деловой переписки. Evidence: assertion 1.
 
 > клиент не всегда прав. И если он не прав, надо честно и без стыда это объяснить.
@@ -5169,6 +5489,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - PL: Wiem, jak ważna jest dla Państwa majowa premiera. Od dziś wstrzymuję prace i chętnie wrócę do nich w dniu, w którym zostaną opłacone faktury za marzec i kwiecień.
 
 **Instead of.** I'm done with you people.
+
+Cases: E0951.
 
 **Sources.** The Power of a Positive No. Evidence: anecdote 1. Also called: Withdraw your cooperation.
 
@@ -5197,6 +5519,8 @@ With attacks: one jab gets no mention; a remark that hits something private, rep
 - PL: Tak jak mówiliśmy przez telefon, ta współpraca ciąży i Panu, i mnie. Proponuję zakończyć ją na pierwszym rozdziale: zwrócę połowę zaliczki, a od poniedziałku, jeśli Pan zechce, projekt może przejąć Anna Nowak.
 
 **Instead of.** I can't work like this any more, please find somebody else.
+
+Cases: E1249.
 
 **Sources.** Текст по полочкам. Evidence: assertion 1. Also called: предложить расстаться.
 

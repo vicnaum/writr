@@ -10,6 +10,48 @@
 - **07.5** Say why they would want this. Before sending, finish the sentence "they'd say yes because...". Look for what is cheap for you and useful for them: fast or full ... - `chapters/07-money-negotiation.md` lines 26-29
 - **11.4** A nudge brings something new. "Any update?" adds only pressure. Reply in the same thread, restate the question so that nobody scrolls, say what is waiting for the ... - `chapters/11-chat-and-meetings.md` lines 21-24
 
+## Canon (73 entries touch this situation; the most important)
+
+- **T05.098** Do part of their work, and say what is left (core): Before you ask, do a piece of the work the reader would have to do. Say in one line what is done and name the one thing left for them.
+- **T09.035** Say the no, then what you can do (core): Put the limit in the first line, once and plainly. Spend the rest of the message on how the person can still get what they came for.
+- **T05.083** Take a part of the favour on yourself: When you ask for something outside a person's duties, say that it isn't their job and name the size of the task. Offer to take over a part of it yourself.
+- **T01.058** Show care by a deed, not a label: Do not announce your attitude ("we care", "I am serious about this"). Write the one thing you checked, offered, scheduled or repaired, and let the reader draw the conclusion.
+- **T05.092** Mention your effort once, as care, never as an argument: Let people know lightly that you made an extra effort for them and why. Don't use your hours and sacrifices as a reason for anything; write what the reader gets.
+- **T01.069** Add one small extra they didn't expect: A favour counts when it matters to this person, comes unexpectedly and is personal. It does not have to be expensive.
+- **T03.091** Name the help, not "if there's anything": Offer one specific thing that removes the difficulty the person has mentioned. If you have nothing to offer, write one sincere sentence of sympathy and stop. Never "if there is anything I ...
+- **T05.113** Name the hassle you take off them: Say which troubles the reader will not have and which step you are taking over. This often counts for more than a lower price or a general "happy to help".
+- **T05.121** Before you advise, ask whether they want it: Before you give advice, comfort or an evaluation nobody asked for, ask whether it is wanted.
+- **T12.062** Don't reassure: ask for their expertise: Instead of reassuring a capable adult ("don't worry, you can do it"), ask a real question in their field or offer support in working terms.
+- **T03.089** Give the next step along with the news: Do not only inform. Help the reader take the next step, as many steps as you can manage.
+- **T06.046** End an update with 'what do you need?': After reporting to your boss or client, ask what they need from you, and refer to the answer in your next update.
+- **T11.069** Reassure by sharing the difficulty, not teaching: When someone struggles or is ashamed, reassure them by admitting that you know the difficulty yourself, instead of giving them a rule.
+- **T02.078** Offer further help on a named topic: Close with an invitation that names the topic and, if it fits, the person, instead of 'if you have any questions, do not hesitate' or 'I hope this answers your question'.
+- **T06.062** Turn the reminder into a concrete offer of help: Keep the expectation and the day, then ask how it would be easier for them and offer one specific thing you can do.
+- **T12.018** Do a small piece of the work first: Instead of describing benefits, prepare a small sample for this one reader - a sketch, a calculation, one page - and say openly that it creates no obligation.
+- **T08.072** Say yes to their easy wish out loud: If they want something that costs you little, grant it clearly and with a concrete detail. Don't call it unimportant.
+- **T10.050** To those who must act: fact, effect, next step: Bring bad news straight to a boss or colleague who must act on it: the fact, the effect and what you are already doing. Soften it only for the person it hurts.
+- **T10.091** Their illness meets your deadline: sympathy, then relief: If somebody's illness or loss collides with your deadline, start with sympathy and then free them from the work. Either arrange it without them, or let them name the day they come back to ...
+- **T12.014** Write the cold message in six steps: Build an offer to a stranger like this: why I write to you, what might be useful to you, that I may be wrong, something already done for you, one simple step, how to reach me.
+- **T12.028** Hand over to one clearly named person: When you leave or pass on a client, name one person who is responsible from now on, with contact details, and don't add yourself as a second contact.
+- **T01.068** After a no, get in touch without business: Soon after a refusal or a hard exchange, write again about something else: a friendly note, an invitation, an offer of help nobody asked for.
+- **T02.049** Start with what you know, not 'How can I help?': If you have been in contact before, open with a short summary of their situation and something specific you can do.
+- **T03.090** Can't help? Name someone who can: If you can't help yourself, point to somebody who can, with the contact details.
+
+## Cases
+
+- E1246 Ten minutes and a glass of water saved Olga (A): When an offer offends you, ask what the person who passed it on was trying to achieve. Refuse the conditions with facts he can forward, and add one or two versions you ... - `data/cases/T09.md` lines 197-220
+- E1131 Janet quits: two mails to the boss (A): For a boss who has to act: the event in the subject line, then the exact facts, the size of the hole in one number, and what you are doing from now on. Leave the sighs ... - `data/cases/T10.md` lines 462-485
+- E0024 Let me know when you're back in business (A): Answer the news before the work: thank them for telling you and say you are sorry. Then take the work off them, with a stand-in or with the day left to them, and keep ... - `data/cases/T10.md` lines 875-898
+- E0647 Igor's name, one strength, a free estimate (A): Use the common contact for one line, to explain why you write, and then stand on your own facts. Say what you can't know about them, and make exactly that the reason for ... - `data/cases/T12.md` lines 228-251
+- E0036 The goodbye that hid nobody's pain (A): Announce your leaving with the day in the first line, one true sentence about the work with this reader, and the person who takes over, with the address. Pass on their ... - `data/cases/T12.md` lines 301-324
+- E0837 The hot water notice that forgot the residents (A): Build a notice from the reader's day: what is off, on which weekdays, from what hour to what hour, what to do before or meanwhile. Put the legal basis last. Where you ... - `data/cases/T03.md` lines 657-684
+- E0590 Reviving Omega with three facts and a proposal (A): Bring the state in three facts, mark what you only suppose, name both ways and say which one you'd take. If it matters, ask for a short yes instead of reading the ... - `data/cases/T05.md` lines 639-662
+- E0667 Katya asks Vika: so, will it be ready tomorrow? (A): Before a due date state what was agreed as a given, ask how it's going and what they need from you. If they bristle, say sorry for the poke and give the real reason you ... - `data/cases/T06.md` lines 491-514
+- E0474 Voss offers 500 to people who earn 2,000 (A): When your figure is far below what they can expect, say so before the figure, and place the reason with you, not with their work. Then the number, how long it lasts, and ... - `data/cases/T08.md` lines 271-294
+- E0347 Turnbull tells the landlady what the examiner advised (A): First what happens as soon as they agree, then the alternative once, as a fact from whoever it comes from, then your wish to settle it together. Add something easy that ... - `data/cases/T08.md` lines 752-775
+- E0461 Anna says the accusations before ABC can (A): Before you send bad news about money, list the three worst things they can say about you and put the truest in your opening, as their view. Ask what is missing, then ... - `data/cases/T08.md` lines 1014-1037
+- E0379 Same 30 percent, once as rebuke, once as offer (A): When you can't meet a number, write the one you can meet as a finished offer: amount, quantity, next step. Say that it is the most anyone gets only if it is true. - `data/cases/T09.md` lines 269-292
+
 ## Where in the books
 
 - *Talking from 9 to 5*, Talking Up Close: Status and Connection: `data/books/talking-from-9-to-5.md` lines 1568-1949
@@ -37,7 +79,7 @@
 - *HBR Guide to Better Business Writing*, An example of finding your focus: `data/books/hbr-better-business-writing.md` lines 623-816
   - When writing to a boss, lead with what you will do and put what they need to do at the end, as helpful reminders. (P0959, line 815)
 
-## Examples
+## Short examples
 
 - E0579 (story; Новые правила деловой переписки) The same request in a messenger: Ivan writes to Olya alone, admits he forgot and asks for help. Lesson: No blame, no pressure, an offer of help and a right to refuse made her look for a solution wider than her duty.
 - E0641 (story; Новые правила деловой переписки) The site is down because of a certificate. A manager writes to engineer Seryoga in chat, calls four times, goes to his building, and finally gets help from another ... Lesson: In a real emergency switch channel every few minutes. The best answer to a reproach is a short apology plus a better route for next time.
@@ -53,39 +95,6 @@
 - E0088 (before-after; Business Writing with Heart) A supervisor leaves a note for a new employee who made errors on her first day. Lesson: The errors are stated openly, but with real credit, a plan to learn and one concrete instruction for today.
 - E0378 (before-after; HBR Guide to Better Business Writing) A hotel manager warns guests about bathroom works. Lesson: 386 words become 125. Warm 'you' focus, the inconvenience said once, and a named person to call. This is the concierge tone.
 - E0398 (before-after; Деловая переписка (Telegram)) A client reports that promo codes for key customers leaked to a public site and asks the partner what can be done. Lesson: Options with a time and a choice move the matter forward; blame and self-defence stop it.
-
-## Principles
-
-- P2383 (Pre-Suasion) Make the first favor fit the other person's actual need or current circumstances.
-- P2932 (Talking from 9 to 5) Do not boast how quickly you could fix what the other person has been struggling with.
-- P2935 (Talking from 9 to 5) If you hold the purse strings or the decision, state the limits together with the generous offer.
-- P3930 (Exactly What to Say (YouTube)) To a person in trouble, either offer a concrete piece of help or simply express sympathy; do not write 'if there is anything I can do'.
-- P2382 (Pre-Suasion) A contribution already made moves people more than the same contribution promised for afterwards.
-- P0128 (Business Writing with Heart) Make the reminder useful in itself: updated times, contact data, new information.
-- P0746 (Getting Past No) Offer things that cost you little and matter a lot to them, and ask for the reverse.
-- P0834 (Getting to Yes) Trade what is cheap for you and valuable for them, and the other way round.
-- P0929 (Getting to Yes) Near the end, add something of value to them and say that it is a final gesture.
-- P0967 (HBR Guide to Better Business Writing) When offering something, name numbers and concrete tasks instead of promises.
-- P1566 (Новые правила деловой переписки) Do as much of the reader's work in advance as you reasonably can.
-- P1635 (Новые правила деловой переписки) Turn a reminder into an offer of help by using an open question about how it would be easier for them.
-- P1671 (Новые правила деловой переписки) Offer a small piece of work up front and say explicitly that it creates no obligation.
-- P2101 (Пиши, сокращай 2025) Do a small piece of the work in advance and attach it.
-- P2938 (Talking from 9 to 5) Suggestions from someone who evaluates the reader are heard as criticism, so say clearly what the comment is for.
-- P4027 (Максим Ильяхов (YouTube): Деловая переписка) Close an answer with an offer to help on a named topic instead of 'I hope this answers your question'.
-- P4126 (Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы») Do part of the recipient's work for them and say so in one line.
-- P0061 (Business Writing with Heart) In a first message, name what the two of you have in common and what the reader gets in return.
-- P1251 (Never Split the Difference) Write a payment reminder about the payer and their situation, not about you and your deadline.
-- P1294 (Never Split the Difference) When the price is stuck, bring in things other than money.
-- P1590 (Новые правила деловой переписки) When asking for something outside a person's duties, admit it is not their job, give the reason, name the size of the task, take a part yourself and ask what would make it easier.
-- P4096 (Максим Ильяхов (YouTube): Деловая переписка) Follow a 'no' with what has to happen for it to become a 'yes'.
-- P2337 (Pre-Suasion) Never state a worrying consequence without a clear, available step that deals with it.
-- P2381 (Pre-Suasion) Give something useful first, before asking, and without making it conditional on the answer.
-- P2384 (Pre-Suasion) A favor should be meaningful and unexpected; it does not have to be expensive.
-- P2868 (Talking from 9 to 5) Open reassurance can sound condescending; show trust by asking for the person's expertise instead.
-- P2925 (Talking from 9 to 5) Too much generosity can put the other person down or make them feel they owe you.
-- P3568 (Words That Work) Offer to take the hassle away; people value that more than a lower price.
-- P3680 (Yes! 50 Scientifically Proven Ways to Be Persuasive) Help first: give a useful favour, concession or piece of information before you need anything.
-- P0071 (Business Writing with Heart) Offer help even in a message where you are the one in difficulty or asking.
 
 ## Lines
 

@@ -33,11 +33,13 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 **Say.**
 - EN: The heating has been off since Monday. I need it working by tomorrow evening.
 - RU: Отопление не работает с понедельника. Нужно, чтобы завтра к вечеру в квартире было тепло.
-- PL: Ogrzewanie nie działa od poniedziałku. Potrzebuję, żeby działało do jutra wieczorem.
+- PL: Ogrzewanie nie działa od poniedziałku. Potrzebuję, żeby najpóźniej jutro wieczorem znowu działało.
 
 **Instead of.** I'm writing to you regarding the heating situation.
 
-**Where the sources differ.** Before or after the first draft? The Next Conversation, On Writing Well look for the line first; Writing for Busy Readers finds it through a quick rough draft. If the point comes at once, write it down first; if not, draft and look for it there. One point or three? On Writing Well, Smart Brevity, Words That Work and Think Fast, Talk Smart want one, HBR Guide to Better Business Writing wants three. A mail that asks for something: one. A longer memo that argues a case: one main point, carried by up to three.
+**Where the sources differ.** Before or after the first draft? The Next Conversation and On Writing Well look for the line first; Writing for Busy Readers finds it through a quick rough draft. Our reading: if the point comes at once, write it down first; if not, draft and look for it there. One point or three? On Writing Well, Smart Brevity, Words That Work and Think Fast, Talk Smart want one, HBR Guide to Better Business Writing wants three. Our reading: one for a mail that asks for something; for a longer memo that argues a case, one main point carried by up to three.
+
+See also T01.001. Cases: E1332, E1137.
 
 **Sources.** On Writing Well (30th anniversary ed.) (3); Words That Work (2); The Next Conversation; Writing for Busy Readers; HBR Guide to Better Business Writing; Smart Brevity; Think Fast, Talk Smart (podcast); Слово живое и мертвое. Evidence: assertion 7, first-hand 4. Also called: headline thought, What do you want them to know?, goal-focused revision, sound bite, think, then type.
 
@@ -85,6 +87,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** It should also be noted that, returning to the question above, there is one more aspect worth mentioning.
 
+See also T13.016.
+
 **Sources.** Максим Ильяхов (YouTube): Деловая переписка. Evidence: assertion 1. Also called: from headings to text.
 
 > он растет не от начала к концу он растет от главного ко второстепенному
@@ -105,11 +109,13 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - The catering was poor twice, and my boss says 'write them something', without saying what for.
 
 **Say.**
-- EN: The last two lunches arrived 40 minutes late, and our guests had to wait. Could you confirm by Wednesday how Friday's delivery will be at noon?
-- RU: Два последних обеда приехали на 40 минут позже, и гостям пришлось ждать. Сможете до среды подтвердить, как обеспечите доставку в пятницу ровно к полудню?
-- PL: Dwa ostatnie lunche dotarły 40 minut później i goście musieli czekać. Czy do środy mogą Państwo potwierdzić, jak zapewnią dostawę w piątek punktualnie na dwunastą?
+- EN: The last two lunches arrived 40 minutes late, and our guests had to wait. Could you tell us by Wednesday how you will make sure that Friday's delivery is here at noon?
+- RU: Два последних обеда привезли с опозданием на 40 минут, и гостям пришлось ждать. Сможете до среды написать, как обеспечите доставку в пятницу ровно к полудню?
+- PL: Dwa ostatnie lunche dotarły z 40-minutowym opóźnieniem i goście musieli czekać. Czy do środy mogą Państwo napisać, jak zapewnią dostawę w piątek punktualnie na dwunastą?
 
 **Instead of.** I'm just curious what happened, but fix it at once, and anyway we're thinking of cancelling.
+
+Cases: E0366, E0365, E0109.
 
 **Sources.** HBR Guide to Better Business Writing. Evidence: assertion 1.
 
@@ -134,10 +140,12 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: From your side it probably looks like this: you pay for a service and wait three days for an answer. What we need to decide is how fast we answer from June on.
-- RU: С вашей стороны это, наверное, выглядит так: вы платите за услугу и три дня ждёте ответа. Решить нам нужно одно: как быстро мы отвечаем с июня.
-- PL: Z Państwa strony wygląda to pewnie tak: płacą Państwo za usługę i trzy dni czekają na odpowiedź. Do ustalenia mamy jedno: jak szybko odpowiadamy od czerwca.
+- RU: С вашей стороны это, наверное, выглядит так: вы платите за услугу и три дня ждёте ответа. Решить нам нужно одно: как быстро мы будем отвечать с июня.
+- PL: Z Państwa strony wygląda to pewnie tak: płacą Państwo za usługę i trzy dni czekają na odpowiedź. Do ustalenia mamy jedno: jak szybko będziemy odpowiadać od czerwca.
 
 **Instead of.** Let me explain once more, in eleven points, why we are right.
+
+Cases: E0319.
 
 **Sources.** Getting to Yes; Thank You for Arguing (4th ed.). Evidence: assertion 1, first-hand 1. Also called: put yourself in their shoes, arguing both sides, the crux.
 
@@ -164,12 +172,12 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: The report can't go to the client yet: two sources are missing. The structure works well. Can you add them by Wednesday?
-- RU: Отчёт пока нельзя отправить клиенту: не хватает двух источников. Структура удачная. Сможете добавить их к среде?
-- PL: Raport nie może jeszcze pójść do klienta: brakuje dwóch źródeł. Układ jest bardzo dobry. Czy da się je dodać do środy?
+- RU: Отчёт пока нельзя отправить клиенту: не хватает двух источников. Структура удачная. Сможете добавить источники к среде?
+- PL: Raport nie może jeszcze pójść do klienta: brakuje dwóch źródeł. Układ jest bardzo dobry. Czy do środy da się dodać te źródła?
 
 **Instead of.** Great work, thank you! Maybe there are still some tiny things one could look at, if you have a moment?
 
-**Where the sources differ.** Crucial Conversations warns that a soft 'how do you think it went?' can hide the point. Our style likes questions for their version. They stay honest if your own fact or verdict stands beside the question.
+**Where the sources differ.** Crucial Conversations warns that a soft 'how do you think it went?' can hide the point. Our style likes questions that ask for their version. Our decision: ask, but put your own fact or verdict beside the question.
 
 **Sources.** Crucial Conversations (4); On Writing Well (30th anniversary ed.). Evidence: assertion 4, first-hand 1. Also called: simple problem sentence, Fool's Choice, candor without losing safety.
 
@@ -191,6 +199,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - My boss gave my project away, and I have ten accusations and no clear request.
 - The kitchen fitter let me down again, and I need to get it off my chest first.
 - I keep rewriting the complaint to the school, and each version gets nastier.
+
+See also T09.001. Cases: E0377, E0073.
 
 **Sources.** Living Nonviolent Communication; Think Fast, Talk Smart (podcast). Evidence: first-hand 2. Also called: cathartic letter, enjoying the judgment show.
 
@@ -214,11 +224,13 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - I'm using an English model email for a Polish office and every phrase sounds strange there.
 
 **Say.**
-- EN: I was surprised to see Saturday in the plan. How did you get to that day?
-- RU: Меня удивила суббота в плане. Как вы пришли к этому дню?
+- EN: I was surprised to see Saturday in the plan. How did you arrive at that day?
+- RU: Меня удивила суббота в плане. Как получилось, что выбрали именно этот день?
 - PL: Zaskoczyła mnie sobota w planie. Skąd akurat ten dzień?
 
 **Instead of.** When I see Saturday in the plan, I feel surprised, because I have a need for predictability.
+
+Cases: E1526, E0769.
 
 **Sources.** Difficult Conversations (2); Getting to Yes; Living Nonviolent Communication; Words That Work; Exactly What to Say (YouTube). Evidence: first-hand 4, assertion 2. Also called: you are the message.
 
@@ -231,7 +243,7 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Why.** Readers want a person with views and responsibility behind the text. If the machine does the writing, you skip the thinking that gives a personal message its content. Raw dictation comes out pompous and repetitive, and people judge you by it.
 
-**How.** For a personal message note in your own words what happened and what it meant; let the tool help only with order and wording. For any draft check the facts, the promises and whether it fits this relationship. Cross out words and add your own until you hear yourself.
+**How.** For a personal message note in your own words what happened and what it meant; let the tool help only with order and wording. For any draft check the facts, the context and whether it fits this relationship. Cross out words and add your own until it sounds like you.
 
 **Limits.** Checking after the machine is always needed. The point about personal substance is made for personal letters, not for routine mail.
 
@@ -249,6 +261,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - PL: W marcu, gdy w sobotę padł serwer, to Pani odebrała telefon. Dzięki tamtemu weekendowi ten klient nadal jest z nami.
 
 **Instead of.** Your dedication and professionalism have been an inspiration to us all.
+
+Cases: E1600.
 
 **Sources.** Пиши, сокращай 2025; On Writing Well (30th anniversary ed.); Think Fast, Talk Smart (podcast). Evidence: assertion 2, anecdote 1. Also called: dictation.
 
@@ -271,8 +285,10 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: We'd like to settle this between ourselves. Our measurement puts the fence 40 cm over the line, and I'd like to look at it with you on Saturday.
-- RU: Нам хочется решить это между собой. По нашим замерам забор стоит на 40 см дальше границы, и хорошо бы вместе посмотреть на месте в субботу.
-- PL: Chcemy załatwić to między sobą. Z naszego pomiaru wynika, że płot stoi 40 cm za granicą, i chętnie obejrzymy to razem z Panem w sobotę.
+- RU: Нам хочется решить это между собой. По нашим замерам забор заходит за границу участка на 40 см, и хорошо бы вместе посмотреть на месте в субботу.
+- PL: Chcemy załatwić to między sobą. Z naszego pomiaru wynika, że płot przekracza granicę działki o 40 cm, i chętnie obejrzymy to razem z Panem w sobotę.
+
+Cases: E1351.
 
 **Sources.** Words That Work. Evidence: first-hand 1.
 
@@ -296,7 +312,7 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 **Say.**
 - EN: I changed two things only: the date now stands in the first line, and I split the long sentence in paragraph three. The rest is your voice, and it works.
 - RU: Правок всего две: дата теперь в первой строке, а длинная фраза в третьем абзаце разделена на две. Остальное - ваш голос, и он хорошо звучит.
-- PL: Zmiany są tylko dwie: data stoi teraz w pierwszym wierszu, a długie zdanie w trzecim akapicie jest podzielone. Reszta to Pani głos i dobrze brzmi.
+- PL: Zmiany są tylko dwie: data jest teraz w pierwszym wierszu, a długie zdanie w trzecim akapicie jest podzielone. Reszta jest w Pani stylu i dobrze brzmi.
 
 **Instead of.** I took the liberty of rewriting it properly.
 
@@ -321,6 +337,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - I'm new to writing to clients, and everything I produce sounds either stiff or childish.
 - A reminder from my dentist made me pay at once and smile. My tenants need one like that.
 
+Cases: E1330, E0956.
+
 **Sources.** On Writing Well (30th anniversary ed.). Evidence: assertion 1.
 
 > Never hesitate to imitate another writer. Imitation is part of the creative process for anyone learning an art or a craft.
@@ -339,6 +357,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - I want to learn to say no, and the next big test is my boss.
 - All my requests for a date get 'soon' as an answer, whoever I write to.
 - Our reception writes twenty similar mails a day, and guests find them cold.
+
+Cases: E1429.
 
 **Sources.** Exactly What to Say (YouTube). Evidence: assertion 1. Also called: micro moment.
 
@@ -393,6 +413,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** I first looked at the prices, then I started wondering about delivery, then I spoke to Anna, and after thinking about it some more I believe we should perhaps stay.
 
+See also T13.024. Contradictions: R01 in RECONCILIATION.md.
+
 **Sources.** On Writing Well (30th anniversary ed.) (2); The Sense of Style (2); The Jefferson Fisher Podcast; Think Fast, Talk Smart (podcast). Evidence: assertion 4, first-hand 2. Also called: land the plane.
 
 > Most often, they themselves don’t know the point of their essay until they have written a first draft, and never go back to reshape the essay so that the point is clear at the beginning.
@@ -423,7 +445,9 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Let me start from the very beginning...
 
-**Where the sources differ.** Максим Ильяхов calls pressing people to write short unworkable in business and asks for structure instead; our style aims at 8-12 lines. What decides: must the full grounds stay on record?
+**Where the sources differ.** Максим Ильяхов calls simply pressing people to write short unworkable in business and asks for structure instead, because people need the full grounds on record; our style aims at 8-12 lines. Our reading: go long only where the full grounds must stay on record.
+
+See also T13.003, T13.043. Contradictions: R01, R07 in RECONCILIATION.md. Cases: E1572, E1235, E0643, E0742, E1573, E0642.
 
 **Sources.** Пиши, сокращай 2025 (2); Smart Brevity; Максим Ильяхов (YouTube): Деловая переписка; Новые правила деловой переписки; Текст по полочкам; Пиши, сокращай 2025 (pictures); Writing for Busy Readers. Evidence: assertion 5, anecdote 1, first-hand 1. Also called: BLUF, foreshadowing requests, Выводы в начале, управление вниманием, Вынесение основных тезисов в начало текста.
 
@@ -455,6 +479,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** While I'm writing about the mould, I'd also like to raise the bike room, the intercom and the parking rules.
 
+**The main entry for this idea is T12.046.**
+
 **Sources.** Пиши, сокращай 2025 (3); Writing for Busy Readers; Words That Work; Максим Ильяхов (YouTube): Деловая переписка; Текст по полочкам; Пиши, сокращай 2025 (pictures). Evidence: assertion 4, first-hand 2, research 1. Also called: digressions (отступления), Один абзац - одна тема, more dilutes information.
 
 > If a message includes only a few sentences and a single idea, even a quick skim is likely to reveal the central idea.
@@ -483,6 +509,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** You should finally start checking things with me.
 
+Cases: E0573.
+
 **Sources.** Nonviolent Communication (3rd ed.) (2). Evidence: first-hand 2. Also called: four components of NVC, When a, I feel b, because I am needing c. Therefore I now would like d..
 
 > I feel b, because I am needing c. Therefore I now would like d.
@@ -506,10 +534,12 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: Please change your password by Friday, 6 pm: after that the old one stops working and you won't get into your mail. It takes two minutes; the steps are below.
-- RU: Смените, пожалуйста, пароль до пятницы, 18:00: потом старый перестанет работать и войти в почту не получится. Это две минуты, шаги ниже.
-- PL: Prosimy o zmianę hasła do piątku do 18:00: później stare przestanie działać i nie wejdą Państwo do poczty. To dwie minuty, kroki są poniżej.
+- RU: Смените, пожалуйста, пароль до пятницы, 18:00: потом старый перестанет работать и войти в почту не получится. Это займёт две минуты, инструкция ниже.
+- PL: Prosimy o zmianę hasła do piątku, do godziny 18:00: później stare przestanie działać i nie wejdą Państwo do poczty. Zajmie to dwie minuty, instrukcja jest poniżej.
 
 **Instead of.** As part of our ongoing efforts to improve security, we would like to inform you...
+
+Cases: E1137, E1141, E0835.
 
 **Sources.** Smart Brevity (2); Smart Brevity; Writing for Busy Readers; HBR Guide; Crucial Accountability; Business Writing with Heart (pictures). Evidence: first-hand 2, assertion 1. Also called: Smart Brevity's Core 4, tease, lede, Why it matters, Go Deeper, Brevity or perish.
 
@@ -541,7 +571,9 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** There are many reasons: it's modern, others have it, and it also looks better.
 
-**Where the sources differ.** Smart Brevity keeps one or two points, Smart Brevity allows three to five supporting ones. One or two things to take away; a few supports when you argue for a single outcome.
+**Where the sources differ.** Both numbers come from Smart Brevity: in one place it cuts the points to one or two, in another it lists three to five that support the outcome you want. Our reading: one or two things to take away; a few supports when you argue for a single outcome.
+
+**The main entry for this idea is T05.134.**
 
 **Sources.** Smart Brevity (2); Pre-Suasion. Evidence: research 2, first-hand 1.
 
@@ -572,6 +604,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 **Instead of.** The compatibility of the pump depends on several parameters, above all the nominal pressure, which in systems of this type...
 
 **Where the sources differ.** Exactly What to Say praises answers such as 'it works great'; our style wants a fact in every line, so the plain answer comes with its date or number.
+
+See also T03.086, T02.030. Cases: E1618, E0270.
 
 **Sources.** Exactly What to Say; Words That Work; Think Fast, Talk Smart (podcast). Evidence: assertion 2, anecdote 1. Also called: tell me the time, don't build me the clock.
 
@@ -624,10 +658,12 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: We are not extending the cleaning contract of 1 March 2025 for two reasons: the price rises by 22%, and 6 of the last 20 visits did not take place.
-- RU: Мы не продлеваем договор на уборку от 1 марта 2025 года по двум причинам: цена вырастает на 22%, а 6 из последних 20 уборок не состоялись.
+- RU: Мы не продлеваем договор на уборку от 1 марта 2025 года по двум причинам: цена повышается на 22%, а 6 из последних 20 уборок не состоялись.
 - PL: Nie przedłużamy umowy na sprzątanie z 1 marca 2025 r. z dwóch powodów: cena rośnie o 22%, a 6 z ostatnich 20 wizyt się nie odbyło.
 
 **Instead of.** As discussed, we have decided not to continue because of the known issues.
+
+Cases: E1032, E1599, E0371.
 
 **Sources.** HBR Guide to Better Business Writing. Evidence: assertion 1.
 
@@ -657,6 +693,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** I am writing to you because a certain situation has unfortunately arisen which I feel I have to address.
 
+See also T02.038, T13.015.
+
 **Sources.** On Writing Well (30th anniversary ed.) (3); The Sense of Style. Evidence: assertion 4. Also called: the lead, upside-down pyramid.
 
 > The most important sentence in any article is the first one. If it doesn’t induce the reader to proceed to the second sentence, your article is dead.
@@ -682,10 +720,12 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: 3 May: the parcel is handed over. 6 May: it is marked as delivered. 7 May: the recipient writes that nothing has arrived.
-- RU: 3 мая посылку передали курьеру. 6 мая она отмечена как доставленная. 7 мая получатель пишет, что ничего не пришло.
+- RU: 3 мая посылку передали курьеру. 6 мая она получила статус «доставлена». 7 мая получатель написал, что ничего не пришло.
 - PL: 3 maja paczka trafia do kuriera. 6 maja ma status dostarczonej. 7 maja odbiorca pisze, że nic nie dotarło.
 
 **Instead of.** First I called the hotline, then I wrote to the shop, then I remembered that already in May...
+
+Cases: E1008, E1031.
 
 **Sources.** The Sense of Style (2); Magic Words. Evidence: assertion 1, first-hand 1, research 1. Also called: professional narcissism, plot the right progression.
 
@@ -707,6 +747,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - The client needed my phone number on Saturday and couldn't find it in any of my mails.
 - My request to the bank came out as one block without a greeting, a question or a signature.
 - I'm setting up a new mailbox for the company and the sender shows only 'info'.
+
+Cases: E0600.
 
 **Sources.** Новые правила деловой переписки. Evidence: assertion 1. Also called: Структура.
 
@@ -742,6 +784,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** On Monday, when I was coming back from the dentist with my daughter, and it was raining, the lift stopped again.
 
+Contradictions: R07, R31 in RECONCILIATION.md. Cases: E1467, E1411, E1597, E0663, E1410, E0852.
+
 **Sources.** On Writing Well (30th anniversary ed.) (2); Деловая переписка (Telegram); Новые правила деловой переписки; Пиши, сокращай 2025; Writing for Busy Readers; Exactly What to Say (YouTube); Think Fast, Talk Smart (podcast); Thank You for Arguing (4th ed.). Evidence: assertion 6, research 2, first-hand 1. Also called: strategic omission, less is more, enough.
 
 > Sometimes it is worth losing a little precision and meaning to save readers’ time.
@@ -753,7 +797,7 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Why.** Being trusted to connect the dots signals equality. Over-explaining reads like a lecture, makes the reader feel slow and weakens the point he has already understood.
 
-**How.** Go through the sentences and ask: does he know this, or can he conclude it himself? Delete 'in other words', 'as you know' and the comment after the fact, then check that the first and the last line still connect. To an expert, replace the lesson about his own field with a question: what would you suggest?
+**How.** Go through the sentences and ask: does he know this, or can he conclude it himself? Delete 'in other words', 'as you know' and the comment after the fact; keep the shared premise and the ask. To an expert, replace the lesson about his own field with a question: what would you suggest?
 
 **Limits.** Only explanations go; the ask and the day are always said outright. If the reader doesn't know the missing step, supply it. A legal document is read without goodwill, so there every exception is spelled out.
 
@@ -771,6 +815,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - PL: Od piątku do niedzieli nie mieliśmy ciepłej wody. Co mogą nam Państwo zaproponować za te trzy dni?
 
 **Instead of.** Rain is forecast from Thursday. As you know, rain gets into open roofs, and water damages the rooms below.
+
+Cases: E0846, E1302, E1348.
 
 **Sources.** On Writing Well (30th anniversary ed.) (2); Thank You for Arguing (4th ed.) (2); The Sense of Style; Пиши, сокращай 2025. Evidence: assertion 5, first-hand 1. Also called: enthymeme, conversation with a cooperative reader, control.
 
@@ -796,7 +842,7 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - I'm asking my boss to approve a tool and I know she'll say: how much and what for?
 
 **Say.**
-- EN: The boiler has been without hot water since Monday morning; it shows error E4, and it was last serviced in March. I'm home every day after 4 pm - when could you come?
+- EN: The boiler hasn't heated any water since Monday morning; it shows error E4, and it was last serviced in March. I'm home every day after 4 pm - when could you come?
 - RU: Котёл не греет воду с утра понедельника, показывает ошибку E4, последнее обслуживание было в марте. Я дома каждый день после 16:00 - когда вы сможете приехать?
 - PL: Piec nie grzeje wody od poniedziałku rano, pokazuje błąd E4, a ostatni przegląd był w marcu. Jestem w domu codziennie po 16:00 - kiedy może Pan przyjechać?
 
@@ -825,8 +871,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: The 500 catalogues reach your Warsaw office on 14 May; the new date comes from the paper supplier. Could you tell me by Monday who will receive them?
-- RU: 500 каталогов приедут в ваш варшавский офис 14 мая, новая дата связана с поставщиком бумаги. Сможете до понедельника написать, кто их примет?
-- PL: 500 katalogów dotrze do Państwa biura w Warszawie 14 maja, nowa data wynika z dostawy papieru. Czy do poniedziałku mogę prosić o nazwisko osoby, która je odbierze?
+- RU: 500 каталогов приедут в ваш варшавский офис 14 мая, дата изменилась из-за поставщика бумаги. Сможете до понедельника написать, кто их примет?
+- PL: 500 katalogów dotrze do Państwa biura w Warszawie 14 maja, zmiana terminu wynika z dostawy papieru. Czy do poniedziałku mogę prosić o nazwisko osoby, która je odbierze?
 
 **Instead of.** Before I come to the date, let me explain in detail how this delay came about.
 
@@ -860,7 +906,9 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** I would like to point out that it should be noted that the invoice remains unpaid.
 
-**Where the sources differ.** The Sense of Style deletes previews of structure such as 'I will raise three points'; Writing for Busy Readers (T04.024) (numbered preview) opens a multi-point message with exactly that. Length decides: the preview pays off only in a longer message with several points, some of which need action.
+**Where the sources differ.** The Sense of Style deletes previews of structure such as 'I am writing to raise three points'. Writing for Busy Readers (T04.024) (numbered preview) opens a message with several points by naming each one in a few words and saying which need action. It says itself that the preview adds words and so pays off in longer or multi-point messages. Our reading: use it there, not in a short mail.
+
+Cases: E1006.
 
 **Sources.** The Sense of Style (2); On Writing Well (30th anniversary ed.); Пиши, сокращай 2025; Живой как жизнь. Evidence: assertion 5. Also called: metadiscourse, signposting, «Вот что».
 
@@ -883,8 +931,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: Could you send the certificate for the fire doors by Thursday?
-- RU: Сможете прислать сертификат на противопожарные двери до четверга?
-- PL: Czy mogę prosić o certyfikat drzwi przeciwpożarowych do czwartku?
+- RU: Сможете до четверга прислать сертификат на противопожарные двери?
+- PL: Czy do czwartku mogą Państwo przesłać certyfikat drzwi przeciwpożarowych?
 
 **Instead of.** Please send the certificate. It would also be good to get the document confirming the doors. In short, we need the paper.
 
@@ -909,12 +957,14 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: Since the start of March the handover has started late six times. How can we set it up so that it begins at eight?
-- RU: С начала марта передача смены шесть раз началась позже. Как нам устроить, чтобы она начиналась в восемь?
-- PL: Od początku marca przekazanie zmiany sześć razy zaczęło się później. Jak możemy to ustawić, żeby zaczynało się o ósmej?
+- RU: С начала марта передача смены шесть раз начиналась с опозданием. Что нам сделать, чтобы она начиналась в восемь?
+- PL: Od początku marca przekazanie zmiany sześć razy zaczęło się z opóźnieniem. Jak możemy to zorganizować, żeby zaczynało się o ósmej?
 
 **Instead of.** I really hate to bring this up, and please don't take it the wrong way, but on 3, 5, 9, 12, 17 and 20 March you were late...
 
 **Where the sources differ.** Crucial Accountability gives a count instead of every date; our style names dates when a promise was broken in writing. The source doesn't say where the line runs. Our reading: a few broken promises can carry their dates, a long pattern gets the count and the period.
+
+Contradictions: R24 in RECONCILIATION.md. Cases: E0131.
 
 **Sources.** Crucial Accountability (3rd ed.). Evidence: assertion 1.
 
@@ -970,6 +1020,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Call me.
 
+Cases: E1324.
+
 **Sources.** Thank You for Arguing (4th ed.); Writing for Busy Readers. Evidence: assertion 2. Also called: length as gesture.
 
 > A one-line email may be perceived as rude coming from certain senders yet entirely acceptable coming from others.
@@ -992,9 +1044,11 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 **Say.**
 - EN: From Monday the car park opens with your staff card. If your card doesn't work, write to Ola by Friday.
 - RU: С понедельника въезд на парковку по карте сотрудника. Если карта не срабатывает, напишите Оле до пятницы.
-- PL: Od poniedziałku wjazd na parking jest na kartę pracownika. Jeśli karta nie działa, do piątku proszę napisać do Oli.
+- PL: Od poniedziałku wjazd na parking jest na kartę pracownika. Jeśli karta nie działa, proszę do piątku napisać do Oli.
 
 **Instead of.** Dear all, as many of you will remember, the question of parking has been discussed for some time...
+
+Cases: E1467, E1597, E1407.
 
 **Sources.** Writing for Busy Readers. Evidence: assertion 1. Also called: time tax.
 
@@ -1021,6 +1075,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - PL: To ważna wiadomość: we wtorek od 8 do 14 nie będzie wody. W poniedziałek warto zrobić zapas.
 
 **Instead of.** IMPORTANT!!! Weekly newsletter no. 34
+
+Cases: E1147.
 
 **Sources.** Smart Brevity. Evidence: first-hand 1. Also called: you are the chef.
 
@@ -1084,6 +1140,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Please find attached our updated details.
 
+Cases: E1568, E0681.
+
 **Sources.** Think Fast, Talk Smart (podcast); Polish email and plain-language guides; On Writing Well (30th anniversary ed.); Writing for Busy Readers; Smart Brevity; Writing for Busy Readers; HBR Guide; Crucial Accountability; Business Writing with Heart (pictures). Evidence: research 3, first-hand 1, assertion 1. Also called: skimming, writing for busy readers.
 
 > figure out what's this about do I need to do something and when can I move on
@@ -1114,6 +1172,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** This did not help either. Therefore we are now in the same situation as before.
 
+See also T13.041. Cases: E1568, E1225, E1569, E0846, E1224.
+
 **Sources.** Пиши, сокращай 2025 (3); Максим Ильяхов (YouTube): Деловая переписка (2); Текст по полочкам (2); Writing for Busy Readers. Evidence: assertion 6, research 1, first-hand 1. Also called: first-sentence test, anchor points, Автономность абзаца, scanning / anchor points, table of contents (оглавление).
 
 > Начинаем абзацы не с предыстории, а с сути.
@@ -1135,7 +1195,9 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - A colleague told me my emails look like telegrams, every sentence sits on its own line.
 - I'm sending the board a page about the delay and they'll only glance at it between meetings.
 
-**Where the sources differ.** How small? On Writing Well wants two or three sentences and calls one-line fragments condescending, Words That Work allows one to three, The Sense of Style says most people break too rarely. Deciding test: does a new thought begin here? If yes, break; if not, keep it together.
+**Where the sources differ.** How small? On Writing Well wants two or three sentences and calls a string of tiny paragraphs condescending, Words That Work allows one to three sentences. The Sense of Style wants more breaks than feels natural, since inexperienced writers use too few, and puts them where a new thought begins. We follow that test: if a new thought begins, break; if not, keep it together.
+
+See also T13.040, T13.063. Cases: E1225, E0691, E1032, E0112.
 
 **Sources.** Новые правила деловой переписки; On Writing Well (30th anniversary ed.); The Sense of Style; Words That Work; Dr. Grace Lee (YouTube). Evidence: assertion 5. Also called: paragraph break, word bites.
 
@@ -1164,6 +1226,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - EN: The background is in the attached file, one page. Here is only what needs your decision today: white tiles or grey ones?
 - RU: Предыстория - во вложении, одна страница. Здесь только то, что нужно решить сегодня: белая плитка или серая?
 - PL: Tło sprawy jest w załączniku, jedna strona. Tutaj tylko to, co wymaga decyzji dzisiaj: białe płytki czy szare?
+
+Cases: E1569, E0978, E0708, E1011.
 
 **Sources.** On Writing Well (30th anniversary ed.); Pre-Suasion; Words That Work; Exactly What to Say (YouTube); HBR Guide to Better Business Writing; Максим Ильяхов (YouTube): Деловая переписка. Evidence: assertion 3, first-hand 2, research 1. Also called: fluency.
 
@@ -1195,7 +1259,9 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Situation / What we have done about the water damage so far and why / Regarding further steps to be undertaken by the owners
 
-**Where the sources differ.** Cut or label first? Максим Ильяхов say label first, because trimming words takes long and helps little; Новые правила деловой переписки wants labels and cuts together. Our style cuts first. An everyday mail gets cut until it needs no labels; a text that must stay long or is written in a hurry gets labels.
+**Where the sources differ.** Cut or label first? Максим Ильяхов says label first, because trimming words takes long and helps little; Новые правила деловой переписки wants labels and cuts together. Our style cuts first. Our decision: an everyday mail gets cut until it needs no labels; a text that must stay long or is written in a hurry gets labels.
+
+See also T13.016. Cases: E0663, E1225, E0729, E1555, E0865, E1553.
 
 **Sources.** Максим Ильяхов (YouTube): Деловая переписка (4); Текст по полочкам (2); HBR Guide to Better Business Writing; Новые правила деловой переписки; Пиши, сокращай 2025; Polish email and plain-language guides; Writing for Busy Readers; Think Fast, Talk Smart (podcast). Evidence: assertion 7, first-hand 3, research 2. Also called: navigation, run-in headings, design for navigation.
 
@@ -1223,11 +1289,13 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 **Say.**
 - EN: **Please bring the signed form by Wednesday.** Without it your child can't go on Thursday's trip.
 - RU: **Принесите, пожалуйста, подписанный бланк до среды.** Без него мы не сможем взять ребёнка на экскурсию в четверг.
-- PL: **Proszę przynieść podpisany formularz do środy.** Bez niego dziecko nie będzie mogło pojechać w czwartek na wycieczkę.
+- PL: **Proszę do środy przynieść podpisany formularz.** Bez niego dziecko nie będzie mogło pojechać w czwartek na wycieczkę.
 
 **Instead of.** We will **start** the work on **Monday** provided that the **keys** are handed over **on time**.
 
-**Where the sources differ.** Smart Brevity lets you bold several short items as long as the bold words alone give the message; Writing for Busy Readers and Pre-Suasion have studies behind 'one item only'. One ask: one highlight, several only if truly equal. The Russian editors (Текст по полочкам, Пиши, сокращай 2025, Текст по полочкам, Максим Ильяхов) bold only openings and labels, Writing for Busy Readers and Smart Brevity also the date or the ask itself. Both fit if the ask opens its own paragraph.
+**Where the sources differ.** Smart Brevity bolds several short items, as long as the bold words alone give the message. Pre-Suasion wants one highlight only; so does Writing for Busy Readers, which has studies behind it and allows several only if they are equally important. Текст по полочкам, Пиши, сокращай 2025 and Максим Ильяхов bold only labels or the opening of a paragraph, Writing for Busy Readers and Smart Brevity also the date or the ask itself. Our reading: one ask, one highlight, and all of them are satisfied if the ask opens its own paragraph.
+
+See also T05.025. Cases: E1143, E0867, E1419, E1555, E0868, E1557.
 
 **Sources.** Writing for Busy Readers (3); Максим Ильяхов (YouTube): Деловая переписка (2); Pre-Suasion; Smart Brevity; Текст по полочкам; Пиши, сокращай 2025 (pictures); Пиши, сокращай 2025; Текст по полочкам. Evidence: assertion 6, research 3, first-hand 1. Also called: limit your formatting, no bold inside the paragraph (не жирнить внутри).
 
@@ -1251,13 +1319,15 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - The team keeps missing the one important line in my instructions.
 
 **Say.**
-- EN: Most important: the delivery goes to the back entrance, the front door is closed until Monday.
-- RU: Самое важное: доставка идёт через задний вход, главный закрыт до понедельника.
-- PL: Najważniejsze: dostawa wchodzi tylnym wejściem, główne jest zamknięte do poniedziałku.
+- EN: Most important: the delivery goes to the back entrance; the front door is closed until Monday.
+- RU: Самое важное: доставку принимаем через задний вход, главный закрыт до понедельника.
+- PL: Najważniejsze: dostawę przyjmujemy tylnym wejściem, główne jest zamknięte do poniedziałku.
 
 **Instead of.** Please deliver to the BACK entrance, NOT the front, as in the "final" plan!!!
 
-**Where the sources differ.** Writing for Busy Readers accepts bold for the one important line; Деловая переписка wants the highlighting removed altogether in favour of short paragraphs, order and lists. Deciding point: one accent in the message or many.
+**Where the sources differ.** Writing for Busy Readers accepts bold for the one important line. Деловая переписка objects to accents scattered over a message and puts short paragraphs, a logical order and lists in place of the highlighting. Our reading: one accent in the message is fine, many are not.
+
+Cases: E0399.
 
 **Sources.** Writing for Busy Readers (2); HBR Guide to Better Business Writing; Деловая переписка (Telegram). Evidence: assertion 2, research 2. Also called: Умеренность в выделениях.
 
@@ -1316,6 +1386,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - PL: Zdjęcia szkody, 12 sztuk: [link]. Kosztorys naprawy, jedna strona, razem 1850 euro: [link].
 
 **Instead of.** Everything is here, here and here.
+
+Cases: E0595.
 
 **Sources.** Новые правила деловой переписки (2); Деловая переписка (Telegram); Деловая переписка (Telegram), pictures; Пиши, сокращай 2025; Writing for Busy Readers. Evidence: assertion 5, research 1. Also called: lead-in (подводка), a heap of links is evil (гора ссылок - зло).
 
@@ -1395,6 +1467,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - RU: Вот план переезда, о котором вы спрашивали сегодня утром: три шага и цена, всё прямо в письме, ничего открывать не нужно.
 - PL: Oto plan przeprowadzki, o który pytał Pan dziś rano: trzy kroki i cena, wszystko w treści maila, bez załączników.
 
+Cases: E1335.
+
 **Sources.** Thank You for Arguing (4th ed.). Evidence: first-hand 1. Also called: timing plus medium (kairos).
 
 > To show that you can turn on a dime, write the memo as fast as you can without being sloppy, and send it ASAP.
@@ -1429,7 +1503,9 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** - courier - Tuesday - no label - depot - resend?
 
-**Where the sources differ.** Smart Brevity splits every three or more facts into bullets; Business Writing with Heart and Пиши, сокращай 2025 keep them for lists and tasks. The content decides: short data goes into bullets, reasoning into sentences, and with international readers fewer bullets.
+**Where the sources differ.** Smart Brevity splits three or more facts or related points into bullets. Пиши, сокращай 2025 keeps lists for short items of one kind and tells a history in paragraphs; Максим Ильяхов keeps them for choices and steps. Business Writing with Heart limits bullets to lists and action items when the readers are international. Our reading: short data goes into bullets, reasoning into sentences, and international readers get fewer bullets.
+
+Cases: E0845, E0097, E0098, E1574.
 
 **Sources.** Пиши, сокращай 2025 (2); HBR Guide to Better Business Writing; Smart Brevity; Writing for Busy Readers; Business Writing with Heart; Максим Ильяхов (YouTube): Деловая переписка. Evidence: assertion 6, research 1. Also called: The Golden Rule of Bullets, Separate distinct ideas, перечень.
 
@@ -1459,6 +1535,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - RU: Сможете до понедельника подтвердить зал на 12 июня? / Проектор, два микрофона и удлинители у нас свои.
 - PL: Czy do poniedziałku mogą Państwo potwierdzić salę na 12 czerwca? / Projektor, dwa mikrofony i przedłużacze mamy własne.
 
+Cases: E1419, E1421.
+
 **Sources.** Пиши, сокращай 2025; Текст по полочкам; Максим Ильяхов (YouTube): Деловая переписка; Writing for Busy Readers. Evidence: assertion 2, first-hand 1, anecdote 1. Also called: nested structure, engineer's thinking.
 
 > Распространенная ошибка — использовать перечни вместо любого перечисления, даже если это перечисление не слишком важно для понимания текста.
@@ -1484,10 +1562,12 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: To register the lease I need three things from you by Friday: / - a copy of your ID / - the bank account number / - the meter readings
-- RU: Чтобы зарегистрировать договор, до пятницы мне нужны от вас три вещи: / - копия паспорта / - номер счета / - показания счетчиков
+- RU: Чтобы зарегистрировать договор, до пятницы мне нужны от вас три вещи: / - копия паспорта / - номер счёта / - показания счётчиков
 - PL: Do zgłoszenia umowy najmu potrzebuję od Pani do piątku trzech rzeczy: / - kopii dowodu / - numeru konta / - stanu liczników
 
 **Instead of.** Causes of the conflict: - Anna Nowak - Tom Berg - the marketing team
+
+Cases: E1421, E1557, E0836, E1574, E1420.
 
 **Sources.** Максим Ильяхов (YouTube): Деловая переписка (2); Writing for Busy Readers; Think Fast, Talk Smart (podcast); Пиши, сокращай 2025. Evidence: assertion 3, research 1, first-hand 1. Also called: Обобщение.
 
@@ -1545,6 +1625,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Anna - plan. The measurements should be checked (Piotr). Then I'll confirm the date.
 
+Cases: E1229, E1227, E1573, E1228, E1030, E1493.
+
 **Sources.** The Sense of Style (2); Пиши, сокращай 2025; Текст по полочкам; Максим Ильяхов (YouTube): Деловая переписка. Evidence: assertion 3, first-hand 1, research 1. Also called: structural parallelism, Синтаксис элементов перечня, parallel coordination.
 
 > Поэтому просто проверяйте: если пропустить обобщающее слово — смысл сохранится?
@@ -1575,6 +1657,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** We were told 1,200 back then, but now we're supposed to transfer a considerably higher amount, transport included.
 
+Cases: E1037, E0731, E1652, E1517.
+
 **Sources.** The Sense of Style (2); Пиши, сокращай 2025 (2); Thank You for Arguing (4th ed.). Evidence: assertion 5. Also called: parallel structure, antithesis, порядок в элементах, parallel comparison.
 
 > if you want readers to appreciate some variable, manipulate the expression of that variable alone while keeping the rest of the language unchanged
@@ -1598,10 +1682,12 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: Option A: repair, 300 euros, ready on Friday. Option B: new machine, 900 euros, ready in two weeks, with a three-year warranty.
-- RU: Вариант А: ремонт, 300 евро, готово в пятницу. Вариант Б: новая машина, 900 евро, через две недели, зато с гарантией на три года.
+- RU: Вариант А: ремонт, 300 евро, готово в пятницу. Вариант Б: новый аппарат, 900 евро, через две недели, зато с гарантией на три года.
 - PL: Opcja A: naprawa, 300 euro, gotowe w piątek. Opcja B: nowa maszyna, 900 euro, za dwa tygodnie, z trzyletnią gwarancją.
 
 **Instead of.** Please find attached Option A and Option B for your consideration.
+
+Cases: E0856, E1527, E0802.
 
 **Sources.** Пиши, сокращай 2025. Evidence: assertion 1.
 
@@ -1627,7 +1713,9 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 **Say.**
 - EN: What you pay if you cancel: / - up to 30 days before: nothing / - 29 to 8 days before: 50 percent / - 7 days or less: the full price
 - RU: Сколько вы платите при отмене: / - за 30 дней и раньше: ничего / - за 29-8 дней: 50 процентов / - за 7 дней и меньше: полную цену
-- PL: Ile płacą Państwo przy rezygnacji: / - do 30 dni przed: nic / - od 29 do 8 dni przed: 50 procent / - 7 dni przed lub później: pełną cenę
+- PL: Ile płacą Państwo przy rezygnacji: / - najpóźniej 30 dni przed terminem: nic / - od 29 do 8 dni przed terminem: 50 procent / - 7 dni przed terminem lub później: pełną cenę
+
+Cases: E1421, E1414, E0842, E0844.
 
 **Sources.** Пиши, сокращай 2025; Writing for Busy Readers. Evidence: assertion 2. Also called: Перечисления - в перечень.
 
@@ -1652,10 +1740,12 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: 1. Is the debt on the flat paid off? 2. Who brings the keys? 3. Where can we park?
-- RU: 1. Погашен ли долг по квартире? 2. Кто привезет ключи? 3. Где можно припарковаться?
+- RU: 1. Погашен ли долг по квартире? 2. Кто привезёт ключи? 3. Где можно припарковаться?
 - PL: 1. Czy zadłużenie mieszkania jest spłacone? 2. Kto przywiezie klucze? 3. Gdzie można zaparkować?
 
-**Where the sources differ.** Writing for Busy Readers puts the most important item first, because many readers never reach the end. The Sense of Style puts the longest and heaviest last, because by then the reader has finished everything else. It depends on whether the reader will finish: in a mail to a busy person, first; for someone who reads it all, the heavy one can close.
+**Where the sources differ.** Writing for Busy Readers puts the most important item first, because many readers never reach the end, but grants that the last position can work when the audience has to hear everything. The Sense of Style puts the longest and heaviest item last, because by then the reader has finished everything else. Our reading: in a mail to a busy person the important one goes first; for someone who reads it all, the heavy one can close.
+
+Cases: E1413.
 
 **Sources.** Writing for Busy Readers; The Sense of Style. Evidence: research 2. Also called: Order ideas by priority, light-before-heavy.
 
@@ -1707,6 +1797,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Forbidden before the test: - food after 8 pm - coffee in the morning - sport
 
+Cases: E0856.
+
 **Sources.** Пиши, сокращай 2025. Evidence: assertion 1. Also called: Подзаголовки с негативной модальностью.
 
 > Но чтобы не создавать возможных разночтений, подобные модальности лучше дублировать
@@ -1732,6 +1824,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - EN: The diagram shows who approves an order in which case. Could you check your step by Thursday?
 - RU: На схеме видно, кто и в каком случае согласует заказ. Сможете до четверга проверить свой шаг?
 - PL: Schemat pokazuje, kto i kiedy zatwierdza zamówienie. Czy może Pani do czwartku sprawdzić swój krok?
+
+Cases: E0875.
 
 **Sources.** Максим Ильяхов (YouTube): Деловая переписка. Evidence: assertion 1. Also called: schema, decision tree.
 
@@ -1767,7 +1861,9 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** The heating, which as we discussed had already been unreliable, stopped on Monday, and although the technician, who came on Tuesday, ordered a part, we still don't know when it will arrive, which is a problem.
 
-**Where the sources differ.** How much does length matter? HBR Guide to Better Business Writing and Polish email and plain-language guides give about 20 words as the limit and Words That Work two commas; Polish email and plain-language guides itself calls it a matter of judgement, and The Sense of Style (T13.064) says structure matters more than length. Split when the pieces are separate thoughts.
+**Where the sources differ.** How much does length matter? HBR Guide to Better Business Writing wants an average of 20 words or fewer, Polish email and plain-language guides about 20 words a sentence, and Words That Work splits at more than two commas. The Polish guides themselves call for judgement, and The Sense of Style (T13.064) says structure matters more than length. Our reading: don't count, split when the pieces are separate thoughts.
+
+See also T13.041. Cases: E1024, E0834, E0822, E0836, E0833, E1028.
 
 **Sources.** Пиши, сокращай 2025 (4); On Writing Well (30th anniversary ed.) (2); The Sense of Style (2); HBR Guide to Better Business Writing; Polish email and plain-language guides; Words That Work; Writing for Busy Readers; Think Fast, Talk Smart (podcast); Слово живое и мертвое. Evidence: assertion 8, research 4, first-hand 2. Also called: jedno zdanie = jedna myśl, center-embedding, Курсором назад, over-dried text (пересушенный текст), the period.
 
@@ -1799,6 +1895,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** The furniture, provided that the drawings, which we sent last week, are approved by Friday, can be delivered on 14 March.
 
+Cases: E0839, E0681, E1024, E0734, E0841.
+
 **Sources.** The Sense of Style (2); Writing for Busy Readers; Пиши, сокращай 2025. Evidence: research 2, assertion 2. Also called: right-branching, left-branching, Мама мыла раму, right-branching structure, straightforward sentences.
 
 > *Write so that readers can understand the meaning of a sentence after a single read-through.*
@@ -1829,7 +1927,9 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** You left early on Friday. The client called to complain.
 
-**Where the sources differ.** On Writing Well calls 'But' the strongest start because it announces full contrast. The tone advice (Business Writing with Heart (T11.026), Getting to Yes (T11.026)) avoids it after praise because it cancels what came before. Use it for a turn in the facts, not after a kind word.
+**Where the sources differ.** On Writing Well finds 'But' the best way to signal a change of direction. Business Writing with Heart (T11.026) and Getting to Yes (T11.026) avoid it after praise or a kind sentence, because it cancels what came before. Our reading: use it for a turn in the facts, not after a kind word.
+
+Cases: E1033, E1031, E1037, E0845, E1040, E1048.
 
 **Sources.** The Sense of Style (4); HBR Guide to Better Business Writing; On Writing Well (30th anniversary ed.); Слово живое и мертвое. Evidence: assertion 5, research 1, first-hand 1. Also called: coherence, sentence-initial coordinators, ambiguous connectives, when in doubt, connect, mood changers.
 
@@ -1842,9 +1942,9 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Why.** Every negation is mental homework: the reader first pictures the statement and then cancels it. With two or three he flips the meaning several times, and you may end up writing the opposite of what you mean. A positive line also sounds like guidance, not a reproach.
 
-**How.** Look for 'not' and 'don't', and for hidden negatives: few, rarely, doubt, deny, avoid, refuse. Name the action or the state you want: 'pay by the 10th', 'payments may go ahead'. Then give the history in order.
+**How.** Look for 'not' and 'don't', and for hidden negatives: few, rarely, doubt, deny, avoid, ignore. Name the action or the state you want: 'pay by the 10th'. If there is a history, say the resulting state first ('payments may go ahead'), then the history in order.
 
-**Limits.** Sometimes a negation is what you mean. A warning must stay a warning.
+**Limits.** Sometimes a negation is what you mean, and a flat ban on negatives is almost useless. The positive version must keep the meaning: a warning must stay a warning.
 
 **When.**
 - I'm writing the payment reminder for tenants and it sounds like a telling-off.
@@ -1856,10 +1956,12 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: Please pay the rent by the 10th of each month. The office is open until 4 pm and will gladly help with any question.
-- RU: Оплатите, пожалуйста, аренду до 10-го числа каждого месяца. Офис открыт до 16:00, с любым вопросом вам там помогут.
+- RU: Оплачивайте, пожалуйста, аренду до 10-го числа каждого месяца. Офис открыт до 16:00, с любым вопросом вам там помогут.
 - PL: Czynsz prosimy opłacać do 10. dnia miesiąca. Biuro jest czynne do 16:00 i chętnie pomoże w razie pytań.
 
 **Instead of.** The refusal to lift the ban on payments has not been upheld.
+
+Cases: E1408, E1036, E1035, E1038, E1034, E1041.
 
 **Sources.** The Sense of Style (2); Polish email and plain-language guides. Evidence: research 2, assertion 1. Also called: misnegation, zdania twierdzące, negation vs affirmation.
 
@@ -1884,10 +1986,12 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: By tomorrow evening, could you block the card? It should stay blocked until I call you.
-- RU: Сможете до завтрашнего вечера заблокировать карту? Блокировка нужна до моего звонка.
-- PL: Czy jeszcze do jutra wieczorem mogą Państwo zablokować kartę? Blokada ma trwać, dopóki nie zadzwonię.
+- RU: Сможете заблокировать карту не позднее завтрашнего вечера? Блокировка нужна до моего звонка.
+- PL: Czy mogą Państwo zablokować kartę najpóźniej jutro wieczorem? Blokada ma trwać, dopóki nie zadzwonię.
 
 **Instead of.** Please block the card until tomorrow.
+
+Cases: E1026, E1028, E1027.
 
 **Sources.** The Sense of Style (2); Слово живое и мертвое (2). Evidence: first-hand 2, research 1, anecdote 1. Also called: syntactic ambiguity, лжеидиомы.
 
@@ -1914,10 +2018,12 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: Not all invoices have been paid: numbers 14 and 17 are still open.
-- RU: Оплачены не все счета: открыты ещё № 14 и № 17.
-- PL: Nie wszystkie faktury są opłacone: otwarte są jeszcze nr 14 i 17.
+- RU: Оплачены не все счета: остались № 14 и № 17.
+- PL: Nie wszystkie faktury są opłacone: zostały jeszcze nr 14 i 17.
 
 **Instead of.** All invoices have not been paid.
+
+Cases: E1026, E1039, E0693, E1049.
 
 **Sources.** The Sense of Style (4); On Writing Well (30th anniversary ed.). Evidence: assertion 4, research 1. Also called: dangling modifier, scope, split infinitive.
 
@@ -1947,6 +2053,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Tenants, who do not pay on time, cause problems for the whole house.
 
+Cases: E1052.
+
 **Sources.** The Sense of Style (2); Пиши, сокращай 2025. Evidence: assertion 3. Also called: restrictive and nonrestrictive relative clauses.
 
 > slips in a snide comment on the competence of a typical stickler, but that jibe is irrelevant to the advice conveyed by the sentence
@@ -1975,7 +2083,9 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - RU: Котёл починили 4 мая, 2 июня он снова остановился. С тех пор он работает не больше часа в день. О счёте напишу отдельно.
 - PL: Kocioł został naprawiony 4 maja, a 2 czerwca znów stanął. Od tego czasu działa najwyżej godzinę dziennie. O fakturze napiszę osobno.
 
-**Where the sources differ.** On Writing Well (T05.013) allows the passive only when there is no comfortable way around it; The Sense of Style use it on purpose to keep the topic in view. All agree that where somebody has to act the actor is named.
+**Where the sources differ.** On Writing Well (T05.013) allows the passive only when there is no comfortable way around it; The Sense of Style uses it on purpose to keep the topic in view when the doer does not matter. Our reading: use it that way, but where somebody has to act, name the actor.
+
+Cases: E1031, E1029, E1025.
 
 **Sources.** The Sense of Style (4); Пиши, сокращай 2025. Evidence: assertion 3, research 2. Also called: topic string, passive voice, the reader's mental spotlight.
 
@@ -2000,10 +2110,14 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: For the court date we need the signed statement by Friday.
-- RU: Для суда подписанное заявление нужно нам до пятницы.
-- PL: Do sądu potrzebujemy podpisanego oświadczenia do piątku.
+- RU: Подписанное заявление для суда нужно нам не позднее пятницы.
+- PL: Podpisane oświadczenie do sądu musi być u nas najpóźniej w piątek.
 
 **Instead of.** By Friday we'd need the statement, if you could manage to see to it.
+
+**Where the sources differ.** HBR Guide to Better Business Writing, On Writing Well and The Sense of Style call the end the strongest place in an English sentence; Слово живое и мертвое says that English stresses the beginning and only Russian the end. For the writer the advice is the same in both languages: the main word last.
+
+Cases: E0693.
 
 **Sources.** HBR Guide to Better Business Writing; On Writing Well (30th anniversary ed.); The Sense of Style; Слово живое и мертвое. Evidence: assertion 2, first-hand 2. Also called: end weight, порядок слов.
 
@@ -2028,10 +2142,12 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: On Monday the technician came and found the valve closed; on Tuesday he opened it. Today the heating works, but the meter shows an error.
-- RU: В понедельник мастер приехал и обнаружил, что вентиль закрыт, во вторник он его открыл. Сегодня отопление работает, но счетчик показывает ошибку.
+- RU: В понедельник мастер приехал и обнаружил, что вентиль закрыт, во вторник он его открыл. Сегодня отопление работает, но счётчик показывает ошибку.
 - PL: W poniedziałek technik przyjechał i stwierdził, że zawór jest zamknięty, a we wtorek go otworzył. Dziś ogrzewanie działa, ale licznik pokazuje błąd.
 
 **Instead of.** Приехав к нам, вентиль оказался закрыт, а потом вы его открываете.
+
+Cases: E1047, E1090, E1046, E0689, E1091.
 
 **Sources.** On Writing Well (30th anniversary ed.) (2); The Sense of Style; Слово живое и мертвое. Evidence: assertion 3, first-hand 1. Also called: unity of pronoun, unity of tense, inappropriate shifts.
 
@@ -2095,7 +2211,9 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** It has been decided that the supplier will be changed and the bank will be informed.
 
-**Where the sources differ.** Слово живое и мертвое and Polish email and plain-language guides want the doer named nearly everywhere. Пиши, сокращай 2025 and HBR Guide to Better Business Writing allow the passive when the doer is not the point, and Magic Words (T03.034) lets the document speak if a fact has to stand above persons ('the protocol shows'). Our style also leaves the doer out on purpose to save somebody's face ('the invoice hasn't arrived'). What decides: own acts and tasks get a name; another person's slip stays an observation about the thing.
+**Where the sources differ.** Слово живое и мертвое treats the passive as a fault; Polish email and plain-language guides want the doer shown, but admit that the passive is sometimes indispensable. Пиши, сокращай 2025 allows it when the doer is not the point, HBR Guide to Better Business Writing when it is the most natural way to say it, and Magic Words (T03.034) makes the document or the data the subject when a finding should carry objective weight ('the results show'). Our style also leaves the doer out on purpose to save somebody's face ('the invoice hasn't arrived'). Our decision: own acts and tasks get a name; another person's slip stays an observation about the thing.
+
+Contradictions: R08 in RECONCILIATION.md. Cases: E1112, E1111, E0385, E1088, E1110, E1089.
 
 **Sources.** Слово живое и мертвое (3); The Sense of Style (2); HBR Guide to Better Business Writing; Пиши, сокращай 2025; Polish email and plain-language guides; Thank You for Arguing (4th ed.); On Writing Well (30th anniversary ed.). Evidence: assertion 6, first-hand 2, anecdote 2. Also called: passive voice (страдательный залог).
 
@@ -2127,7 +2245,9 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** We request the carrying out of an inspection of the roof with a view to the determination of repair requirements.
 
-**Where the sources differ.** Naming who does something can sound like blame when the thing is bad. In a complaint the neutral event (The Power of a Positive No (T03.014)) goes first; in a status, plan or task the person and the verb do.
+**Where the sources differ.** Пиши, сокращай 2025 describes even an unpleasant situation as what people do. The Power of a Positive No (T03.014) describes a problem as an event, not as something the reader did, because 'you' triggers defence. Our reading: in a complaint the neutral event goes first; in a status, plan or task the person and the verb do.
+
+Cases: E0690, E0701, E1016, E0705, E0831, E1017.
 
 **Sources.** Пиши, сокращай 2025 (3); The Sense of Style (3); Слово живое и мертвое (3); On Writing Well (30th anniversary ed.) (2); Polish email and plain-language guides; Живой как жизнь. Evidence: assertion 9, first-hand 4. Also called: nominalization, zombie nouns, de-thingify, отглагольные существительные, light verbs.
 
@@ -2159,6 +2279,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** We are facing an issue at the level of the heating situation.
 
+**The main entry for this idea is T03.025.**
+
 **Sources.** Think Fast, Talk Smart (podcast); The Sense of Style; Слово живое и мертвое. Evidence: research 1, assertion 1, first-hand 1. Also called: concreteness, metaconcepts, parasite words (слова-паразиты).
 
 > concrete language because it's easier to think about is easier to process and holds our attention better
@@ -2189,6 +2311,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** I'd need a little of your time, as a number of customers have had certain issues.
 
+Cases: E0690, E0859, E0688, E0821, E1265, E1264.
+
 **Sources.** Пиши, сокращай 2025; Текст по полочкам; Живой как жизнь. Evidence: assertion 3. Also called: companion words (слова-спутники), информативность, Неопределенное.
 
 > Некоторые слова подчеркивают неточность информации или ее отсутствие. Обычно указывать на эту неточность не нужно
@@ -2212,10 +2336,12 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: Could you send me the draft of the deed by Thursday, 5 p.m.?
-- RU: Сможете прислать проект договора до четверга, до 17:00?
-- PL: Czy może Pani przesłać mi projekt aktu do czwartku, do godziny 17:00?
+- RU: Сможете прислать проект договора не позднее четверга, 17:00?
+- PL: Czy może mi Pani przesłać projekt aktu notarialnego najpóźniej w czwartek o 17:00?
 
 **Instead of.** Please send it at your earliest convenience.
+
+See also T06.011, T13.079. Cases: E0138, E0008.
 
 **Sources.** Crucial Accountability (3rd ed.); Talking from 9 to 5; Business Writing with Heart. Evidence: anecdote 2, assertion 1. Also called: By When.
 
@@ -2240,10 +2366,12 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: Could you confirm by Wednesday, 4 June, 16:00 Warsaw time (10:00 in New York)?
-- RU: Сможете подтвердить до среды, 4 июня, 16:00 по Варшаве (10:00 в Нью-Йорке)?
+- RU: Сможете подтвердить до 16:00 среды, 4 июня, по варшавскому времени (в Нью-Йорке это 10:00)?
 - PL: Czy mogę prosić o potwierdzenie do środy, 4 czerwca, do 16:00 czasu warszawskiego (10:00 w Nowym Jorku)?
 
 **Instead of.** Deadline: 04/06/2025.
+
+See also T13.078. Cases: E0097, E0764.
 
 **Sources.** Деловая переписка (Telegram); Новые правила деловой переписки; Пиши, сокращай 2025; Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы»; Business Writing with Heart. Evidence: assertion 4, first-hand 1. Also called: Не шифруйте.
 
@@ -2272,6 +2400,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - PL: W poniedziałek elektryk wymienił dwie lampy na drugim piętrze. Pani 180 zł wróci na kartę do czwartku.
 
 **Instead of.** Measures are being taken to ensure an appropriate level of lighting.
+
+Cases: E0709, E0844, E0841, E1144.
 
 **Sources.** Пиши, сокращай 2025; Magic Words; Живой как жизнь. Evidence: assertion 2, research 1. Also called: Дела, а не процессы, linguistic concreteness.
 
@@ -2303,7 +2433,9 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Subject: Apartment heating failure repair date confirmation
 
-**Where the sources differ.** The limits differ: Слово живое и мертвое allows one dependent genitive, Живой как жизнь two, Пиши, сокращай 2025 sets the alarm at three nouns. In practice: if you need 'of what?' twice, rebuild.
+**Where the sources differ.** The limits differ: Слово живое и мертвое allows one dependent genitive, Живой как жизнь two, Пиши, сокращай 2025 sets the alarm at three nouns. Our decision: if you need 'of what?' twice, rebuild.
+
+Cases: E1087, E0690, E1621, E1086.
 
 **Sources.** Живой как жизнь (2); The Sense of Style; Пиши, сокращай 2025; Слово живое и мертвое; On Writing Well (30th anniversary ed.). Evidence: assertion 4, first-hand 1, anecdote 1. Also called: noun piles, паровозики из родительных падежей, łańcuchy dopełniaczowe, creeping nounism, genitive trains (паровозики из родительных падежей, łańcuchy dopełniaczowe).
 
@@ -2333,6 +2465,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Failure to confirm in a timely manner shall result in postponement of delivery.
 
+Cases: E1015, E1014, E0804.
+
 **Sources.** The Sense of Style; Exactly What to Say. Evidence: assertion 2. Also called: if... then, plain language.
 
 > letting verbs be verbs rather than zombie nouns
@@ -2357,7 +2491,7 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 **Say.**
 - EN: As of 1 May the repair fund holds 20 thousand euros.
 - RU: На 1 мая в ремонтном фонде 20 тысяч евро.
-- PL: Na 1 maja w funduszu remontowym jest 20 tysięcy euro.
+- PL: Według stanu na 1 maja w funduszu remontowym jest 20 tysięcy euro.
 
 **Instead of.** The fund currently holds approximately more than 19,870.46 euros.
 
@@ -2385,9 +2519,11 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 **Say.**
 - EN: We want customers to get an answer on the same day. So from Monday each of us calls back the open cases between 9 and 10 and notes the result in the table.
 - RU: Мы хотим, чтобы клиенты получали ответ в тот же день. Поэтому с понедельника каждый из нас с 9 до 10 перезванивает по открытым обращениям и записывает результат в таблицу.
-- PL: Chcemy, żeby klienci dostawali odpowiedź tego samego dnia. Dlatego od poniedziałku każdy z nas między 9 a 10 oddzwania w otwartych sprawach i wpisuje wynik do tabeli.
+- PL: Chcemy, żeby klienci dostawali odpowiedź tego samego dnia. Dlatego od poniedziałku każdy z nas między 9 a 10 oddzwania w niezałatwionych sprawach i wpisuje wynik do tabeli.
 
 **Instead of.** We are implementing a seamless, customer-centric communication approach.
+
+Cases: E0448.
 
 **Sources.** Magic Words. Evidence: assertion 1.
 
@@ -2414,6 +2550,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - PL: Umowa serwisowa działa jak coroczny przegląd auta: niewielka kwota, żeby nie stanęło na autostradzie. Dla Państwa sklepu taką autostradą jest sobota przed świętami.
 
 **Instead of.** The SLA covers proactive monitoring and patch management.
+
+Cases: E1022, E1633, E1010.
 
 **Sources.** On Writing Well (30th anniversary ed.). Evidence: anecdote 1.
 
@@ -2477,7 +2615,9 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Pursuant to the applicable terms, the return of the aforementioned item cannot be effectuated.
 
-**Where the sources differ.** Does plain always win? Most members say yes. Writing for Busy Readers names readers who take a complex style as a sign of effort (grant proposals, someone higher up judging a lower-status writer), and Dr. Grace Lee says specialists should get the language they speak among themselves. The reader decides, not the writer's wish to look good.
+**Where the sources differ.** Does plain always win? Most sources here say yes, Writing for Busy Readers too, but it names exceptions: some readers expect a complex style as a sign of effort or expertise (grant proposals), and somebody higher up may think less of a lower-status writer who writes simply. Dr. Grace Lee uses with specialists the language they speak among themselves. Our reading: the reader decides, not the writer's wish to look good.
+
+Cases: E0681, E0709, E1111, E0978, E0707, E1350.
 
 **Sources.** Words That Work (4); The Sense of Style (2); On Writing Well (30th anniversary ed.); Пиши, сокращай 2025; Smart Brevity; Thank You for Arguing (4th ed.); Writing for Busy Readers; Yes! 50 Scientifically Proven Ways to Be Persuasive; Dr. Grace Lee (YouTube); Think Fast, Talk Smart (podcast); Слово живое и мертвое; Живой как жизнь. Evidence: assertion 8, first-hand 5, research 2, anecdote 1. Also called: 10-dollar words, Orwell's six rules, щегольство «образованностью», fluency, plain talk.
 
@@ -2504,10 +2644,12 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: The bridge is closed until Friday. Please use the one at the station.
-- RU: Мост закрыт до пятницы. Проезжайте, пожалуйста, по мосту у вокзала.
+- RU: Мост закрыт до пятницы. Пользуйтесь, пожалуйста, мостом у вокзала.
 - PL: Most jest zamknięty do piątku. Proszę korzystać z mostu przy dworcu.
 
 **Instead of.** Please be advised that the bridge is currently experiencing a temporary suspension of traffic.
+
+Cases: E0683, E0682, E1640, E1084.
 
 **Sources.** Слово живое и мертвое (2); On Writing Well (30th anniversary ed.); Think Fast, Talk Smart (podcast). Evidence: assertion 2, first-hand 2. Also called: 'not respectable' (несолидно), simple is a superpower.
 
@@ -2539,6 +2681,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Residents are urgently requested to ensure the provision of unhindered access to the metering devices.
 
+See also T12.032. Cases: E0585, E1357, E1087, E1359, E1128, E0587.
+
 **Sources.** Слово живое и мертвое (4); Новые правила деловой переписки; Words That Work; Живой как жизнь. Evidence: first-hand 4, assertion 2, anecdote 1. Also called: officialese (канцелярит), self-editor (саморедактор), канцелярит, 'it has entered the language' (это вошло в язык).
 
 > Это те слова, которые располагают к вам собеседников и делают их вашими союзниками.
@@ -2567,6 +2711,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Учитывая вышеизложенное, прошу принять к сведению факт вынесения мусора.
 
+Cases: E1631, E1630.
+
 **Sources.** Живой как жизнь (2). Evidence: assertion 2. Also called: канцелярит.
 
 > А во всех других случаях – в письмах к родным и друзьям, в разговорах с товарищами, в устных ответах у классной доски – говорить этим языком воспрещается.
@@ -2594,6 +2740,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - PL: Tak, otrzyma Pani zwrot: 340 euro do 15 czerwca. Proszę o przesłanie numeru konta. Podstawa prawna jest podana na końcu pisma.
 
 **Instead of.** Pursuant to §14(2) in conjunction with §7, and having regard to the submission of 2 May, it is hereby established that...
+
+Cases: E0838, E1226.
 
 **Sources.** Пиши, сокращай 2025; Текст по полочкам. Evidence: assertion 2. Also called: subheadings forgive everything.
 
@@ -2625,7 +2773,9 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** As a company committed to the highest standards, we constantly strive to optimise our offer for you.
 
-**Where the sources differ.** Живой как жизнь (T02.024) (keep hello and goodbye standard) finds stock formulas harmless in routine contact, because nobody reads them literally. The line runs between the frame (greeting, sign-off) and any sentence that is meant to carry care.
+**Where the sources differ.** Живой как жизнь (T02.024) (keep hello and goodbye standard) finds standard greetings and sign-offs harmless, because nobody reads them literally, and saves fresh wording for the line that carries the sympathy, the worry or the ask. On Writing Well checks the ready-made lines in greeting and closing too. We follow Живой как жизнь: the frame may stay standard, a sentence meant to carry care may not.
+
+See also T02.034, T01.057, T02.024. Cases: E0703, E0776, E0447, E1085, E1054, E0830.
 
 **Sources.** Пиши, сокращай 2025 (2); Слово живое и мертвое; Words That Work; Живой как жизнь; Magic Words; Setting the Table; On Writing Well (30th anniversary ed.). Evidence: assertion 5, first-hand 3. Also called: husk (словесный мусор, шелуха), ad-speak, verbal rubbish, husk (словесный мусор, шелуха).
 
@@ -2657,6 +2807,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Rest assured that we are leaving no stone unturned.
 
+Cases: E0829.
+
 **Sources.** Пиши, сокращай 2025; On Writing Well (30th anniversary ed.); The Sense of Style. Evidence: assertion 3. Also called: cliches (штампы), mixed metaphors, journalese, clichés.
 
 > Чтобы читатели выносили из текста нужную мысль, ее важно раскрыть, а не прятать за штампами.
@@ -2668,7 +2820,7 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Why.** Every competitor writes the same, and it says nothing about the reader. He translates it into something worse: 'young dynamic company' reads as 'just opened, have done nothing yet'. An action that follows from the claim is proof.
 
-**How.** Finish the sentence 'X matters to us, so we do Y and don't do Z'. Write only Y: the terms, the number, the list of cities, what the customer gets. If you can't fill in Y, the sentence goes.
+**How.** Finish the sentence 'X matters to us, so we do Y and don't do Z'. You can write it out like that, or give only Y: the terms, the number, the list of cities, what the customer gets. If you can't fill in Y, the sentence goes.
 
 **Limits.** Don't overdo the turn to the reader: the word 'you' can be overused too.
 
@@ -2682,10 +2834,12 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: We don't want you to wait without news, so you'll get a message every Friday with the state of the repair, even if nothing has changed.
-- RU: Мы не хотим, чтобы вы ждали в неизвестности, поэтому каждую пятницу пишем вам, как идёт ремонт, даже если новостей нет.
-- PL: Nie chcemy, żeby czekali Państwo bez wiadomości, dlatego w każdy piątek napiszemy, na jakim etapie jest naprawa, także wtedy, gdy nic się nie zmieni.
+- RU: Мы не хотим, чтобы вы ждали в неизвестности, поэтому каждую пятницу будем писать вам, как идёт ремонт, даже если новостей нет.
+- PL: Nie chcemy, żeby czekali Państwo bez wiadomości, dlatego w każdy piątek będziemy pisać, na jakim etapie jest naprawa, także wtedy, gdy nic się nie zmieni.
 
 **Instead of.** We pride ourselves on our individual approach and the highest quality of service.
+
+See also T05.135, T12.022, T12.024, T01.058. Cases: E0869.
 
 **Sources.** Текст по полочкам; Пиши, сокращай 2025 (pictures); Exactly What to Say (YouTube); Пиши, сокращай 2025. Evidence: assertion 2, first-hand 1. Also called: Проверка словом «поэтому», Штамп / Означает / Как надо, self-loving copy.
 
@@ -2700,7 +2854,7 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **How.** Test each business word: is there a plain one? 'Give input' is 'tell me your ideas', 'drill down' is 'look at the details'.
 
-**Limits.** This is taste, not grammar. New words that are short, vivid and precise are welcome, and correctness should not go so far that it sounds affected. The members disagree on 'prioritize'.
+**Limits.** This is taste, not grammar. New words that are short, vivid and precise are welcome, and correctness should not go so far that it sounds affected.
 
 **When.**
 - My proposal to a family firm promises 'synergies', and the owner is a carpenter.
@@ -2715,7 +2869,9 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Please give input on prioritising quick wins going forward.
 
-**Where the sources differ.** On Writing Well would replace 'prioritize' with 'rank'; The Sense of Style counts 'prioritize', 'contact' and 'finalize' as established and useful. Decide by the reader: would they notice the word?
+**Where the sources differ.** On Writing Well would replace 'prioritize' with 'rank'; The Sense of Style counts 'prioritize', 'contact' and 'finalize' as established and useful. Our reading: decide by the reader - would they notice the word?
+
+Cases: E0981.
 
 **Sources.** On Writing Well (30th anniversary ed.); The Sense of Style. Evidence: assertion 2. Also called: instant cliches, usage.
 
@@ -2744,6 +2900,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - PL: Teraz nie możemy korzystać z sali, bo nie działa ogrzewanie. Czy do południa dadzą nam Państwo znać, kiedy ruszy?
 
 **Instead of.** At the present time we are unable to make use of the room due to the fact that the heating is not operational.
+
+Cases: E1023, E1410, E1458.
 
 **Sources.** On Writing Well (30th anniversary ed.); The Sense of Style; Writing for Busy Readers. Evidence: assertion 3. Also called: clutter, omit needless words.
 
@@ -2775,6 +2933,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** We provide fast, efficient, timely and professional support.
 
+Cases: E1085, E1125, E1082, E1084, E1652, E1102.
+
 **Sources.** Живой как жизнь (2); Слово живое и мертвое (2); On Writing Well (30th anniversary ed.); Пиши, сокращай 2025. Evidence: first-hand 3, assertion 3. Also called: слова-пустышки, tautology (масло масляное), homogeneous parts.
 
 > Если в тексте встречаются близкие по смыслу однородные члены, оставляйте что-то одно.
@@ -2803,7 +2963,9 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** So, unfortunately, the pipe is, let's say, kind of not in the best condition, obviously.
 
-**Where the sources differ.** Пиши, сокращай 2025 removes every softener from a message about a problem, which can sound colder than our tone. Keep the warmth in the facts and in an offer of help, not in the fillers. A hedge that marks a real doubt stays.
+**Where the sources differ.** Пиши, сокращай 2025 takes hedges such as «скажем так» and «к сожалению» out of a message about a problem, which can sound colder than our tone. Our decision: keep the warmth in the facts and in an offer of help, not in the fillers; a hedge that marks a real doubt stays.
+
+Cases: E0820, E0516.
 
 **Sources.** The Next Conversation; Пиши, сокращай 2025; Thank You for Arguing (4th ed.). Evidence: assertion 3. Also called: вводные конструкции, filler words, parelcon.
 
@@ -2830,10 +2992,12 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: I've read your letter of 4 May carefully, including the list of calls.
-- RU: Ваше письмо от 4 мая прочитано внимательно, вместе со списком звонков.
-- PL: Dokładnie znam treść Pani listu z 4 maja, razem z listą rozmów.
+- RU: Мы внимательно прочитали ваше письмо от 4 мая, в том числе список звонков.
+- PL: Dokładnie przeczytaliśmy Pani list z 4 maja, także listę rozmów.
 
 **Instead of.** Meetings are biweekly.
+
+Cases: E1364, E1050, E1366, E1650, E1301, E1346.
 
 **Sources.** The Sense of Style (2); Слово живое и мертвое (2); Words That Work (2); Живой как жизнь (2). Evidence: assertion 3, first-hand 3, anecdote 2. Also called: malaprop, paronyms.
 
@@ -2865,6 +3029,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Мяч на вашей стороне корта.
 
+Cases: E1033, E1651, E1130.
+
 **Sources.** Слово живое и мертвое (2); The Sense of Style; Живой как жизнь. Evidence: first-hand 2, anecdote 1, assertion 1. Also called: фразеологизм, calque (калька), вывихнутое речение.
 
 > всякий раз необходимо решать, произведено ли это обновление сознательно или оно результат неряшливого обращения со словом
@@ -2890,6 +3056,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - PL: Bardzo mi przykro z powodu śmierci Pani ojca. Raportem proszę się nie martwić, przejmę go do Pani powrotu.
 
 **Instead of.** My condolences. Don't worry about the deadline, we won't let the project die.
+
+Cases: E0092, E1129.
 
 **Sources.** Слово живое и мертвое. Evidence: first-hand 1. Also called: words at daggers drawn (слова на ножах).
 
@@ -2923,6 +3091,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** As you know, the wall problem is back.
 
+Cases: E1022.
+
 **Sources.** Magic Words; On Writing Well (30th anniversary ed.); The Sense of Style. Evidence: research 2, assertion 1. Also called: curse of knowledge, the reader knows nothing.
 
 > It simply doesn’t occur to the writer that her readers don’t know what she knows
@@ -2951,6 +3121,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Let me explain the difference between net and gross, which you should know from your contract.
 
+Cases: E0092, E1022, E0110, E0989, E1273.
+
 **Sources.** On Writing Well (30th anniversary ed.); The Sense of Style. Evidence: assertion 2. Also called: condescension.
 
 > The key is to assume that your readers are as intelligent and sophisticated as you are, but that they happen not to know something you know.
@@ -2976,6 +3148,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - PL: O tym wcześniej nie wspominaliśmy: oprócz PDF-ów potrzebujemy plików źródłowych, bo na nich pracuje drukarnia. Czy do jutra mogą Państwo je dosłać?
 
 **Instead of.** You should have known that we need the original files.
+
+Cases: E0229, E0530, E0531.
 
 **Sources.** Difficult Conversations; The Next Conversation. Evidence: assertion 2. Also called: They should know.
 
@@ -3007,6 +3181,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Diagnostics revealed a DHW heat exchanger failure due to thermal stress corrosion.
 
+Cases: E1094, E1022, E1607, E1108, E1113, E1093.
+
 **Sources.** Слово живое и мертвое (4); Живой как жизнь (2); The Sense of Style; Words That Work; Writing for Busy Readers. Evidence: assertion 5, first-hand 3, anecdote 1. Also called: professional jargon (профессиональный жаргон).
 
 > И уж когда научный или технический термин необходим и незаменим, тем важней не окружать его другими мудреными, непереведенными словечками.
@@ -3035,6 +3211,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Pls send the EPC and the HOP asap.
 
+Cases: E0661.
+
 **Sources.** Words That Work (2); HBR Guide to Better Business Writing; Новые правила деловой переписки; The Sense of Style; Живой как жизнь. Evidence: assertion 4, anecdote 2. Also called: alphabet soup.
 
 > The writers forget that the few seconds they add to their own lives come at the cost of many minutes stolen from the lives of their readers.
@@ -3044,7 +3222,7 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Rule.** Choose one term for each person or thing and repeat it through the whole message, and from message to message. Don't swap in synonyms for variety.
 
-**Why.** Readers assume that a new word means a new thing and waste effort looking for it. Repetition costs far less than confusion, and only steady wording gets taken in by a group.
+**Why.** Readers assume that a new word means a new thing and waste effort looking for it. Repetition costs far less than confusion. And only clear, simple language is taken in by a group; the rest stays internal jargon.
 
 **How.** If it is 'the invoice' in line one, don't turn it into 'the bill' or 'the document' later. Write 'the invoice' again, or 'it' when the meaning is clear. Keep the word from the subject to the last line. With a theme that has to sink in, say it in the same words each time.
 
@@ -3065,7 +3243,9 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** The invoice of 3 May is too high, so please correct this document and resend the statement.
 
-**Where the sources differ.** Слово живое и мертвое (T13.181) finds more than two or three repeats of a word in a short Russian text tiresome and pushy; the members here prefer repeats to confusion. What decides: a name the reader needs to know what is meant stays; a repeat that identifies nothing can go or become a pronoun.
+**Where the sources differ.** Слово живое и мертвое (T13.181) finds more than two or three repeats of a word in a short Russian text tiresome and pushy; On Writing Well and The Sense of Style prefer repeats to confusion. Our reading: a name the reader needs to know what is meant stays; a repeat that identifies nothing can go or become a pronoun.
+
+Cases: E0715, E1025, E1378, E0783.
 
 **Sources.** On Writing Well (30th anniversary ed.) (2); The Sense of Style (2); Words That Work. Evidence: assertion 2, first-hand 2, research 1. Also called: elegant variation, consistent terminology, synonymomania, simplify, simplify, simplify.
 
@@ -3090,8 +3270,10 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: Before we both write to Ms Lis: let's call it 'replacement under warranty', free of charge, on 12 May. Is that right from your side?
-- RU: Прежде чем мы оба напишем госпоже Лис: называем это «замена по гарантии», бесплатно, 12 мая. С вашей стороны всё верно?
-- PL: Zanim oboje napiszemy do pani Lis: nazywajmy to „wymianą gwarancyjną”, bezpłatnie, 12 maja. Czy z Pana strony to się zgadza?
+- RU: Прежде чем мы оба напишем госпоже Лис: давайте называть это «заменой по гарантии» - бесплатно, 12 мая. С вашей стороны всё верно?
+- PL: Zanim napiszemy do pani Lis, każde ze swojej strony: nazywajmy to „wymianą gwarancyjną” - bezpłatnie, 12 maja. Czy z Pana strony wszystko się zgadza?
+
+Cases: E1254.
 
 **Sources.** Words That Work. Evidence: first-hand 1. Also called: Language alignment.
 
@@ -3121,6 +3303,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** From Monday we get two additional resources.
 
+Cases: E1040.
+
 **Sources.** The Sense of Style; On Writing Well (30th anniversary ed.); Живой как жизнь. Evidence: assertion 2, anecdote 1. Also called: definite and indefinite reference.
 
 > if new characters walk into the scene in the interim, or enough time has passed that the first entrance is a distant memory, a pronoun or definite noun can leave them wondering
@@ -3145,7 +3329,7 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 **Say.**
 - EN: On Tuesday your technician cancelled the visit to our flat. The cancellation leaves us without hot water until Friday.
 - RU: Во вторник ваш мастер отменил визит к нам. Из-за отмены мы до пятницы без горячей воды.
-- PL: We wtorek Państwa technik odwołał wizytę u nas. Przez to odwołanie do piątku jesteśmy bez ciepłej wody.
+- PL: We wtorek Państwa technik odwołał wizytę u nas. Z powodu tego odwołania nie mamy ciepłej wody aż do piątku.
 
 **Instead of.** Regarding the cancellation: please clarify.
 
@@ -3179,6 +3363,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Launch of the Meeting Load Optimisation Framework (MLOF), phase 1
 
+Cases: E1628, E1381.
+
 **Sources.** Words That Work; Yes! 50 Scientifically Proven Ways to Be Persuasive; Пиши, сокращай 2025. Evidence: first-hand 1, research 1, assertion 1. Also called: fluency.
 
 > Often, people are so focused on seemingly more influential aspects of their projects that they overlook the first piece of information that will be communicated to its audience—its name.
@@ -3209,7 +3395,9 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** The ball is in your court, so let's hit it out of the park!
 
-**Where the sources differ.** Simple verb forms remove some of the polite conditionals our style likes. For a second-language reader keep one 'could you' or 'can you' and drop the rest.
+**Where the sources differ.** Business Writing with Heart wants simple verb forms for international readers ('If you have questions', not 'Should you find you have questions'). That removes some of the polite conditionals our style likes. Our decision: for a second-language reader keep one 'could you' or 'can you' and drop the rest.
+
+Cases: E1651, E0088, E0096, E1403.
 
 **Sources.** Business Writing with Heart (3); Smart Brevity; Talking from 9 to 5; Words That Work; Живой как жизнь. Evidence: first-hand 3, assertion 2, anecdote 2. Also called: plain English.
 
@@ -3234,10 +3422,12 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: I need the translation by Thursday noon, because the print shop starts then. Is that possible for you?
-- RU: Перевод нужен к полудню четверга: в это время начинает работу типография. Успеете?
-- PL: Potrzebuję tłumaczenia na czwartek w południe, bo wtedy zaczyna drukarnia. Czy da się to zrobić?
+- RU: Перевод нужен к полудню четверга: в это время типография начинает печать. Успеете?
+- PL: Potrzebuję tłumaczenia na czwartek w południe, bo wtedy drukarnia zaczyna druk. Czy da się to zrobić?
 
 **Instead of.** No rush at all, just whenever you get a chance!
+
+Cases: E1653.
 
 **Sources.** Talking from 9 to 5. Evidence: research 1. Also called: conversational rituals.
 
@@ -3267,6 +3457,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Subject: Important information on the relocation for all employees (please read everything)
 
+See also T05.190, T12.037. Cases: E0847, E0029, E0598, E0751, E0776, E1600.
+
 **Sources.** Пиши, сокращай 2025 (2). Evidence: anecdote 1, assertion 1. Also called: Уровень подготовки читателя.
 
 > Чем больше в нашем тексте персонализации, тем больше внимания уделит нам читатель.
@@ -3294,6 +3486,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - PL: Moja wiadomość zabrzmiała, jakby projekt się skończył. Tak nie jest: od 1 czerwca mamy przerwę, a od 1 lipca pracujemy z Państwem dalej.
 
 **Instead of.** If you read my email carefully, you will see that I clearly wrote 40 chairs in total.
+
+See also T06.067, T09.132. Cases: E1404, E1143, E0682, E1124.
 
 **Sources.** On Writing Well (30th anniversary ed.) (2); Слово живое и мертвое; Talking from 9 to 5; Dr. Grace Lee (YouTube). Evidence: assertion 4, research 1. Also called: joint production, extreme ownership.
 
@@ -3325,6 +3519,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** You're doing great, maybe there's just a tiny bit of room to grow in the numbers.
 
+See also T01.039, T07.028. Cases: E0776, E0182.
+
 **Sources.** Crucial Accountability (3rd ed.); Crucial Conversations. Evidence: assertion 2.
 
 > Safety and truth are two independent variables. Don’t try to accomplish one by shorting the other.
@@ -3350,12 +3546,14 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: We should replace the pump before winter. The one open risk is the delivery time, and I'll have that from the supplier on Wednesday.
-- RU: Насос нужно заменить до зимы. Открытый риск один - срок поставки, его поставщик подтвердит в среду.
-- PL: Pompę trzeba wymienić przed zimą. Jedyne otwarte ryzyko to termin dostawy, dostawca potwierdzi go w środę.
+- RU: Насос нужно заменить до зимы. Неясным остаётся только срок поставки, поставщик подтвердит его в среду.
+- PL: Pompę trzeba wymienić przed zimą. Jedyna niewiadoma to termin dostawy, dostawca potwierdzi go w środę.
 
 **Instead of.** I think that, in my opinion, the second offer might be better.
 
-**Where the sources differ.** Magic Words cuts 'I think' from advice; Author talks (T09.102) (in the entry on conviction) keeps it on a judgement on purpose, and On Writing Well (T13.129) recommends 'I think' and 'I am worried' over impersonal phrases. They meet: 'I' is right for a worry, a feeling or a personal view, and superfluous in front of a statement you can support.
+**Where the sources differ.** Jonah Berger says both: his book Magic Words cuts 'I think' from advice and keeps it only to mark a view as personal, while in his Talks at Google lecture (Author talks, T09.102, in the entry on conviction) he puts it on a judgement on purpose, to leave room for other views. On Writing Well (T13.129) recommends 'I think' and 'I am worried' over impersonal phrases. Our reading: 'I' is right for a worry, a feeling or a personal view, and superfluous in front of a statement you can support.
+
+See also T03.036, T09.102. Contradictions: R04 in RECONCILIATION.md. Cases: E1009, E0688, E1023, E0437, E1010.
 
 **Sources.** Magic Words (2); Talking from 9 to 5; HBR Guide to Better Business Writing; On Writing Well (30th anniversary ed.). Evidence: assertion 2, research 1, first-hand 1, anecdote 1. Also called: ditch the hedges.
 
@@ -3387,7 +3585,9 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** I'm perhaps a bit concerned about the crack, which seems to have got rather bigger.
 
-**Where the sources differ.** Zinsser (On Writing Well) would cut them all. Our style keeps at most one softener around an interpretation, to protect the other side's face, and none on a number, a date or the ask.
+**Where the sources differ.** On Writing Well prunes such qualifiers, because each one takes away a little of the reader's trust; The Sense of Style keeps one where readers could take a tendency for an absolute law or will read the text as adversaries. Our style keeps at most one softener around an interpretation, to protect the other side's face, and none on a number, a date or the ask.
+
+Cases: E1009.
 
 **Sources.** The Sense of Style (2); On Writing Well (30th anniversary ed.). Evidence: assertion 3. Also called: compulsive hedging, qualify, don't hedge, little qualifiers.
 
@@ -3419,6 +3619,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** The technician was extremely late, and this is absolutely unacceptable.
 
+Cases: E1049, E0827, E0826, E1099.
+
 **Sources.** On Writing Well (30th anniversary ed.) (2); The Sense of Style (2); Пиши, сокращай 2025; Слово живое и мертвое. Evidence: assertion 5, first-hand 1. Also called: Усилитель, intensifiers work like hedges.
 
 > Most adverbs are unnecessary. You will clutter your sentence and annoy the reader if you choose a verb that has a specific meaning and then add an adverb that carries the same meaning.
@@ -3449,7 +3651,9 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Sorry to bother you, and sorry I haven't been in touch for so long!
 
-**Where the sources differ.** Деловая переписка finds an apology for disturbing to be one more disturbance; Talking from 9 to 5 allows 'sorry for the short notice' freely. The content decides: one short regret inside a message with its own substance is fine, a message or a habit made of it is not.
+**Where the sources differ.** Talking from 9 to 5 allows 'sorry for the short notice' freely; The Next Conversation replaces such apologies with thanks or with nothing. Деловая переписка objects to a message sent only to apologise for disturbing, but accepts one short regret in a message that has its own substance. We follow Деловая переписка, as long as the regret doesn't become a habit.
+
+See also T10.014, T02.035. Cases: E0515, E1158.
 
 **Sources.** Talking from 9 to 5 (3); Деловая переписка (Telegram); The Next Conversation; Exactly What to Say (YouTube). Evidence: assertion 4, research 1, first-hand 1. Also called: ritual apology, over-apologizing, Не извиняться за беспокойство, conversational ritual, fake reciprocity.
 
@@ -3476,10 +3680,12 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: The colours are exactly what we hoped for. For the cover I expect the product itself, not a drawing of it.
-- RU: Цвета именно такие, как мы хотели. А на обложке я жду сам продукт, а не рисунок.
+- RU: Цвета именно такие, как мы хотели. Но на обложке мне нужен сам продукт, а не рисунок.
 - PL: Kolory są dokładnie takie, na jakie liczyliśmy. Na okładce oczekuję jednak samego produktu, a nie rysunku.
 
 **Instead of.** There are undoubtedly many valid perspectives on this multifaceted question.
+
+Cases: E1286.
 
 **Sources.** Thank You for Arguing (4th ed.); Words That Work; Letters to His Son (letters on suaviter in modo). Evidence: assertion 2, first-hand 1. Also called: authenticity, the cunning man, dubitatio, The cunning man.
 
@@ -3504,10 +3710,12 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: Three of the last eight deliveries arrived after the agreed day: on 4, 11 and 25 May. What will be different in June?
-- RU: Три из последних восьми поставок пришли позже согласованного дня: 4, 11 и 25 мая. Что изменится в июне?
-- PL: Trzy z ostatnich ośmiu dostaw dotarły po umówionym dniu: 4, 11 i 25 maja. Co zmieni się w czerwcu?
+- RU: Три из последних восьми поставок пришли позже согласованного срока: 4, 11 и 25 мая. Что изменится в июне?
+- PL: Trzy z ostatnich ośmiu dostaw dotarły po umówionym terminie: 4, 11 i 25 maja. Co zmieni się w czerwcu?
 
 **Instead of.** Your deliveries are an absolute disaster, everyone knows it.
+
+See also T07.015.
 
 **Sources.** Crucial Conversations; Exactly What to Say (YouTube). Evidence: assertion 2. Also called: controlling, labeling, story math.
 
@@ -3591,9 +3799,11 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 **Say.**
 - EN: The service was quick and the room is lovely. The soup was cold when it came.
 - RU: Обслужили быстро, зал очень уютный. Суп принесли холодным.
-- PL: Obsługa była szybka, a sala jest piękna. Zupa przyszła zimna.
+- PL: Obsługa była szybka, a sala jest piękna. Zupę dostaliśmy zimną.
 
 **Instead of.** To be honest, I'd like to finally get honest figures from you.
+
+Cases: E0517, E1062.
 
 **Sources.** The Next Conversation; Пиши, сокращай 2025; Words That Work. Evidence: assertion 2, first-hand 1. Also called: cut the excess.
 
@@ -3615,9 +3825,9 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - I'm writing to my ex about the pick-up times and can't resist 'I won't start on last summer'.
 
 **Say.**
-- EN: One more fact belongs here: the delivery on 8 April came four days late. How do we make sure the June one is on time?
-- RU: Сюда относится ещё один факт: апрельская поставка пришла 12-го вместо 8-го. Что сделаем, чтобы июньская пришла вовремя?
-- PL: Do tej sprawy należy jeszcze jeden fakt: dostawa z 8 kwietnia przyszła cztery dni później. Co zrobimy, żeby czerwcowa dotarła na czas?
+- EN: One more fact belongs here: the delivery due on 8 April came four days late. How do we make sure the June one is on time?
+- RU: Нужно упомянуть ещё один факт: апрельская поставка пришла 12-го вместо 8-го. Что сделаем, чтобы июньская пришла вовремя?
+- PL: Trzeba tu wspomnieć o jeszcze jednym fakcie: dostawa planowana na 8 kwietnia przyszła cztery dni później. Co zrobimy, żeby czerwcowa dotarła na czas?
 
 **Instead of.** Not to mention the delays, which I won't even bring up here.
 
@@ -3645,7 +3855,7 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 **Say.**
 - EN: The price is 18,500, and the service book is complete up to March. You can see the car any evening after 6.
 - RU: Цена - 18 500, сервисная книжка заполнена до марта включительно. Машину можно посмотреть в любой вечер после 18:00.
-- PL: Cena to 18 500 zł, a książka serwisowa jest kompletna do marca. Auto można obejrzeć w każdy wieczór po 18:00.
+- PL: Cena to 18 500 zł, a książka serwisowa jest kompletna do marca. Auto można obejrzeć codziennie po 18:00.
 
 **Instead of.** You'd agree this is an offer you simply can't refuse, so don't miss your chance!
 
@@ -3681,6 +3891,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Please specify the nature of the circumstances necessitating your absence.
 
+See also T12.032, T10.040. Cases: E0703, E0704, E0705, E0702, E0706, E1106.
+
 **Sources.** Живой как жизнь (2); On Writing Well (30th anniversary ed.); HBR Guide to Better Business Writing; Слово живое и мертвое. Evidence: first-hand 3, assertion 2. Also called: у разговорной речи свои законы, склад и лад.
 
 > Whenever the principals wrote to notify the parents of some human detail, they wrote with humanity:
@@ -3706,12 +3918,14 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: I've checked your application and one page is missing. I'm attaching the form: could you fill it in by Friday?
-- RU: Ваше заявление у меня, не хватает одной страницы. Прикладываю бланк: сможете заполнить его до пятницы?
+- RU: Я проверяю ваше заявление: в нём не хватает одной страницы. Прикладываю бланк: сможете заполнить его до пятницы?
 - PL: Sprawdzam właśnie Pani wniosek i brakuje w nim jednej strony. Załączam formularz: czy może go Pani wypełnić do piątku?
 
 **Instead of.** It has been established that the application is incomplete; completion is recommended.
 
-**Where the sources differ.** HBR Guide to Better Business Writing advises against starting paragraphs or successive sentences with 'I'; On Writing Well want the 'I' back where it is missing. They meet in the middle: people in every paragraph, but not 'I' at the head of every sentence.
+**Where the sources differ.** HBR Guide to Better Business Writing advises against starting paragraphs or successive sentences with 'I'; On Writing Well wants the 'I' back where it is missing. Our reading: people in every paragraph, but not 'I' at the head of every sentence.
+
+Cases: E0703, E1015, E0709, E0712, E0882, E0513.
 
 **Sources.** On Writing Well (30th anniversary ed.) (5); The Sense of Style (2); Polish email and plain-language guides; The Next Conversation; HBR Guide to Better Business Writing. Evidence: assertion 7, first-hand 3. Also called: Efekt H2H (ja + my do Ty), you language (Flesch), the missing 'I', the missing "I", first- and second-person pronouns.
 
@@ -3737,11 +3951,13 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 **Say.**
 - EN: You can now pick up your orders until 8 pm, also on Saturdays.
 - RU: Теперь вы можете забирать заказы до 20:00, в субботу тоже.
-- PL: Zamówienia mogą Państwo teraz odbierać do 20, także w soboty.
+- PL: Zamówienia mogą Państwo teraz odbierać do 20:00, także w soboty.
 
 **Instead of.** I was just hoping to let you know that we have decided to extend our opening hours.
 
-**Where the sources differ.** Exactly What to Say wants 'you' instead of 'I' throughout. Our style uses 'I' on purpose for worries and observations. What decides: an offer or a benefit starts with the reader, a critical point with me.
+**Where the sources differ.** Exactly What to Say edits the draft from 'I' to 'you'. Our style uses 'I' on purpose for worries and observations. Our decision: an offer or a benefit starts with the reader, a critical point with me.
+
+See also T12.009.
 
 **Sources.** Exactly What to Say (YouTube). Evidence: assertion 1. Also called: swap I's for you's.
 
@@ -3764,12 +3980,14 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: Could you send me the report by Friday? I'll add the charts over the weekend.
-- RU: Сможете прислать мне отчёт до пятницы? Графики за выходные добавлю я.
-- PL: Czy może mi Pani przesłać raport do piątku? Wykresy dodam przez weekend.
+- RU: Сможете до пятницы прислать мне отчёт? Графики за выходные добавлю я.
+- PL: Czy do piątku może mi Pani przesłać raport? Wykresy dodam przez weekend.
 
 **Instead of.** We really need to get that report done, don't we?
 
 **Where the sources differ.** The Black Swan Group reject any "we" that means "you". Talking from 9 to 5 shows it working in a crew, where it was obvious that only one person could do the task. What decides: is the doer beyond doubt for everyone who reads it?
+
+Cases: E1511, E0388.
 
 **Sources.** The Black Swan Group (YouTube) (2); Talking from 9 to 5. Evidence: anecdote 1, first-hand 1, research 1. Also called: the disguised we.
 
@@ -3796,10 +4014,12 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: The agreed handover was Monday and the files came on Wednesday. I don't know what held them up. How do we set up the next one?
-- RU: Договаривались передать файлы в понедельник, пришли они в среду. В чём была задержка, я не знаю. Как устроим следующую передачу?
+- RU: Договаривались передать файлы в понедельник, пришли они в среду. Из-за чего вышла задержка, я не знаю. Как организуем следующую передачу?
 - PL: Pliki miały być w poniedziałek, a przyszły w środę. Nie wiem, co je zatrzymało. Jak umówimy się na następny raz?
 
 **Instead of.** With all due respect, I would kindly ask you to finally deal with your problem with deadlines.
+
+Cases: E1577, E0577, E0578, E0612, E0611, E0214.
 
 **Sources.** Difficult Conversations (3); Новые правила деловой переписки (2); Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы». Evidence: assertion 4, first-hand 2. Also called: diplomatic hand grenade, вопрос не в словах, а в отношении.
 
@@ -3822,12 +4042,14 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: The report for March is missing in the folder. Could you add it by Thursday?
-- RU: В папке нет отчета за март. Сможете добавить его до четверга?
+- RU: В папке нет отчёта за март. Сможете добавить его до четверга?
 - PL: W folderze nie ma raportu za marzec. Czy do czwartku mogą go Państwo dodać?
 
 **Instead of.** Уже середина апреля, а отчета за март, конечно, все еще нет.
 
-**Where the sources differ.** Слово живое и мертвое (T03.032) (entry on time spans) keeps 'already' on purpose when the length of the wait is itself the point. Here it goes out when it only adds reproach.
+**Where the sources differ.** Текст по полочкам and Пиши, сокращай 2025 cut such words, because they lecture the reader and bring guilt. Слово живое и мертвое (T03.032) (entry on time spans) keeps 'already' on purpose when the length of the wait is itself the point. Our reading: it stays there, and goes out when it only adds reproach.
+
+See also T03.016. Cases: E0517.
 
 **Sources.** On Writing Well (30th anniversary ed.); Текст по полочкам; Пиши, сокращай 2025 (pictures). Evidence: assertion 2. Also called: Назидательная тональность.
 
@@ -3854,6 +4076,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - PL: Gwarancja na silnik trwa pięć lat, a na baterię rok. Pana bateria jest z marca 2023 r., więc jej wymiana kosztowałaby 140 euro.
 
 **Instead of.** You are deeply mistaken! Anyone who reads the terms can see that batteries are not covered!!!
+
+Cases: E0859, E1301.
 
 **Sources.** Пиши, сокращай 2025. Evidence: assertion 1. Also called: Тональность.
 
@@ -3887,6 +4111,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Where the sources differ.** Words That Work celebrates a renaming that made a risk sound harmless while nothing changed. Our style allows the softer word only if the reader still understands the real thing.
 
+Cases: E1404, E1345, E1392.
+
 **Sources.** Words That Work (3); Pre-Suasion (2); Exactly What to Say (YouTube); Живой как жизнь. Evidence: anecdote 5, assertion 1, research 1. Also called: associations, from 'gambling' to 'gaming', transformational vocabulary.
 
 > they're not always seeing what you're saying they see a slightly different picture
@@ -3916,6 +4142,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - PL: Bardzo mi przykro z powodu pożaru w Pana warsztacie. Zamówienie poczeka tak długo, jak będzie trzeba.
 
 **Instead of.** You asked a strange question about the form.
+
+Cases: E1116, E1118, E1276.
 
 **Sources.** Слово живое и мертвое (2); Живой как жизнь. Evidence: first-hand 2, assertion 1. Also called: бестактное слово.
 
@@ -3973,6 +4201,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Your dad got a bit wobbly on us, but he's all good!
 
+Cases: E1127, E1631, E1117, E1116, E1366, E1630.
+
 **Sources.** Слово живое и мертвое (3); Живой как жизнь (3). Evidence: assertion 4, first-hand 1, anecdote 1. Also called: чувство соразмерности и сообразности.
 
 > Истинный вкус состоит не в безотчетном отвержении такого-то слова, такого-то оборота, но в чувстве соразмерности и сообразности
@@ -4029,6 +4259,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** You have charged me for something I never ordered.
 
+See also T04.044, T09.003. Cases: E1257, E0811.
+
 **Sources.** Business Writing with Heart. Evidence: anecdote 1. Also called: benefit of the doubt.
 
 > Recognize that there is a good possibility that you are wrong or are simply misinterpreting a message.
@@ -4056,6 +4288,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - PL: 12 maja samochód był u Państwa w naprawie, a dźwięk przy hamowaniu jest taki sam jak przedtem. Kiedy mogą Państwo obejrzeć go ponownie?
 
 **Instead of.** After your "repair" the car makes the same noise.
+
+Cases: E1009.
 
 **Sources.** The Sense of Style (2); Пиши, сокращай 2025. Evidence: assertion 3. Also called: scare quotes, shudder quotes.
 
@@ -4085,6 +4319,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Somebody forgot the attachment again ;)
 
+See also T09.141, T12.034. Cases: E0636, E0635.
+
 **Sources.** Новые правила деловой переписки. Evidence: anecdote 1.
 
 > И вроде сказано дружелюбно, даже смайлик есть, но это укол.
@@ -4113,7 +4349,7 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** I need it by Friday!!!
 
-**Where the sources differ.** On Writing Well would avoid exclamation marks altogether, also in warm lines, and let word order do the work; Business Writing with Heart allows one for positive emotion. Both refuse it in a demand.
+**Where the sources differ.** On Writing Well avoids exclamation marks, also in warm lines, and lets word order do the work. Business Writing with Heart allows one for positive emotion such as thanks or good news, but never on a command. We follow Business Writing with Heart.
 
 **Sources.** On Writing Well (30th anniversary ed.); Business Writing with Heart. Evidence: assertion 2.
 
@@ -4199,6 +4435,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Mr Lis: 'well yeah so like from the 10th or so, but not, you know, weekends'.
 
+Cases: E1005.
+
 **Sources.** On Writing Well (30th anniversary ed.). Evidence: assertion 1.
 
 > nobody wants to see himself in print using words or phrases he would never use
@@ -4227,7 +4465,7 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** If the report were ready, we could start on Thursday.
 
-**Where the sources differ.** In Слово живое и мертвое's example the softness is insinuating and serves persuasion. Our style softens around the point, never to hide it.
+Cases: E1128, E0790.
 
 **Sources.** Слово живое и мертвое (2); The Sense of Style. Evidence: first-hand 1, anecdote 1, assertion 1. Also called: irrealis were.
 
@@ -4255,6 +4493,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** I only told you because I wanted the best for you.
 
+Cases: E1120, E1122, E1121.
+
 **Sources.** Слово живое и мертвое (2). Evidence: first-hand 2. Also called: от противного.
 
 > немыслимо передавать это буквально, одним из первых по словарю значений, получится душевная грубость. А ведь интонация совсем иная. И вернее идти «от противного»
@@ -4280,7 +4520,9 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - I have fifteen minutes to improve a colleague's letter to an unhappy customer.
 - I'm answering a legal-sounding letter from the landlord and only checking the tone, not the facts.
 
-**Where the sources differ.** HBR Guide to Better Business Writing and Максим Ильяхов go from large to small. Пиши, сокращай 2025 goes the other way on a finished draft: first the empty words, then sentences, repeats and paragraph order, because the gaps become visible once the filler is gone; for a new text it also starts with the structure. Little time or a tangled message: structure first. A wordy draft whose sense is hidden: filler first, but don't stop there.
+**Where the sources differ.** HBR Guide to Better Business Writing and Максим Ильяхов go from large to small. Пиши, сокращай 2025 goes the other way on a finished draft: first the empty words, then sentences, repeats and paragraph order, because the gaps become visible once the filler is gone; for a new text it also starts with the structure. Our reading: with little time or a tangled message, structure first; with a wordy draft whose sense is hidden, filler first, but don't stop there.
+
+Cases: E1572, E0809, E1604, E0641.
 
 **Sources.** HBR Guide to Better Business Writing; Пиши, сокращай 2025; Максим Ильяхов (YouTube): Деловая переписка. Evidence: first-hand 2, assertion 1. Also called: revising vs. editing.
 
@@ -4305,7 +4547,9 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - I'm scared to cut anything from the claim to the insurer, in case it turns out to matter.
 - My last long email to this client stayed unanswered and I'm about to send another one.
 
-**Where the sources differ.** How much? On Writing Well and Smart Brevity speak of about half, Think Fast, Talk Smart of at least a third. They are personal targets of experienced writers, not measurements.
+**Where the sources differ.** How much? On Writing Well expects to cut about half, one contributor to Smart Brevity aims for at least half, and Think Fast, Talk Smart says at least a third. Our reading: take these as working targets, not as measurements.
+
+Cases: E0687, E0692, E0691, E1415, E1141, E0005.
 
 **Sources.** On Writing Well (30th anniversary ed.) (5); Writing for Busy Readers (2); Smart Brevity; Dr. Grace Lee (YouTube); Think Fast, Talk Smart (podcast). Evidence: first-hand 5, assertion 4, research 1. Also called: murder your darlings, brackets, mission creep, short, not shallow, the quickest fix.
 
@@ -4337,7 +4581,7 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Tuesday ok, pls bring the part.
 
-**Where the sources differ.** HBR Guide to Better Business Writing, On Writing Well (T13.096) and The Sense of Style (T13.096) push to cut every word that does no work; The Sense of Style, Пиши, сокращай 2025 and Smart Brevity warn that small words do work. Padding goes; a word that shows the structure or the link stays.
+Contradictions: R07 in RECONCILIATION.md. Cases: E0845, E1023, E0770, E1148.
 
 **Sources.** Words That Work (2); Живой как жизнь; HBR Guide to Better Business Writing; The Sense of Style; Пиши, сокращай 2025; Smart Brevity. Evidence: assertion 5, research 1, first-hand 1. Also called: penny savings, monotonous syntax (однообразный синтаксис), accurate, cohesive, words that signal structure.
 
@@ -4359,7 +4603,7 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - I'm confirming the date to the plumber who rescued us on Sunday, and it reads like a receipt.
 
 **Say.**
-- EN: Confirmed: Tuesday, 9 a.m. The coffee will be ready, after Sunday we owe you at least that.
+- EN: Confirmed: Tuesday, 9 a.m. The coffee will be ready - after Sunday we owe you at least that.
 - RU: Подтверждаем: вторник, 9:00. Кофе будет готов - после воскресенья это меньшее, что мы можем сделать.
 - PL: Potwierdzam: wtorek, 9:00. Kawa będzie czekać - po niedzieli przynajmniej tyle jesteśmy Panu winni.
 
@@ -4442,6 +4686,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** We need to talk about your report.
 
+Cases: E1184, E0354, E0940.
+
 **Sources.** Getting to Yes (2); Thank You for Arguing (4th ed.) (2); Words That Work (2); On Writing Well (30th anniversary ed.); Talking from 9 to 5; Yes! 50 Scientifically Proven Ways to Be Persuasive; The Black Swan Group (YouTube); Letters to His Son (letters on suaviter in modo); Crucial Conversations. Evidence: assertion 11, research 1. Also called: It's not what you say, it's what people hear, write it twice, exuberant and deficient utterances, decorum.
 
 > if you just got chewed out by your boss and you open my email that is the emotion that you're going to apply to the email
@@ -4467,6 +4713,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** We need to talk about your report tomorrow.
 
+Cases: E1026, E1472, E1641.
+
 **Sources.** On Writing Well (30th anniversary ed.) (2); Слово живое и мертвое (2); The Sense of Style; Think Fast, Talk Smart (podcast); Живой как жизнь; Business Writing with Heart; The Black Swan Group (YouTube). Evidence: first-hand 5, assertion 3, research 1. Also called: email softeners.
 
 > prose that’s hard for you to pronounce will almost certainly be hard for someone else to comprehend
@@ -4489,9 +4737,11 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 **Say.**
 - EN: Could you send me the March receipts by Thursday? Then your refund goes out with this month's payments.
 - RU: Сможете до четверга прислать чеки за март? Тогда возмещение уйдёт вместе с выплатами этого месяца.
-- PL: Czy może Pani do czwartku przesłać paragony z marca? Wtedy zwrot pójdzie z wypłatami w tym miesiącu.
+- PL: Czy może Pani do czwartku przesłać paragony z marca? Wtedy zwrot wyjdzie razem z wypłatami za ten miesiąc.
 
 **Instead of.** Kindly be reminded that receipts are to be submitted on time.
+
+Cases: E0805.
 
 **Sources.** Деловая переписка (Telegram); Words That Work. Evidence: first-hand 2.
 
@@ -4511,6 +4761,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - I can't wait to press 'send' and see what he says to that.
 - The bank ruined my morning, and now I'm answering my assistant's harmless question.
 - My friend says the mail is icy, although I removed every harsh word.
+
+See also T09.001. Cases: E0635, E0636, E0634.
 
 **Sources.** Новые правила деловой переписки (2); Setting the Table. Evidence: assertion 3. Also called: не писать на эмоциях (don't write on emotion), skunking, personal weather report.
 
@@ -4535,10 +4787,12 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: The third delivery in a row came late, and that frustrates me. I'd like to find a day with you that will hold.
-- RU: Третья доставка подряд пришла с опозданием, и меня это огорчает. Давайте найдём день, который точно выдержим.
-- PL: Trzecia dostawa z rzędu przyszła po terminie i to mnie martwi. Znajdźmy razem dzień, którego uda się dotrzymać.
+- RU: Третья доставка подряд пришла с опозданием, и меня это огорчает. Давайте вместе выберем день, который точно не придётся переносить.
+- PL: Trzecia dostawa z rzędu przyszła po terminie i to mnie martwi. Ustalmy razem termin, którego na pewno uda się dotrzymać.
 
 **Instead of.** Who on earth came up with this? Has anybody here ever seen a banner?
+
+Cases: E0611, E0156.
 
 **Sources.** Новые правила деловой переписки; Crucial Conversations; Difficult Conversations. Evidence: assertion 3. Also called: what am I acting like I want?.
 
@@ -4568,6 +4822,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** This renovation is a complete disaster and you have lied to us from the start.
 
+See also T01.072.
+
 **Sources.** Words That Work (2); Getting to Yes. Evidence: assertion 2, anecdote 1. Also called: good faith.
 
 > Once the words leave your lips, they no longer belong to you.
@@ -4591,7 +4847,7 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: You could say that a fridge wears out with use. This one was nine years old when we moved in last May, so I'd like to ask you to cover the new one.
-- RU: Можно возразить, что холодильники изнашиваются. Но когда мы въехали в прошлом мае, этому было уже девять лет, поэтому просим вас оплатить новый.
+- RU: Можно возразить, что холодильники изнашиваются. Но когда мы въехали в мае прошлого года, этому было уже девять лет, поэтому просим вас оплатить новый.
 - PL: Można powiedzieć, że lodówki po prostu się zużywają. Ta miała już dziewięć lat, gdy wprowadziliśmy się w maju zeszłego roku, dlatego zwracamy się z prośbą o pokrycie kosztu nowej.
 
 **Sources.** Getting to Yes; Thank You for Arguing (4th ed.). Evidence: assertion 2. Also called: role-play, dissoi logoi (double arguments).
@@ -4624,6 +4880,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Do you like my letter?
 
+See also T01.075. Cases: E1404, E1016, E1136, E1124, E1019.
+
 **Sources.** Complaint-letter guides; The Sense of Style; HBR Guide to Better Business Writing; Smart Brevity; Words That Work. Evidence: first-hand 3, research 1, assertion 1. Also called: closing the loop, It's not what you say, it's what people hear.
 
 > If that person can’t quickly explain what went wrong and what you want the company to do, the customer service agent probably won’t be able to either.
@@ -4649,6 +4907,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - PL: W ofercie z 12 marca jest 1200 euro razem z dostawą. Ta strona jest w załączniku.
 
 **Instead of.** As far as I remember, we agreed on something like 1,200 at some point in spring.
+
+Cases: E1356.
 
 **Sources.** On Writing Well (30th anniversary ed.); Слово живое и мертвое; Words That Work. Evidence: assertion 1, first-hand 1, anecdote 1. Also called: credibility.
 
@@ -4680,7 +4940,9 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** where r the keys???
 
-**Where the sources differ.** How strict? Живой как жизнь is harsh: one glaring error outweighs everything. Новые правила деловой переписки forgives one or two typos in a caring message. First contact and formal letters: the strict view. Somebody who knows you: the mild one. Don't judge others by the strict view.
+**Where the sources differ.** How strict? Живой как жизнь is harsh: one glaring error can outweigh the whole impression, so take special care with a first message or a formal note. Новые правила деловой переписки forgives one or two typos in a caring message. Our reading: the strict view for first contact and formal letters, the mild one for somebody who knows you. Don't judge others by the strict view.
+
+Cases: E0583, E1011, E0605.
 
 **Sources.** Новые правила деловой переписки (2); The Sense of Style (2); Живой как жизнь (2); Polish email and plain-language guides; Writing for Busy Readers. Evidence: assertion 5, anecdote 2, first-hand 1. Also called: carelessness (небрежность), decorum, carelessness, небрежность.
 
@@ -4701,6 +4963,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - I'm drafting a reply to a rude client inside his own thread, and Send is one click away.
 - The invitation goes to twelve partners, and last time we misspelled a director's name.
 
+Cases: E0787.
+
 **Sources.** HBR Guide to Better Business Writing; Science of People (YouTube). Evidence: assertion 2.
 
 > Always add the address last. You never know when that pesky send button gets a life of its own.
@@ -4719,6 +4983,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - I always react too fast to my landlord and regret it the next day.
 - The reply to the client's lawyer goes out today, and I'm afraid of forgetting something.
 - I'm telling my business partner that I'm leaving, and I get only one try.
+
+Cases: E0423.
 
 **Sources.** The Next Conversation; Nonviolent Communication (3rd ed.). Evidence: assertion 1, anecdote 1. Also called: Taking Our Time.
 
@@ -4760,7 +5026,9 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - My mail about the broken deadline is correct, and it reads like a court letter.
 - My assistant says people call her after my mails to ask if I'm angry.
 
-**Where the sources differ.** For serious issues Business Writing with Heart (T02.039) and The Black Swan Group (T02.039) want the issue, not a positive line, at the start; then only the last line has to be warm.
+**Where the sources differ.** Business Writing with Heart makes its own exception for serious or dangerous issues: the issue comes first, the kind words last (T02.039). The Black Swan Group (T02.039) opens with the likely negatives and moves the warm line to the end, without limiting this to serious issues. Our reading: in a serious matter only the last line has to be warm.
+
+Contradictions: R02 in RECONCILIATION.md.
 
 **Sources.** Business Writing with Heart (2). Evidence: assertion 2. Also called: start and end with a smile, positive-tone check.
 
@@ -4815,6 +5083,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** The boiler lost it's pressure, however the tenant's are fine, the fee's are unchanged.
 
+Cases: E1052, E1051.
+
 **Sources.** The Sense of Style (9). Evidence: assertion 7, first-hand 1, research 1. Also called: comma splice, grocer's apostrophe, serial comma, sentence adverb, possessive.
 
 > the run-on sentence, the comma splice, the grocer’s apostrophe, the comma between subject and predicate, the possessive it’s
@@ -4844,6 +5114,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - PL: Gdyby informacja o opóźnieniu dotarła w poniedziałek, dałoby się przesunąć montaż. Proszę informować Annę i mnie na bieżąco: każdy stracony dzień wpływa na termin otwarcia.
 
 **Instead of.** If I would have known, me and Anna would of moved it. The delay effects the opening.
+
+Cases: E1044, E1030.
 
 **Sources.** The Sense of Style (7). Evidence: assertion 7. Also called: number agreement, hypercorrection, double-would conditional, tree-blindness.
 
@@ -4892,11 +5164,13 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 **Say.**
 - EN: All tenants can send their meter readings by the 25th.
 - RU: Все, кто снимает квартиру, могут передать показания счётчиков до 25-го числа.
-- PL: Wszystkie osoby wynajmujące mogą przesłać odczyty liczników do 25. dnia miesiąca.
+- PL: Wszyscy najemcy mogą przesyłać odczyty liczników do 25. dnia miesiąca.
 
 **Instead of.** Each tenant must send his readings himself.
 
 **Where the sources differ.** On Writing Well warns that turning everything into 'they' clogs the text; The Sense of Style reports that singular 'they' hardly slows readers. Both put recasting the sentence first.
+
+Cases: E0696, E1050.
 
 **Sources.** On Writing Well (30th anniversary ed.); The Sense of Style. Evidence: first-hand 1, research 1. Also called: singular they.
 
@@ -4926,6 +5200,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** You said that the part is on its way.
 
+Cases: E1047, E1046.
+
 **Sources.** The Sense of Style (2). Evidence: assertion 2. Also called: sequence of tenses / backshift.
 
 > the tense of a verb often sounds better when it, too, is in the past tense, even though the event was in the present from the vantage point of the person speaking
@@ -4951,6 +5227,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - EN: May I collect the keys on Friday? It is essential that the tenant receive them before the weekend.
 - RU: Можно ли забрать ключи в пятницу? Важно, чтобы жилец получил их до выходных.
 - PL: Czy mogę odebrać klucze w piątek? Ważne, żeby lokator dostał je przed weekendem.
+
+Cases: E1048.
 
 **Sources.** The Sense of Style (2). Evidence: assertion 2. Also called: can vs may, mandative subjunctive.
 
@@ -4981,10 +5259,12 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: Could we extend the lease by a year? The new rent you propose works for us.
-- RU: Можем ли мы продлить договор на год? Ваше предложение по новой цене нам подходит.
+- RU: Можем ли мы продлить договор на год? Новая цена, которую вы предложили, нам подходит.
 - PL: Czy możemy przedłużyć umowę o rok? Zaproponowany nowy czynsz nam odpowiada.
 
 **Instead of.** Прошу пролонгировать договор аренды. Целиком и полностью поддерживаю Ваше предложение.
+
+Cases: E1641, E1642, E1628, E1627, E1626.
 
 **Sources.** Живой как жизнь (5); Слово живое и мертвое. Evidence: assertion 3, first-hand 2, anecdote 1.
 
@@ -5016,6 +5296,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Будете ли Вы возражать против того, чтобы я припарковал автомобиль возле Вашего гаража?
 
+Cases: E1125, E1623.
+
 **Sources.** Слово живое и мертвое (6). Evidence: first-hand 6. Also called: calque (калька, буквализм), letter and spirit (буква и дух), re-express (перевыразить), калька и канцелярит.
 
 > А подумайте, как резало бы ухо (и не только ухо, но душу!), если сделать дословно: у нее было – или даже она пережила – плохое время, она была в очень плохом состоянии.
@@ -5043,6 +5325,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - PL: Naprawiamy stare okna. Proszę przysłać zdjęcie, a jutro podamy cenę.
 
 **Instead of.** Мы являемся компанией, которая занимается ремонтом, и мы сможем назвать вам свою цену после того, как вы пришлёте нам своё фото.
+
+Cases: E1122, E1121, E1119.
 
 **Sources.** Слово живое и мертвое (6). Evidence: first-hand 6. Also called: auxiliary verbs (вспомогательные глаголы), spare pronouns (лишние местоимения), micro-edit (микроправка).
 
@@ -5072,7 +5356,9 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** В рамках коммуникации по дефектам предлагаю обсудить детали инцидента.
 
-**Where the sources differ.** Nora Gal (Слово живое и мертвое) would replace nine borrowings out of ten. Chukovsky (Живой как жизнь) warns that purists abuse this rule: «архитектор» was clear to workers, the native «зодчий» was not. Familiarity to this reader decides, not the origin of the word.
+**Where the sources differ.** Nora Gal (Слово живое и мертвое) would replace nine borrowings out of ten. Chukovsky (Живой как жизнь) warns that purists abuse this rule and takes the more exact and more familiar word, whatever its origin: «архитектор» was clear to workers, the native «зодчий» needed explaining. We follow Chukovsky.
+
+Cases: E1094, E1095, E1093, E1626, E1623, E1627.
 
 **Sources.** Живой как жизнь (3); Слово живое и мертвое (3). Evidence: assertion 3, first-hand 2, anecdote 1. Also called: parasites of speech (паразиты речи).
 
@@ -5104,6 +5390,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Благодаря задержке поставки мы потеряли клиента и были шокированы.
 
+Cases: E0028, E1653.
+
 **Sources.** Живой как жизнь (3); Слово живое и мертвое (2). Evidence: first-hand 4, assertion 1. Also called: false friends.
 
 > Как можно благодарить за безобразие?
@@ -5126,11 +5414,13 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 **Say.**
 - EN: The order arrived on Friday, but without the two lamps. When will you send them?
 - RU: Заказ пришёл в пятницу, но без двух ламп. Когда вы их пришлёте?
-- PL: Zamówienie dotarło w piątek, ale bez dwóch lamp. Kiedy zostaną dosłane?
+- PL: Zamówienie dotarło w piątek, ale bez dwóch lamp. Kiedy je Państwo doślą?
 
 **Instead of.** Заказ пришёл в пятницу, но в заказе не хватает двух ламп, которые были в этом заказе заказаны.
 
-**Where the sources differ.** On Writing Well (T13.107), The Sense of Style (T13.107) and The Sense of Style (T13.107) want the same thing to keep the same name all through. Keep the name where a new word could suggest a second thing; thin out «это» and repeats that a pronoun can carry.
+**Where the sources differ.** On Writing Well (T13.107) and The Sense of Style (T13.107) want the same thing to keep the same name all through. Our reading: keep the name where a new word could suggest a second thing; thin out «это» and repeats that a pronoun can carry.
+
+Cases: E1119.
 
 **Sources.** Слово живое и мертвое (2). Evidence: first-hand 2.
 
@@ -5160,6 +5450,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Я это сделаю.
 
+See also T13.183.
+
 **Sources.** Слово живое и мертвое; Живой как жизнь. Evidence: first-hand 1, assertion 1.
 
 > Но по-русски говорят: Да, я *пойду,* а лучше – *да, конечно (непременно).*
@@ -5187,6 +5479,8 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 - PL: Przesyłam fakturę za kwiecień. Dziękuję za otwarcie dla nas magazynu w niedzielę.
 
 **Instead of.** Высылаю вам счётик, посмотрите, пожалуйста, когда будет минуточка.
+
+See also T13.182. Cases: E1130.
 
 **Sources.** Слово живое и мертвое. Evidence: first-hand 1. Also called: baby talk (сюсюканье).
 
@@ -5216,7 +5510,9 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Instead of.** Nawiązując do rozmowy, uwzględniając poczynione ustalenia, przesyłam kosztorys.
 
-**Where the sources differ.** A source quoted in Polish email and plain-language guides (Piekot) lists „nawiązując do rozmowy” as formal and elegant in letter-like mails. In an ordinary mail the plain verb is better; in a formal letter one such opening is acceptable.
+**Where the sources differ.** Polish email and plain-language guides replace „nawiązując do rozmowy” with a plain verb, but a source they quote (Piekot) lists it as formal and elegant in letter-like mails. Our reading: in an ordinary mail the plain verb is better; in a formal letter one such opening is acceptable.
+
+Cases: E1091, E1090.
 
 **Sources.** Слово живое и мертвое; Polish email and plain-language guides. Evidence: first-hand 1, assertion 1. Also called: participles (причастия и деепричастия, imiesłowy).
 
@@ -5246,10 +5542,12 @@ Rules are tools for the second pass, not for the first sentence. A text cleaned 
 
 **Say.**
 - EN: Could you send us the signed protocol by Friday?
-- RU: Сможете прислать нам подписанный акт до пятницы?
-- PL: Czy mogliby Państwo przesłać nam podpisany protokół do piątku?
+- RU: Сможете до пятницы прислать нам подписанный акт?
+- PL: Czy do piątku mogliby Państwo przesłać nam podpisany protokół?
 
 **Instead of.** Czy moglibyście Państwo przesłać protokół? Jak Państwo wiecie...
+
+Cases: E0885.
 
 **Sources.** Polish email and plain-language guides. Evidence: assertion 1.
 
@@ -5304,9 +5602,11 @@ sygnalizuje wyższość nadawcy nad odbiorcą.
 **Say.**
 - EN: Dear Mr Kowalski, thank you for the opinion on the contract.
 - RU: Уважаемый Ян Петрович! Спасибо за заключение по договору.
-- PL: Szanowny Panie Mecenasie, dziękuję za opinię do umowy.
+- PL: Szanowny Panie Mecenasie, dziękuję za opinię w sprawie umowy.
 
 **Instead of.** Szanowny Panie Kowalski,
+
+Cases: E0889.
 
 **Sources.** Polish email and plain-language guides (2). Evidence: assertion 2. Also called: wołacz.
 
@@ -5365,6 +5665,8 @@ w przedmiotowej sprawie, dzień dzisiejszy)
 
 **Instead of.** Dziękuję za państwa ofertę. Jan Kowalski, Kierownik Projektu
 
+Cases: E0886.
+
 **Sources.** Polish email and plain-language guides (2). Evidence: assertion 2. Also called: Zasada skromności.
 
 > co do zasady zapisujemy z małej litery (odwrotnie niż w tytulaturze adresata), aby okazać szacunek odbiorcom wiadomości
@@ -5392,6 +5694,8 @@ w przedmiotowej sprawie, dzień dzisiejszy)
 **Instead of.** Szanowna Pani, / Dziękuję za dokumenty. / Z poważaniem, / Jan Kowalski
 
 **Where the sources differ.** On the exclamation mark after the greeting (Polish email and plain-language guides): Piekot calls it the more elegant choice, ZPE says it shows emotion and belongs in private letters, Infor allows both. The comma is the safe default.
+
+See also T02.021. Cases: E0886, E0884.
 
 **Sources.** Polish email and plain-language guides (2). Evidence: assertion 2. Also called: akomodacja.
 

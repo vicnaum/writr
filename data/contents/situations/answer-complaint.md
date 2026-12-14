@@ -13,6 +13,48 @@
 - **09.8** Answer a complaint the same day, even without a result. Silence is read as an admission. (Luntz, Meyer)  Three facts are enough: received, what I'm checking, when you'll ... - `chapters/09-bad-news-own-mistakes.md` lines 31-32
 - **08.13** In a rude message, find the factual claim and answer only that. Don't quote the jab, explain how it felt, or lecture. Stay warm, not icy: extra formality reads as ... - `chapters/08-no-and-boundaries.md` lines 62-65
 
+## Canon (132 entries touch this situation; the most important)
+
+- **T10.077** First line about them, facts and fix second (core): Make the first line of your reply to an upset person about them: what happened to them and why it matters. Facts, corrections, reasons, the solution and your own ask come after it.
+- **T10.078** Not 'I understand': say what you understood (core): Don't claim that you understand. Prove it: name what happened to them and what it means for them, in one or two lines of your own.
+- **T10.069** Replace the empty assurance with fact, action, day (core): 'We are doing everything we can', 'a mismatch occurred', 'safety is our top priority' answer nothing. Write what caused it, what is being done and what the reader will have on which day. If ...
+- **T10.066** Justified complaint: you're right, fix, date, sorry (core): Answer a justified complaint in a fixed order: we checked and you are right, what is already done, when the result arrives, what prevents a repeat, with one short sorry.
+- **T04.062** Answer their points first, in their order (core): Reply to each point they raised, in their form and order, before adding anything of your own. Then check that nothing is missing and nothing is there that nobody asked for.
+- **T10.004** Regret the effect, leave the cause open (core): You can be sorry about what happened to somebody without saying that it was your fault. Tie the regret to their situation, and leave the cause open or name only your own share.
+- **T09.089** Show you understood, then keep your position (core): Before your own view or ask, put their position in one or two lines they would nod at, if possible better than they put it. Then state yours unchanged. Understanding is not agreeing.
+- **T09.090** Grant exactly what is true, then make your point (core): If something in their objection is right, accept it in the first line, and only that part. Then go straight on to what still stands or to your ask.
+- **T04.061** Give their point back in one line and ask if it's right (core): Before you answer a complaint, an order or a long, emotional message, sum up their point in one to three neutral lines and ask them to correct you. Put it as a check, never as a verdict on ...
+- **T09.150** No counterattack, no defence: one question forward (core): Answer an attack neither by hitting back, nor by defending yourself, nor by giving in. Read it as concern about the matter, and ask one 'how' or 'what' question about the next step.
+- **T09.154** Accused? Admit the true part, correct the rest with facts (core): Say 'yes' to exactly the part that is true, in your own neutral words and at its true size. Answer the part that isn't with a fact and a date. Then say what you will do.
+- **T09.149** Answer the need or fear behind the rude message (core): Read a hostile, sarcastic or dismissive message as a badly expressed need or a fear of losing something. Put that into one neutral line and answer it; leave the form alone.
+- **T09.167** Park the side topic aloud, finish the first (core): When the reply brings in a new issue or a complaint about you, never let the topic change silently. Acknowledge it, say when you will deal with it, and go back to the open question.
+- **T09.128** Correct a false claim once, calmly, with proof (core): When somebody writes something untrue that matters, correct it the same day in one plain line, with the date or document that shows it. Add nothing more.
+- **T10.002** Your clear mistake, no dispute: own it once (core): When the mistake is yours, the reader trusts you and nothing is in dispute, say so once in the first line, with 'I' or 'we' as the doer and without 'but'. The repair and its date come right ...
+- **T10.014** Say sorry once, for the concrete thing (core): Use the actual words of apology, once, in your own plain words, and name what happened to this reader. No formula and no second 'sorry'.
+- **T10.016** Apologise for your act, never for their feelings (core): Make the event or your own act the subject of the apology. 'I'm sorry you feel that way' and 'sorry if you were offended' are not apologies.
+- **T10.068** Show you understood, and let the decision stand (core): Being heard is separate from being agreed with. Name their point or what the matter does to them, fairly and in one line, and say in the same breath that the decision stands.
+- **T09.151** Answer the matter, leave the insult without a word (core): A rude message usually holds two claims: one about the matter and one about you. Answer the one about the matter and leave the other without a word.
+- **T10.067** Answer today, even if only with a day (core): Answer a complaint or a worried question the same day, before you have the full answer: I have read it, this is being checked, you will hear from me by this day.
+- **T10.003** Money, damage or dispute: the repair, not the guilt (core): Where your words can be used against you, put only facts and the repair in writing: no statement of fault and no self-justification. Keep the fuller apology for a call, after the damage is ...
+- **T10.071** Others caused it? Say what you did about it: When somebody brings you a problem that someone else caused, don't open with proof that it's not your fault. One line on what it did to them, the cause as one neutral fact at most, then ...
+- **T02.044** Name the difficulty, then commit to a day: When something goes wrong, say honestly how hard it is and then commit in one short, certain sentence with a date. If you need more trust, say what the reader gets if you miss it.
+- **T10.033** After the repair, add something for the trouble: Once the refund or repair is done, add one extra that covers the inconvenience as well, matched to this person and this incident.
+
+## Cases
+
+- E0338 The tenant who pleads the landlady's case (A): Put their case in their favour: the reason, the excuse, the kindness and the fear. Ask what you've missed, and let your own argument wait for the next message. - `data/cases/T04.md` lines 490-513
+- E0283 The broken answering machine and the insult (A): Repeat the facts, the need and the hurry, including what they have already tried. Leave out the insult and the threat in silence, let them confirm, and offer something ... - `data/cases/T04.md` lines 514-537
+- E0004 A private question answered before the whole choir (A): Answer the person alone. If everybody needs the information, write a fresh message that starts from a public reason and contains no trace of the question. - `data/cases/T04.md` lines 1019-1042
+- E0839 The good news at the end of page two (A): Answer the question they asked in the first line, with the date. Next, what they can do about it. Put the clause and the grounds last. - `data/cases/T05.md` lines 302-325
+- E0529 The expert who asked if the lawyer could grasp it (A): When a question hurts, ask what is fair about it and grant exactly that in the first sentence. Then give your reason in words the slowest reader in copy can follow. - `data/cases/T09.md` lines 659-683
+- E0469 The grumpy grandfather at the family table (A): Say the hurt behind the bad tone in one neutral sentence, at its real size and without excuses. Then say what you miss or want from this person. - `data/cases/T09.md` lines 972-995
+- E0087 Martin shouts in capitals, Henry answers from China (A): Answer a furious mail with what the person lost, the plain sequence of facts and the one slip that is really yours. Leave the insult unmentioned and let them find it ... - `data/cases/T09.md` lines 996-1019
+- E1339 The teenage photo in the 'Tokin' Male' shirt (A): Admit the true part in your own plain words and at its real size, close it with one sentence, and go on to a concrete thing that your readers deal with today. - `data/cases/T09.md` lines 1020-1044
+- E0180 The foreman who was called a control freak (A): Find the true sentence inside the rude message and answer only that one: what it was like for them, 'you're right', what will change. Pass over the label and the guessed ... - `data/cases/T09.md` lines 1045-1068
+- E0336 'You just want money': Turnbull admits it (A): When somebody charges you with a selfish motive that is partly true, confirm that part first, calmly and in full. Then add what matters more to you and what standard you ... - `data/cases/T09.md` lines 1069-1092
+- E1588 'My wife is crazy. Love you, bro.' (A): When someone who already knows asks whether you were hurt, say a small honest yes. Trim what others overstated on your behalf, but don't disown them. - `data/cases/T09.md` lines 1093-1117
+- E0149 Tyra asks for a file and hears about Mark (A): When a new topic turns up, say aloud which one goes first and why, and when you'll return to the other. Let the weight decide the order; what you came for doesn't ... - `data/cases/T09.md` lines 1142-1165
+
 ## Where in the books
 
 - *Thank You for Arguing (4th ed.)*, 22. Recover from a Screw-Up: `data/books/thank-you-for-arguing.md` lines 5878-6065
@@ -40,7 +82,7 @@
 - *Yes! 50 Scientifically Proven Ways to Be Persuasive*, What tips should we take from those who get them?: `data/books/yes-50-ways.md` lines 860-891
   - Give the other side's request, complaint or order back in their own words before you answer it. (P3709, line 876)
 
-## Examples
+## Short examples
 
 - E0153 (before-after; Crucial Conversations) A CEO who demands cost cuts is asked in front of 200 managers about the expensive second office being built for her. Lesson: Thank, concede the true part, check the facts. The question 'what do I really want?' turned an attacker into her best ally.
 - E0192 (before-after; Difficult Conversations) The receiving side of the same complaint: how to answer someone who adds an accusation to a real grievance. Lesson: Order is everything: first the harm, then a short explanation, then a question about next time. The same intention placed first sounds like a dismissal.
@@ -56,39 +98,6 @@
 - E0446 (before-after; Magic Words) A shopper asks two store employees for a T-shirt in gray. Both agree to look for it. Lesson: Asked which employee listened better, hundreds of people chose the specific reply by a landslide. Repeating the detail is the proof of listening.
 - E0554 (before-after; Nonviolent Communication (3rd ed.)) A wife tells her husband that he never listens to her; the trainer shows another reply. Lesson: Do not contest a sweeping 'never'. Show the opposite by restating what the person needs.
 - E0664 (before-after; Новые правила деловой переписки) A first-time customer complains that the cleaner was late and walked out halfway. The service replies. Lesson: It confirms the facts, apologises once, reports the fix as done with a date, adds an extra and leaves the door open; no excuses and no soothing.
-
-## Principles
-
-- P2812 (Talking from 9 to 5) 'I'm sorry' can mean regret about what happened to the other person without accepting blame, but only if it cannot be read as an admission.
-- P3709 (Yes! 50 Scientifically Proven Ways to Be Persuasive) Give the other side's request, complaint or order back in their own words before you answer it.
-- P4256 (Think Fast, Talk Smart (podcast)) Show what you heard; do not just claim that you heard.
-- P0366 (Crucial Conversations) Do not apologize for something you did not do wrong; clear up the misunderstanding instead.
-- P0702 (Getting Past No) Sum up what they said in your own words, from their point of view, and ask whether you got it right.
-- P1043 (Деловая переписка (Telegram)) Answer a complaint in this order: greeting, context, verdict ('you are right'), what is already fixed, what to do, what will prevent it, apology.
-- P1189 (Magic Words) Stock courtesy phrases save the writer effort but read as a script and can irritate a person who has a real problem.
-- P1218 (Magic Words) A concrete detail helps only if it is the right one: an irrelevant or wrong specific is probably worse than none.
-- P1588 (Новые правила деловой переписки) When answering a justified complaint, admit the person is right and say what was done and when the result arrives; keep the apology short and human.
-- P1709 (Новые правила деловой переписки) Order a complaint reply as: confirm and apologise, fix with a date and a fallback, extra, open door.
-- P1936 (Деловая переписка (Telegram), pictures) Deal with the complaint you received first; raise your own counter-complaint separately.
-- P2591 (Setting the Table) Let a complaining person feel heard even when they are wrong, and thank them for telling you.
-- P2621 (Setting the Table) Answer a complaint graciously and within 24 hours, and settle it generously at the first contact.
-- P2817 (Talking from 9 to 5) An apology for the other person's feelings, or one repeated with justifications, makes things worse than none.
-- P3364 (Words That Work) Speak of results and measurable impact, not of efforts or solutions.
-- P3460 (Words That Work) Never repeat the accusation when you answer it.
-- P3461 (Words That Work) Silence in a dispute is read as an admission of guilt.
-- P3706 (Yes! 50 Scientifically Proven Ways to Be Persuasive) Own a mistake as yours and follow it immediately with a plan to put it right.
-- P0086 (Business Writing with Heart) 'I am sorry' can express care without accepting responsibility.
-- P0140 (Business Writing with Heart) Look for the true part of a hurtful message and answer only that part.
-- P0333 (Crucial Conversations) When a criticism is partly true, concede exactly that part, say what you do not know and have it checked.
-- P0618 (Difficult Conversations) If a message makes you angry, do not answer for at least an hour, ideally overnight.
-- P0803 (Getting to Yes) Say you are sorry about what happened even when you do not accept responsibility for it.
-- P1112 (Living Nonviolent Communication) When you receive a complaint, do not drown in self-blame: it takes attention from the person who complained.
-- P1413 (The Next Conversation) A real apology names what you did: not the other person's feelings, not an 'if', not your stress, not a joke.
-- P1549 (Новые правила деловой переписки) Do not hide behind colleagues, management or competence limits when you decline or pass something on.
-- P1705 (Новые правила деловой переписки) Apologise once, sincerely and for the concrete thing, and let the solution do the real apologising.
-- P1732 (Новые правила деловой переписки) With an angry writer avoid four tones: counter-attack, exaggerated friendliness, jokes and robotic detachment.
-- P2035 (Пиши, сокращай 2025) Fix a heavy letter in order: first move the answer up, then swap point and basis inside paragraphs, and only then clean the style.
-- P2814 (Talking from 9 to 5) Do not simply 'accept' an apology; it leaves the apologizer below you.
 
 ## Lines
 

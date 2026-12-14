@@ -37,6 +37,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Instead of.** For HALF A YEAR we haven't slept because of you!
 
+See also T07.058. Cases: E0895, E1212, E0258, E0081, E0094, E0095.
+
 **Sources.** Difficult Conversations (3); Business Writing with Heart (2); Complaint-letter guides; The Power of a Positive No; Talking from 9 to 5. Evidence: anecdote 4, assertion 3, first-hand 1. Also called: avoid or confront dilemma, unexpressed feelings burst.
 
 > The earlier you raise an issue, catch a misunderstanding, or ask a question to clarify intentions, the sooner you clear it up and move on.
@@ -67,6 +69,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Instead of.** We apologise for our employee's behaviour, she will be disciplined.
 
+See also T09.095, T04.005. Contradictions: R11 in RECONCILIATION.md. Cases: E0969, E1610, E0970, E1070.
+
 **Sources.** Pre-Suasion; Think Fast, Talk Smart (podcast); Setting the Table. Evidence: research 2, first-hand 1. Also called: what's focal is presumed causal.
 
 > think about it as a story and think about it about what are they weaving out what are they embellishing
@@ -93,7 +97,9 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Instead of.** You tore down our fence because it was easier for you.
 
-**Where the sources differ.** Новые правила деловой переписки writes the benevolent guess into the message ('I believe it is a misunderstanding'); Never Split the Difference keeps all guesses out and only asks. Write the guess only if you really believe it; otherwise the open question is enough.
+**Where the sources differ.** Новые правила деловой переписки puts a kind assumption into the message: say you believe it is a misunderstanding, then ask for their side. Never Split the Difference treats every belief about the other side as something to test, and asks an open question instead of stating the guess as fact. Our reading: write the kind guess only if you really believe it; otherwise the open question is enough.
+
+Contradictions: R10 in RECONCILIATION.md. Cases: E0633, E0634.
 
 **Sources.** Difficult Conversations; Never Split the Difference; Новые правила деловой переписки. Evidence: assertion 2, first-hand 1. Also called: Action - Impact - Assumption, hypotheses guide.
 
@@ -116,10 +122,12 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Say.**
 - EN: I should have told you this earlier: since January I've put in 26 hours beyond our contract. I think it is fair to bill them at the usual rate; does that work for you?
-- RU: Об этом стоило сказать раньше: с января набралось 26 часов работы сверх договора. Считаю справедливым выставить за них счёт по обычной ставке. Вас это устроит?
-- PL: Trzeba było powiedzieć o tym wcześniej: od stycznia zebrało się 26 godzin pracy ponad umowę. Uważam, że uczciwie będzie rozliczyć je według zwykłej stawki. Czy to Panu odpowiada?
+- RU: Мне стоило сказать об этом раньше: с января набралось 26 часов работы сверх договора. Считаю справедливым выставить за них счёт по обычной ставке. Вас это устроит?
+- PL: Ta informacja należała się Panu wcześniej: od stycznia zebrało się 26 godzin mojej pracy ponad umowę. Uważam, że uczciwie będzie rozliczyć je według zwykłej stawki. Czy to Panu odpowiada?
 
 **Instead of.** As you surely know, I've been working overtime for you for months.
+
+Cases: E0546, E0179.
 
 **Sources.** Crucial Conversations (3); Difficult Conversations; Nonviolent Communication (3rd ed.). Evidence: assertion 3, anecdote 2. Also called: silent complicity, avoiding until now.
 
@@ -163,6 +171,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Instead of.** As far as I remember, the law clearly obliges you to refund me double.
 
+Cases: E0113, E0112.
+
 **Sources.** The Sense of Style; Complaint-letter guides. Evidence: assertion 1, first-hand 1.
 
 > And never sign your name to a complaint letter until you have thoroughly researched every claim it contains.
@@ -192,6 +202,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 **Instead of.** At 9:14 I called, at 9:21 nobody answered, at 9:40 I called again, at 9:52...
 
 **Where the sources differ.** Complaint-letter guides reports a split: Kiplinger recommends a short timeline in the letter, Elliott calls a detailed timeline a sign of an ineffective letter. Both fit if the timeline is two or three dates; the full one belongs in a dispute.
+
+See also T05.134.
 
 **Sources.** On Writing Well (30th anniversary ed.) (2); Complaint-letter guides. Evidence: first-hand 2, assertion 1.
 
@@ -229,6 +241,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **How.** Don't pass such a line on and don't write in its heat. Put down what was promised and what was delivered, and judge by that. Don't use the move yourself.
 
+**Limits.** Don't use the move yourself: it works with guessed motives instead of facts, and the source adds that anger makes people act quickly without thinking ahead.
+
 **When.**
 - A colleague says the other department laughs at our reports, and I'm already typing a reply.
 - A neighbour tells me the landlord calls us beggars, and wants me to sign a complaint.
@@ -237,12 +251,10 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Say.**
 - EN: I'd leave aside who said what about us: the contract promised 100 chairs by 1 June, and 40 have arrived. Let's ask for a date for the rest.
-- RU: Предлагаю не разбирать, кто что о нас сказал: по договору к 1 июня должно было приехать 100 стульев, приехало 40. Давайте спросим дату для остальных.
+- RU: Предлагаю не разбирать, кто что о нас сказал: по договору к 1 июня должно было приехать 100 стульев, приехало 40. Давайте спросим, когда привезут остальные.
 - PL: Zostawmy to, kto co o nas mówił: umowa przewidywała 100 krzeseł do 1 czerwca, a dotarło 40. Zapytajmy o termin dostawy pozostałych.
 
 **Instead of.** They are laughing at you behind your back. Are you going to let them?
-
-**Where the sources differ.** Thank You for Arguing describes it as a way to stir people to act. We keep it only to recognise it; stirring resentment with guessed motives is against our style.
 
 **Sources.** Thank You for Arguing (4th ed.). Evidence: assertion 1. Also called: belittlement charge.
 
@@ -274,9 +286,11 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 **Say.**
 - EN: We agreed that the shop opens at 9; on Monday and Thursday the van came at 9:40, and eight customers were waiting outside. What needs to change so that it's here by 8:45?
 - RU: Мы договорились, что магазин открывается в 9:00, а в понедельник и четверг машина пришла в 9:40, и у входа ждали восемь покупателей. Что нужно изменить, чтобы она была здесь к 8:45?
-- PL: Umówiliśmy się, że sklep otwiera się o 9, a w poniedziałek i czwartek samochód przyjechał o 9:40 i przed wejściem czekało osiem osób. Co trzeba zmienić, żeby był tu o 8:45?
+- PL: Umówiliśmy się, że sklep otwiera się o 9, a w poniedziałek i czwartek samochód przyjechał o 9:40 i przed wejściem czekało osiem osób. Co trzeba zmienić, żeby był tu najpóźniej o 8:45?
 
 **Instead of.** You are totally unreliable, and it's embarrassing in front of the customers.
+
+See also T11.037, T03.014. Cases: E0537, E0312, E0179, E1533, E0407, E0542.
 
 **Sources.** Living Nonviolent Communication; Текст по полочкам; Пиши, сокращай 2025 (pictures); Канон Галиева по методике Тарасова (skill tarasov); Nonviolent Communication (3rd ed.); Dr. Grace Lee (YouTube); Crucial Accountability (3rd ed.); Getting to Yes; The Power of a Positive No; Текст по полочкам. Evidence: first-hand 4, assertion 4, anecdote 1. Also called: Situation-Behavior-Impact (SBI), Describe the Gap, soft in form, hard in content, don't blame them for your problem.
 
@@ -306,6 +320,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Instead of.** The room was loud, breakfast was cold, the staff were rude, the wifi didn't work, and on top of that you charged me twice.
 
+See also T03.001, T03.004, T07.012. Cases: E0170.
+
 **Sources.** On Writing Well (30th anniversary ed.) (3); Crucial Conversations (2); Complaint-letter guides; Thank You for Arguing (4th ed.); The Next Conversation. Evidence: assertion 6, first-hand 2. Also called: laundry list, unbundle, one frame, one issue, don't pile it on, think small.
 
 > Focus on the most important item, and drop the rest. Otherwise, your grievance may be ignored by a customer service agent.
@@ -333,6 +349,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 - PL: Lodówka z zamówienia 48213, dostarczona 6 maja, nie chłodzi (zdjęcie termometru i paragon w załączniku). Czy do 16 maja mogą ją Państwo wymienić?
 
 **Instead of.** It all started in March, when my wife and I began thinking about a new fridge...
+
+See also T07.011. Cases: E0108.
 
 **Sources.** Complaint-letter guides (3). Evidence: first-hand 3. Also called: don't bury the lede, write tight.
 
@@ -364,7 +382,9 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Instead of.** I just wanted you to know how disappointed I am.
 
-**Where the sources differ.** Complaint-letter guides wants you to name the solution yourself, Новые правила деловой переписки (T07.016) prefers the open question 'What do you suggest?'. Name it when you know what you want or can put a sum on it; ask when the supplier knows the fix better than you do.
+**Where the sources differ.** Complaint-letter guides want you always to name the solution yourself; Новые правила деловой переписки (T07.016) ends with the open question 'What do you suggest?'. Our reading: name it when you know what you want or can put a sum on it; ask when the supplier knows the fix better than you do.
+
+Contradictions: R12 in RECONCILIATION.md. Cases: E0932, E0230, E0108, E1347, E1380.
 
 **Sources.** Words That Work (3); Nonviolent Communication (3rd ed.); The Power of a Positive No; Complaint-letter guides; Difficult Conversations. Evidence: assertion 3, anecdote 2, first-hand 2. Also called: offering a solution.
 
@@ -396,7 +416,9 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Instead of.** There's a small issue with the lift, whenever you have a moment.
 
-**Where the sources differ.** Thank You for Arguing (T11.032) and Exactly What to Say (T11.032) advise understatement for criticism. What decides: a judgment may be mild, the size of the damage may not.
+**Where the sources differ.** Getting to Yes and Текст по полочкам warn against making the problem look small. Thank You for Arguing (T11.032) and Exactly What to Say (YouTube, T11.032) advise a mild understatement for criticism, but followed by the plain fact. Our reading: a judgment may be mild, the size of the damage may not.
+
+See also T03.001, T11.032. Contradictions: R04 in RECONCILIATION.md. Cases: E0586.
 
 **Sources.** Crucial Conversations; Crucial Accountability (3rd ed.); Текст по полочкам; Getting to Yes. Evidence: assertion 3, anecdote 1. Also called: easy over hard, make your interests come alive.
 
@@ -428,7 +450,7 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Instead of.** Your internet never works, it's a total disaster!
 
-**Where the sources differ.** Thank You for Arguing comes from a book that enjoys hyperbole for humour and inspiration, but it agrees that readers discount it. In a complaint the exact count wins.
+See also T03.010, T13.122. Cases: E1530.
 
 **Sources.** On Writing Well (30th anniversary ed.); The Sense of Style; Thank You for Arguing (4th ed.); Getting to Yes; Dr. Grace Lee (YouTube). Evidence: assertion 4, anecdote 1. Also called: specificity, hyperbole.
 
@@ -460,7 +482,9 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Instead of.** What is this supposed to be? Did anyone even look at it before shipping?
 
-**Where the sources differ.** Complaint-letter guides (T07.013) says to name the exact solution, or the company will guess low; Новые правила деловой переписки and Getting to Yes ask the supplier. What decides is who knows the right fix.
+**Where the sources differ.** Complaint-letter guides (T07.013) say to name the exact solution always, or the company will guess low. Новые правила деловой переписки leaves the solution to the supplier with an open question; Getting to Yes asks for advice too, but adds two or three possible ways forward. Our reading: it depends on who knows the right fix.
+
+Contradictions: R12 in RECONCILIATION.md. Cases: E0312, E0628, E1298.
 
 **Sources.** Новые правила деловой переписки; Getting to Yes. Evidence: assertion 2. Also called: separate the symptoms from the person.
 
@@ -491,6 +515,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 - PL: Po majowym zalaniu ściana w łazience jest nadal wilgotna i nie możemy jej pomalować. Czy mogą Państwo w tym tygodniu przysłać firmę osuszającą?
 
 **Instead of.** I called nine times, I took two days off work, I bought a heater with my own money, and not only that...
+
+Cases: E0546, E0569, E0724.
 
 **Sources.** Living Nonviolent Communication (2); Nonviolent Communication (3rd ed.) (2); Think Fast, Talk Smart (podcast); Words That Work. Evidence: first-hand 4, assertion 1, anecdote 1. Also called: keep the conversation in the present.
 
@@ -541,7 +567,7 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Say.**
 - EN: The fitters did careful work and finished a day early. My question is only for the billing side: the invoice shows 14 hours, and the signed sheet shows 11.
-- RU: Монтажники сработали аккуратно и закончили на день раньше. Вопрос только к тем, кто выставлял счёт: в нём 14 часов, а в подписанном листе 11.
+- RU: Монтажники сработали аккуратно и закончили на день раньше. Вопрос только к тем, кто выставлял счёт: в нём 14 часов, а в подписанном табеле 11.
 - PL: Monterzy pracowali starannie i skończyli dzień wcześniej. Pytanie mam tylko do działu rozliczeń: na fakturze jest 14 godzin, a w podpisanej karcie 11.
 
 **Instead of.** Your whole company is a mess.
@@ -582,6 +608,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Where the sources differ.** The sources recommend admitting your share openly (Difficult Conversations). Our style limits this where money, a contract or liability is in dispute: there the share goes in only as a checkable fact with a date, as in the model sentence, never as a statement of fault.
 
+See also T07.024, T05.129, T01.017. Contradictions: R14 in RECONCILIATION.md. Cases: E0199, E0198, E1533, E0242, E1199, E0167.
+
 **Sources.** Difficult Conversations (5); Crucial Conversations; Talking from 9 to 5; Crucial Accountability (3rd ed.); Dr. Grace Lee (YouTube); Think Fast, Talk Smart (podcast). Evidence: assertion 5, anecdote 4, research 1. Also called: joint contribution, role reversal, self-serving bias of fairness, contribution is easier to raise, contribution, not blame.
 
 > *Finding your contribution doesn’t in any way negate the other person’s contribution*. It has taken both of you to get into this mess.
@@ -607,10 +635,12 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Say.**
 - EN: The order from 6 June didn't go out, and I'd like an accurate picture so that we can still rescue it. What was missing for it to be sent?
-- RU: Заказ от 6 июня не ушел, и мне важно точно понять картину, чтобы мы еще успели его спасти. Чего не хватило, чтобы его отправить?
-- PL: Zamówienie z 6 czerwca nie wyszło, a zależy mi na dokładnym obrazie, żebyśmy mogli je jeszcze uratować. Czego zabrakło, żeby zostało wysłane?
+- RU: Заказ от 6 июня не ушёл, и мне важно точно понять, что произошло, чтобы мы ещё успели его спасти. Чего не хватило, чтобы его отправить?
+- PL: Zamówienie z 6 czerwca nie wyszło i chcę dokładnie zrozumieć, co się stało, żebyśmy mogli je jeszcze uratować. Czego zabrakło, żeby zostało wysłane?
 
 **Instead of.** Who forgot to send it? And don't tell me nobody knows.
+
+See also T07.022, T07.024, T04.115, T04.046. Contradictions: R10 in RECONCILIATION.md. Cases: E0565.
 
 **Sources.** Crucial Accountability (3rd ed.); Nonviolent Communication (3rd ed.); Difficult Conversations. Evidence: assertion 2, first-hand 1. Also called: find-the-guilty tone, self-fulfilling prophecy.
 
@@ -637,12 +667,14 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Say.**
 - EN: This isn't about who was at fault. Without the two pallets our line stops on Thursday; can they be here on Wednesday?
-- RU: Речь не о том, кто виноват. Без двух паллет наша линия в четверг встанет; смогут ли они быть у нас в среду?
+- RU: Речь не о том, кто виноват. Без двух паллет наша линия в четверг встанет; получится привезти их в среду?
 - PL: Nie chodzi o to, po czyjej stronie leży wina. Bez dwóch palet nasza linia w czwartek stanie; czy mogą być u nas w środę?
 
 **Instead of.** I expect a written apology and confirmation that this was your fault.
 
-**Where the sources differ.** The Next Conversation would point out that the apology was none and insist on the conduct; Difficult Conversations, Never Split the Difference and Thank You for Arguing leave fault alone and ask only for the next step. We set the half-apology aside without commenting on it and ask for the action.
+**Where the sources differ.** When you get a non-apology, The Next Conversation sets it aside in one sentence and names the conduct you need addressed. Difficult Conversations, Never Split the Difference and Thank You for Arguing advise against demanding an admission or an apology, and ask for the repair or the next step. Our decision: don't comment on the half-apology, just ask for the action.
+
+See also T01.004, T07.021, T07.023. Cases: E0201, E0199, E0564, E1318, E0565, E0027.
 
 **Sources.** Difficult Conversations (2); Never Split the Difference; The Next Conversation; Thank You for Arguing (4th ed.); Nonviolent Communication (3rd ed.). Evidence: assertion 3, first-hand 2, anecdote 1. Also called: making good, pushing back against bad apologies, use the urge to blame as a clue.
 
@@ -668,11 +700,13 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 - My brother and I are fighting over who neglected Mum's house, and the roof leaks.
 
 **Say.**
-- EN: I suggest we set the question of fault aside for now. The family upstairs still has no bathroom: who can close the floor this week?
-- RU: Предлагаю пока отложить вопрос, кто виноват. Семья наверху до сих пор без ванной: кто сможет закрыть пол на этой неделе?
-- PL: Proponuję odłożyć na razie pytanie, kto zawinił. Rodzina na górze nadal nie ma łazienki: kto może zamknąć podłogę w tym tygodniu?
+- EN: I suggest we set the question of fault aside for now. The family upstairs still has no bathroom: who can close up the opened floor this week?
+- RU: Предлагаю пока отложить вопрос, кто виноват. Семья наверху до сих пор без ванной: кто сможет на этой неделе заделать вскрытый пол?
+- PL: Proponuję odłożyć na razie pytanie, kto zawinił. Rodzina na górze nadal nie ma łazienki: kto może w tym tygodniu naprawić rozkutą podłogę?
 
 **Instead of.** Why wasn't this done when I told you in March?
+
+See also T07.022, T07.025. Cases: E1339, E1303, E1304, E1342.
 
 **Sources.** Thank You for Arguing (4th ed.) (5); Getting to Yes. Evidence: assertion 5, anecdote 1. Also called: deliberative rhetoric, the three tenses of argument, calling the foul, look forward, not back.
 
@@ -698,9 +732,11 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 **Say.**
 - EN: I'd like to leave fault aside and look at what is causing this: our order list changes after noon, and the van is loaded at eleven. What do you see on your side?
 - RU: Предлагаю отложить вопрос вины и посмотреть, из чего складывается проблема: у нас список заказов меняется после двенадцати, а машину загружают в одиннадцать. Что вы видите со своей стороны?
-- PL: Proponuję odłożyć na bok pytanie o winę i sprawdzić, skąd się to bierze: u nas lista zamówień zmienia się po dwunastej, a samochód jest ładowany o jedenastej. Co widać po Państwa stronie?
+- PL: Proponuję odłożyć na bok pytanie o winę i sprawdzić, skąd się to bierze: u nas lista zamówień zmienia się po dwunastej, a samochód jest ładowany o jedenastej. Jak to wygląda po Państwa stronie?
 
 **Instead of.** Let's first establish whose fault this is.
+
+See also T07.021, T07.020. Cases: E0190, E0969, E0273, E0234, E0232, E0979.
 
 **Sources.** Difficult Conversations (3). Evidence: assertion 2, anecdote 1. Also called: blame frame, joint contribution system.
 
@@ -730,6 +766,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Instead of.** But why are you unhappy? Why won't you tell me what's wrong?
 
+See also T12.059, T07.023. Cases: E0551, E0174.
+
 **Sources.** Nonviolent Communication (3rd ed.); Crucial Conversations. Evidence: first-hand 1, assertion 1. Also called: Don't push too hard.
 
 > Asking people what they want helps them engage their brains in a way that moves to problem solving and away from either attacking or avoiding.
@@ -753,12 +791,14 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Say.**
 - EN: I'd still be very glad of an introduction to your publisher. What would be easiest for you: a short mail from you, or may I write to her myself and mention your name?
-- RU: Мне по-прежнему очень хочется познакомиться с вашей издательницей. Как вам удобнее: написать ей пару строк или чтобы ей написали от меня со ссылкой на вас?
+- RU: Мне по-прежнему очень хочется познакомиться с вашей издательницей. Как вам удобнее: сами напишете ей пару строк или можно мне написать ей и сослаться на вас?
 - PL: Nadal bardzo mi zależy na kontakcie z Pani wydawczynią. Co będzie dla Pani najwygodniejsze: krótki mail od Pani czy mam napisać do niej i powołać się na Panią?
 
 **Instead of.** You probably forgot, but you promised to introduce me...
 
-**Where the sources differ.** Exactly What to Say recommends saying it for them ('I'm guessing you haven't got around to it yet?'), which lets them save face. But part of the intended effect is embarrassment, and in a cold text it can read as the same reproach that Business Writing with Heart and Деловая переписка warn against. We follow Business Writing with Heart and Деловая переписка.
+**Where the sources differ.** Exactly What to Say recommends saying it for them ('I'm guessing you haven't got around to it yet?'), which lets them save face, but also counts on some being embarrassed enough to make a new promise. Business Writing with Heart warns against making people feel guilty, Деловая переписка against accusing them of forgetting. Our decision: we follow these two, because in a cold text the line can read as a reproach.
+
+Cases: E0265, E0045.
 
 **Sources.** Business Writing with Heart; Деловая переписка (Telegram); Exactly What to Say. Evidence: assertion 3. Also called: Не пишите «Вы не забыли?», I'm Guessing You Haven't Got Around To.
 
@@ -794,7 +834,9 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Instead of.** As I warned you, your service is now cut off. Rgds
 
-**Where the sources differ.** Максим Ильяхов treats coldness as a tool of pressure, and Letters to His Son lets displeasure show as a cool hint; HBR Guide to Better Business Writing wants a civil tone even in the sternest letter, because hostility spoils the result. Never Split the Difference praises a no given in a hidden fashion; The Power of a Positive No and Getting to Yes keep the substance in full view. Our style: warm manner on every rung, the step and the no fully visible, no hints.
+**Where the sources differ.** Максим Ильяхов treats coldness as a tool of pressure, for example in a legal dispute, and Letters to His Son lets displeasure show as a cool hint; HBR Guide to Better Business Writing wants a civil tone even in the sternest letter, because hostility undermines the result. Never Split the Difference praises a no given in a hidden fashion, while Getting to Yes presses the problem as strongly as it supports the person. Our style: warm manner on every rung, the step and the no fully visible, no hints.
+
+Cases: E0907, E0366, E0102, E0951, E0103, E0365.
 
 **Sources.** The Power of a Positive No (3); Letters to His Son (letters on suaviter in modo) (2); Getting Past No; Thank You for Arguing (4th ed.); Crucial Accountability (3rd ed.); Business Writing with Heart; Never Split the Difference; Getting to Yes; HBR Guide to Better Business Writing; Максим Ильяхов (YouTube): Деловая переписка. Evidence: assertion 7, first-hand 5, anecdote 1. Also called: the more power, the more respect, be appropriately somber, the true fortiter in re, cognitive dissonance, дружелюбность как инструмент.
 
@@ -826,6 +868,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Instead of.** You MUST send someone IMMEDIATELY!
 
+See also T02.040, T13.116. Cases: E1283, E1282.
+
 **Sources.** Letters to His Son (letters on suaviter in modo) (2); Never Split the Difference; Thank You for Arguing (4th ed.). Evidence: assertion 2, first-hand 2. Also called: the choleric man, direct or assertive voice.
 
 > He may, possibly, by great accident, now and then succeed, when he has only weak and timid people to deal with; but his general fate will be, to shock offend, be hated, and fail.
@@ -854,6 +898,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Instead of.** I was wondering if we might perhaps have another look at the brakes at some point.
 
+Contradictions: R04 in RECONCILIATION.md.
+
 **Sources.** Talking from 9 to 5. Evidence: assertion 1. Also called: flexibility.
 
 > The moral is flexibility: Sticking to habit in the face of all challenges is not so smart if it ends up getting you killed.
@@ -879,6 +925,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 - PL: Wróćmy do faktów: eksport nadal nie działa przy plikach powyżej 50 MB, a nasz plik testowy dotarł do Państwa dopiero wczoraj. Czy pomogą nam Państwo ustalić, co się psuje?
 
 **Instead of.** I had expected more professional work. It is in your own interest to reply, and I am copying the board.
+
+Contradictions: R30 in RECONCILIATION.md. Cases: E1583, E0756, E0114.
 
 **Sources.** Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы». Evidence: anecdote 1.
 
@@ -938,9 +986,11 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 **Say.**
 - EN: Section 7 of the lease of 1 March says that boiler repairs are on the landlord's side, and the invoice for the repair came to me. Could you take it over by Friday?
 - RU: По пункту 7 договора аренды от 1 марта ремонт котла оплачивает арендодатель, а счёт за ремонт пришёл мне. Сможете принять его на себя до пятницы?
-- PL: Zgodnie z §7 umowy najmu z 1 marca naprawy kotła są po stronie wynajmującego, a faktura za naprawę przyszła do mnie. Czy mogą ją Państwo przejąć do piątku?
+- PL: Zgodnie z §7 umowy najmu z 1 marca za naprawy kotła płaci wynajmujący, a faktura za naprawę przyszła do mnie. Czy do piątku mogą ją Państwo przejąć?
 
 **Instead of.** This is against all the relevant regulations, and you know it perfectly well.
+
+See also T05.043. Cases: E0145, E0749.
 
 **Sources.** Getting to Yes (2); Complaint-letter guides; Getting Past No; Polish email and plain-language guides; Crucial Conversations. Evidence: assertion 3, first-hand 2, anecdote 1. Also called: cite the rules, use legitimate means, their criteria as a lever.
 
@@ -963,12 +1013,14 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Say.**
 - EN: I need the corrected certificate by 10 June, because without it the bank will stop my mortgage application. Could you please tell me what is still missing and who can issue it?
-- RU: Исправленная справка нужна мне до 10 июня: без неё банк остановит заявку на ипотеку. Подскажите, пожалуйста, чего ещё не хватает и кто может её выдать?
+- RU: Исправленная справка нужна мне до 10 июня: без неё банк приостановит рассмотрение заявки на ипотеку. Подскажите, пожалуйста, чего ещё не хватает и кто может её выдать?
 - PL: Poprawione zaświadczenie jest mi potrzebne do 10 czerwca, bo bez niego bank wstrzyma mój wniosek o kredyt. Czy może mi Pani napisać, czego jeszcze brakuje i kto może je wystawić?
 
 **Instead of.** YOUR OFFICE IS A DISGRACE and people like you are paid from my taxes!
 
-**Where the sources differ.** Текст по полочкам prefers a calm letter over an angry phone call with officials and support staff, while Difficult Conversations (T09.166) and Текст по полочкам (T09.166) move a conflict from text to a call. The relation decides: an office needs facts on paper, a person you work with needs your voice.
+**Where the sources differ.** With officials and support staff, Текст по полочкам prefers a calm letter to venting by phone; but when a conflict grows in writing, it suggests a short call (T09.166). Difficult Conversations (T09.166) moves an email conflict to a call or a meeting, with practically no exceptions. Our reading: an office needs facts on paper, a person you work with needs your voice.
+
+Contradictions: R22 in RECONCILIATION.md. Cases: E0382, E0562.
 
 **Sources.** Nonviolent Communication (3rd ed.); Complaint-letter guides; HBR Guide to Better Business Writing; Текст по полочкам. Evidence: first-hand 2, assertion 1, anecdote 1. Also called: politeness (one of the three Ps).
 
@@ -1052,6 +1104,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Instead of.** I expected more from a place with your prices.
 
+Cases: E1074, E1070, E1071.
+
 **Sources.** Setting the Table; Words That Work. Evidence: first-hand 1, assertion 1. Also called: gentle reminder.
 
 > whatever has gone wrong always comes as a “complete letdown” because the guests had arrived with such high expectations, and we’ve let them down. They’re correct to let us know.
@@ -1080,6 +1134,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Instead of.** Thanks, but that isn't enough.
 
+Cases: E0495.
+
 **Sources.** The Black Swan Group (YouTube); Never Split the Difference. Evidence: first-hand 1, anecdote 1.
 
 > “That is a very generous offer given your budget limits, but I am not sure how that would help us achieve a great reception for the alums in the region,”
@@ -1105,6 +1161,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 - PL: Na naszej ulicy o remoncie mówi się głównie przez zastawione wejścia. Chcemy to zmienić razem z Państwem: my drukujemy tablice, Państwo otwierają jedno przejście w soboty. Czy możemy spotkać się we wtorek?
 
 **Instead of.** You are destroying our businesses and we will not stay silent.
+
+Cases: E1076, E1077.
 
 **Sources.** Setting the Table. Evidence: first-hand 1. Also called: embrace them instead.
 
@@ -1140,6 +1198,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Instead of.** The May invoice has a wrong price, could you correct it?
 
+See also T10.095, T10.094, T07.040, T03.027. Contradictions: R24 in RECONCILIATION.md. Cases: E0129, E0131.
+
 **Sources.** Crucial Accountability (3rd ed.) (3); Crucial Conversations (2). Evidence: assertion 5. Also called: CPR (content, pattern, relationship), Groundhog Day, recent over right.
 
 > The first time something happens, it’s an incident. The second time it might be coincidence. The third time, it’s a pattern.
@@ -1167,6 +1227,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 - PL: Rozumiem, w takim śniegu nikt by nie dojechał. Martwi mnie co innego: od marca to czwarta spóźniona dostawa. Czy kryje się za tym coś większego?
 
 **Instead of.** You always have an excuse.
+
+See also T07.039. Cases: E0216, E0149, E0148, E0147, E0218, E1534.
 
 **Sources.** Crucial Accountability (3rd ed.); Crucial Conversations; Difficult Conversations. Evidence: anecdote 2, assertion 1. Also called: Be Persistent.
 
@@ -1198,6 +1260,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Instead of.** Your invoices were wrong in January, February, March and April.
 
+See also T10.032. Cases: E0286, E0242, E0637, E1267, E1266, E1272.
+
 **Sources.** Thank You for Arguing (4th ed.); Getting Past No; Difficult Conversations; Новые правила деловой переписки. Evidence: anecdote 2, first-hand 1, assertion 1. Also called: reframe from past wrongs to future remedies, switch to the future.
 
 > “How are we going to keep this from happening again?” That’s switching to the future.
@@ -1223,6 +1287,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 - PL: Ostatnie cztery dostawy dotarły po 11 i za każdym razem dwie osoby czekały na budowie. Co zrobiliby Państwo na moim miejscu i co możemy zmienić, żeby to się nie powtarzało?
 
 **Instead of.** This is the fourth time. When will you finally learn to be on time?
+
+Cases: E0236.
 
 **Sources.** Difficult Conversations. Evidence: assertion 1. Also called: Ask Their Advice.
 
@@ -1279,10 +1345,12 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Say.**
 - EN: The change in the project team is troubling me, and I'd like to talk it over with you. Would you have fifteen minutes tomorrow?
-- RU: Меня беспокоит изменение в составе проекта, и мне хочется обсудить это с вами. Найдётся ли у вас завтра пятнадцать минут?
+- RU: Меня беспокоят изменения в команде проекта, и мне хочется обсудить это с вами. Найдётся ли у вас завтра пятнадцать минут?
 - PL: Martwi mnie zmiana w zespole projektu i zależy mi na rozmowie z Panią. Czy znajdzie Pani jutro piętnaście minut?
 
 **Instead of.** We need to talk. You know what about.
+
+See also T12.064. Cases: E0081, E0084, E0083, E0082, E0146.
 
 **Sources.** Business Writing with Heart. Evidence: first-hand 1.
 
@@ -1307,10 +1375,12 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Say.**
 - EN: Four of our last five meetings were cancelled on the day, and each one cost me a paid hour; you may see it differently, but this doesn't work for me. Could we agree on two days' notice, and that from June a later cancellation is billed?
-- RU: Четыре из последних пяти встреч отменились в тот же день, и каждая стоила мне оплачиваемого часа; возможно, вы видите это иначе, но мне так не подходит. Можем договориться, что предупреждаем за два дня, а более поздняя отмена с июня оплачивается?
+- RU: Четыре из последних пяти встреч были отменены в тот же день, и каждая стоила мне оплачиваемого часа; возможно, вы видите это иначе, но меня это не устраивает. Можем договориться, что предупреждаем за два дня, а более поздняя отмена с июня оплачивается?
 - PL: Cztery z ostatnich pięciu spotkań zostały odwołane tego samego dnia i każde kosztowało mnie płatną godzinę; może widzą to Państwo inaczej, ale mnie to nie odpowiada. Czy możemy ustalić dwa dni uprzedzenia, a od czerwca opłatę za późniejsze odwołanie?
 
 **Instead of.** Enough is enough! I've put up with this for far too long.
+
+Cases: E0244.
 
 **Sources.** Difficult Conversations. Evidence: assertion 1. Also called: clarify consequences.
 
@@ -1338,6 +1408,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Instead of.** I hope you've had time to think about your behaviour.
 
+Cases: E0735, E1253, E0166.
+
 **Sources.** Текст по полочкам. Evidence: assertion 1.
 
 > Не доказать свою правоту, не обвинить в чем-либо коллег, не объяснить их поведение, а именно пригласить к сотрудничеству.
@@ -1363,6 +1435,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 - PL: To dla mnie zaskoczenie i myślę, że mam inne zdanie. Zanim napiszę więcej: co doprowadziło Pana do tej decyzji?
 
 **Instead of.** Interesting. Fine. Whatever you think is best.
+
+Cases: E0225.
 
 **Sources.** Difficult Conversations. Evidence: assertion 1.
 
@@ -1396,6 +1470,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Instead of.** (cc: your manager) I'd like to know why I still don't have an answer from you.
 
+See also T11.001, T01.052. Cases: E0126, E0125, E0417, E1257, E0405.
+
 **Sources.** Business Writing with Heart (2); Crucial Accountability (3rd ed.); Difficult Conversations. Evidence: anecdote 2, assertion 2.
 
 > The instant there’s more than one person on the thread, there is an audience, and the person is more likely to think about saving face rather than fixing problems.
@@ -1423,6 +1499,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 - PL: 2 i 15 maja do właściciela mieszkania nr 9 trafiły moje wiadomości o szczekaniu między północą a trzecią i nic się nie zmieniło. Czy administracja może porozmawiać z nim w tym tygodniu?
 
 **Instead of.** He is a horrible person, everybody in the building hates him, do something at last.
+
+Contradictions: R30 in RECONCILIATION.md. Cases: E0179, E0114.
 
 **Sources.** Crucial Conversations; The Power of a Positive No. Evidence: assertion 1, first-hand 1. Also called: third side.
 
@@ -1452,7 +1530,9 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Instead of.** (cc: director) As you can see, I'm still waiting.
 
-**Where the sources differ.** Polish email and plain-language guides advises forwarding quietly to a superior when they should know. Our style is more open: a step upwards is stated as a plain fact.
+**Where the sources differ.** If someone higher needs to know, Polish email and plain-language guides advise forwarding the message to them separately instead of putting them in copy. Our style is more open: a step upwards is stated to the reader as a plain fact.
+
+Contradictions: R30 in RECONCILIATION.md. Cases: E0783.
 
 **Sources.** Polish email and plain-language guides; HBR Guide to Better Business Writing. Evidence: assertion 2.
 
@@ -1477,10 +1557,12 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Say.**
 - EN: A short summary for you: today I wrote to Marek about the two missed handovers and asked for a fixed hour. He has until Thursday to answer.
-- RU: Коротко для вас: сегодня Мареку ушло моё письмо о двух пропущенных передачах смены с просьбой назначить постоянное время. Ответ жду до четверга.
-- PL: Krótko do Pani wiadomości: dziś poszła do Marka moja wiadomość o dwóch pominiętych przekazaniach zmiany, z prośbą o stałą godzinę. Na odpowiedź czekam do czwartku.
+- RU: Коротко для вас: сегодня Марек получил от меня письмо о двух пропущенных передачах смены с просьбой назначить постоянное время. Ответ жду до четверга.
+- PL: Krótko do Pani wiadomości: Marek dostał dziś ode mnie wiadomość o dwóch pominiętych przekazaniach zmiany, z prośbą o stałą godzinę. Na odpowiedź czekam do czwartku.
 
 **Instead of.** (bcc: boss) Marek, this stays between us.
+
+Cases: E0015.
 
 **Sources.** Business Writing with Heart; HBR Guide to Better Business Writing. Evidence: anecdote 1, assertion 1. Also called: bcc.
 
@@ -1534,9 +1616,11 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 **Say.**
 - EN: The backup has not run since 2 May, so a server crash today would cost us two weeks of orders. I propose the second drive for 400 a year; can you approve it by tomorrow?
 - RU: Резервное копирование не работает со 2 мая: если сервер сегодня упадёт, мы потеряем заказы за две недели. Предлагаю второй диск за 400 в год; сможете согласовать до завтра?
-- PL: Kopia zapasowa nie działa od 2 maja, więc awaria serwera kosztowałaby nas dziś zamówienia z dwóch tygodni. Proponuję drugi dysk za 400 rocznie; czy może Pan to zatwierdzić do jutra?
+- PL: Kopia zapasowa nie działa od 2 maja, więc awaria serwera kosztowałaby nas dziś zamówienia z dwóch tygodni. Proponuję drugi dysk za 400 zł rocznie; czy może Pan to zatwierdzić do jutra?
 
 **Instead of.** I just wanted to flag that we have a serious problem with the backup.
+
+See also T05.195, T07.058. Cases: E0248, E0368.
 
 **Sources.** Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: assertion 1.
 
@@ -1561,10 +1645,12 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Say.**
 - EN: Monday's report is waiting for the sales data from Adam's team; I asked on the 3rd, 7th and 10th. Could you help me get the file by Thursday noon?
-- RU: Отчёт к понедельнику ждёт данных по продажам от команды Адама; мои запросы были 3-го, 7-го и 10-го. Поможете получить файл до полудня четверга?
-- PL: Poniedziałkowy raport czeka na dane sprzedażowe od zespołu Adama; moje prośby poszły 3, 7 i 10 czerwca. Czy może mi Pani pomóc zdobyć ten plik do czwartku w południe?
+- RU: Отчёт к понедельнику ждёт данных по продажам от команды Адама; мои запросы были 3-го, 7-го и 10-го. Поможете получить файл в четверг до полудня?
+- PL: Poniedziałkowy raport czeka na dane sprzedażowe od zespołu Adama; moje prośby poszły 3, 7 i 10 czerwca. Czy może mi Pani pomóc zdobyć ten plik do czwartku do południa?
 
 **Instead of.** Adam is lazy and simply doesn't care about the team.
+
+See also T06.044. Contradictions: R30 in RECONCILIATION.md.
 
 **Sources.** Dr. Grace Lee (YouTube). Evidence: assertion 1. Also called: supporting structure, situation - behaviour - impact.
 
@@ -1591,6 +1677,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 - PL: Nowy system rezerwacji zajmuje nam około godziny dziennie. Na razie nie proszę o żadne działanie, chcę tylko, żeby Pan o tym wiedział przed poniedziałkowym spotkaniem.
 
 **Instead of.** This new system is driving all of us crazy.
+
+Cases: E1204, E0196, E0576, E1201.
 
 **Sources.** Talking from 9 to 5. Evidence: research 1. Also called: ritual complaining.
 
@@ -1646,6 +1734,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Instead of.** By the way, the night shift is a nightmare, but never mind.
 
+Cases: E0248.
+
 **Sources.** Difficult Conversations. Evidence: assertion 1. Also called: hit-and-run conversation.
 
 > First, on process, it’s crucial when dealing with a difficult boss not to do a hit-and-run conversation. You must schedule time on your boss’s calendar.
@@ -1672,6 +1762,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 - RU: С 5 по 16 августа трое из нас в отпуске, и на срочные вопросы клиентов отвечать некому. Сможет ли Марек взять горячую линию на эти две недели?
 - PL: Od 5 do 16 sierpnia trzy osoby mają urlop i na pilne pytania klientów nie będzie komu odpowiadać. Czy Marek może przejąć infolinię na te dwa tygodnie?
 
+See also T07.001, T07.053. Cases: E1187.
+
 **Sources.** Talking from 9 to 5. Evidence: anecdote 1. Also called: white knight method (its opposite).
 
 > This attracts attention, whereas making sure the problems don’t arise in the first place is likely to go unnoticed—and unrewarded.
@@ -1693,10 +1785,12 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Say.**
 - EN: I still don't think this reading is right: yesterday the meter showed 4 bar, today it shows 9. Could we check it before we go on?
-- RU: По-прежнему думаю, что это показание неверно: вчера прибор показывал 4 бара, сегодня 9. Давайте проверим, прежде чем продолжать?
+- RU: По-прежнему думаю, что это показание неверно: вчера прибор показывал 4 бара, сегодня 9. Можем проверить его, прежде чем продолжать?
 - PL: Nadal uważam, że ten odczyt się nie zgadza: wczoraj było 4 bary, dziś jest 9. Czy możemy to sprawdzić, zanim pójdziemy dalej?
 
 **Instead of.** Well, maybe you're right. You know better.
+
+Cases: E1167.
 
 **Sources.** Talking from 9 to 5. Evidence: research 1.
 
@@ -1776,6 +1870,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Instead of.** It's a long story, so I'll start from the first meeting...
 
+Cases: E0865, E0866.
+
 **Sources.** Пиши, сокращай 2025. Evidence: assertion 1.
 
 > сначала в общем, потом в частности. И частности сначала текущие, потом хронологические, потом про будущее. Вроде сложно, но для отчета нужно именно так.
@@ -1803,8 +1899,10 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Say.**
 - EN: On the phone today I was told that the water damage isn't covered. Could you send me this decision and the reason for it by email by Friday?
-- RU: Сегодня по телефону мне сообщили, что ущерб от протечки не покрывается. Сможете до пятницы прислать это решение и его причину по электронной почте?
+- RU: Сегодня по телефону мне сообщили, что ущерб от протечки страховка не покрывает. Сможете до пятницы прислать мне это решение с обоснованием по электронной почте?
 - PL: W dzisiejszej rozmowie telefonicznej padła informacja, że szkoda po zalaniu nie jest objęta ubezpieczeniem. Czy do piątku mogą mi Państwo przesłać mailem tę decyzję z uzasadnieniem?
+
+Contradictions: R22 in RECONCILIATION.md. Cases: E0108, E0056.
 
 **Sources.** Complaint-letter guides (2). Evidence: first-hand 2. Also called: Paper trail.
 
@@ -1836,6 +1934,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Where the sources differ.** Complaint-letter guides climbs one level at a time. Complaint-letter guides knows the mass copy to all executives as a late tool that shows you are serious, but disputed even among advocates. Our style doesn't use it: one person with the authority, openly addressed.
 
+Contradictions: R30 in RECONCILIATION.md.
+
 **Sources.** Complaint-letter guides (2). Evidence: first-hand 2. Also called: appeals ladder, executive carpet bomb.
 
 > You’re not being difficult: often, only managers are authorized to make special changes to a reservation
@@ -1861,6 +1961,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 - PL: Odmówili Państwo wypłaty, bo szkodę zgłoszono po 14 dniach. W załączniku jest potwierdzenie mojego telefonu z trzeciego dnia. Czy na tej podstawie mogą Państwo ponownie rozpatrzyć sprawę?
 
 **Instead of.** I do not accept your answer. This is outrageous.
+
+See also T05.163.
 
 **Sources.** Complaint-letter guides. Evidence: first-hand 1. Also called: Persistence (one of the three Ps).
 
@@ -1920,6 +2022,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Instead of.** Crooks! A total nightmare!!! Avoid at all costs!
 
+Cases: E0877.
+
 **Sources.** Пиши, сокращай 2025; Difficult Conversations. Evidence: assertion 2.
 
 > Когда отзыв отвечает на вопросы о реальном использовании, он вполне может быть и негативным — и всё еще полезным.
@@ -1945,6 +2049,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 - PL: Proponujemy dodać do punktu 6 regulaminu szkoły jedno zdanie: „Zakaz nie dotyczy urządzeń używanych ze względów medycznych”. Czy można je poddać pod głosowanie 12 czerwca?
 
 **Instead of.** We strongly protest against this absurd rule!
+
+Cases: E0933, E0932.
 
 **Sources.** The Power of a Positive No. Evidence: anecdote 1.
 
@@ -1972,7 +2078,7 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 - RU: 1. О повреждении сообщили вовремя. Ваше подтверждение датировано 3 мая, а по полису на это даётся семь дней.
 - PL: 1. Szkoda została zgłoszona w terminie. Państwa potwierdzenie ma datę 3 maja, a polisa daje na to siedem dni.
 
-**Where the sources differ.** Words That Work likes a bold, numbered 'jury trial' layout. Our style keeps bullets for data and never lists arguments in everyday mail, so this is only for formal claims and appeals.
+Cases: E1399, E0733.
 
 **Sources.** Words That Work. Evidence: assertion 1. Also called: enumeration.
 
@@ -2004,11 +2110,13 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 **Say.**
 - EN: On 3 May we agreed that the roof would be closed by the 15th, and rain is still coming in. If there is no date by Thursday, another roofer will cover it on Friday.
 - RU: 3 мая мы договорились, что крышу закроют к 15-му, а дождь по-прежнему попадает внутрь. Если до четверга даты не будет, в пятницу её закроет другой кровельщик.
-- PL: 3 maja ustaliliśmy, że dach będzie zamknięty do 15 maja, a woda nadal dostaje się do środka. Jeżeli do czwartku nie będzie terminu, w piątek zabezpieczy go inny dekarz.
+- PL: 3 maja ustaliliśmy, że do 15 maja dach będzie szczelny, a woda nadal dostaje się do środka. Jeżeli do czwartku nie będzie terminu, w piątek zabezpieczy go inny dekarz.
 
 **Instead of.** Pay immediately or you'll hear from our lawyers and we'll terminate the contract.
 
-**Where the sources differ.** The Power of a Positive No and Crucial Accountability keep the last step out of the message until its turn comes; Difficult Conversations (T07.073) and Getting Past No (T07.073) want the prospect of leaving named honestly and early. What decides: pressure steps are named one at a time, but a decision to leave that you have really made is told while they can still change it.
+**Where the sources differ.** The Power of a Positive No names only the next small step, not the last one, and Getting Past No doesn't mention a lawyer or a manager while softer options may still work. Difficult Conversations (T07.073) wants you to say honestly and early enough what you may do if nothing changes, so that the other side isn't ambushed when you finally leave. Our reading: name pressure steps one at a time, but tell a real decision to leave while they can still change it.
+
+Contradictions: R29 in RECONCILIATION.md. Cases: E0306, E0943.
 
 **Sources.** The Power of a Positive No (2); Getting Past No; Crucial Accountability (3rd ed.). Evidence: anecdote 2, first-hand 1, assertion 1. Also called: minimum power necessary, repeat, educate, deploy, intermediate and ultimate plans, when to use discipline.
 
@@ -2035,10 +2143,12 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Say.**
 - EN: I'm counting on the payment by Friday. If it isn't there by then, I'll pause the work on Monday and take it up again on the day the money arrives.
-- RU: Рассчитываю на оплату до пятницы. Если её не будет, в понедельник работы приостанавливаются и возобновятся в день поступления денег.
+- RU: Рассчитываю на оплату до пятницы. Если её не будет, в понедельник я приостановлю работы и возобновлю их в день поступления денег.
 - PL: Liczę na wpłatę do piątku. Jeśli jej nie będzie, w poniedziałek wstrzymam prace i wznowię je w dniu, w którym pieniądze wpłyną na konto.
 
 **Instead of.** We will be forced to take appropriate steps.
+
+See also T07.077, T07.074, T06.066. Contradictions: R09, R29 in RECONCILIATION.md. Cases: E0901, E0076.
 
 **Sources.** The Power of a Positive No (2); The Next Conversation; Complaint-letter guides; Never Split the Difference; Pre-Suasion; Business Writing with Heart. Evidence: assertion 2, anecdote 2, first-hand 2, research 1. Also called: add the consequence, four questions of a threat.
 
@@ -2065,10 +2175,12 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Say.**
 - EN: The deposit of 1,500 was due on 30 September and hasn't arrived. We both want to close this properly: on which day will you transfer it?
-- RU: Залог 1500 должен был вернуться 30 сентября и пока не пришёл. Думаю, нам обоим важно спокойно закрыть этот вопрос: какого числа вы его переведёте?
+- RU: Залог, 1500, нужно было вернуть до 30 сентября, но он пока не пришёл. Думаю, нам обоим важно спокойно закрыть этот вопрос: какого числа вы его переведёте?
 - PL: Kaucja 1500 zł miała wrócić do 30 września i jeszcze nie dotarła. Obu stronom zależy na spokojnym zamknięciu sprawy: którego dnia zrobi Pan przelew?
 
 **Instead of.** If I don't get my money back, I will see you in court.
+
+Contradictions: R29 in RECONCILIATION.md. Cases: E0111.
 
 **Sources.** Complaint-letter guides; Crucial Conversations. Evidence: first-hand 1, assertion 1.
 
@@ -2098,6 +2210,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Instead of.** This is to inform you that we moved to another provider yesterday.
 
+See also T08.096. Contradictions: R29 in RECONCILIATION.md. Cases: E0306.
+
 **Sources.** Difficult Conversations; Getting Past No. Evidence: assertion 2. Also called: walkaway alternative, unilateral power.
 
 > Indeed, a warning can be more effective than actually using your BATNA—since your alternative may loom larger in your opponent’s imagination than it will in reality.
@@ -2121,10 +2235,12 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Say.**
 - EN: As announced on 3 June, the electrician from [company] started work this morning.
-- RU: Как мы и писали 3 июня, сегодня утром к работе приступил электрик из [компания].
+- RU: Как мы и писали 3 июня, сегодня утром к работе приступил электрик из компании [название].
 - PL: Zgodnie z wiadomością z 3 czerwca dziś rano pracę rozpoczął elektryk z firmy [nazwa].
 
 **Instead of.** OK, but this is really the very last time I'm extending it.
+
+See also T07.071, T07.077. Cases: E0525.
 
 **Sources.** The Next Conversation; Words That Work. Evidence: assertion 2. Also called: follow through, say what you mean and mean what you say.
 
@@ -2184,6 +2300,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Where the sources differ.** Пиши, сокращай 2025 wants no friendly phrases at this stage, so that all human contact is gone. Our style keeps the same calm, courteous tone on every rung; only the precision grows.
 
+Cases: E0907.
+
 **Sources.** Пиши, сокращай 2025. Evidence: assertion 1.
 
 > Например, нужно показать серьезность намерений в досудебной претензии, чтобы оппонент был уверен, что вы пойдете в суд.
@@ -2208,6 +2326,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 - I plan to warn one employee for being late, though two others do the same.
 
 **Instead of.** Next time I'll really cancel, I mean it this time.
+
+See also T07.071, T07.074. Cases: E0951, E0426, E0514, E0186, E1045, E1385.
 
 **Sources.** The Next Conversation; The Power of a Positive No; Crucial Accountability (3rd ed.). Evidence: assertion 3. Also called: calling your shot, deploy your Plan B.
 
@@ -2239,7 +2359,9 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Instead of.** It's too late for excuses. You leave me no choice.
 
-**Where the sources differ.** The sources are split on strength: Pre-Suasion reports that in health data frightening messages generally beat mild ones, and that trouble comes when the fear is high and no way out is given. Think Fast, Talk Smart prefers the loss frame. Our style stays calm: a real risk is named once, always with its way out.
+**Where the sources differ.** Pre-Suasion reports that in health data frightening messages generally beat mild ones, and that trouble comes when the fear is high and no way out is given. Think Fast, Talk Smart says that losses stick in memory more than gains, but names the loss once and keeps the rest positive. Thank You for Arguing and Never Split the Difference warn against threats, because they take away the reader's choice. Our style stays calm: a real risk is named once, always with its way out.
+
+Contradictions: R29 in RECONCILIATION.md. Cases: E0972, E1307, E1283, E1346, E1222.
 
 **Sources.** Thank You for Arguing (4th ed.) (3); Getting Past No; Never Split the Difference; Pre-Suasion; Think Fast, Talk Smart (podcast). Evidence: assertion 4, research 2, first-hand 1. Also called: the power paradox, argumentum ad baculum, framing effect / loss aversion, paradox of power.
 
@@ -2266,12 +2388,14 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Say.**
 - EN: The grant closes on 30 June, and without a signed contract the money goes back to the fund. I don't see a way around that date - do you?
-- RU: Грант закрывается 30 июня, и без подписанного договора деньги вернутся в фонд. Я не вижу, как обойти эту дату, - а вы?
-- PL: Grant zamyka się 30 czerwca i bez podpisanej umowy pieniądze wrócą do funduszu. Nie widzę sposobu, żeby ominąć tę datę - a Pan?
+- RU: Грант закрывается 30 июня, и без подписанного договора деньги вернутся в фонд. Я не вижу, как обойти этот срок, - а вы?
+- PL: Dotacja wygasa 30 czerwca i bez podpisanej umowy pieniądze wrócą do funduszu. Nie widzę sposobu, żeby obejść ten termin - a Pan?
 
 **Instead of.** Anyone who skips the check will face consequences.
 
-**Where the sources differ.** Getting to Yes and Getting Past No describe what the situation brings and avoid announcing what you will do; The Next Conversation (T07.071) and The Power of a Positive No (T07.071) name your own step. What decides is who causes the consequence: if it follows by itself, describe it; if it is your decision, say so openly as 'I will' with a day, and don't dress it up as fate.
+**Where the sources differ.** Getting to Yes describes consequences that follow regardless of your will, and Getting Past No says what will happen, not what you will do to them. The Next Conversation (T07.071) and The Power of a Positive No (T07.071) name your own next step, though not as a punishment. Our reading: if the consequence follows by itself, describe it; if it is your decision, say so openly as 'I will' with a day, and don't dress it up as fate.
+
+See also T08.126. Contradictions: R29 in RECONCILIATION.md. Cases: E0143, E0947, E0352, E0948, E0305, E1388.
 
 **Sources.** Crucial Accountability (3rd ed.) (2); Getting Past No; Getting to Yes; The Power of a Positive No; Words That Work. Evidence: assertion 3, first-hand 2, research 1. Also called: warnings vs. threats, natural vs imposed consequences, from crime to public safety, don't turn consequences into threats.
 
@@ -2300,6 +2424,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 - PL: Od 1 czerwca dostarczamy towar tylko po przedpłacie. Wiem, że zima była dla kawiarni trudna; mogę zaproponować rozłożenie zaległych 2400 zł na cztery raty. Czy to pomoże?
 
 **Instead of.** You brought this on yourself, so deliveries are stopped.
+
+Cases: E0420, E0123, E1296.
 
 **Sources.** Getting Past No; Crucial Accountability (3rd ed.). Evidence: assertion 1, anecdote 1. Also called: An ounce of conciliation for every ounce of power.
 
@@ -2331,6 +2457,8 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Instead of.** You haven't finished the hallway, so you can forget about any recommendation from us.
 
+Cases: E0426, E0352, E0947, E0950, E0900, E0571.
+
 **Sources.** The Power of a Positive No (2); Getting to Yes; Living Nonviolent Communication; Nonviolent Communication (3rd ed.). Evidence: assertion 3, first-hand 1, anecdote 1. Also called: protective use of force, positive power, logical consequences.
 
 > But Plan B is not punishment. It is not an outlet for your frustration and anger.
@@ -2354,10 +2482,12 @@ Admitting your own part makes most everyday complaints easier to accept. Where m
 
 **Say.**
 - EN: Without an agreement this month, the house goes into a third winter with that roof, and the surveyor put the damage at 40,000 a year for both of us. How do you see it?
-- RU: Если мы не договоримся в этом месяце, дом третью зиму простоит с такой крышей, а оценщик назвал 40 000 убытка в год для нас обоих. Как вы это видите?
-- PL: Bez porozumienia w tym miesiącu dom wejdzie z tym dachem w trzecią zimę, a rzeczoznawca ocenił stratę na 40 000 rocznie dla nas obojga. Jak Pani to widzi?
+- RU: Если мы не договоримся в этом месяце, дом третью зиму простоит с такой крышей, а эксперт оценил наш общий ущерб в 40 000 в год. Что вы об этом думаете?
+- PL: Bez porozumienia w tym miesiącu dom wejdzie z tym dachem w trzecią zimę, a rzeczoznawca oszacował straty obu stron na 40 000 zł rocznie. Jak Pani to widzi?
 
 **Instead of.** You'll see what it costs you. You'll come crawling back.
+
+See also T08.089. Cases: E0358, E0276, E0296, E0327.
 
 **Sources.** Getting Past No (2); Getting to Yes. Evidence: assertion 2, first-hand 1. Also called: use power to educate.
 

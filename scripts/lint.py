@@ -91,6 +91,11 @@ RULES = {
         (r"rozumiem (Państwa|Pana|Pani) (uczuc|frustr|emoc)", "e", "cheap empathy; name the concrete effect"),
         (r"\bczy\b[^.?!\n]{3,90}\blub\b[^.?!\n]*\?", "w", "in an either-or question use 'czy', not 'lub'"),
         (r"\b(prosze|dziekuje|wiadomosc|mogliby panstwo|panstwo|czesc|dzien|zalaczni\w+|jesli|byc|sie|pozniej|rowniez|wiec)\b", "w", "Polish letters missing"),
+        (r"\b(otwart\w+ (faktur|spraw|kwesti|termin|punkt|rachun)\w*|(faktur|spraw|kwesti|termin|punkt|rachun)\w* (jest|są|pozostaje|pozostają) (wciąż |nadal |jeszcze )?otwart\w+)", "w", "calque of 'open': 'nieopłacona', 'do ustalenia pozostaje'"),
+        (r"\bpotrzebuj[ęe]\w* (\w+ )?\w+(ać|eć|ić|yć)\b", "w", "calque of 'I need to': 'chcę', 'muszę'"),
+        (r"\b(będ\w+|mieć|mam|potrzebuj\w+|działa\w*|dostępn\w+|ważn\w+) [^.?!\n]{0,30}\bdo (jutra|poniedz\w+|wtorku|środy|czwartku|pi[ąa]tku)\b", "w", "with a state 'do' means 'until': for a deadline write 'najpóźniej w ...'"),
+        (r"\b(wysokie|krótkie|późne) uprzedzeni\w+|za krótkim uprzedzeniem", "w", "'uprzedzenie' reads as prejudice: 'z krótkim wyprzedzeniem'"),
+        (r"\bSzanown\w+ (Panie|Pani) (?!Dyrektor|Prezes|Doktor|Profesor|Mecenas|Redaktor|Kierowni|Magist|Inżynier|Rektor|Dziekan)[A-ZŁŚŻ][a-ząćęłńóśźż]+", "w", "'Szanowny' doesn't go with a name: 'Dzień dobry, Panie Janie'"),
         (r"\b(robicie|macie|możecie|jesteście|wiecie|chcecie|wasz\w*)\b", "w", "slips out of the Państwo form"),
     ],
     "en": [
@@ -114,6 +119,8 @@ RULES = {
         (r"доброго времени суток|заранее (спасибо|благодар)|приносим извинения за (достав|неудоб)", "w", "пустой штамп"),
         (r"\bя? ?понимаю (ваши|вашу) (чувства|эмоции|разочар)", "e", "дешевая эмпатия; назовите конкретное последствие"),
         (r"в связи с (тем|вышеизлож)|настоящим (уведомл|сообща)|вышеуказанн|осуществ\w+|данн(ый|ая|ое|ые|ого|ом|ой|ым|ых) (письм|вопрос|документ|ситуац)|является|в целях|на предмет", "w", "канцелярит"),
+        (r"\b(открыт\w* сч[её]т\w*|сч[её]т\w* (ещ[её] )?открыт\w*|открыт\w* риск\w*)", "w", "калька с «open»: «счет не оплачен»"),
+        (r"как вы это видите", "w", "калька: «что вы об этом думаете?»"),
         (r"\bпочему вы\b", "w", "«почему вы» звучит как обвинение"), (r"как можно (скорее|быстрее)|\bсрочно\b", "w", "назовите дату и причину"),
     ],
 }

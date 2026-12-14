@@ -14,6 +14,48 @@
 - **08.11** Show that you understood by restating their point, then join yours with "and". A fair paraphrase plus a real question makes the writer look more reasonable, with the ... - `chapters/08-no-and-boundaries.md` lines 53-57
 - **07.3** Name one exact number, as your own fact. "Our budget is 6,400" can't be argued with; "this is above the market" can. Give it a short reason and real arithmetic; never ... - `chapters/07-money-negotiation.md` lines 19-21
 
+## Canon (114 entries touch this situation; the most important)
+
+- **T09.024** Give one true reason, then stop (core): A no needs a reason, and one is enough. Find the intention behind all your reasons, put it in one honest sentence and leave the rest out.
+- **T09.035** Say the no, then what you can do (core): Put the limit in the first line, once and plainly. Spend the rest of the message on how the person can still get what they came for.
+- **T09.049** Acknowledge, then repeat the same no (core): When they press after your no, neither give in nor attack. Say one fresh line about what they just told you, then repeat the limit in nearly the same words, without new reasons.
+- **T09.011** Give the no one plain sentence, warmth around it (core): Wrap a refusal in real warmth, but let the decision stand alone in one sentence that nobody can take for a yes or a maybe. The warmth goes before and after it, never over it.
+- **T09.012** Build it as yes - no - yes (core): Build a refusal or a house rule in three moves: what you are protecting, the limit as a plain fact, a proposal that could work for both. Start from what you are for, not from what is wrong ...
+- **T09.014** End the no with a real next chance (core): After a refusal come closer instead of stepping back: limit the no to this case and close with one sincere line about good cooperation ahead.
+- **T09.025** Give the no in your own name (core): When you decided it, say that you decided it and why, and write it yourself. Don't hide behind 'policy', 'management', 'I have to', colleagues or hints.
+- **T09.036** Ask how it could work within your limit (core): As a first answer to a demand you can't meet, name your real limit or the missing fact and ask one 'how' or 'what' question about it.
+- **T09.013** Send the no as soon as you know (core): Once you have decided, send a clear no the same day. A prompt no is kinder than silence, 'I'll think about it' or 'maybe later'.
+- **T09.015** Say 'not now' only if later is real (core): If only the timing is wrong, say so: what fits, what stands in the way now, when you will speak again. If the answer will never be yes, don't write 'maybe later'.
+- **T07.027** The harder the letter, the fuller the courtesy (core): When you oppose, refuse, warn or announce something serious, raise your courtesy above its usual level, from the greeting to the sign-off, even if they don't deserve it. Courtesy concedes ...
+- **T10.036** Bad news in the first lines, in one sentence (core): Put the bad news in the first lines, in one clear sentence of its own. Then come the factual reason, what it means for them and one sincere warm line. Heavy news gets its own message.
+- **T04.091** Before you refuse, ask what the request is for (core): People ask for a particular solution without naming the problem. Before you say no, ask what it would make possible for them, then offer something within your limits that covers it, or give ...
+- **T09.026** Write 'we can't' for a true constraint: If something concrete really stops you, word the refusal as something you are not able to give and name that constraint at once. Avoid 'denied', 'refused', 'rejected', and don't make an ...
+- **T08.054** Refuse a price warmly, without a new number: Turn down a price with thanks, a short 'sorry' and your limit as a plain fact. No counteroffer, no long justification.
+- **T08.101** Hand the impossible demand back as a question: When they want more for the same money or expect you to carry on under impossible conditions, don't refuse yet. State the facts and ask how it is supposed to work.
+- **T09.019** Put one short cushion before a firm line: Before a firm line put one short true cushion: 'I'm afraid', 'I'm sorry, this will be disappointing' or a line about their effort. The firm line itself stays unsoftened.
+- **T09.027** Let a rule both sides accept decide: When you decide against someone, show how the decision follows from a rule, an agreement or a precedent that binds both of you, not from your will.
+- **T09.028** Say whom the rule protects, not 'it's our policy': When you refuse an exception, explain what the rule protects, for them too or for everybody, and add a way that is open. 'Policy' alone is not a reason.
+- **T09.040** Can't do it all? Let them choose what comes first: When somebody's demands exclude each other, say calmly that not everything fits, name the limit, and ask which of the things comes first.
+- **T09.179** End without a deal, with the door open: If you decline or walk away, give the reason they can respect, state your choice in one short sentence, and leave them glad to hear from you next time.
+- **T01.049** Say what you protect, not who is wrong: Build the firm sentence around the need or the people you are protecting, not around what is wrong with the reader or the request.
+- **T04.096** Say 'this will be difficult for us' before any no: Announce the difficulty early and mildly, and invite a joint solution, before you refuse anything.
+- **T08.055** Haggling goes on? Let your no get firmer in steps: While terms are still being discussed, refuse in steps, each a little more direct, so that the final no surprises nobody. Your position stays the same from the first step.
+
+## Cases
+
+- E0907 Churchill declares war as an obedient servant (A): Put the hard decision into one sentence that can't be misread, and leave greeting, thanks and closing in the full form you'd use with this person on a good day. - `data/cases/T07.md` lines 325-349
+- E0487 The second no that brought 3,346 euros (A): Thank them for exactly the step they took, say that the sum is still more than you can pay, and stop. No figure of yours, no remark about theirs, no life story. - `data/cases/T08.md` lines 463-486
+- E0069 The professor whose excuses the student kept solving (A): Before you send a refusal, read your reason as an eager person would: can it be solved? If so, and you would still say no, it is the wrong reason. Write the no itself ... - `data/cases/T09.md` lines 29-52
+- E0062 The driver's licence ordered on an "I'll think about it" (A): If you already know the answer, don't say "I'll think about it". Write the no the same day, before the other side books, orders or pays. One reason about yourself is ... - `data/cases/T09.md` lines 77-100
+- E1246 Ten minutes and a glass of water saved Olga (A): When an offer offends you, ask what the person who passed it on was trying to achieve. Refuse the conditions with facts he can forward, and add one or two versions you ... - `data/cases/T09.md` lines 197-220
+- E0454 A million dollars, and how do I know he's alive? (A): When someone demands something big at once, don't say yes or no. Ask calmly how you can do it while one specific thing is missing, and name that thing. Stay with it when ... - `data/cases/T09.md` lines 221-244
+- E0379 Same 30 percent, once as rebuke, once as offer (A): When you can't meet a number, write the one you can meet as a finished offer: amount, quantity, next step. Say that it is the most anyone gets only if it is true. - `data/cases/T09.md` lines 269-292
+- E0001 The student who wanted a different first assignment (A): Keep the rule, but first find out what the person wanted behind the request, and give that wish its own place and time. Explain the rule by what it does for the others, ... - `data/cases/T09.md` lines 317-343
+- E0067 Three times no to Dave, and the door stays open (A): Let them change the argument as often as they like, and keep your condition word for word. Concede what is true in one line, repeat the condition and what happens once ... - `data/cases/T09.md` lines 344-367
+- E0237 Henry tells his boss: I'm going (A): When talking is exhausted, give the one reason that limits your no to this case, say the decision in a short final sentence and stop. Add one concrete thing that you ... - `data/cases/T09.md` lines 1214-1237
+- E0055 Four candidates chosen, and no verdict on you (A): Reject with thanks, how you decided, the decision and a wish, and judge the person in neither direction. Match the channel to what they have invested: papers get a ... - `data/cases/T10.md` lines 561-585
+- E0597 The only guest who ordered the cream soup (A): Say no with the true reason, also if it is money. Then answer the need behind the complaint: two or three substitutes, each with a word on how close it comes to what ... - `data/cases/T10.md` lines 755-778
+
 ## Where in the books
 
 - *Business Writing with Heart*, 12 - Say No Clearly and Courageously: `data/books/business-writing-with-heart.md` lines 3172-3499
@@ -41,7 +83,7 @@
 - *Setting the Table*, CHAPTER 11 - The Virtuous Cycle of Enlightened Hospitality: `data/books/setting-the-table.md` lines 1626-1851
   - Before sending a reply, check whether it sounds like an agent who makes things happen or a gatekeeper who keeps people out. (P2625, line 1692)
 
-## Examples
+## Short examples
 
 - E0001 (before-after; Business Writing with Heart) A student asks his teacher to let him change the first assignment to suit himself. She wants to keep the requirement without killing his initiative. Lesson: The requirement is equally firm in both versions; the second one thanks, gives the reason and makes room for his wish.
 - E0002 (before-after; Business Writing with Heart) Two readers unsubscribe from a free newsletter and leave a comment for the author. Lesson: Leaving a service needs no verdict: a reason about yourself and one kind word keep the door open.
@@ -57,39 +99,6 @@
 - E0918 (before-after; The Power of a Positive No) A customer asks for a customized product the company will not make. Lesson: The reason is a benefit shared by all customers, and the question keeps the talk on solving their problem.
 - E1054 (before-after; Setting the Table) A caller wants a table at eight and there is none. Lesson: Both are honest about the limit, but the second shows someone looking for a solution on the reader's behalf. (The 'before' line is the book's example of what guests are ...
 - E1106 (before-after; Слово живое и мертвое) A fiancee writes off an engagement after thinking it over. Lesson: A final decision can be both clear and human: two verbs, no participle, no abstract 'circumstances'.
-
-## Principles
-
-- P0037 (Business Writing with Heart) When you decline after someone invested time in you, thank them anyway, give one factual reason and say what would make it a yes.
-- P0099 (Business Writing with Heart) Turn someone down with thanks, a short account of the process, the decision, and good wishes, without judging them in either direction.
-- P0100 (Business Writing with Heart) A clear no is better for the other side than silence.
-- P0102 (Business Writing with Heart) Make the no impossible to misread: write 'I cannot' or 'my answer is no', not a fact from which the reader must conclude it.
-- P0103 (Business Writing with Heart) Give the real reason for a no, not a convenient excuse that can be solved.
-- P0437 (Difficult Conversations) When you have to say no, do not let discomfort about your own image make you hint at a reconsideration that will not happen.
-- P0994 (HBR Guide to Better Business Writing) Put a refusal between genuine positive elements: good note, reason, what you can do.
-- P0996 (HBR Guide to Better Business Writing) Do not overexplain a no or bad news.
-- P1105 (Living Nonviolent Communication) When you cancel or refuse, do not pile up reasons: a long justification is heard as an attack.
-- P1160 (Magic Words) If the reader controls the constraint that blocks their request, spell it out and let them choose which of the two things matters more.
-- P1458 (Nonviolent Communication (3rd ed.)) When you refuse or enforce something, own the decision and give your reason instead of hiding behind 'I have to' or 'it's the policy'.
-- P1549 (Новые правила деловой переписки) Do not hide behind colleagues, management or competence limits when you decline or pass something on.
-- P2163 (The Power of a Positive No) Build a refusal as a sandwich of Yes - No - Yes: what you are protecting, the clear limit, then a proposal that could work for both.
-- P2181 (The Power of a Positive No) Explain a refused exception by the value the standard gives the other side too, not by 'policy'.
-- P2183 (The Power of a Positive No) Decide first whether you will say No; only then think about how to say it.
-- P2196 (The Power of a Positive No) Word a refusal so that it cannot be heard as a rejection of the person: say No to the request and Yes to the person.
-- P2210 (The Power of a Positive No) Build a refusal in three steps: affirm what you are protecting (Yes!), state the limit (No), then propose an alternative (Yes?), with a respectful line before and after.
-- P2229 (The Power of a Positive No) Keep the explanation of a No short and never pad it with invented excuses.
-- P2233 (The Power of a Positive No) The more important the relationship, the more personal and careful the No should be.
-- P2237 (The Power of a Positive No) Use 'not now' to soften a No only when a later yes is really possible.
-- P2244 (The Power of a Positive No) You may leave the word No out, but the reader must still be unable to mistake it for a yes or a maybe.
-- P2246 (The Power of a Positive No) Open a different door, never the one you have just closed.
-- P2278 (The Power of a Positive No) Prepare one short anchor phrase for your no and reuse it every time the pressure returns.
-- P2279 (The Power of a Positive No) Strip a refusal to its essentials, because every extra reason is something the other side can argue with.
-- P2304 (The Power of a Positive No) Give a clear no quickly instead of stalling.
-- P3760 (Author talks: Berger, Rogers, Ury) Do not wrap a refusal so politely in thanks and appreciation that the reader takes it for a yes, especially a reader from a more direct culture.
-- P4096 (Максим Ильяхов (YouTube): Деловая переписка) Follow a 'no' with what has to happen for it to become a 'yes'.
-- P4254 (Think Fast, Talk Smart (podcast)) When you have to voice disagreement, use HEAR: hedge, emphasise agreement, acknowledge, reframe to the positive.
-- P0450 (Difficult Conversations) In bad news, show that you understand their view and say in the same breath that the decision is final.
-- P1220 (Never Split the Difference) Answer a demand you cannot meet with an open how/what question instead of a refusal, so the other side has to work on your obstacle.
 
 ## Lines
 

@@ -36,7 +36,9 @@ Two smaller disputes: an intriguing subject line raises open rates in newsletter
 
 **Instead of.** Subject: Documents
 
-**Where the sources differ.** Form: Новые правила деловой переписки and Максим Ильяхов start with the verb, Деловая переписка and Текст по полочкам with the project, Science of People writes the whole request as a sentence. All agree on the content: what, action, day. Put the project first when the reader runs many matters with you, the verb first when it is one task in a shared project.
+**Where the sources differ.** The sources differ in form: for a task, Новые правила деловой переписки and Максим Ильяхов start with the verb; Деловая переписка and Текст по полочкам start with the project; Science of People writes the whole request or conclusion as a sentence. On the content they largely agree: what, which action, by when. Our reading: put the project first when the reader runs many matters with you, the verb first when it is one task in a shared project.
+
+Cases: E1578, E0591, E0755, E1590, E0588.
 
 **Sources.** Текст по полочкам (2); Новые правила деловой переписки; Деловая переписка (Telegram), pictures; Science of People (YouTube); Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы»; HBR Guide to Better Business Writing. Evidence: assertion 5, first-hand 2. Also called: Тема письма, big idea subject line.
 
@@ -62,12 +64,14 @@ Two smaller disputes: an intriguing subject line raises open rates in newsletter
 
 **Say.**
 - EN: Subject: No hot water at 8 Park Street on Thursday, 1 October, 11:00-18:00
-- RU: Тема: В четверг, 1 октября, с 11:00 до 18:00 не будет горячей воды, Парковая, 8
+- RU: Тема: Парковая, 8: в четверг, 1 октября, с 11:00 до 18:00 не будет горячей воды
 - PL: Temat: Brak ciepłej wody w czwartek, 1 października, 11:00-18:00, ul. Parkowa 8
 
 **Instead of.** Subject: ATTENTION! You won't believe what your building has planned...
 
-**Where the sources differ.** Science of People recommends an intriguing subject because curiosity gets mails opened, and Smart Brevity wants the line as provocative as accuracy allows; Новые правила деловой переписки, Пиши, сокращай 2025 and Words That Work want it plain. Science of People's evidence is the open rate of the author's own newsletter, and Новые правила деловой переписки allows fun exactly there. A letter with a matter in it: plain.
+**Where the sources differ.** Science of People offers an intriguing subject as an alternative, because curiosity gets mails opened, and Smart Brevity, though against jokes and riddles, wants the line as provocative as accuracy allows. Новые правила деловой переписки, Пиши, сокращай 2025 and Words That Work want it plain. The evidence of Science of People is the open rate of the author's own newsletter, and a newsletter with a warm audience is where Новые правила деловой переписки allows fun too. Our decision: a letter with a matter in it gets a plain subject.
+
+Cases: E0842.
 
 **Sources.** Пиши, сокращай 2025 (2); Текст по полочкам; Smart Brevity; Новые правила деловой переписки; Science of People (YouTube); Words That Work; Thank You for Arguing (4th ed.). Evidence: assertion 5, first-hand 2, research 1. Also called: Полезный заголовок, the tease, go for dopamine.
 
@@ -97,7 +101,9 @@ Two smaller disputes: an intriguing subject line raises open rates in newsletter
 
 **Instead of.** Subject: Follow-up
 
-**Where the sources differ.** Exactly What to Say advises against saying in the subject 'what's inside the box', so that the reader has a reason to open. That suits sales mail; to a supplier or an official a plain factual subject is clearer and easier to find, and here both can be had: their concern, named factually.
+**Where the sources differ.** Exactly What to Say advises against saying in the subject 'what's inside the box', so that the reader has a reason to open. Our reading: that suits sales mail; for a supplier or an official a plain factual subject is clearer and easier to find. Both can be had here: name their concern, factually.
+
+Cases: E1150, E0754.
 
 **Sources.** Science of People (YouTube); Exactly What to Say (YouTube); Writing for Busy Readers; Think Fast, Talk Smart (podcast); Business Writing with Heart; The Black Swan Group (YouTube). Evidence: first-hand 3, research 2, assertion 1. Also called: envelope, socially scripted subject line.
 
@@ -128,6 +134,8 @@ Two smaller disputes: an intriguing subject line raises open rates in newsletter
 
 **Instead of.** Subject: Question (attachment: Offer_final2.pdf)
 
+Cases: E0887, E1020.
+
 **Sources.** Новые правила деловой переписки (2); Максим Ильяхов (YouTube): Деловая переписка (2); Деловая переписка (Telegram); Polish email and plain-language guides; Текст по полочкам; The Sense of Style. Evidence: assertion 6, first-hand 2. Also called: информативность темы.
 
 > информативные темы это любые темы которые отвечают на вопрос что там внутри
@@ -156,6 +164,8 @@ Two smaller disputes: an intriguing subject line raises open rates in newsletter
 
 **Instead of.** Subject: You won't believe what we have for you
 
+Cases: E0962.
+
 **Sources.** Новые правила деловой переписки; Writing for Busy Readers; Magic Words. Evidence: assertion 2, research 1. Also called: clickbait, Не обманывать ожиданий.
 
 > Senders don’t just want recipients to open their emails, they want them to read them.
@@ -180,7 +190,7 @@ Two smaller disputes: an intriguing subject line raises open rates in newsletter
 **Say.**
 - EN: Subject: Weekend shifts from November: a proposal with three variants
 - RU: Тема: Смены в выходные с ноября: предложение с тремя вариантами
-- PL: Temat: Zmiany weekendowe od listopada: propozycja w trzech wariantach
+- PL: Temat: Praca w weekendy od listopada: propozycja w trzech wariantach
 
 **Instead of.** Subject: Protest of the production team against management's decision
 
@@ -211,6 +221,8 @@ Two smaller disputes: an intriguing subject line raises open rates in newsletter
 
 **Instead of.** Dear Marina, (her signature says Marianna)
 
+Cases: E0602, E1585, E0791.
+
 **Sources.** Новые правила деловой переписки (2); Деловая переписка (Telegram); Деловая переписка (Telegram), pictures; Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы». Evidence: first-hand 3, assertion 2. Also called: Внимание к имени.
 
 > Если имя непонятно, — лучше спросить, чем краснеть:
@@ -233,11 +245,13 @@ Two smaller disputes: an intriguing subject line raises open rates in newsletter
 - I need one thing from finance and another from legal in the same thread.
 
 **Say.**
-- EN: Anna, Mark, hello! Anna, could you send the September figures by Thursday? Mark, could you check the contract by Friday? Eva is in copy for information.
+- EN: Anna, Mark, hello! Anna, could you send the September figures by Thursday? Mark, could you check the contract by Friday? Eva is copied in for information.
 - RU: Анна, Марк, здравствуйте! Анна, сможете до четверга прислать цифры за сентябрь? Марк, сможете до пятницы проверить договор? Ева в копии для сведения.
-- PL: Pani Anno, Panie Marku, dzień dobry! Pani Anno, czy mogę prosić o dane za wrzesień do czwartku? Panie Marku, czy może Pan do piątku sprawdzić umowę? Pani Ewa jest w kopii do wiadomości.
+- PL: Pani Anno, Panie Marku, dzień dobry! Pani Anno, czy do czwartku mogę prosić o dane za wrzesień? Panie Marku, czy może Pan do piątku sprawdzić umowę? Pani Ewa jest w kopii do wiadomości.
 
 **Instead of.** Dear colleagues, somebody please send the figures.
+
+Cases: E0783, E0393, E0397, E0784.
 
 **Sources.** Деловая переписка (Telegram); Новые правила деловой переписки; Деловая переписка (Telegram), pictures. Evidence: assertion 3. Also called: Забудьте про обращение «Коллеги».
 
@@ -264,6 +278,8 @@ Two smaller disputes: an intriguing subject line raises open rates in newsletter
 - EN: How would you like me to address you in our mails?
 - RU: Подскажите, пожалуйста, как к вам лучше обращаться?
 - PL: Jak mogę się do Państwa zwracać w naszej korespondencji?
+
+Cases: E0661, E0796, E1585.
 
 **Sources.** Новые правила деловой переписки (2); Words That Work. Evidence: assertion 1, anecdote 1, first-hand 1. Also called: золотое правило.
 
@@ -316,10 +332,12 @@ Two smaller disputes: an intriguing subject line raises open rates in newsletter
 
 **Say.**
 - EN: I saw the oak staircase you restored at 14 Mill Street. Ours is from the same years: could you look at it in October and tell us whether it can be saved?
-- RU: У вас в работах есть дубовая лестница на Мельничной, 14. Наша тех же лет: сможете в октябре посмотреть её и сказать, можно ли её спасти?
+- RU: Среди ваших работ есть дубовая лестница на Мельничной, 14. Наша тех же лет: сможете в октябре посмотреть её и сказать, можно ли её спасти?
 - PL: Wśród Pana realizacji są dębowe schody przy Młyńskiej 14. Nasze są z tych samych lat: czy może Pan obejrzeć je w październiku i ocenić, czy da się je uratować?
 
 **Instead of.** Dear Mark, we are a dynamic company looking for partners.
+
+**The main entry for this idea is T12.011.**
 
 **Sources.** Текст по полочкам. Evidence: assertion 1. Also called: обратились по имени - пишите персонально.
 
@@ -348,6 +366,8 @@ Two smaller disputes: an intriguing subject line raises open rates in newsletter
 - PL: W czwartek spotkają się Państwo z Anną Berg (projekt), Piotrem Nowakiem (harmonogram) i Julią Stone (koszty).
 
 **Instead of.** On Thursday you will meet Dr Berg, Mr Novak and our Julia.
+
+Cases: E1209.
 
 **Sources.** Talking from 9 to 5 (2). Evidence: research 1, first-hand 1. Also called: symmetry of address.
 
@@ -400,7 +420,7 @@ Two smaller disputes: an intriguing subject line raises open rates in newsletter
 
 **Instead of.** Marta, I hope, Marta, that you can help me, Marta.
 
-**Where the sources differ.** Business Writing with Heart advises weaving the reader's name into a sentence; Never Split the Difference warns that overusing it smells of sales. Once is warm, several times is a technique.
+**Where the sources differ.** Business Writing with Heart puts the reader's name inside a sentence; Never Split the Difference uses it once, in the greeting, because overuse smells of a sales trick. Our reading: the place matters less than the number. Once is warm, several times is a technique.
 
 **Sources.** Business Writing with Heart; Never Split the Difference. Evidence: assertion 1, first-hand 1. Also called: the Chris discount.
 
@@ -459,7 +479,7 @@ Two smaller disputes: an intriguing subject line raises open rates in newsletter
 
 **Instead of.** Hiya, any news on my application? Cheers! (to the tax office)
 
-**Where the sources differ.** Максим Ильяхов holds that the register matters little, because respect shows in what the message does for the reader; The Sense of Style and Writing for Busy Readers hold that a wrong level colours the whole message. In practice they agree: the reader's level, the same care in the content. On the capital «Вы», Текст по полочкам (T02.022) keeps it for strictly formal letters, while Максим Ильяхов, Новые правила деловой переписки and Деловая переписка let the reader's habit decide. In an ongoing exchange follow what you see; in a first letter use the general rule.
+**Where the sources differ.** All tell you to match the reader, but Максим Ильяхов's webinar holds that the register matters less than the attitude behind it, while The Sense of Style says a wrong level colours the whole message and Writing for Busy Readers that it can come across as rude. On the capital «Вы», Текст по полочкам (T02.022) keeps it for strictly formal letters; the webinar, Новые правила деловой переписки and Деловая переписка go by what the reader is used to or prefers. Our decision: in an ongoing exchange follow what you see; in a first letter use the rule of Текст по полочкам.
 
 **Sources.** Новые правила деловой переписки (2); Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы» (2); The Sense of Style; Writing for Busy Readers; Деловая переписка (Telegram), pictures; Words That Work. Evidence: assertion 6, research 1, first-hand 1. Also called: formality vs correctness, Делать так, как удобно читателю.
 
@@ -489,7 +509,9 @@ Two smaller disputes: an intriguing subject line raises open rates in newsletter
 
 **Instead of.** Mr. Novak! (after two years of 'Hi Peter')
 
-**Where the sources differ.** Talking from 9 to 5 and Business Writing with Heart keep the form; the Polish guide (Polish email and plain-language guides (T02.025)) uses one step up in formality as a quiet sign that the matter is serious. What decides is whether you want to mark distance. If you want to go on working as before, change nothing; the facts and the day are firm enough.
+**Where the sources differ.** Talking from 9 to 5 and Business Writing with Heart keep the usual form of address; the Polish guides (T02.025) go one step up in formality to signal displeasure. Talking from 9 to 5 names what decides: change the form only if you intend to mark distance. Our reading: if you want to go on working as before, change nothing; the facts and the day are firm enough.
+
+Cases: E1208, E1096.
 
 **Sources.** Talking from 9 to 5; Business Writing with Heart. Evidence: anecdote 1, assertion 1.
 
@@ -519,7 +541,9 @@ Two smaller disputes: an intriguing subject line raises open rates in newsletter
 
 **Instead of.** Слушай, выручи по-дружески! (to somebody you are on «вы» with)
 
-**Where the sources differ.** Polish email and plain-language guides keeps the formal register even when a senior person writes casually; Talking from 9 to 5 (T02.012) (same form for everyone) advises mirroring. Rank decides: between equals mirror, upwards wait for a clear offer.
+**Where the sources differ.** The Polish guides keep the formal register even when a more senior person writes casually, because reducing the distance is that person's privilege. Talking from 9 to 5 (T02.012) advises using the same form they use for you, because a one-sided form puts somebody below. Our decision: between equals mirror, upwards wait for a clear offer.
+
+Cases: E0878, E0881, E1208.
 
 **Sources.** Новые правила деловой переписки; Polish email and plain-language guides. Evidence: assertion 2. Also called: Переходить на «ты».
 
@@ -549,6 +573,8 @@ Two smaller disputes: an intriguing subject line raises open rates in newsletter
 
 **Instead of.** Dear Ms Nowak, thank you for your message. Yes. Kind regards, [full signature]
 
+See also T12.041. Cases: E0601, E1294.
+
 **Sources.** Новые правила деловой переписки; Polish email and plain-language guides. Evidence: assertion 2.
 
 > Например, здороваться в каждом письме — лишнее, достаточно поздороваться с человеком один раз в день.
@@ -577,7 +603,9 @@ Two smaller disputes: an intriguing subject line raises open rates in newsletter
 
 **Instead of.** Hej! Piszę w sprawie decyzji podatkowej.
 
-**Where the sources differ.** On 'Dzień dobry': Piekot, Kubrak and Infor accept it in everyday relations, the Wrocław student guide bans it in official university mail (Polish email and plain-language guides). The kind of relation decides: working contact or official letter.
+**Where the sources differ.** The Polish sources differ on 'Dzień dobry': Piekot and Kubrak accept it, Infor accepts it for everyday, non-official relations, and the University of Wrocław guide forbids it in official letters from students to staff. Our reading: the kind of relation decides. Use it with a working contact, not in an official letter.
+
+See also T02.021. Cases: E0882.
 
 **Sources.** Polish email and plain-language guides (5). Evidence: assertion 5. Also called: Jak stopniować szacunek?, listel / mejl, Zasada hierarchii.
 
@@ -602,11 +630,13 @@ Szanowna Pani Mecenas!
 - My Polish mail begins with 'Szanowna Pani' and ends with 'Pozdrawiam serdecznie'.
 
 **Say.**
-- EN: With respect and best regards
-- RU: С уважением и наилучшими пожеланиями
-- PL: Z wyrazami szacunku i najlepszymi pozdrowieniami
+- EN: Dear Ms Nowak, (...) Kind regards
+- RU: Уважаемая Анна Сергеевна! (...) С уважением
+- PL: Szanowna Pani Dyrektor, (...) Z poważaniem
 
 **Instead of.** Szanowny Panie Dyrektorze, (...) Pozdrawiam
+
+See also T02.020, T13.190. Cases: E0884, E0885.
 
 **Sources.** Polish email and plain-language guides (3). Evidence: assertion 3. Also called: Zasada „ukłoń się lub przytul”.
 
@@ -633,6 +663,8 @@ Szanowna Pani Mecenas!
 - EN: Dear John, thank you for the drawings.
 - RU: Здравствуйте, Анна Сергеевна! Спасибо за чертежи.
 - PL: Dzień dobry, Pani Anno, dziękuję za rysunki.
+
+Cases: E0393.
 
 **Sources.** Текст по полочкам; Новые правила деловой переписки. Evidence: assertion 2. Also called: Приветствие.
 
@@ -675,7 +707,7 @@ Szanowna Pani Mecenas!
 
 **How.** First get the content right for this case: the reader's situation, the ask, the help you offer. Then add the usual greeting and sign-off and leave them alone.
 
-**Limits.** There are occasions where set phrases are unthinkable, such as grief.
+**Limits.** There are occasions where set phrases are unthinkable, such as grief. Ready phrases don't rescue a message written with contempt: use them only once the content fits this reader's case.
 
 **When.**
 - I've spent ten minutes looking for an original way to say hello to the supplier.
@@ -683,7 +715,7 @@ Szanowna Pani Mecenas!
 - I'm asking the landlord for a rent reduction and polishing the closing formula instead of the reason.
 - A colleague copies polite phrases from a guide and people still don't answer him.
 
-**Where the sources differ.** Максим Ильяхов argues against relying on ready-made phrases; Живой как жизнь recommends them for hello and goodbye. They agree on the order: templates for the frame only, after the content is specific to this case.
+See also T13.092. Cases: E1583, E1637.
 
 **Sources.** Живой как жизнь; Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы». Evidence: assertion 1, first-hand 1.
 
@@ -708,7 +740,7 @@ Szanowna Pani Mecenas!
 
 **Instead of.** Wielce Szanowni Państwo!
 
-**Where the sources differ.** Polish email and plain-language guides lets the form signal displeasure; Talking from 9 to 5 (T02.017) and Business Writing with Heart (T02.017) advise keeping the usual greeting when the content gets unpleasant. With somebody you want to go on working with as before, keep the form. The step up suits a letter that is meant to be official. In both cases the problem stands openly in the body.
+**Where the sources differ.** The Polish guides let a step up in formality signal displeasure; Business Writing with Heart (T02.017) keeps the same form of address also in unpleasant messages, and Talking from 9 to 5 (T02.017) changes it only to mark distance on purpose. Our decision: keep the form with somebody you want to go on working with as before, and step up in a letter that is meant to be official. In both cases say the problem openly in the body.
 
 **Sources.** Polish email and plain-language guides (2). Evidence: assertion 2. Also called: zasada długości, zasada powściągliwości.
 
@@ -742,7 +774,9 @@ Szanowna Pani Mecenas!
 
 **Instead of.** As you surely remember, when we first spoke in March about the kitchen, there were several factors that...
 
-**Where the sources differ.** Most members want the point first, always (Smart Brevity: the first sentence of an email always holds the news or the ask). Smart Brevity allows one sentence of lead-in, Writing for Busy Readers says to put it where this reader expects it, which is usually, but not everywhere, the top. What decides: does the reader already know the matter, and what do they expect.
+**Where the sources differ.** Most sources want the point first; Smart Brevity says so for every email, though it allows a sentence of lead-in when that serves the reader. Writing for Busy Readers puts the point where this reader expects it, which is usually, but not everywhere, the top. Our reading: ask two things, what this reader expects and whether they already know the matter.
+
+See also T05.028, T05.027. Contradictions: R01 in RECONCILIATION.md. Cases: E0838, E1138, E0586, E1409, E1529, E1140.
 
 **Sources.** On Writing Well (30th anniversary ed.) (2); Smart Brevity (2); Words That Work (2); Think Fast, Talk Smart (podcast) (2); HBR Guide to Better Business Writing; Dr. Grace Lee (YouTube); Science of People (YouTube); Writing for Busy Readers; Пиши, сокращай 2025. Evidence: first-hand 7, assertion 6. Also called: BLUF (bottom line up front), the lede, ONE big thing, delayed lead, hierarchy of facts.
 
@@ -771,6 +805,8 @@ Szanowna Pani Mecenas!
 - PL: Piszę w sprawie mieszkania nr 12 przy Ogrodowej 8 i naprawy okna, którą ustaliliśmy 3 marca.
 
 **Instead of.** Hi, so what is happening with that thing we discussed?
+
+Cases: E1032, E0374, E0713.
 
 **Sources.** The Sense of Style; Thank You for Arguing (4th ed.); On Writing Well (30th anniversary ed.); Magic Words. Evidence: research 2, first-hand 1, assertion 1. Also called: topic.
 
@@ -801,7 +837,9 @@ Szanowna Pani Mecenas!
 
 **Instead of.** Just to let you know, the domain is due for renewal.
 
-**Where the sources differ.** On Writing Well (T03.023) and On Writing Well (T03.023) say to leave a strong fact without comment. What decides is whether the reader can see the meaning unaided: nine days without heating needs no comment, 1.2 bar does.
+**Where the sources differ.** On Writing Well (T03.023) says to let a strong fact stand without explaining it, because readers are annoyed by being told what they can see; Words That Work wants the meaning added to every small fact or figure. Our reading: it depends on whether the reader can see the meaning unaided. Nine days without heating needs no comment, 1.2 bar does.
+
+See also T03.023, T05.169. Cases: E0585.
 
 **Sources.** Smart Brevity; Pre-Suasion; On Writing Well (30th anniversary ed.); Words That Work. Evidence: first-hand 2, assertion 2. Also called: Why it matters (Axiom), connect the dots.
 
@@ -832,7 +870,9 @@ Szanowna Pani Mecenas!
 
 **Instead of.** Six desks are still needed, and the driver didn't know anything. It was the May order, by the way.
 
-**Where the sources differ.** Polish email and plain-language guides puts the most important thing first, The Sense of Style put the known context first. A reader who knows the matter gets the news at once; a reader who doesn't, or has forgotten, needs one line of context before it.
+**Where the sources differ.** The Polish guides put the most important thing first; The Sense of Style and On Writing Well begin with what the reader already knows. Our reading: a reader who knows the matter gets the news at once; a reader who doesn't, or has forgotten, needs one line of context before it.
+
+See also T05.028. Contradictions: R01 in RECONCILIATION.md. Cases: E1031, E1024, E1043, E0692, E0694, E1026.
 
 **Sources.** The Sense of Style (4); On Writing Well (30th anniversary ed.) (2); Polish email and plain-language guides. Evidence: assertion 4, first-hand 2, research 1. Also called: Given, then new, Topic, then comment, curse of knowledge, a coherent text is a designed object.
 
@@ -857,10 +897,12 @@ Szanowna Pani Mecenas!
 
 **Say.**
 - EN: You will have the refund of 240 on your account by Thursday, 8 October. You don't need to do anything more.
-- RU: Возврат 240 поступит на ваш счёт до четверга, 8 октября. От вас больше ничего не требуется.
-- PL: Zwrot 240 zł będzie na Pani koncie do czwartku, 8 października. Nic więcej nie trzeba robić.
+- RU: Возврат, 240 злотых, поступит на ваш счёт до четверга, 8 октября. От вас больше ничего не требуется.
+- PL: Zwrot 240 zł będzie na Pani koncie najpóźniej w czwartek, 8 października. Nic więcej nie trzeba robić.
 
 **Instead of.** Our returns department has forwarded the case to accounting, where it is being processed.
+
+See also T03.086, T13.021. Cases: E0838.
 
 **Sources.** The Sense of Style; Words That Work. Evidence: assertion 2. Also called: professional narcissism.
 
@@ -890,6 +932,8 @@ Szanowna Pani Mecenas!
 
 **Instead of.** I have gathered some thoughts on the renovation below.
 
+**The main entry for this idea is T13.016.**
+
 **Sources.** Максим Ильяхов (YouTube): Деловая переписка (2); Пиши, сокращай 2025; Текст по полочкам; Polish email and plain-language guides. Evidence: assertion 4, first-hand 1. Also called: contract with the reader (договор / контракт с читателем), Streszczenie 'Krótko mówiąc'.
 
 > мы договорились с читателем о чём мы пишем что будет дальше и что мы от него ожидаем это так называемый договор с читателем
@@ -918,6 +962,8 @@ Szanowna Pani Mecenas!
 
 **Instead of.** Attached is the design.
 
+Cases: E0742, E1514.
+
 **Sources.** Пиши, сокращай 2025. Evidence: assertion 1. Also called: договор с читателем.
 
 > Необязательно договариваться сразу обо всем. Достаточно разобрать моменты, где у читателя могут быть неверные ожидания.
@@ -940,11 +986,13 @@ Szanowna Pani Mecenas!
 - HR asked me to circulate the holiday schedule, and it has one unpleasant change.
 
 **Say.**
-- EN: The new travel rules are attached. The main thing: hotels up to 120 per night, receipts within 7 days, taxis are no longer refunded. Questions: Anna Nowak, ext. 214.
-- RU: Во вложении новые правила командировок. Главное: гостиница до 120 в сутки, чеки в течение 7 дней, такси больше не оплачивается. Вопросы - Анне Новак, доб. 214.
-- PL: W załączniku nowe zasady delegacji. Najważniejsze: hotel do 120 za dobę, rachunki w ciągu 7 dni, taksówki nie są już zwracane. Pytania: Anna Nowak, wew. 214.
+- EN: The new travel rules are attached. The main thing: hotels up to 120 per night, receipts within 7 days, taxis are no longer reimbursed. Questions: Anna Nowak, ext. 214.
+- RU: Во вложении новые правила командировок. Главное: гостиница до 120 злотых в сутки, чеки в течение 7 дней, такси больше не оплачивается. Вопросы - Анне Новак, доб. 214.
+- PL: W załączniku nowe zasady delegacji. Najważniejsze: hotel do 120 zł za dobę, rachunki w ciągu 7 dni, kosztów taksówek już nie zwracamy. Pytania: Anna Nowak, wew. 214.
 
 **Instead of.** Dear colleagues, please familiarise yourselves with the attached document.
+
+Cases: E0784.
 
 **Sources.** Деловая переписка (Telegram), pictures. Evidence: assertion 1. Also called: Уведомление.
 
@@ -979,6 +1027,8 @@ Szanowna Pani Mecenas!
 
 **Instead of.** I hope this email finds you well. As everyone knows, safety is extremely important nowadays.
 
+See also T13.092. Cases: E1111, E1518.
+
 **Sources.** Exactly What to Say (YouTube); Think Fast, Talk Smart (podcast); Пиши, сокращай 2025; Слово живое и мертвое. Evidence: first-hand 2, assertion 1, anecdote 1. Also called: lazy pleasantries, Сразу к делу.
 
 > beginning an email with hope you are well everyone does that avoid it it's a cliche and it's implied hope you are well waste space particularly for those in a hurry reading on their phone
@@ -1002,12 +1052,14 @@ Szanowna Pani Mecenas!
 
 **Say.**
 - EN: I have a question about page 4 of the report: which months does the figure of 12,000 cover?
-- RU: У меня вопрос по странице 4 отчёта: за какие месяцы взята сумма 12 000?
+- RU: У меня вопрос по странице 4 отчёта: к каким месяцам относится сумма 12 000?
 - PL: Mam pytanie do strony 4 raportu: jakich miesięcy dotyczy kwota 12 000?
 
 **Instead of.** Sorry to bother you, this is probably a stupid question, but...
 
-**Where the sources differ.** Smart Brevity would cut every courteous run-up, also 'I know you are busy'. Максим Ильяхов (T02.041) and Максим Ильяхов (T02.041) (naming a bad moment first) defend one such line when the moment really is awkward: a holiday, a weekend, a long silence. What decides is whether the line names a real circumstance or only doubts yourself.
+**Where the sources differ.** Smart Brevity cuts 'sorry to bother you' and also 'I know you are busy'. Максим Ильяхов's talk «Деловая переписка» (T02.041) wants one such line when the moment really is awkward: a holiday, a weekend, a long silence. Our reading: keep the line if it names a real circumstance, cut it if it only doubts yourself.
+
+See also T05.060, T01.038, T02.041, T13.120. Cases: E0861, E0515.
 
 **Sources.** The Next Conversation (2); Crucial Conversations; Talking from 9 to 5; Dr. Grace Lee (YouTube); Smart Brevity. Evidence: assertion 4, research 2. Also called: throat-clearing, butterfinger buts (Charlotte Baker), hedged disagreement, Goldilocks test.
 
@@ -1029,9 +1081,9 @@ Szanowna Pani Mecenas!
 - My boss is on a trip and I need ten minutes with him about the budget.
 
 **Say.**
-- EN: Could we talk for ten minutes tomorrow about the holiday plan for December? Two people have the same week.
+- EN: Could we talk for ten minutes tomorrow about the holiday plan for December? Two people have asked for the same week.
 - RU: Сможем завтра минут десять поговорить о графике отпусков на декабрь? У двух человек совпала неделя.
-- PL: Czy możemy jutro porozmawiać dziesięć minut o grudniowych urlopach? Dwie osoby mają ten sam tydzień.
+- PL: Czy możemy jutro przez dziesięć minut porozmawiać o grudniowych urlopach? Dwie osoby wybrały ten sam tydzień.
 
 **Instead of.** We need to talk.
 
@@ -1063,7 +1115,9 @@ Szanowna Pani Mecenas!
 
 **Instead of.** I'm not accusing anybody, and please don't think this is a complaint, but...
 
-**Where the sources differ.** The Sense of Style would leave the topic out altogether; Never Split the Difference and The Black Swan Group name the bad impression openly. If the reader would not think of it, leave it out; if they almost certainly think it already, admit it in one short sentence.
+**Where the sources differ.** The Sense of Style would leave the denial out and say only what the message is; Never Split the Difference and The Black Swan Group name the bad impression openly. Our reading: if the reader would not think of it, leave it out; if they almost certainly think it already, admit it in one short sentence.
+
+Contradictions: R31 in RECONCILIATION.md. Cases: E1041, E1485, E1034, E1035.
 
 **Sources.** Never Split the Difference; The Sense of Style; The Black Swan Group (YouTube). Evidence: assertion 1, research 1, first-hand 1. Also called: the mental 'false' tag, label vs denial.
 
@@ -1093,10 +1147,12 @@ Szanowna Pani Mecenas!
 
 **Say.**
 - EN: On 2 September we agreed that the painting would start after the floors are done, and the floors were finished on Friday. Is that how you see it too?
-- RU: 2 сентября мы договорились, что покраска начнётся после полов, а полы закончили в пятницу. Вы видите это так же?
-- PL: 2 września ustaliliśmy, że malowanie zacznie się po podłogach, a podłogi są gotowe od piątku. Czy widzi Pan to tak samo?
+- RU: 2 сентября мы договорились, что покраска начнётся после полов, а полы закончили в пятницу. Всё верно, или с вашей стороны это выглядит иначе?
+- PL: 2 września ustaliliśmy, że malowanie zacznie się po skończeniu podłóg, a podłogi są gotowe od piątku. Czy z Pana strony wygląda to tak samo?
 
 **Instead of.** We need to clear up why you keep delaying everything.
+
+See also T13.024, T02.043, T09.129.
 
 **Sources.** Crucial Conversations; Exactly What to Say (YouTube). Evidence: assertion 2. Also called: share your facts, Opening, Fact, Question (OFQ).
 
@@ -1122,11 +1178,13 @@ Szanowna Pani Mecenas!
 **Say.**
 - EN: This morning two people worked on the scaffolding without harnesses; please confirm today that nobody goes up without one tomorrow. / Your team does the cleanest brickwork we've had here, and I want everyone to get home safely.
 - RU: Сегодня утром двое работали на лесах без страховки; подтвердите, пожалуйста, сегодня, что завтра без неё наверх никто не поднимется. / Такой аккуратной кладки, как у вашей бригады, у нас ещё не было, и мне важно, чтобы все вернулись домой целыми.
-- PL: Dziś rano dwie osoby pracowały na rusztowaniu bez szelek; proszę jeszcze dziś potwierdzić, że jutro nikt nie wejdzie na górę bez zabezpieczenia. / Tak starannej murarki jak Państwa ekipy jeszcze tu nie mieliśmy i zależy mi na tym, żeby wszyscy wracali do domu cali i zdrowi.
+- PL: Dziś rano dwie osoby pracowały na rusztowaniu bez szelek; proszę jeszcze dziś potwierdzić, że jutro nikt nie wejdzie na górę bez zabezpieczenia. / Tak starannie murującej ekipy jak Państwa jeszcze tu nie mieliśmy i zależy mi na tym, żeby wszyscy wracali do domu cali i zdrowi.
 
 **Instead of.** You're doing a fantastic job! There's just one tiny thing about the harnesses...
 
-**Where the sources differ.** Business Writing with Heart (T13.168) wants the first and the last line of every message to be positive; Business Writing with Heart (same author) and The Black Swan Group open with the issue. What decides is how serious it is: safety, money or a broken promise go first, an everyday matter may start warmly.
+**Where the sources differ.** Business Writing with Heart wants the first and the last line of a message to be positive (T13.168), but makes an exception itself: a serious or dangerous issue comes first. The Black Swan Group opens with the likely negatives and doesn't limit this to serious matters. Our decision: safety, money or a broken promise go first, an everyday matter may start warmly.
+
+See also T02.051, T02.046. Contradictions: R02 in RECONCILIATION.md. Cases: E0092.
 
 **Sources.** Business Writing with Heart; The Black Swan Group (YouTube). Evidence: assertion 1, anecdote 1. Also called: not the sandwich approach.
 
@@ -1152,12 +1210,14 @@ Szanowna Pani Mecenas!
 
 **Say.**
 - EN: It gets stuck at the signature: orders wait two days on average for Marek. Could Anna sign anything under 2,000 from Monday?
-- RU: Всё останавливается на подписи: заказы в среднем два дня ждут Марека. Может ли Анна с понедельника подписывать всё до 2000?
+- RU: Всё застревает на подписи: заказы в среднем два дня ждут Марека. Может ли Анна с понедельника подписывать всё до 2000 злотых?
 - PL: Wszystko zatrzymuje się na podpisie: zamówienia czekają na Marka średnio dwa dni. Czy od poniedziałku Anna może podpisywać te do 2000 zł?
 
 **Instead of.** You have been ignoring us for years, and I'm sick and tired of waiting.
 
-**Where the sources differ.** Difficult Conversations (T03.065) and Difficult Conversations (T03.065) want the frustration said plainly; Business Writing with Heart and Dr. Grace Lee put the situation in its place. Where a process or a thing can be fixed, write the situation; where the hurt itself is the issue, the feeling belongs in the message.
+**Where the sources differ.** Business Writing with Heart describes the situation instead of the anger, and Dr. Grace Lee says frustration by naming what gets in the way. Difficult Conversations (T03.065) wants frustration said plainly and calmly, and a feeling named when it is the real issue. Our reading: where a process or a thing can be fixed, write the situation; where the hurt itself is the issue, the feeling belongs in the message.
+
+See also T01.012, T07.028. Contradictions: R13 in RECONCILIATION.md. Cases: E0573, E1267, E0575, E0085, E0572.
 
 **Sources.** Nonviolent Communication (3rd ed.); Thank You for Arguing (4th ed.); Business Writing with Heart; Dr. Grace Lee (YouTube). Evidence: assertion 3, first-hand 1. Also called: articulate the friction, the three core issues: blame, values, choice.
 
@@ -1182,12 +1242,14 @@ Szanowna Pani Mecenas!
 
 **Say.**
 - EN: I know you are on holiday until Monday. This can't wait: the tax office needs the contract tomorrow. Which folder is it in?
-- RU: Знаю, что вы в отпуске до понедельника. Ждать не получается: договор нужен налоговой завтра. В какой он папке?
+- RU: Знаю, что вы в отпуске до понедельника. Но подождать не получится: договор нужен налоговой уже завтра. В какой он папке?
 - PL: Wiem, że do poniedziałku jest Pani na urlopie. To nie może czekać: urząd skarbowy potrzebuje umowy jutro. W którym jest folderze?
 
 **Instead of.** Hi! Quick question about the contract :)
 
-**Where the sources differ.** Smart Brevity (T02.035) would cut 'sorry to bother you' and 'I know you are busy' as throat-clearing. The difference: those fit any mail, while this line names one real circumstance and says whether the matter can wait.
+**Where the sources differ.** Smart Brevity (T02.035) would cut 'sorry to bother you' and 'I know you are busy' as throat-clearing. Our reading: those fit any mail, while this line names one real circumstance and says whether the matter can wait.
+
+See also T02.035, T05.082. Cases: E1570, E1549, E1551.
 
 **Sources.** Максим Ильяхов (YouTube): Деловая переписка (2); Текст по полочкам. Evidence: first-hand 2, assertion 1. Also called: Заметь контекст, проговори контекст, признание негативного контекста.
 
@@ -1209,13 +1271,15 @@ Szanowna Pani Mecenas!
 - I need to ask a client why her payment bounced, and we're on friendly terms.
 
 **Say.**
-- EN: This is a little awkward for me to raise. The 300 I lent you in April is still open; could you send it by the end of the month?
-- RU: Мне немного неловко об этом писать. Те 300, которые вы взяли у меня в апреле, пока не вернулись; сможете перевести их до конца месяца?
+- EN: This is a little awkward for me to raise. The 300 I lent you in April is still outstanding; could you send it by the end of the month?
+- RU: Мне немного неловко об этом писать. В апреле вы заняли у меня 300 злотых; сможете вернуть их до конца месяца?
 - PL: Trochę mi niezręcznie o tym pisać. Nadal czekam na zwrot 300 zł pożyczonych w kwietniu; czy może mi je Pan oddać do końca miesiąca?
 
 **Instead of.** I've been thinking for weeks about how to put this, and please don't take it the wrong way, but...
 
-**Where the sources differ.** The Sense of Style (T13.031) wants the sighs about a "complex and sensitive issue" deleted. The difference is length and subject: one line that owns your own awkwardness is fine, a preamble about how difficult the matter is costs attention.
+**Where the sources differ.** The Sense of Style (T13.031) wants complaints and apologies about a 'very complex and sensitive issue' deleted. Our reading: one line that owns your own awkwardness is something else and fine; a preamble about how difficult the matter is costs attention.
+
+Cases: E0777, E0335.
 
 **Sources.** Think Fast, Talk Smart (podcast). Evidence: first-hand 1.
 
@@ -1245,6 +1309,8 @@ Szanowna Pani Mecenas!
 
 **Instead of.** This message concerns the factors that influence our electricity costs.
 
+See also T02.038. Cases: E1006, E0976, E1008.
+
 **Sources.** The Sense of Style; Pre-Suasion; Magic Words. Evidence: assertion 1, first-hand 1, research 1. Also called: curiosity gap, mystery story.
 
 > The authors described a state of affairs that seemed perplexing and then invited the reader into the subsequent material as a way of dispatching the enigma.
@@ -1269,9 +1335,11 @@ Szanowna Pani Mecenas!
 **Say.**
 - EN: Two of the beams have to be replaced, and that takes a week longer than planned. The roof will be closed on 30 May; for every day after that we take 200 euros off the invoice.
 - RU: Две балки придётся заменить, это на неделю дольше, чем планировалось. 30 мая крыша будет закрыта; за каждый день после этой даты мы уменьшим счёт на 200 евро.
-- PL: Dwie belki trzeba wymienić i to potrwa tydzień dłużej, niż planowaliśmy. 30 maja dach będzie zamknięty; za każdy kolejny dzień odejmiemy od faktury 200 euro.
+- PL: Dwie belki trzeba wymienić i to potrwa tydzień dłużej, niż planowaliśmy. 30 maja dach będzie zamknięty; za każdy dzień po tej dacie odejmiemy od faktury 200 euro.
 
 **Instead of.** We are doing everything in our power to finish as soon as possible.
+
+Cases: E0208.
 
 **Sources.** Words That Work (2); Thank You for Arguing (4th ed.). Evidence: anecdote 1, assertion 1, first-hand 1. Also called: switch to the future, accountability and enforcement clause.
 
@@ -1334,7 +1402,9 @@ Szanowna Pani Mecenas!
 
 **Instead of.** I need the floor measurements by Thursday.
 
-**Where the sources differ.** Smart Brevity (T02.026) and Think Fast, Talk Smart (T02.026) put the point before any courtesy; Writing for Busy Readers allow one sentence before it, and Magic Words wants that sentence even when something has broken. Yes! 50 Scientifically Proven Ways to Be Persuasive (T02.051) (warmth can't cover an unsolved problem) and Business Writing with Heart (T02.039) and The Black Swan Group (T02.039) (issue first when it's serious) pull the other way. What decides: an everyday ask that could sound like an order gets the warm line first; where safety, money or a broken promise is at stake, the issue comes first and the warm line last.
+**Where the sources differ.** Smart Brevity (T02.026) and Think Fast, Talk Smart (T02.026) put the main point first, though Smart Brevity allows a sentence of lead-in; Writing for Busy Readers opens with one warm sentence where warmth is expected, and Magic Words does so even when there is a problem to solve. Yes! 50 Scientifically Proven Ways to Be Persuasive (T02.051) answers the matter first and adds the warm line after it; The Black Swan Group (T02.039) and, for serious issues, Business Writing with Heart (T02.039) keep it for the end. Our decision: an everyday ask that could sound like an order gets the warm line first; where safety, money or a broken promise is at stake, the issue comes first and the warm line last.
+
+See also T02.039. Contradictions: R02 in RECONCILIATION.md. Cases: E1409.
 
 **Sources.** Writing for Busy Readers (2); Talking from 9 to 5; Magic Words. Evidence: assertion 2, first-hand 1, research 1. Also called: trade-off between warmth and conciseness, connect, then solve.
 
@@ -1359,10 +1429,12 @@ Szanowna Pani Mecenas!
 
 **Say.**
 - EN: I still remember you coming in on a Saturday to find that one missing invoice. We found it in ten minutes, and it saved our audit.
-- RU: До сих пор помню, как вы приехали в субботу искать тот единственный счёт. Нашли за десять минут, и проверка прошла спокойно.
-- PL: Do dziś pamiętam, jak przyjechała Pani w sobotę szukać tej jednej faktury. Znalazła się w dziesięć minut i kontrola przeszła spokojnie.
+- RU: До сих пор помню, как вы приехали в субботу искать один-единственный потерявшийся счёт. Нашли за десять минут, и проверка прошла спокойно.
+- PL: Do dziś pamiętam, jak przyjechała Pani w sobotę szukać tej jednej brakującej faktury. Znalazła się w dziesięć minut i kontrola przeszła spokojnie.
 
 **Instead of.** I hope this email finds you well. Wishing you all the best and every success.
+
+**The main entry for this idea is T01.057.**
 
 **Sources.** Пиши, сокращай 2025; HBR Guide to Better Business Writing. Evidence: assertion 2.
 
@@ -1393,7 +1465,9 @@ Szanowna Pani Mecenas!
 
 **Instead of.** With reference to the telephone conversation held on the 6th of this month, I hereby wish to inform you...
 
-**Where the sources differ.** Новые правила деловой переписки wants a neutral context line instead of 'thanks for your time'; Polish email and plain-language guides recommends thanking. What decides is whether there is something real to thank for: a call or a report, yes; general attention, no. The Polish guides also differ on 'w nawiązaniu do rozmowy': Piekot puts it at the edge of correctness, Infor uses it in a model letter.
+**Where the sources differ.** Новые правила деловой переписки wants a short context line instead of thanks for the time; the Polish guides recommend linking by thanks for the last contact. Our reading: thank if there is something real to thank for, such as a call or a report, not for attention in general. The Polish guides also differ on 'w nawiązaniu do rozmowy': Piekot puts it at the edge of correctness, Infor uses it in a model letter.
+
+Cases: E0843.
 
 **Sources.** Polish email and plain-language guides (2); Новые правила деловой переписки. Evidence: assertion 3. Also called: Przywołanie ostatniego kontaktu, Rama relacyjna.
 
@@ -1417,11 +1491,13 @@ Szanowna Pani Mecenas!
 - The parent has written to us four times, and my reply starts with 'please describe the problem'.
 
 **Say.**
-- EN: In March you were looking for a smaller flat near your mother, with a lift. Two have come up since Monday; shall I send you the plans?
-- RU: В марте вы искали квартиру поменьше, рядом с мамой и с лифтом. С понедельника появились две такие; прислать вам планировки?
-- PL: W marcu szukała Pani mniejszego mieszkania blisko mamy, z windą. Od poniedziałku pojawiły się dwa takie. Czy przesłać plany?
+- EN: In March you were looking for a smaller flat with a lift, near your mother. Two have come up since Monday; shall I send you the plans?
+- RU: В марте вы искали квартиру поменьше, в доме с лифтом и недалеко от мамы. С понедельника появились две такие; прислать вам планировки?
+- PL: W marcu szukała Pani mniejszego mieszkania w budynku z windą, blisko mamy. Od poniedziałku pojawiły się dwa takie. Czy przesłać plany?
 
 **Instead of.** Hello, how can I help you?
+
+Cases: E1487, E1485, E1083.
 
 **Sources.** The Black Swan Group (YouTube). Evidence: first-hand 1. Also called: cold read.
 
@@ -1452,6 +1528,8 @@ Szanowna Pani Mecenas!
 
 **Instead of.** Dear residents, we kindly request your support.
 
+See also T05.030. Cases: E1617, E1436, E0998.
+
 **Sources.** Pre-Suasion (3); Think Fast, Talk Smart (podcast); Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: research 5. Also called: unity principle, implicit egoism, localism, unity, we is the shared me.
 
 > you're not just like them that is similar but you're of them you're one of them and in the boundaries of those we groups all resistance to influence declines
@@ -1474,9 +1552,11 @@ Szanowna Pani Mecenas!
 **Say.**
 - EN: The refund of 89 euros went out this morning and will be in your account by Thursday. Thank you for sending the photo, it let us find the fault in the whole batch.
 - RU: 89 евро мы вернули сегодня утром, деньги придут до четверга. Спасибо за фотографию: благодаря ей мы нашли дефект во всей партии.
-- PL: Zwrot 89 euro wyszedł dziś rano i będzie na Pani koncie do czwartku. Dziękuję za zdjęcie, dzięki niemu znaleźliśmy wadę w całej partii.
+- PL: Zwrot 89 euro wyszedł dziś rano i będzie na Pani koncie najpóźniej w czwartek. Dziękuję za zdjęcie, dzięki niemu znaleźliśmy wadę w całej partii.
 
 **Instead of.** Your satisfaction is our greatest joy, and we thank you warmly for your patience!
+
+See also T02.039. Contradictions: R02, R16 in RECONCILIATION.md. Cases: E1450.
 
 **Sources.** Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: research 1.
 
@@ -1498,6 +1578,8 @@ Szanowna Pani Mecenas!
 - I'm texting customers a reminder about the appointment and someone wants to add kind sentences.
 - The team is tired after the layoffs and I have to ask for their timesheets.
 - My mail to tenants about the meter check has three friendly lines and few replies.
+
+Cases: E1411, E1406, E1490, E1114.
 
 **Sources.** Writing for Busy Readers. Evidence: first-hand 1. Also called: The limits of less.
 
@@ -1527,7 +1609,9 @@ Szanowna Pani Mecenas!
 
 **Instead of.** Approved.
 
-**Where the sources differ.** Writing for Busy Readers (T02.052) (what warm lines cost) measured that extra warm sentences lower the response. Here there is no hard ask to weaken: the line belongs in routine contact, before you need anything.
+**Where the sources differ.** Writing for Busy Readers (T02.052) shows that warm lines have a price: a text message without its two empathy sentences got 6% more responses. It still keeps them where the relationship matters more than the speed of the answer. Our reading: routine contact is such a case, because there is no hard ask to weaken.
+
+Cases: E1164, E0755.
 
 **Sources.** Business Writing with Heart; Talking from 9 to 5. Evidence: first-hand 1, anecdote 1. Also called: small talk.
 
@@ -1552,10 +1636,12 @@ Szanowna Pani Mecenas!
 
 **Say.**
 - EN: Mr Novak, the form below is the standard one, but your answer to question 4, about the night deliveries, matters to us most. Thank you for taking the time - Eva
-- RU: Пётр Ильич, форма ниже стандартная, но от вас нам особенно важен ответ на вопрос 4, о ночных поставках. Спасибо, что уделяете этому время - Ева
-- PL: Panie Janie, formularz poniżej jest standardowy, ale od Pana najważniejsza jest dla nas odpowiedź na pytanie 4, o nocne dostawy. Dziękuję za poświęcony czas - Ewa
+- RU: Пётр Ильич, форма ниже стандартная, но от вас нам особенно важен ответ на вопрос 4, о ночных поставках. Спасибо за ваше время! Ева
+- PL: Panie Janie, formularz poniżej jest standardowy, ale od Pana najważniejsza jest dla nas odpowiedź na pytanie 4, o nocne dostawy. Dziękuję za poświęcony czas. Ewa
 
 **Instead of.** FWD: FWD: Annual survey - please complete
+
+Cases: E1439, E0099, E0438.
 
 **Sources.** Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: research 1.
 
@@ -1584,6 +1670,8 @@ Szanowna Pani Mecenas!
 - PL: Wciąż wspominam majowe popołudnie w Państwa warsztacie i stare prasy, które nam Państwo pokazali. A teraz zamówienie: czy mogą Państwo potwierdzić dostawę na 20 października?
 
 **Instead of.** Confirm delivery 20 October.
+
+Cases: E1456, E0095.
 
 **Sources.** Business Writing with Heart; Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: first-hand 1, research 1. Also called: informational and relational functions of communication.
 
@@ -1614,9 +1702,11 @@ Szanowna Pani Mecenas!
 **Say.**
 - EN: Thank you for moving the two charts to the front on Monday evening. The client understood the offer in five minutes and signed the same day.
 - RU: Спасибо, что в понедельник вечером вынесли два графика в начало. Клиент понял предложение за пять минут и подписал в тот же день.
-- PL: Dziękuję za przeniesienie dwóch wykresów na początek w poniedziałek wieczorem. Klient zrozumiał ofertę w pięć minut i podpisał ją tego samego dnia.
+- PL: Dziękuję, że w poniedziałek wieczorem przeniosła Pani te dwa wykresy na początek. Klient zrozumiał ofertę w pięć minut i podpisał ją tego samego dnia.
 
 **Instead of.** Thank you for everything, you are absolutely amazing!
+
+See also T11.051. Cases: E1643, E0042, E1262, E0621, E1533, E0574.
 
 **Sources.** Business Writing with Heart (3); Nonviolent Communication (3rd ed.) (2); Новые правила деловой переписки (2); Think Fast, Talk Smart (podcast); Thank You for Arguing (4th ed.); Dr. Grace Lee (YouTube); Words That Work; Живой как жизнь; On Writing Well (30th anniversary ed.). Evidence: first-hand 8, assertion 5. Also called: three components of appreciation, SBI for praise, compliments as judgments, being valued.
 
@@ -1647,6 +1737,8 @@ Szanowna Pani Mecenas!
 
 **Instead of.** Thx
 
+Cases: E1159.
+
 **Sources.** Business Writing with Heart (2); Smart Brevity; Talking from 9 to 5. Evidence: assertion 2, first-hand 1, anecdote 1. Also called: ritual thanks, brief does not mean brusque.
 
 > If you use Thanks at the end of your email, why not make it a sentence
@@ -1670,10 +1762,12 @@ Szanowna Pani Mecenas!
 
 **Say.**
 - EN: Thank you for starting on the repair on Sunday evening, right after my message. You had your family round the table, and we had heating again by ten.
-- RU: Спасибо, что взялись за ремонт в воскресенье вечером, сразу после моего сообщения. У вас был семейный ужин, а у нас к десяти снова появилось тепло.
+- RU: Спасибо, что взялись за ремонт в воскресенье вечером, сразу после моего сообщения. У вас был семейный ужин, а у нас к десяти снова было тепло.
 - PL: Dziękuję, że zajął się Pan naprawą w niedzielę wieczorem, od razu po mojej wiadomości. Miał Pan rodzinną kolację, a my o dziesiątej mieliśmy znowu ciepło.
 
 **Instead of.** Thank you for doing your job.
+
+Cases: E1540, E1261, E1260.
 
 **Sources.** Текст по полочкам; Максим Ильяхов (YouTube): Деловая переписка. Evidence: assertion 2.
 
@@ -1722,10 +1816,12 @@ Szanowna Pani Mecenas!
 
 **Say.**
 - EN: To the Gdynia warehouse team: you sent out 1,140 parcels in the week before Christmas, and not one came back with a wrong address. Thanks to you our customers had their presents on time.
-- RU: Команде склада в Гдыне: за неделю до Рождества вы отправили 1140 посылок, и ни одна не вернулась из-за ошибки в адресе. Благодаря вам подарки у наших покупателей были вовремя.
-- PL: Do zespołu magazynu w Gdyni: w tygodniu przed świętami wysłali Państwo 1140 paczek i żadna nie wróciła z powodu błędnego adresu. Dzięki Państwu nasi klienci mieli prezenty na czas.
+- RU: Команде склада в Гдыне: за неделю до Рождества вы отправили 1140 посылок, и ни одна не вернулась из-за ошибки в адресе. Благодаря вам наши покупатели получили подарки вовремя.
+- PL: Do zespołu magazynu w Gdyni: w tygodniu przed świętami wysłali Państwo 1140 paczek i żadna nie wróciła z powodu błędnego adresu. Dzięki Państwu nasi klienci dostali prezenty na czas.
 
 **Instead of.** Thanks everyone for everything!
+
+Cases: E1539, E0046.
 
 **Sources.** Максим Ильяхов (YouTube): Деловая переписка. Evidence: assertion 1. Also called: групповая идентификация.
 
@@ -1755,6 +1851,8 @@ Szanowna Pani Mecenas!
 
 **Instead of.** Выражаю Вам глубокую благодарность за проявленное внимание.
 
+Cases: E1103.
+
 **Sources.** Слово живое и мертвое. Evidence: first-hand 1.
 
 > В обычных же условиях мы *благодарим* друг друга – проще да и теплее.
@@ -1778,10 +1876,12 @@ Szanowna Pani Mecenas!
 
 **Say.**
 - EN: On average the timesheets come in on the 4th. To everyone who sends them by the 1st: thank you, because of you payroll can start on time.
-- RU: В среднем табели приходят 4-го числа. Всем, кто присылает их до 1-го: спасибо, благодаря вам расчёт зарплаты начинается вовремя.
-- PL: Średnio karty czasu pracy spływają 4. dnia miesiąca. Wszystkim, którzy przesyłają je do 1.: dziękuję, dzięki Państwu naliczanie płac rusza na czas.
+- RU: В среднем табели приходят 4-го числа. Всем, кто присылает их до 1-го, спасибо: благодаря вам расчёт зарплаты начинается вовремя.
+- PL: Karty czasu pracy spływają średnio czwartego dnia miesiąca. Wszystkim, którzy przesyłają je do pierwszego, dziękuję: dzięki Państwu naliczanie płac rusza na czas.
 
 **Instead of.** On average the timesheets are four days late. This has to change.
+
+Cases: E1437.
 
 **Sources.** Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: research 1. Also called: magnetic middle.
 
@@ -1815,7 +1915,9 @@ Szanowna Pani Mecenas!
 
 **Instead of.** Thanks in advance for your help!
 
-**Where the sources differ.** HBR Guide to Better Business Writing replaces it with a plain 'Thank you' at the end of the request and a second thanks afterwards; the others keep thanks for after the help and end with a question or the reason.
+**Where the sources differ.** HBR Guide to Better Business Writing objects only to 'in advance': it ends the request with a plain 'Thank you' and thanks again afterwards. Новые правила деловой переписки, Деловая переписка and Максим Ильяхов keep the thanks for after the help and end with a question, the reason for the date or why the help matters. Текст по полочкам makes the thanks conditional: 'we would be grateful if you could help'.
+
+Cases: E0621, E1542, E1344.
 
 **Sources.** HBR Guide to Better Business Writing; Новые правила деловой переписки; Деловая переписка (Telegram), pictures; Текст по полочкам; Максим Ильяхов (YouTube): Деловая переписка. Evidence: assertion 4, research 1. Also called: заранее спасибо.
 
@@ -1840,9 +1942,11 @@ Szanowna Pani Mecenas!
 **Say.**
 - EN: I didn't want any more time to pass without saying this: your advice in March about the lease spared us a whole year in the wrong shop. Thank you.
 - RU: Не хочу больше откладывать эти слова: ваш мартовский совет по аренде избавил нас от целого года в неподходящем помещении. Спасибо вам.
-- PL: Nie chcę, żeby minęło jeszcze więcej czasu bez tych słów: Pani marcowa rada w sprawie najmu oszczędziła nam całego roku w złym lokalu. Dziękuję.
+- PL: Nie chcę dłużej zwlekać z tymi słowami: Pani marcowa rada w sprawie najmu oszczędziła nam całego roku w niewłaściwym lokalu. Dziękuję.
 
-**Where the sources differ.** Business Writing with Heart wants thanks within a few days because waiting spoils it; HBR Guide to Better Business Writing and Think Fast, Talk Smart say it is never too late. Both lead to the same act: write today.
+**Where the sources differ.** Business Writing with Heart wants thanks within a few days, because thanks that wait for results turn into thanks plus an apology; HBR Guide to Better Business Writing and Think Fast, Talk Smart say it is never too late. Both lead to the same act: write today.
+
+See also T06.048. Cases: E0043.
 
 **Sources.** Business Writing with Heart (2); Nonviolent Communication (3rd ed.); HBR Guide to Better Business Writing; Think Fast, Talk Smart (podcast). Evidence: assertion 3, first-hand 2.
 
@@ -1868,9 +1972,11 @@ Szanowna Pani Mecenas!
 **Say.**
 - EN: Your recommendation worked: I start at the clinic on 1 October. Thank you for calling them yourself.
 - RU: Ваша рекомендация помогла: с 1 октября выхожу на работу в клинику. Спасибо, что сами им позвонили.
-- PL: Pana polecenie pomogło: od 1 października zaczynam pracę w klinice. Dziękuję, że sam Pan do nich zadzwonił.
+- PL: Pana rekomendacja pomogła: od 1 października zaczynam pracę w klinice. Dziękuję, że sam Pan do nich zadzwonił.
 
 **Instead of.** Thank you so much for the recommendation! By the way, could you also put me in touch with...
+
+See also T11.054, T11.052. Cases: E0010, E0043, E0012, E0044, E0013, E0014.
 
 **Sources.** Business Writing with Heart (2); Nonviolent Communication (3rd ed.). Evidence: assertion 3. Also called: say thank you without saying please.
 
@@ -1900,7 +2006,9 @@ Szanowna Pani Mecenas!
 
 **Instead of.** Thanks!
 
-**Where the sources differ.** Talking from 9 to 5 (T02.057) values a short closing 'thanks' as a ritual full stop and Nonviolent Communication (T02.064) says imperfect thanks beats none; Деловая переписка and Новые правила деловой переписки count the cost of one more mail. What decides: a closing line inside a needed message or a chat costs nothing, a separate empty mail does, and free help always deserves its thanks.
+**Where the sources differ.** Talking from 9 to 5 (T02.057) values a closing 'thanks' as a courteous full stop, and Nonviolent Communication (T02.064) says an imperfect thank-you beats none; Деловая переписка and Новые правила деловой переписки count the cost of one more mail. Деловая переписка still tolerates it in a chat, Новые правила деловой переписки wants it when someone helped you for free. Our reading: a closing line inside a message you send anyway is fine too.
+
+Cases: E0808.
 
 **Sources.** Деловая переписка (Telegram); Новые правила деловой переписки; Polish email and plain-language guides. Evidence: assertion 3. Also called: Не подтверждайте подтверждение, puste mejle.
 
@@ -1923,8 +2031,8 @@ Szanowna Pani Mecenas!
 
 **Say.**
 - EN: Thanks, got it. I'm passing this to Anna in accounts today, and she'll write to you about the refund.
-- RU: Спасибо, вижу. Сегодня передаю это Анне из бухгалтерии, о возврате она напишет вам сама.
-- PL: Dziękuję, mam to. Dziś przekazuję sprawę Annie z księgowości, która napisze do Państwa o zwrocie.
+- RU: Спасибо, всё получено. Сегодня передам это Анне из бухгалтерии, о возврате она напишет вам сама.
+- PL: Dziękuję, wszystko dotarło. Dziś przekazuję sprawę pani Annie z księgowości, która napisze do Państwa w sprawie zwrotu.
 
 **Instead of.** Thanks!
 
@@ -1954,6 +2062,8 @@ Szanowna Pani Mecenas!
 
 **Instead of.** Oh, it was nothing, don't mention it.
 
+Cases: E1159, E0574.
+
 **Sources.** Talking from 9 to 5; Nonviolent Communication (3rd ed.). Evidence: anecdote 1, first-hand 1. Also called: false humility.
 
 > At the other extreme is false humility, denying the importance of the appreciation by shrugging it off: “Oh, it was nothing.”
@@ -1976,9 +2086,11 @@ Szanowna Pani Mecenas!
 **Say.**
 - EN: In 2021 you spent two evenings on my first contract with me. That client is still with us, and it began with your help.
 - RU: В 2021 году вы два вечера разбирали со мной мой первый договор. Этот клиент до сих пор с нами, и началось всё с вашей помощи.
-- PL: W 2021 roku poświęciła mi Pani dwa wieczory nad moją pierwszą umową. Ten klient jest z nami do dziś, a zaczęło się od Pani pomocy.
+- PL: W 2021 roku przez dwa wieczory pracowała Pani ze mną nad moją pierwszą umową. Ten klient jest z nami do dziś, a zaczęło się od Pani pomocy.
 
 **Instead of.** You may remember giving me a small hand back then.
+
+Cases: E0775.
 
 **Sources.** Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: research 1.
 
@@ -2008,6 +2120,8 @@ Szanowna Pani Mecenas!
 
 **Instead of.** After such help, how could I say no!
 
+Cases: E0961.
+
 **Sources.** Pre-Suasion (2). Evidence: first-hand 2. Also called: privileged moment.
 
 > I am confident that I would have been able to muster the resources to decline the man’s request if he had made it in a separate, subsequent phone call.
@@ -2031,8 +2145,8 @@ Szanowna Pani Mecenas!
 
 **Say.**
 - EN: How did the template I sent in March work for you? I have a question of my own now: could you look at my offer by Thursday?
-- RU: Как вам пригодился шаблон, который вы взяли у меня в марте? Теперь вопрос есть у меня: сможете до четверга посмотреть мое предложение?
-- PL: Jak sprawdził się u Pana szablon z marca? Teraz ja mam pytanie: czy do czwartku może Pan spojrzeć na moją ofertę?
+- RU: Пригодился ли вам шаблон, который вы получили от меня в марте? Теперь вопрос есть у меня: сможете до четверга посмотреть моё предложение?
+- PL: Jak sprawdził się u Pana szablon, który dostał Pan ode mnie w marcu? Teraz ja mam pytanie: czy do czwartku może Pan spojrzeć na moją ofertę?
 
 **Instead of.** After everything I did for you in March, I think I can expect this.
 
@@ -2068,6 +2182,8 @@ Szanowna Pani Mecenas!
 
 **Instead of.** On the occasion of the upcoming holidays, please accept our best wishes.
 
+See also T02.073. Cases: E0387, E1059, E1336.
+
 **Sources.** Деловая переписка (Telegram); Thank You for Arguing (4th ed.); HBR Guide to Better Business Writing. Evidence: assertion 2, anecdote 1. Also called: goodwill notes, Можно не поздравлять.
 
 > thank people in writing. Congratulate them in writing. Commiserate in writing.
@@ -2097,6 +2213,8 @@ Szanowna Pani Mecenas!
 
 **Instead of.** On this special day we wish you health, happiness, success and further professional achievements.
 
+See also T02.072. Cases: E1636, E1262, E1541, E1635.
+
 **Sources.** Деловая переписка (Telegram), pictures; Текст по полочкам; Максим Ильяхов (YouTube): Деловая переписка; Живой как жизнь; Пиши, сокращай 2025. Evidence: assertion 4, first-hand 1. Also called: не поздравлять, а благодарить, Штампы в поздравлениях, Лучшие поздравления, штамп.
 
 > Мы благодарим за что-то конкретное Мы благодарим без оценок то за что мы благодарим - это результат человеческих действий а не его характер или случайности
@@ -2121,9 +2239,11 @@ Szanowna Pani Mecenas!
 **Say.**
 - EN: In my first month you showed me how to read the contracts, and I still do it your way. If I can ever be of help, write to me: anna@example.com.
 - RU: В первый месяц вы научили меня читать договоры, и я до сих пор читаю их по-вашему. Если когда-нибудь понадобится моя помощь, пишите: anna@example.com.
-- PL: W pierwszym miesiącu pokazała mi Pani, jak czytać umowy, i do dziś robię to po Pani sposobie. Jeśli kiedyś przyda się moja pomoc, proszę o wiadomość: anna@example.com.
+- PL: W pierwszym miesiącu pokazała mi Pani, jak czytać umowy, i do dziś robię to Pani sposobem. Jeśli kiedyś przyda się moja pomoc, proszę o wiadomość: anna@example.com.
 
 **Instead of.** Dear all, it was a pleasure working with everyone. Goodbye!
+
+Cases: E0828, E0107.
 
 **Sources.** Letters to His Son (letters on suaviter in modo). Evidence: assertion 1.
 
@@ -2149,9 +2269,11 @@ Szanowna Pani Mecenas!
 **Say.**
 - EN: The department is taking a new direction, and it's a good moment for me to take a new one too. My last day is 30 June; from 1 July Anna looks after your orders.
 - RU: Отдел меняет направление, и для меня это хороший момент начать что-то новое. Мой последний рабочий день - 30 июня, с 1 июля вашими заказами занимается Анна.
-- PL: Dział obiera nowy kierunek i to dobry moment także na moją zmianę. Mój ostatni dzień to 30 czerwca, od 1 lipca Państwa zamówieniami zajmuje się Anna.
+- PL: Dział obiera nowy kierunek i także dla mnie to dobry moment na zmianę. Mój ostatni dzień to 30 czerwca, od 1 lipca Państwa zamówieniami zajmuje się Anna.
 
 **Instead of.** As many of you know, the new director and I could not work together.
+
+Cases: E0037, E0904.
 
 **Sources.** Business Writing with Heart. Evidence: assertion 1.
 
@@ -2186,6 +2308,8 @@ Szanowna Pani Mecenas!
 
 **Instead of.** Otherwise you will have to bear the consequences.
 
+See also T01.002. Cases: E1488.
+
 **Sources.** Words That Work (3); The Black Swan Group (YouTube); On Writing Well (30th anniversary ed.). Evidence: first-hand 2, anecdote 2, assertion 1. Also called: full circle, Oprah rule: the last impression is the lasting impression, disagree without being disagreeable.
 
 > One closes with a threat, the other closes with a wish. Obama has learned how to disagree without being disagreeable.
@@ -2208,11 +2332,13 @@ Szanowna Pani Mecenas!
 - The teacher was very understanding at the meeting, and I left without any agreed step.
 
 **Say.**
-- EN: Thank you for Tuesday's talk; I now understand why the extra staff matter to you. Still open is who pays for them in July - shall we each send a proposal by Friday?
+- EN: Thank you for Tuesday's talk; I now understand why the extra staff matter to you. What is still open is who pays for them in July - shall we each send a proposal by Friday?
 - RU: Спасибо за разговор во вторник, теперь понятно, почему вам важны дополнительные люди. Открытым остаётся вопрос, кто платит за них в июле, - пришлём друг другу предложения до пятницы?
-- PL: Dziękuję za wtorkową rozmowę, teraz rozumiem, dlaczego zależy Panu na dodatkowych osobach. Otwarte pozostaje, kto płaci za nie w lipcu - czy do piątku wymienimy się propozycjami?
+- PL: Dziękuję za wtorkową rozmowę, teraz rozumiem, dlaczego zależy Panu na dodatkowych osobach. Do ustalenia pozostaje, kto zapłaci za nie w lipcu - czy do piątku wymienimy się propozycjami?
 
 **Instead of.** Thank you for the great talk, I'm so glad everything is cleared up!
+
+Cases: E0504.
 
 **Sources.** Crucial Conversations; The Next Conversation. Evidence: assertion 2.
 
@@ -2243,7 +2369,9 @@ Szanowna Pani Mecenas!
 
 **Instead of.** I hope this answers your question. If you have any questions, do not hesitate to contact us.
 
-**Where the sources differ.** Business Writing with Heart would close a request with 'Thanks so much for considering this request'; Новые правила деловой переписки (T02.063), Деловая переписка (T02.063), Текст по полочкам (T02.063) and Максим Ильяхов (T02.063) keep thanks for after the help. In our style a request ends with the question or the reason for the day, and the thanks comes when there is something to thank for.
+**Where the sources differ.** Business Writing with Heart would close a request with 'Thanks so much for considering this request'. Новые правила деловой переписки (T02.063), Деловая переписка (T02.063) and Максим Ильяхов (T02.063) keep thanks for after the help, and Текст по полочкам (T02.063) makes it conditional where the person isn't obliged to help. Our decision: a request ends with the question or the reason for the day, and the thanks comes when there is something to thank for.
+
+Cases: E1571, E0776.
 
 **Sources.** Максим Ильяхов (YouTube): Деловая переписка (2); Business Writing with Heart; Polish email and plain-language guides. Evidence: assertion 4. Also called: формальная и настоящая вежливость, pozorna zachęta.
 
@@ -2271,6 +2399,8 @@ Szanowna Pani Mecenas!
 
 **Instead of.** Version B is better, I think, but that's just me, time will tell.
 
+Cases: E0713, E0335.
+
 **Sources.** On Writing Well (30th anniversary ed.); Magic Words. Evidence: first-hand 1, assertion 1. Also called: hedge placement.
 
 > But hedging after the fact suggests backing away from the assertion, making both the information and the person communicating it seem less certain.
@@ -2294,10 +2424,12 @@ Szanowna Pani Mecenas!
 
 **Say.**
 - EN: These were not easy weeks for either of us. Thank you for coming out to measure the line with me; in spring we can plant the hedge.
-- RU: Эти недели были непростыми для нас обоих. Спасибо, что вышли вместе со мной измерить границу, а весной можно сажать изгородь.
-- PL: To nie były łatwe tygodnie dla żadnej ze stron. Dziękuję za wspólne wymierzenie granicy, a wiosną możemy sadzić żywopłot.
+- RU: Эти недели были непростыми для нас обоих. Спасибо, что вышли вместе со мной измерить границу. Весной можно сажать живую изгородь.
+- PL: To nie były łatwe tygodnie dla żadnej ze stron. Dziękuję za wspólne wymierzenie granicy. Wiosną możemy sadzić żywopłot.
 
 **Instead of.** I consider the matter closed and hope it won't happen again.
+
+Cases: E0519, E0957.
 
 **Sources.** Getting to Yes; The Power of a Positive No. Evidence: assertion 2. Also called: End on a positive note.
 
@@ -2372,6 +2504,8 @@ Szanowna Pani Mecenas!
 - The official answer to a parent is ready and I have one minute to check it.
 - We announce redundancies, and the template adds a cheerful banner and 'Have a sunny day!'.
 - A client told me my mails sound angry, although the content is always polite.
+
+Cases: E1115, E1359.
 
 **Sources.** Words That Work (2); Science of People (YouTube); Слово живое и мертвое. Evidence: assertion 3, first-hand 1.
 

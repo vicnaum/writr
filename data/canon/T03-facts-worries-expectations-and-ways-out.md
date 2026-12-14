@@ -35,6 +35,8 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** The coffee was weak, the towels were thin, and there was also some mould.
 
+See also T07.014, T07.011. Cases: E0966.
+
 **Sources.** Pre-Suasion (2); Difficult Conversations. Evidence: research 2, anecdote 1. Also called: Start with What Matters Most, the focusing illusion, agenda setting.
 
 > We say the least important things, sometimes over and over again, and wonder why the other person doesn’t realize what we really think and how we really feel.
@@ -61,6 +63,8 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** You are not taking this job seriously.
 
+See also T03.046. Cases: E0129, E0131, E0130.
+
 **Sources.** Crucial Accountability (3rd ed.). Evidence: first-hand 1. Also called: Describe the gap, tell your story, end with a question.
 
 > Start with the facts because they’re the least emotional and controversial element of the conversation, and then tentatively share your story.
@@ -72,7 +76,7 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Why.** A fresh gap is one small event and easy to fix. Left alone it becomes a pattern, then lost trust, and that is much harder to write about. While you wait for perfect words, both sides act on a false picture.
 
-**How.** At the first miss write two or three lines: what was expected, what you see, your question. Describe, don't sum up the relationship.
+**How.** At the first miss write two or three simple lines, as an observation: what was expected and what you see. Keep to this one date or piece of work.
 
 **Limits.** Not worth it for a one-time contact or for a mere personal preference.
 
@@ -84,10 +88,12 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: A small thing, while it's small: the delivery due on Tuesday came on Thursday. Was there a reason I should know about for the next ones?
-- RU: Мелочь, пока она мелочь: поставка, назначенная на вторник, пришла в четверг. Есть ли причина, о которой нам стоит знать на будущее?
-- PL: Drobiazg, póki jest drobiazgiem: dostawa planowana na wtorek przyszła w czwartek. Czy jest powód, o którym warto wiedzieć na przyszłość?
+- RU: Пишу сразу, пока это мелочь: поставка, назначенная на вторник, пришла в четверг. Есть ли причина, о которой нам стоит знать на будущее?
+- PL: Piszę od razu, póki to drobiazg: dostawa planowana na wtorek przyszła w czwartek. Czy jest powód, o którym warto wiedzieć na przyszłość?
 
 **Instead of.** We need to talk about everything that has gone wrong in the past six months.
+
+**The main entry for this idea is T07.001.**
 
 **Sources.** Crucial Accountability (3rd ed.); Think Fast, Talk Smart (podcast). Evidence: research 1, first-hand 1. Also called: lag time.
 
@@ -115,6 +121,8 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** This is the fifth delay this year, and frankly we no longer trust you. And where are the flyers?
 
+See also T07.011.
+
 **Sources.** Crucial Conversations. Evidence: assertion 1. Also called: choose.
 
 > Ponder what your highest priority is; then choose the issue that stands between you and that objective.
@@ -139,9 +147,11 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 **Say.**
 - EN: I need an answer I can plan around: the painters are booked for the 18th. Can you tell me by Thursday whether the wall will be dry by then?
 - RU: Мне нужен ответ, от которого можно отталкиваться: маляры заказаны на 18-е. Сможете до четверга сказать, высохнет ли стена к этому дню?
-- PL: Potrzebuję odpowiedzi, na której mogę oprzeć plan: malarze są umówieni na 18-go. Czy do czwartku może mi Pan napisać, czy ściana będzie wtedy sucha?
+- PL: Potrzebuję odpowiedzi, na której mogę oprzeć plan: malarze są umówieni na osiemnastego. Czy do czwartku może mi Pan napisać, czy ściana będzie wtedy sucha?
 
 **Instead of.** Your silence is completely unacceptable.
+
+Cases: E0415, E0562, E0906, E0543, E0551.
 
 **Sources.** Nonviolent Communication (3rd ed.) (2); Living Nonviolent Communication. Evidence: first-hand 2, assertion 1. Also called: moralistic judgments vs value judgments, four steps to expressing anger.
 
@@ -165,7 +175,7 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 **Say.**
 - EN: I'd like us to have the invoices paid within the agreed 14 days and to keep working together as easily as we do now. How could we arrange that?
 - RU: Хочется, чтобы счета оплачивались в оговорённые 14 дней и чтобы нам по-прежнему было так же легко работать вместе. Как нам это устроить?
-- PL: Zależy mi i na tym, żeby faktury były płacone w ustalone 14 dni, i na tym, żeby dalej pracowało nam się tak dobrze jak dotąd. Jak możemy to poukładać?
+- PL: Zależy mi i na tym, żeby faktury były płacone w ustalonym terminie 14 dni, i na tym, żeby dalej pracowało nam się tak dobrze jak dotąd. Jak możemy to poukładać?
 
 **Sources.** Crucial Conversations. Evidence: assertion 1. Also called: search for the and.
 
@@ -192,6 +202,8 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 - PL: Wyjazd został odwołany 3 czerwca, dwa dni przed wylotem, a 1200 euro jest już zapłacone. Do piątku potrzebujemy zwrotu pieniędzy albo nowego terminu.
 
 **Instead of.** We did nothing to deserve this, and you clearly don't care whose holiday you ruin.
+
+Cases: E0721.
 
 **Sources.** Think Fast, Talk Smart (podcast). Evidence: assertion 1. Also called: victim, villain and helpless stories (Joseph Grenny).
 
@@ -227,7 +239,9 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** The conditions in this flat are absolutely unacceptable.
 
-**Where the sources differ.** One member praises loaded words as an effective attack. That shows their power, not a reason to use them: readers seize on them and don't let go.
+**Where the sources differ.** Words That Work admires a loaded word such as 'betrayed' as an effective attack: readers seize on it and don't let go. Our decision: that power is the reason to take such words out.
+
+Cases: E0154, E0370, E0714, E0855, E0231, E1043.
 
 **Sources.** On Writing Well (30th anniversary ed.) (2); The Sense of Style (2); Пиши, сокращай 2025 (2); Crucial Accountability (3rd ed.); HBR Guide to Better Business Writing; Difficult Conversations; Crucial Conversations; The Power of a Positive No; Words That Work. Evidence: assertion 11, first-hand 1. Also called: show, don't tell, telling detail, hot words, judgmental language, stay external.
 
@@ -255,11 +269,13 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 **Say.**
 - EN: I wrote on 2, 9 and 16 June and have no answer about the deposit yet. What is holding it up?
 - RU: Мои письма о залоге ушли 2, 9 и 16 июня, ответа пока нет. Что задерживает решение?
-- PL: Moje wiadomości w sprawie kaucji są z 2, 9 i 16 czerwca, odpowiedzi jeszcze nie mam. Co wstrzymuje decyzję?
+- PL: Moje wiadomości w sprawie kaucji wyszły 2, 9 i 16 czerwca, a odpowiedzi jeszcze nie mam. Co wstrzymuje decyzję?
 
 **Instead of.** You are clearly avoiding me because you never intended to return the deposit.
 
-**Where the sources differ.** Business Writing with Heart advises assuming the best; Difficult Conversations doesn't, because the other person may have meant it. Both lead to the same text, with no motive in it. Never Split the Difference (T03.036) recommends 'it seems' as a softener: it fits an interpretation of events ('it seems the visit was missed'), not a verdict about the person ('it seems you don't care').
+**Where the sources differ.** Business Writing with Heart advises assuming the best; Difficult Conversations doesn't advise that always, because sometimes the other person did mean it. Both keep a motive stated as fact out of the text, though Difficult Conversations lets you label it as a guess. Never Split the Difference (T03.036) softens an interpretation with 'it seems' ('it seems the visit was missed'); Living Nonviolent Communication warns that 'it seems you...' is still a verdict. Our reading: use 'it seems' for events, not for the person.
+
+See also T01.015. Cases: E0120, E0191, E0407, E0349.
 
 **Sources.** Difficult Conversations (6); On Writing Well (30th anniversary ed.) (2); Living Nonviolent Communication (2); Business Writing with Heart; Crucial Accountability (3rd ed.); Nonviolent Communication (3rd ed.); Getting to Yes. Evidence: assertion 11, first-hand 3. Also called: intention invention, disentangle impact and intent, observation vs interpretation, separate the people from the problem, path to action.
 
@@ -287,11 +303,13 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 **Say.**
 - EN: In April the figures came on the evening before the meeting three times: on the 3rd, the 17th and the 24th. What would help to have them a day earlier?
 - RU: В апреле цифры три раза приходили вечером накануне встречи: 3, 17 и 24 числа. Что поможет получать их на день раньше?
-- PL: W kwietniu dane przyszły trzy razy w wieczór przed spotkaniem: 3, 17 i 24. Co pomoże, żeby były dzień wcześniej?
+- PL: W kwietniu dane trzy razy przyszły dopiero wieczorem w przeddzień spotkania: 3, 17 i 24 kwietnia. Co pomoże, żeby były dzień wcześniej?
 
 **Instead of.** You always send the figures at the last minute.
 
 **Where the sources differ.** Exactly What to Say accepts 'often' and 'rarely' as the replacement; Nonviolent Communication counts 'often' and 'seldom' among the words that start an argument. With dates or a number at hand, use them; Exactly What to Say itself calls the number the better choice.
+
+See also T07.015, T03.013. Cases: E0210, E0230, E0538.
 
 **Sources.** Crucial Conversations; Difficult Conversations; The Next Conversation; Nonviolent Communication (3rd ed.); The Power of a Positive No; Exactly What to Say (YouTube); Dr. Grace Lee (YouTube); Пиши, сокращай 2025. Evidence: assertion 6, anecdote 1, first-hand 1. Also called: categorical statements, you always / you never, never speak in absolutes, Паразиты времени, Don't Exaggerate with Always and Never.
 
@@ -317,11 +335,13 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 **Say.**
 - EN: At 9:00 the technician called and said he was on his way. By 17:00 nobody had come, and the phone was not answered.
 - RU: В 9:00 мастер позвонил и сказал, что едет. До 17:00 никто не приехал, телефон не отвечал.
-- PL: O 9:00 technik zadzwonił, że jedzie. Do 17:00 nikt nie przyjechał, a telefon nie odpowiadał.
+- PL: O 9:00 technik zadzwonił, że jedzie. Do 17:00 nikt nie przyjechał i nikt nie odbierał telefonu.
 
 **Instead of.** I began to wonder whether anyone would come at all.
 
-**Where the sources differ.** Difficult Conversations (T03.064), The Power of a Positive No (T03.064) and Nonviolent Communication (T03.064) want the writer's feeling in the message. Both hold: events in the account, then one 'I' sentence for the worry.
+**Where the sources differ.** Пиши, сокращай 2025 advises against building an account on inner states, while Difficult Conversations (T03.064), The Power of a Positive No (T03.064) and Nonviolent Communication (T03.064) want the writer's feeling in the message. Our style uses both: events in the account, then one 'I' sentence for the worry.
+
+Cases: E0154, E0853, E0854, E1389.
 
 **Sources.** Crucial Conversations; Пиши, сокращай 2025. Evidence: assertion 2. Also called: facts vs. story.
 
@@ -351,6 +371,8 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** Your company is disorganised and unreliable.
 
+See also T11.020. Cases: E0537, E0824, E0539, E0540, E0538, E0413.
+
 **Sources.** Nonviolent Communication (3rd ed.); Новые правила деловой переписки; Living Nonviolent Communication; Пиши, сокращай 2025; Pre-Suasion. Evidence: assertion 3, anecdote 1, research 1. Also called: static vs process language, Оценка работы, а не человека, Народная психология.
 
 > even a positive or an apparently neutral label such as “cook” limits our perception of the totality of another person’s being.
@@ -372,10 +394,12 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: The part due on Tuesday did not arrive. On which day can we expect it now?
-- RU: Деталь, которую мы ждали во вторник, не пришла. В какой день ее теперь ждать?
+- RU: Деталь, которую мы ждали во вторник, не пришла. В какой день её теперь ждать?
 - PL: Część, która miała przyjść we wtorek, nie dotarła. Którego dnia możemy się jej teraz spodziewać?
 
 **Instead of.** You deliver late, which is hardly surprising.
+
+See also T03.010. Contradictions: R24 in RECONCILIATION.md. Cases: E0636, E0635.
 
 **Sources.** Новые правила деловой переписки; Magic Words. Evidence: anecdote 1, research 1. Also called: category labels.
 
@@ -411,7 +435,9 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** You have left us without heating since Friday.
 
-**Where the sources differ.** On Writing Well (T05.013) and Smart Brevity (T05.013) want a named actor in every key sentence. The purpose decides: for a fault, the event is the subject; for a task, the person is.
+**Where the sources differ.** On Writing Well (T05.013) wants active verbs with a named actor wherever that is comfortable, and Smart Brevity (T05.013) wants 'who does what' in key sentences, above all where someone owns a task. Pre-Suasion makes the event the subject when you aren't accusing, and names the owner when responsibility matters. Our reading: for a fault, the event is the subject; for a task, the person is.
+
+See also T07.010. Contradictions: R08 in RECONCILIATION.md. Cases: E0433, E0969, E0435, E0910.
 
 **Sources.** Business Writing with Heart; Smart Brevity; Writing for Busy Readers; HBR Guide; Crucial Accountability; Business Writing with Heart (pictures); The Power of a Positive No; Pre-Suasion; The Next Conversation; Magic Words; The Sense of Style. Evidence: assertion 4, research 3. Also called: The-statement, I, not you, what's focal is presumed causal, verb counterparts, know when to use "you".
 
@@ -438,12 +464,14 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: The parcel for Gdansk went out to Krakow on Tuesday. A new one leaves today and will be with you on Thursday.
-- RU: Посылка для Гданьска во вторник уехала в Краков. Новая отправляется сегодня и будет у вас в четверг.
+- RU: Посылка в Гданьск во вторник уехала в Краков. Новая отправляется сегодня и будет у вас в четверг.
 - PL: Paczka do Gdańska we wtorek pojechała do Krakowa. Nowa wychodzi dziś i będzie u Państwa w czwartek.
 
 **Instead of.** Our new trainee mixed up the labels, so your parcel went to the wrong city.
 
-**Where the sources differ.** STYLE.md asks for care with fault in writing where money or liability is in dispute; 'say I' fits the trusted reader and the clear cause.
+**Where the sources differ.** Thank You for Arguing says to name yourself whenever the mistake is yours. Our decision (STYLE.md) is narrower in writing: say 'I' to a reader who trusts you, when the cause is clear and nothing is in dispute. Where money, a contract or liability is at stake, regret the effect and give the repair, without a statement of fault.
+
+Contradictions: R08 in RECONCILIATION.md. Cases: E0834, E0833, E0835, E1289.
 
 **Sources.** Thank You for Arguing (4th ed.) (2); Пиши, сокращай 2025; The Sense of Style. Evidence: assertion 3, research 1. Also called: agentless passive, main character of the story, passive voice.
 
@@ -475,6 +503,8 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** Such behaviour is shameful and will not be tolerated here.
 
+See also T13.133. Cases: E0563, E0162, E0815, E0122, E0123, E0965.
+
 **Sources.** Nonviolent Communication (3rd ed.) (2); Crucial Accountability (3rd ed.); Thank You for Arguing (4th ed.); Crucial Conversations. Evidence: assertion 5. Also called: belittlement, mutual respect.
 
 > People don’t fear truth; they fear shame. When you approach accountability in a way that provokes shame, they disconnect.
@@ -498,10 +528,12 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: You wrote that delivery was included; the offer of 12 March lists it as a separate item, 180. Which document are you looking at?
-- RU: Вы написали, что доставка включена в цену, а в предложении от 12 марта она указана отдельной строкой, 180. На какой документ вы опираетесь?
+- RU: Вы написали, что доставка включена в цену, а в предложении от 12 марта она указана отдельной строкой, 180 злотых. На какой документ вы опираетесь?
 - PL: Napisali Państwo, że dostawa jest wliczona w cenę, a w ofercie z 12 marca jest to osobna pozycja, 180 zł. Na którym dokumencie Państwo się opierają?
 
 **Instead of.** You claim that delivery was included, but you obviously failed to read the offer.
+
+Cases: E0375.
 
 **Sources.** HBR Guide to Better Business Writing; On Writing Well (30th anniversary ed.). Evidence: assertion 2.
 
@@ -516,7 +548,7 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **How.** It's the easiest first step in softening a draft. 'Your complaint' becomes 'your concerns', 'you misunderstood' becomes 'let me clarify', 'a lot to be desired' becomes 'ways to strengthen it'. Say what's possible or what you need.
 
-**Limits.** 'Whenever possible', not always. Negative words are fine for naming a consequence, as long as they aren't attached to 'you'.
+**Limits.** 'Whenever possible', not always. Negative words are fine for naming a consequence, as long as they aren't attached to 'you'. The swap removes blame, it must not hide that something is late or not possible: our style names a bad fact once, plainly.
 
 **When.**
 - My reply to a customer has 'complaint', 'unfortunately' and 'impossible' in the first two lines.
@@ -530,8 +562,6 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 - PL: Dziękuję za pytania o zamówienie. Doprecyzuję liczby: 40 krzeseł przyjedzie w poniedziałek, a 10 w czwartek.
 
 **Instead of.** You misunderstood the order and your complaint is unreasonable.
-
-**Where the sources differ.** STYLE.md keeps one plain naming of a bad fact. The swap removes blame, it must not hide that something is late or not possible.
 
 **Sources.** Business Writing with Heart; Smart Brevity; Writing for Busy Readers; HBR Guide; Crucial Accountability; Business Writing with Heart (pictures). Evidence: assertion 2. Also called: Relationship-busting words.
 
@@ -554,8 +584,8 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: I noticed that the two meetings with an agenda took 25 minutes, and the three without one took over an hour. Shall we try it with an agenda next week too?
-- RU: Замечаю такую вещь: две встречи с повесткой заняли по 25 минут, три без повестки - больше часа. Попробуем с повесткой и на следующей неделе?
-- PL: Zauważam ciekawą rzecz: dwa spotkania z agendą trwały po 25 minut, a trzy bez agendy ponad godzinę. Spróbujemy z agendą także w przyszłym tygodniu?
+- RU: Вот что я замечаю: две встречи с повесткой заняли по 25 минут, три без повестки - больше часа. Попробуем с повесткой и на следующей неделе?
+- PL: Rzuciła mi się w oczy jedna rzecz: dwa spotkania z agendą trwały po 25 minut, a trzy bez agendy ponad godzinę. Spróbujemy z agendą także w przyszłym tygodniu?
 
 **Instead of.** People should finally learn to prepare their meetings.
 
@@ -582,10 +612,12 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: My expense claim came back three times in April, each time with a different remark. Which list of documents applies?
-- RU: В апреле мой отчет о расходах вернули три раза, каждый раз с новым замечанием. Какой список документов действует?
+- RU: В апреле мой отчёт о расходах вернули три раза, каждый раз с новым замечанием. Какой список документов действует?
 - PL: W kwietniu moje rozliczenie wróciło trzy razy, za każdym razem z inną uwagą. Która lista dokumentów obowiązuje?
 
 **Instead of.** There is a culture of bureaucracy in your department.
+
+Cases: E0364.
 
 **Sources.** Talking from 9 to 5; Words That Work. Evidence: assertion 2. Also called: a culture of.
 
@@ -607,11 +639,13 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 - I hand over the building to a new manager, and my notes say 'the crazy lady from number 7'.
 
 **Say.**
-- EN: Ms Nowak from flat 7 has written four times about noise after 11 p.m.; the last message is of 2 May.
+- EN: Ms Nowak from flat 7 has written four times about noise after 11 p.m., most recently on 2 May.
 - RU: Госпожа Новак из квартиры 7 четыре раза писала о шуме после 23:00, последнее письмо от 2 мая.
 - PL: Pani Nowak spod siódemki napisała cztery razy w sprawie hałasu po 23:00, ostatni raz 2 maja.
 
 **Instead of.** The crazy lady from number 7 is complaining again.
+
+Cases: E1374, E0756.
 
 **Sources.** Crucial Conversations; Thank You for Arguing (4th ed.); Words That Work. Evidence: assertion 2, first-hand 1. Also called: metonymy / synecdoche (belonging tropes).
 
@@ -673,7 +707,9 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** Nine days without heating!!! This is absolutely unacceptable!
 
-**Where the sources differ.** On Writing Well add no comment at all; Words That Work allows one understated line after the facts. Words That Work (T02.028) wants the meaning spelled out when the figure says nothing to the reader by itself.
+**Where the sources differ.** On Writing Well adds no comment at all; Words That Work allows one understated line after the facts ('Something does not add up here'), and in another place (T02.028) wants each figure explained by what it means for the reader. Our reading: add the meaning only when the figure says nothing to the reader by itself.
+
+See also T02.028. Cases: E1352, E0700, E0699.
 
 **Sources.** On Writing Well (30th anniversary ed.) (3); Words That Work; Слово живое и мертвое; Thank You for Arguing (4th ed.). Evidence: first-hand 3, anecdote 2, assertion 1. Also called: understatement, trust your material, emotional volume control.
 
@@ -700,10 +736,12 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: You wrote on 4 April: 'Delivery and installation are included in the price.' The invoice of 2 May adds 320 for delivery. Could you send a corrected one by Friday?
-- RU: 4 апреля вы писали: «Доставка и установка входят в стоимость». В счёте от 2 мая за доставку добавлено 320. Сможете до пятницы прислать исправленный счёт?
-- PL: 4 kwietnia pisali Państwo: 'Dostawa i montaż są w cenie'. Na fakturze z 2 maja widzę dodatkowo 320 zł za dostawę. Czy mogę prosić do piątku o korektę?
+- RU: 4 апреля вы писали: «Доставка и установка входят в стоимость». В счёте от 2 мая за доставку добавлено 320 злотых. Сможете до пятницы прислать исправленный счёт?
+- PL: 4 kwietnia pisali Państwo: „Dostawa i montaż są w cenie”. Na fakturze z 2 maja widzę dodatkowo 320 zł za dostawę. Czy mogę prosić do piątku o korektę?
 
 **Instead of.** You assured me everything was included and now you're twisting your own words.
+
+Cases: E0697, E0718.
 
 **Sources.** On Writing Well (30th anniversary ed.) (4). Evidence: assertion 3, first-hand 1.
 
@@ -730,10 +768,12 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: The key for the back door turns halfway and then sticks. Since yesterday evening we have been going in through the garage.
-- RU: Ключ от задней двери проворачивается наполовину и застревает. Со вчерашнего вечера мы заходим через гараж.
+- RU: Ключ от задней двери поворачивается наполовину и застревает. Со вчерашнего вечера мы заходим через гараж.
 - PL: Klucz do tylnych drzwi obraca się do połowy i się blokuje. Od wczoraj wieczorem wchodzimy przez garaż.
 
 **Instead of.** We are experiencing an access-related issue.
+
+Cases: E1345, E1648.
 
 **Sources.** Слово живое и мертвое (3); On Writing Well (30th anniversary ed.) (2); The Sense of Style (2); Think Fast, Talk Smart (podcast); Words That Work; Живой как жизнь. Evidence: assertion 3, first-hand 3, research 3, anecdote 1. Also called: concrete language, functional fixity, словесная алгебра, concreteness.
 
@@ -765,7 +805,9 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** I'm writing because the technician had no part, although before that we had agreed something else, and earlier still there was the leak.
 
-**Where the sources differ.** Пиши, сокращай 2025 (T03.085) and Пиши, сокращай 2025 (T03.085) say the opposite: result first, history last. The reader's need decides: for news or a decision, the result in the first line; to understand how a dispute unfolded, the dates in order. Both fit in one mail: state now, then the dated list.
+**Where the sources differ.** Пиши, сокращай 2025 gives both orders: events in time order inside a paragraph, but the result first and the history last when you report an event or open a section (T03.085). Our reading: for news or a decision, put the result in the first line; to show how a dispute unfolded, give the dates in order. Both fit in one mail: state now, then the dated list.
+
+Cases: E0374, E1492, E0373, E0926.
 
 **Sources.** HBR Guide to Better Business Writing (2); Thank You for Arguing (4th ed.); On Writing Well (30th anniversary ed.); Пиши, сокращай 2025; The Sense of Style. Evidence: assertion 5, research 1. Also called: narration, chronological order, ментальная гимнастика, chronology of relevant events.
 
@@ -776,9 +818,9 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Rule.** Instead of characterising a pattern ('problems with maintenance', 'you go over my head'), give the clearest cases with their dates, and one line that is true for all of them.
 
-**Why.** A big topic yields only generalities. Dated details are hard to challenge and show exactly which behaviour is meant. But the common thread exists only in your head: without it the reader sees a heap of cases and explains each one away separately.
+**Why.** A big topic yields only generalities. Dated details are hard to challenge and show exactly which behaviour is meant. But the common thread exists only in your head: unless you say it, the reader can't tell why these cases stand together.
 
-**How.** One or two cases are often enough to stand for the rest, one line each: date, what happened. Then the line that joins them: 'In all three cases nobody called back.' If you can't find such a line, the items don't belong in one list. No adjectives, no summary of the character behind it. Follow with the ask.
+**How.** One or two cases are often enough to stand for the rest, one line each: date, what happened. If you list several, add the line that joins them: 'In all three cases nobody called back.' No adjectives, no summary of the character behind it.
 
 **When.**
 - My co-manager keeps announcing things without me, and he says he has no idea what I mean.
@@ -790,10 +832,12 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: On 3, 11 and 20 May we reported the lift, and in all three cases nobody called back, although the ticket said 'within 24 hours'. How can we make sure that the next report gets an answer the same day?
-- RU: 3, 11 и 20 мая мы сообщали о лифте, и все три раза никто не перезвонил, хотя в заявке стояло «в течение 24 часов». Как нам сделать, чтобы на следующую заявку ответили в тот же день?
-- PL: 3, 11 i 20 maja zgłaszaliśmy awarię windy i za każdym razem nikt nie oddzwonił, choć w zgłoszeniu było „do 24 godzin”. Jak możemy zadbać o to, żeby na następne zgłoszenie odpowiedź przyszła tego samego dnia?
+- RU: 3, 11 и 20 мая мы сообщали о поломке лифта, и все три раза никто не перезвонил, хотя в заявке стояло «в течение 24 часов». Как нам сделать так, чтобы на следующую заявку ответили в тот же день?
+- PL: 3, 11 i 20 maja zgłaszaliśmy awarię windy i ani razu nikt nie oddzwonił, choć w zgłoszeniu było „do 24 godzin”. Jak możemy zadbać o to, żeby na następne zgłoszenie odpowiedź przyszła tego samego dnia?
 
 **Instead of.** Your maintenance is hopeless, nobody ever calls back.
+
+See also T07.039. Contradictions: R24 in RECONCILIATION.md. Cases: E1042, E0914, E0912.
 
 **Sources.** The Power of a Positive No; On Writing Well (30th anniversary ed.); The Sense of Style. Evidence: anecdote 1, first-hand 1, assertion 1. Also called: Stick to the facts, compression.
 
@@ -820,12 +864,14 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: In March two of five campaigns went out, in April one of four, and the May plan isn't here yet. On that basis I'd like to talk about ending the contract in June. What do you see on your side?
-- RU: В марте вышли две кампании из пяти, в апреле одна из четырёх, плана на май пока нет. Поэтому предлагаю поговорить о завершении договора в июне. Какая картина у вас?
+- RU: В марте вышли две кампании из пяти, в апреле одна из четырёх, плана на май пока нет. Поэтому предлагаю поговорить о завершении договора в июне. Как это видится с вашей стороны?
 - PL: W marcu ruszyły dwie kampanie z pięciu, w kwietniu jedna z czterech, a planu na maj jeszcze nie mamy. Dlatego proponuję rozmowę o zakończeniu umowy w czerwcu. Jak to wygląda z Państwa strony?
 
 **Instead of.** This cooperation simply isn't working.
 
-**Where the sources differ.** Crucial Conversations wants the events before the verdict; Difficult Conversations is content with adding them after it: the harsher the verdict, the more it needs the facts first. The Black Swan Group (T09.145) and The Black Swan Group (T09.145) warn against showing your experience at all: experience with this problem helps the reader, years in the business set you above them.
+**Where the sources differ.** Crucial Conversations wants the events before the verdict; Difficult Conversations puts them before it in one place and after it in another. Our reading: the harsher the verdict, the more it needs the facts first. Thank You for Arguing backs a view with one line of relevant experience, while The Black Swan Group (T09.145) cuts every line whose job is to show your experience. Our reading: experience with this very problem helps the reader, years in the business set you above them.
+
+See also T09.130. Cases: E0168, E0171, E0169.
 
 **Sources.** Difficult Conversations (2); Crucial Conversations; Текст по полочкам; Пиши, сокращай 2025 (pictures); Thank You for Arguing (4th ed.). Evidence: assertion 5. Also called: practical wisdom.
 
@@ -840,7 +886,7 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **How.** Next to the general claim put one real incident in a sentence or two: who, when, what happened, what it led to. Turn the abstract noun into people doing or suffering something: not 'denial of access' but who could not get in, on which day, for what reason. Describe the event, not anyone's character.
 
-**Limits.** It suits readers who respond to people. Pragmatic readers want facts and the economics, and a minority is moved more by statistics.
+**Limits.** It suits readers who respond to people. Pragmatic readers want facts and the economics, and a minority is moved more by statistics. If you don't know the reader, put the case next to the general claim.
 
 **When.**
 - The lift is broken again, and 'residents are suffering' hasn't moved the housing company at all.
@@ -857,7 +903,7 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** The broken lift has a serious negative impact on residents.
 
-**Where the sources differ.** Thank You for Arguing and Think Fast, Talk Smart both say that some readers want figures instead: facts and economics for pragmatic people, statistics for a minority. The reader decides; for an unknown reader Think Fast, Talk Smart sets the case next to the general claim.
+Cases: E1329, E1280, E1012, E1300, E1328, E1327.
 
 **Sources.** Thank You for Arguing (4th ed.) (3); Пиши, сокращай 2025; Think Fast, Talk Smart (podcast); The Sense of Style. Evidence: assertion 5, first-hand 1. Also called: the power of one, vividness, dehumanizing abstraction.
 
@@ -884,10 +930,12 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: The manual export takes 16 hours a month, so two full working days. Could we look at an automatic one this week?
-- RU: Ручная выгрузка занимает 16 часов в месяц, то есть два полных рабочих дня. Давайте на этой неделе посмотрим на автоматическую?
+- RU: Ручная выгрузка занимает 16 часов в месяц, то есть два полных рабочих дня. Сможем на этой неделе обсудить переход на автоматическую?
 - PL: Ręczny eksport zajmuje 16 godzin miesięcznie, czyli dwa pełne dni pracy. Czy możemy w tym tygodniu przyjrzeć się automatycznemu?
 
 **Instead of.** The manual export takes a lot of hours.
+
+Cases: E1619, E1618.
 
 **Sources.** Пиши, сокращай 2025 (2); Words That Work; Think Fast, Talk Smart (podcast). Evidence: assertion 2, first-hand 1, anecdote 1. Also called: Факты сильнее оценок, пустой факт, contextualising data.
 
@@ -917,6 +965,8 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** Please see the attached photo of the wall.
 
+Cases: E0875.
+
 **Sources.** Пиши, сокращай 2025 (3); Текст по полочкам; Words That Work. Evidence: assertion 3, first-hand 1, anecdote 1. Also called: show and tell.
 
 > Найдите настоящие тексты отзывов и поставьте скриншоты: это будет намного убедительнее. Читатель сам пробежит взглядом по текстам и сделает вывод: «Клиенты действительно недовольны».
@@ -940,7 +990,7 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: The damp in the bedroom has been there since 10 March, so nine weeks on Monday. When can somebody look at the cause?
-- RU: Сырость в спальне держится с 10 марта, в понедельник будет девять недель. Когда кто-нибудь сможет посмотреть, в чем причина?
+- RU: Сырость в спальне держится с 10 марта, в понедельник будет девять недель. Когда кто-нибудь сможет посмотреть, в чём причина?
 - PL: Wilgoć w sypialni utrzymuje się od 10 marca, w poniedziałek minie dziewięć tygodni. Kiedy ktoś może sprawdzić przyczynę?
 
 **Instead of.** URGENT!!! We have an emergency with the damp.
@@ -967,11 +1017,13 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 - My message 'I didn't approve the final version' started a quarrel, because I'd approved an earlier one.
 
 **Say.**
-- EN: Nobody came on Tuesday; the technician came on Thursday, without the pump, so the repair is still open. When will the pump arrive?
-- RU: Во вторник никто не приехал; мастер был в четверг, но без насоса, поэтому ремонт не закончен. Когда придет насос?
+- EN: Nobody came on Tuesday; the technician came on Thursday, without the pump, so the repair still isn't finished. When will the pump arrive?
+- RU: Во вторник никто не приехал; мастер был в четверг, но без насоса, поэтому ремонт не закончен. Когда придёт насос?
 - PL: We wtorek nikt nie przyjechał; technik był w czwartek, ale bez pompy, więc naprawa nie jest skończona. Kiedy dotrze pompa?
 
 **Instead of.** The technician did not come on Tuesday to install the pump.
+
+Cases: E1036.
 
 **Sources.** The Sense of Style. Evidence: assertion 1. Also called: focus of negation.
 
@@ -996,7 +1048,7 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: The meter photo of 1 May shows 4,310, and the bill says 4,810. Could you correct the bill?
-- RU: На фото счетчика от 1 мая - 4310, в счете - 4810. Сможете исправить счет?
+- RU: На фото счётчика от 1 мая - 4310, в счёте - 4810. Сможете исправить счёт?
 - PL: Zdjęcie licznika z 1 maja pokazuje 4310, a na rachunku jest 4810. Czy mogą Państwo poprawić rachunek?
 
 **Instead of.** I think that the bill is wrong.
@@ -1035,7 +1087,9 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** It might be just me, but the invoice is possibly a little higher than it perhaps should be?
 
-**Where the sources differ.** Magic Words wants facts bare; Crucial Accountability (T03.037) and Magic Words (T03.039) want tentative wording. What decides is the kind of statement: a fact you can prove stands bare, a reading or an unproven cause is marked as such.
+**Where the sources differ.** Magic Words wants facts stated without hedges; Crucial Accountability (T03.037) wants tentative wording instead of 'it's clear' or 'the fact is', and Magic Words itself (T03.039) wants a weaker verb where a cause isn't proven. Crucial Conversations names what decides: soften only what you really don't know, such as causes and motives, and say dates, amounts and terms without hedging.
+
+Contradictions: R04 in RECONCILIATION.md. Cases: E0436, E0113.
 
 **Sources.** Magic Words; Crucial Conversations. Evidence: research 1, assertion 1. Also called: powerful language.
 
@@ -1067,6 +1121,8 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** I was just wondering if maybe at some point it might perhaps be possible to have someone look at it.
 
+See also T03.037, T13.117. Cases: E1155, E1154, E1168.
+
 **Sources.** Never Split the Difference (2); Talking from 9 to 5 (2). Evidence: first-hand 2, assertion 1, research 1. Also called: mitigation.
 
 > She also found that topics broached in a mitigated way were more likely to fail, and that captains were more likely to ignore hints from their crew members than the other way around.
@@ -1097,7 +1153,9 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** It's perfectly clear that the contract includes the scaffolding.
 
-**Where the sources differ.** Пиши, сокращай 2025 finds 'in my opinion' empty unless there is a contrast, because the text is the writer's view anyway; Magic Words and Business Writing with Heart want the marker. It depends on whether there is real doubt: mark an interpretation, never a number, a date or an ask.
+**Where the sources differ.** Пиши, сокращай 2025 finds 'in my opinion' empty unless you set your view against another one or it could be taken for your organisation's position, because a text is read as the writer's view anyway. Magic Words wants a judgment or a doubt marked as your own, and Business Writing with Heart wants a reading put tentatively ('this may be...'). Our decision: mark an interpretation, never a number, a date or an ask.
+
+See also T03.040, T09.102, T03.036. Contradictions: R04 in RECONCILIATION.md. Cases: E0434.
 
 **Sources.** Magic Words (2); Crucial Accountability (3rd ed.); Difficult Conversations; The Jefferson Fisher Podcast; Business Writing with Heart; Пиши, сокращай 2025. Evidence: assertion 5, first-hand 1, research 1. Also called: the story I'm telling myself, personalized hedge, tell your story.
 
@@ -1127,6 +1185,8 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** You never sent the certificate.
 
+Cases: E0168.
+
 **Sources.** Crucial Conversations; Words That Work. Evidence: assertion 1, first-hand 1. Also called: your facts, not the facts.
 
 > When you acknowledge that these are *your* facts, you make space for other facts—things the other person may have seen and heard.
@@ -1140,7 +1200,7 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **How.** Decide whether you mean timing or cause. For timing: 'The leak appeared two days after the repair.' For a likely cause: 'this suggests a leak in the roof', and in the same breath what hasn't been checked. Then the question. Don't blame one cause when several may be at work.
 
-**Limits.** Vague words can be misread; intelligence analysts are told to avoid them in briefings.
+**Limits.** Vague words can be misread; intelligence analysts are told to avoid them in briefings. Only the unproven link is worded with care: the facts and dates themselves stand without hedges (T03.035).
 
 **When.**
 - Two days after the plumber's visit the ceiling got wet, and I'm sure it's his fault but can't prove it.
@@ -1153,11 +1213,9 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 **Say.**
 - EN: The repair was on 4 May, and on 6 May the ceiling below became wet; I don't know the cause. Could you check whether the two are connected?
 - RU: Ремонт был 4 мая, а 6 мая намок потолок этажом ниже; причина мне неизвестна. Сможете проверить, есть ли связь?
-- PL: Naprawa była 4 maja, a 6 maja zawilgł sufit piętro niżej; przyczyny nie znam. Czy mogą Państwo sprawdzić, czy to się łączy?
+- PL: Naprawa była 4 maja, a 6 maja na suficie piętro niżej pojawiła się wilgoć; przyczyny nie znam. Czy mogą Państwo sprawdzić, czy jedno ma związek z drugim?
 
 **Instead of.** Since your technician's visit our ceiling is ruined.
-
-**Where the sources differ.** Magic Words (T03.035) warns that hedges next to a provable fact cost credibility. Here the point in question is really unproven.
 
 **Sources.** Magic Words; The Sense of Style; Thank You for Arguing (4th ed.). Evidence: research 1, anecdote 1, assertion 1. Also called: temporal sequence vs cause-and-effect, post hoc, tentative language, complex cause / Chanticleer fallacy (post hoc).
 
@@ -1189,6 +1247,8 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Where the sources differ.** Exactly What to Say presents 'realise' and 'discover' as a tool for persuasion. We use it the other way round: to recognise a claim hidden in the grammar and to keep it out of our own text.
 
+See also T03.037. Cases: E1448.
+
 **Sources.** Never Split the Difference; The Sense of Style; Exactly What to Say (YouTube); Пиши, сокращай 2025. Evidence: assertion 2, first-hand 1, research 1. Also called: hindsight bias, projection, presupposition, Общеизвестное.
 
 > the tendency of people to think that an outcome they happen to know, such as the confirmation of a disease diagnosis or the outcome of a war, should have been obvious to someone who had to make a prediction about it before the fact
@@ -1213,7 +1273,7 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 **Say.**
 - EN: The shop and the payments will be live on Friday. For the blog I'll give you a date on Wednesday.
 - RU: Магазин и оплата заработают в пятницу. Дату по блогу назову в среду.
-- PL: Sklep i płatności ruszą w piątek. Termin dla bloga podam w środę.
+- PL: Sklep i płatności ruszą w piątek. Termin uruchomienia bloga podam w środę.
 
 **Instead of.** I think everything should probably be ready by Friday, more or less.
 
@@ -1245,6 +1305,8 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** You hijacked the meeting and nobody else got a chance.
 
+Cases: E0231, E0766.
+
 **Sources.** Difficult Conversations (2); Nonviolent Communication (3rd ed.); Пиши, сокращай 2025. Evidence: first-hand 2, assertion 2. Also called: observation versus evaluation, summary versus conclusion.
 
 > When we combine observation with evaluation, we decrease the likelihood that others will hear our intended message. Instead, they are apt to hear criticism and thus resist whatever we are saying.
@@ -1266,10 +1328,12 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: According to the plumber, the water comes from your bathroom; I can't judge that myself. Could your technician have a look this week?
-- RU: По словам сантехника, вода идет из вашей ванной; у меня нет возможности это проверить. Сможет ли ваш мастер посмотреть на этой неделе?
+- RU: По словам сантехника, вода идёт из вашей ванной; у меня нет возможности это проверить. Сможет ли ваш мастер посмотреть на этой неделе?
 - PL: Według hydraulika woda pochodzi z Państwa łazienki; nie mam jak tego sprawdzić. Czy Państwa fachowiec może to obejrzeć w tym tygodniu?
 
 **Instead of.** The water comes from your bathroom.
+
+Cases: E0779, E0760, E0117, E0196, E0275.
 
 **Sources.** The Sense of Style. Evidence: assertion 1. Also called: attribution.
 
@@ -1295,9 +1359,11 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 **Say.**
 - EN: To be open: the longer payment term helps us more than it helps you. In return we can commit to ordering every month until December.
 - RU: Скажу прямо: отсрочка выгодна прежде всего нам. Взамен мы готовы закрепить ежемесячные заказы до декабря.
-- PL: Powiem otwarcie: dłuższy termin płatności pomaga bardziej nam niż Państwu. W zamian możemy zobowiązać się do comiesięcznych zamówień do grudnia.
+- PL: Powiem otwarcie: dłuższy termin płatności jest korzystniejszy dla nas niż dla Państwa. W zamian możemy zobowiązać się do comiesięcznych zamówień do grudnia.
 
 **Instead of.** We have a mutually beneficial proposal for you.
+
+Cases: E1237.
 
 **Sources.** Pre-Suasion; Текст по полочкам. Evidence: research 1, assertion 1. Also called: Не делать вид.
 
@@ -1316,7 +1382,7 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **How.** 1) Name the basis: a contract, a rule, their confirmation, an earlier case, common practice: 'In March the technician came the next day'. 2) The expectation, calmly, as the normal course: 'I was counting on the same this time'. If the thing is already agreed, tuck it into the question: 'After the repair on Tuesday, could you send me...?' 3) The question about the detail: when, who, by what time. Never drop this question: it is what they answer.
 
-**Limits.** It needs a true basis. With something untrue or disputed inside it is manipulation ('Why do you think this is such a great idea?'), and the reader may call you on it. With a reader who owes you nothing it backfires; there you ask for a favour.
+**Limits.** It needs a true basis. With something untrue or disputed inside it is manipulation ('Why do you think this is such a great idea?'), and the reader may call you on it. With a reader who owes you nothing it backfires; there you ask for a favour. Our style never drops the question: alone, a given gets skipped or reads as a reprimand. Silence is not agreement; to make it a standard, get an active yes.
 
 **When.**
 - Last year the technician came the next day, and this time nobody mentions any date.
@@ -1328,12 +1394,14 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: In March the technician came the next day, and I was counting on the same this time. When can we expect him?
-- RU: В марте мастер приехал на следующий день, и в этот раз расчёт был такой же. Когда его ждать?
+- RU: В марте мастер приехал на следующий день, и в этот раз мы рассчитывали на то же. Когда его ждать?
 - PL: W marcu technik przyjechał następnego dnia i tym razem też na to liczymy. Kiedy możemy się go spodziewać?
 
 **Instead of.** I assumed that a technician would come.
 
-**Where the sources differ.** Новые правила деловой переписки (T12.015): to a reader who owes you nothing even a polite given sounds like a demand. STYLE.md (move 7): a given without its question gets skipped or reads as a reprimand, and silence is not agreement; to make it a standard, get an active yes.
+**Where the sources differ.** Exactly What to Say words the expected thing as already given and asks only about the detail; Новые правила деловой переписки (T12.015) says to write as if the reader's consent is not yet given, because presuming it, together with self-praise, makes you look like a petty tyrant. Our reading: a given fits where an agreement, a rule or common practice stands behind it; somebody with no commitment to you gets an open question.
+
+See also T06.059. Contradictions: R03, R05 in RECONCILIATION.md. Cases: E0806.
 
 **Sources.** Thank You for Arguing (4th ed.); Exactly What to Say (YouTube). Evidence: assertion 2. Also called: courteous given, presupposition, unproven point as a given.
 
@@ -1363,6 +1431,8 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** Your support is hopelessly slow.
 
+See also T06.059, T03.002, T04.072.
+
 **Sources.** Crucial Accountability (3rd ed.). Evidence: assertion 1. Also called: gap.
 
 > A difference between what you expected and what actually happened
@@ -1376,7 +1446,7 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **How.** Put the agreed thing in the first half ('What remains is...', 'The only open point is...'), the open question in the second. Then ask for it.
 
-**Limits.** Longer and more formal than the plain order; often the short version is better.
+**Limits.** Longer and more formal than the plain order; often the short version is better. It needs a true basis: presupposing something they never agreed to is a trick.
 
 **When.**
 - The landlord agreed to repair the shower, and each new mail of his starts from zero.
@@ -1386,12 +1456,10 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: After your yes of 6 May, what remains is the date of the shower repair. Would the week of the 20th suit you?
-- RU: После вашего согласия от 6 мая осталось одно: дата ремонта душа. Подойдет ли неделя с 20-го?
+- RU: После вашего согласия от 6 мая осталось одно: дата ремонта душа. Подойдёт ли неделя с 20-го?
 - PL: Po Państwa zgodzie z 6 maja zostaje jedno: termin naprawy prysznica. Czy pasuje tydzień od 20 maja?
 
 **Instead of.** I wanted to ask whether the shower could perhaps be repaired after all.
-
-**Where the sources differ.** STYLE.md (move 7): a given needs a true basis. Presupposing something they never agreed to is a trick.
 
 **Sources.** The Sense of Style. Evidence: research 1. Also called: cleft and pseudo-cleft / presupposed.
 
@@ -1414,12 +1482,14 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: To keep it simple: each of us can spend up to 500 on the company card, and above that we ask each other first. How does that look to you?
-- RU: Чтобы всем было просто: до 500 с корпоративной карты каждый тратит сам, а свыше - сначала согласуем друг с другом. Как вам такое правило?
+- RU: Чтобы всем было просто: до 500 злотых с корпоративной карты каждый тратит сам, а свыше - сначала согласуем друг с другом. Как вам такое правило?
 - PL: Żeby było prosto: do 500 zł z karty firmowej każdy wydaje samodzielnie, a powyżej tej kwoty najpierw pytamy się nawzajem. Jak Pan to widzi?
 
 **Instead of.** It's common sense that you ask before you buy something like that.
 
-**Where the sources differ.** Difficult Conversations states the expectation openly as your own rule; our 'courteous given' treats it as the normal course. With no contract or earlier practice to stand on, 'for me' is the honest form.
+**Where the sources differ.** Difficult Conversations states the expectation openly as your own rule, not as common sense; our 'courteous given' (T03.045) treats it as the normal course. Our decision: with no contract or earlier practice to stand on, 'for me' is the honest form.
+
+Contradictions: R05 in RECONCILIATION.md. Cases: E0186, E1459, E0116.
 
 **Sources.** Difficult Conversations; Dr. Grace Lee (YouTube). Evidence: assertion 2. Also called: implicit rules, financial boundaries.
 
@@ -1442,10 +1512,12 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: Ten minutes with the server room door open raises the temperature by six degrees, and at 30 the system shuts down for the whole building. So may I ask you to keep it closed?
-- RU: Если дверь в серверную открыта десять минут, там становится на шесть градусов теплее, а при 30 система отключается во всём здании. Поэтому можно попросить вас держать её закрытой?
-- PL: Dziesięć minut przy otwartych drzwiach serwerowni to sześć stopni więcej, a przy 30 system wyłącza się w całym budynku. Czy mogę więc prosić o zamykanie tych drzwi?
+- RU: Если дверь в серверную открыта десять минут, там становится на шесть градусов теплее, а при 30 градусах система отключается во всём здании. Можно попросить вас держать эту дверь закрытой?
+- PL: Dziesięć minut przy otwartych drzwiach serwerowni to sześć stopni więcej, a przy 30 stopniach system wyłącza się w całym budynku. Czy mogę więc prosić o zamykanie tych drzwi?
 
 **Instead of.** Rules are rules. Please follow the procedure.
+
+See also T04.035. Cases: E0911.
 
 **Sources.** Новые правила деловой переписки; The Power of a Positive No. Evidence: first-hand 1, anecdote 1.
 
@@ -1475,7 +1547,9 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** I'm so sorry, I feel awful about this, but would it maybe be possible not to write on weekends?!
 
-**Where the sources differ.** Never Split the Difference wants no alternative and The Next Conversation no 'because' after a limit; The Power of a Positive No (T09.035) says never to end on what you won't do. The circumstance is whether the point is open: a closed point stands alone, an open request gets the next step.
+**Where the sources differ.** Never Split the Difference attaches no alternative, but only to points that really are not up for discussion, and The Next Conversation puts no 'because' after a limit. The Power of a Positive No (T09.035) says never to end on what you won't do, yet admits that sometimes a plain No is complete. Our reading: a closed point stands alone; where something is still open, add the next step.
+
+See also T09.059, T09.057. Contradictions: R19, R20 in RECONCILIATION.md. Cases: E0459, E0896, E0922, E0525, E0946, E0945.
 
 **Sources.** The Power of a Positive No (3); Never Split the Difference; The Next Conversation. Evidence: anecdote 3, first-hand 1, assertion 1. Also called: Natural No, Bartleby technique.
 
@@ -1511,6 +1585,8 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** You obviously don't have the people for this project.
 
+See also T03.058. Cases: E0544.
+
 **Sources.** Getting to Yes (2); Nonviolent Communication (3rd ed.). Evidence: assertion 2, first-hand 1. Also called: make emotions explicit, expressing vulnerability.
 
 > Making your feelings or theirs an explicit focus of discussion will not only underscore the seriousness of the problem, it will also make the negotiations less reactive
@@ -1524,7 +1600,7 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **How.** Write what happens on your side each time: the calls, the overtime, the fee, the lost place. Use this when reminders no longer work, instead of repeating the rule. Then ask for the change, or ask what makes it hard for them; add another way to do it if there is one.
 
-**Limits.** Repeating consequences people already know comes across as patronising. A vague reason changes nothing, and drama or pleading doesn't belong here: state the true effect and nothing more.
+**Limits.** Repeating consequences people already know comes across as patronising. A vague reason changes nothing.
 
 **When.**
 - The warehouse sends delivery papers late and has no idea my drivers stand at the gate because of it.
@@ -1537,9 +1613,13 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 **Say.**
 - EN: You can't see this from your side: when the delivery papers arrive after 10:00, two drivers wait at the gate until noon. Could they come by 9:00 from Monday?
 - RU: С вашей стороны этого не видно: когда накладные приходят после 10:00, два водителя стоят у ворот до полудня. Сможете с понедельника присылать их до 9:00?
-- PL: Z Państwa strony tego nie widać: kiedy dokumenty dostawy przychodzą po 10:00, dwóch kierowców czeka pod bramą do południa. Czy od poniedziałku mogą docierać do nas przed 9:00?
+- PL: Z Państwa strony tego nie widać: kiedy dokumenty przewozowe przychodzą po 10:00, dwóch kierowców czeka pod bramą do południa. Czy od poniedziałku mogą docierać do nas przed 9:00?
 
 **Instead of.** Do you even realise what your delays are doing to other people?
+
+**Where the sources differ.** Words That Work advises pleading and making the effect sound life-changing. Our style states the true effect and nothing more, with no drama.
+
+Cases: E0185, E1397, E1560, E0134, E0792, E1418.
 
 **Sources.** Crucial Accountability (3rd ed.); Nonviolent Communication (3rd ed.); Difficult Conversations; Words That Work. Evidence: anecdote 2, assertion 2. Also called: make the invisible visible.
 
@@ -1563,11 +1643,13 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 - My father's doctor is worried about his tablets, and I have to write to my siblings.
 
 **Say.**
-- EN: Some passwords may have been seen by strangers on 3 May. Could you change yours today, in two minutes, under this link: [link]?
-- RU: 3 мая часть паролей могли увидеть посторонние. Сможете сегодня сменить свой, это две минуты, по ссылке: [ссылка]?
+- EN: Some passwords may have been seen by strangers on 3 May. Could you change yours today? It takes two minutes, here: [link]
+- RU: 3 мая часть паролей могли увидеть посторонние. Сможете сегодня сменить свой? Это займёт две минуты, вот ссылка: [ссылка]
 - PL: 3 maja część haseł mogły zobaczyć osoby postronne. Czy mogą Państwo jeszcze dziś zmienić swoje hasło pod tym linkiem (zajmie to dwie minuty): [link]?
 
 **Instead of.** We are facing a very serious security threat. Please be careful.
+
+See also T03.059. Cases: E0972, E0426, E0398, E1438.
 
 **Sources.** Pre-Suasion; Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: research 2.
 
@@ -1624,12 +1706,14 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: Every day the leak runs, the floor takes more water; the fitter says the boards can still be saved this week. Can a plumber come tomorrow?
-- RU: С каждым днём протечки пол набирает воду; мастер говорит, что на этой неделе доски ещё можно спасти. Сможет ли сантехник приехать завтра?
-- PL: Z każdym dniem przecieku podłoga nabiera wody; parkieciarz mówi, że w tym tygodniu deski da się jeszcze uratować. Czy hydraulik może przyjść jutro?
+- RU: Пока течёт, пол с каждым днём набирает всё больше воды; мастер говорит, что на этой неделе доски ещё можно спасти. Сможет ли сантехник приехать завтра?
+- PL: Dopóki cieknie, podłoga z każdym dniem chłonie coraz więcej wody; parkieciarz mówi, że w tym tygodniu deski da się jeszcze uratować. Czy hydraulik może przyjść jutro?
 
 **Instead of.** If you don't act now, there will be a catastrophe.
 
-**Where the sources differ.** Never Split the Difference and Pre-Suasion come from sources that also build up an artificial sense of loss or scarcity. Only the true cost is ours. Exactly What to Say names the loss and the gain together, the others put the loss first.
+**Where the sources differ.** Never Split the Difference also builds up an artificial sense of loss. Our decision: only the true cost, stated calmly.
+
+Cases: E1451, E0893, E1375.
 
 **Sources.** Never Split the Difference (2); Exactly What to Say; Pre-Suasion; Yes! 50 Scientifically Proven Ways to Be Persuasive; Thank You for Arguing (4th ed.). Evidence: research 3, assertion 2, anecdote 1. Also called: loss aversion, framing effect, climax (anadiplosis).
 
@@ -1654,10 +1738,12 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: The hook on the left swing is cracked and can break under a child. Please close the swing now, until the hook has been replaced.
-- RU: На левых качелях треснул крюк, под ребенком он может сломаться. Закройте, пожалуйста, качели прямо сейчас, до замены крюка.
-- PL: Hak przy lewej huśtawce jest pęknięty i może się złamać pod dzieckiem. Proszę zamknąć huśtawkę już teraz, do czasu wymiany haka.
+- RU: На левых качелях треснул крюк, под ребёнком он может сломаться. Закройте, пожалуйста, доступ к качелям прямо сейчас, до замены крюка.
+- PL: Hak przy lewej huśtawce jest pęknięty i może się złamać pod ciężarem dziecka. Proszę już teraz wyłączyć huśtawkę z użytku, do czasu wymiany haka.
 
 **Instead of.** The swing looks a little strange, by the way.
+
+Cases: E0858, E1167.
 
 **Sources.** Talking from 9 to 5. Evidence: research 1. Also called: mitigation.
 
@@ -1685,6 +1771,8 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** You'll see, this will end in disaster.
 
+See also T03.059. Cases: E0539.
+
 **Sources.** Nonviolent Communication (3rd ed.); Thank You for Arguing (4th ed.). Evidence: assertion 2. Also called: confusion of prediction with certainty.
 
 > If you don’t eat balanced meals, I fear your health may be impaired.
@@ -1708,12 +1796,14 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: Let's take full payment up front as one option. How would that cover us if the windows arrive late or don't fit?
-- RU: Возьмём полную предоплату как один из вариантов. Как при ней мы будем защищены, если окна приедут позже или не подойдут по размеру?
+- RU: Возьмём полную предоплату как один из вариантов. Что тогда защитит нас, если окна приедут позже или не подойдут по размеру?
 - PL: Przyjmijmy pełną przedpłatę jako jedną z możliwości. Jak bylibyśmy wtedy zabezpieczeni, gdyby okna przyszły później albo nie pasowały?
 
 **Instead of.** This plan is far too optimistic.
 
-**Where the sources differ.** STYLE.md (move 3): if you already know the answer, say the concern first and then ask; a question whose answer you know feels like a trap.
+**Where the sources differ.** Pre-Suasion, Новые правила деловой переписки and Getting to Yes raise a doubt as a question; Difficult Conversations (T04.001) says to state a concern first and only then ask, because leading questions turn into a guessing game. Our decision: if you already hold the concern or know the answer, say it first and then ask. Otherwise the question feels like a trap.
+
+See also T04.103, T03.051. Cases: E0643, E0197, E1447.
 
 **Sources.** Pre-Suasion; Новые правила деловой переписки; Getting to Yes. Evidence: assertion 2, research 1. Also called: consider-the-opposite, look behind their position, предвосхитить вопросы.
 
@@ -1736,10 +1826,12 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: The risk I see with 1 December is support: two people for about 300 calls a day. A short help page would take over a part of that, and I can write it by 20 November, if you agree.
-- RU: Риск запуска 1 декабря - поддержка: два человека на 300 звонков в день. Часть из них снимет короткая страница с ответами; могу написать ее до 20 ноября, если вы не против.
-- PL: Ryzyko przy starcie 1 grudnia widzę we wsparciu: dwie osoby na około 300 telefonów dziennie. Część z nich przejmie krótka strona z odpowiedziami; mogę ją napisać do 20 listopada, jeśli się Pan zgadza.
+- RU: Риск запуска 1 декабря - поддержка: два человека на 300 звонков в день. Часть из них снимет короткая страница с ответами; могу написать её до 20 ноября, если вы не против.
+- PL: Przy starcie 1 grudnia widzę jedno ryzyko, obsługę klientów: dwie osoby na około 300 telefonów dziennie. Część z nich przejmie krótka strona z odpowiedziami; mogę ją napisać do 20 listopada, jeśli się Pan zgadza.
 
 **Instead of.** Well, don't say I didn't warn you.
+
+See also T03.057, T03.053.
 
 **Sources.** Dr. Grace Lee (YouTube). Evidence: assertion 1. Also called: optimistic realism.
 
@@ -1762,8 +1854,10 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: You may be wondering about the floors, since we have a dog. She is nine, our last landlord's reference is attached, and we'd add one month to the deposit.
-- RU: Вероятно, вас беспокоит паркет, ведь у нас собака. Ей девять лет, отзыв прошлого хозяина во вложении, и мы готовы увеличить залог на один месяц.
-- PL: Mamy psa, więc pewnie myśli Pan o podłogach. Suczka ma dziewięć lat, w załączniku są referencje od poprzedniego właściciela, a kaucję możemy zwiększyć o jeden miesiąc.
+- RU: Вероятно, вас беспокоит паркет, ведь у нас собака. Ей девять лет, отзыв предыдущего арендодателя во вложении, и мы готовы увеличить залог на сумму месячной аренды.
+- PL: Mamy psa, więc pewnie myśli Pan o podłogach. Suczka ma dziewięć lat, w załączniku są referencje od poprzedniego wynajmującego, a kaucję możemy zwiększyć o jeden miesięczny czynsz.
+
+**The main entry for this idea is T05.151.**
 
 **Sources.** Pre-Suasion; Thank You for Arguing (4th ed.). Evidence: first-hand 1, assertion 1.
 
@@ -1788,10 +1882,12 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: Without the 12,000 for the new cable, your lift may stand still for some weeks in January. The vote is on Thursday at 6 p.m.; can you be there?
-- RU: Без 12 000 на новый трос ваш лифт в январе может простоять несколько недель. Голосование в четверг в 18:00; сможете прийти?
+- RU: Без 12 000 злотых на новый трос ваш лифт в январе может простоять несколько недель. Голосование в четверг в 18:00; сможете прийти?
 - PL: Bez 12 000 zł na nową linę Państwa winda może w styczniu stać przez kilka tygodni. Głosowanie jest w czwartek o 18:00; czy mogą Państwo przyjść?
 
 **Instead of.** The maintenance budget shows a structural gap.
+
+Cases: E0829.
 
 **Sources.** Words That Work. Evidence: first-hand 1. Also called: You and your future.
 
@@ -1814,12 +1910,14 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: You've done such changes many times, and a release on a Friday evening still worries me. Could you do me a favour and move it to Monday at 9?
-- RU: Вы делали такие обновления много раз, и все же релиз в пятницу вечером меня беспокоит. Сможете ради моего спокойствия перенести его на понедельник, 9:00?
+- RU: Вы делали такие обновления много раз, и всё же релиз в пятницу вечером меня беспокоит. Сможете ради моего спокойствия перенести его на понедельник, 9:00?
 - PL: Robił Pan takie wdrożenia wiele razy, a mimo to piątkowy wieczór mnie niepokoi. Czy dla mojego spokoju możemy przenieść to na poniedziałek o 9:00?
 
 **Instead of.** Are you sure you know what you're doing?
 
-**Where the sources differ.** Talking from 9 to 5 (T03.056): where somebody can be hurt, a favour is too weak. Say the danger and the step flatly.
+**Where the sources differ.** Talking from 9 to 5 (T03.056) warns against hinting at a danger: say the fact, what it means and the step you want. Thank You for Arguing uses the favour even for dangerous driving. Our rule: where somebody can be hurt, don't rely on the favour alone; say the danger and the step flatly.
+
+Cases: E1297, E0805.
 
 **Sources.** Thank You for Arguing (4th ed.). Evidence: assertion 1. Also called: concession.
 
@@ -1847,7 +1945,7 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** I'm afraid you might blow up the whole house.
 
-**Where the sources differ.** Talking from 9 to 5 (T03.056) (warn in three parts): when somebody can be hurt now, name the danger itself. The good ending is for reassurance, not for a warning.
+**Where the sources differ.** Words That Work names the good outcome instead of the danger; Talking from 9 to 5 (T03.056) wants the risk itself said, with the action you propose. Our reading: when somebody can be hurt now, name the danger. The good ending is for reassurance, not for a warning.
 
 **Sources.** Words That Work. Evidence: first-hand 1. Also called: peace of mind.
 
@@ -1879,11 +1977,13 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 **Say.**
 - EN: I sent the documents on 4 May and have no confirmation yet. I'm worried, because I need the stamped copy at the bank on Friday. Could you tell me today where things stand?
 - RU: Документы ушли к вам 4 мая, подтверждения у меня пока нет. Меня это беспокоит, потому что в пятницу копия с печатью нужна мне в банке. Подскажете сегодня, на каком всё этапе?
-- PL: Dokumenty wysłane są od 4 maja, a potwierdzenia jeszcze nie mam. Martwi mnie to, bo w piątek potrzebuję kopii z pieczątką w banku. Czy mogę jeszcze dziś prosić o informację, na jakim to jest etapie?
+- PL: Dokumenty zostały wysłane 4 maja, a potwierdzenia jeszcze nie mam. Martwi mnie to, bo w piątek muszę mieć w banku kopię z pieczątką. Czy mogę jeszcze dziś prosić o informację, na jakim to jest etapie?
 
 **Instead of.** You are making me extremely nervous with your silence.
 
-**Where the sources differ.** Пиши, сокращай 2025 (T03.011) advises against building an account on inner states. The worry is one line beside the facts, not the story itself.
+**Where the sources differ.** Пиши, сокращай 2025 (T03.011) describes what happened outside, not what someone thought or wanted. Our decision: the worry may stay as one line beside the facts, not as the story itself.
+
+Contradictions: R13 in RECONCILIATION.md. Cases: E1094, E0204, E0203, E0917, E0913, E0205.
 
 **Sources.** Difficult Conversations (2); Nonviolent Communication (3rd ed.) (2); Dr. Grace Lee (YouTube); The Power of a Positive No. Evidence: assertion 4, first-hand 1, anecdote 1. Also called: I-statement, stimulus versus cause, I feel... because I..., An easy reminder: say "I feel...".
 
@@ -1915,7 +2015,9 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** Fine. Do whatever you want, as usual.
 
-**Where the sources differ.** Business Writing with Heart (T02.040) finds a statement of feeling badly aimed and wants the situation instead; Business Writing with Heart (T01.012) and Thank You for Arguing (T01.012) leave feelings out because they take the focus off the purpose. Difficult Conversations, Новые правила деловой переписки, The Jefferson Fisher Podcast and The Power of a Positive No allow one calm line. The relationship decides: with an office, a supplier or a broken process, give the situation; with a person who matters to you, one line is useful.
+**Where the sources differ.** Business Writing with Heart leaves anger and frustration out (T01.012) and writes the situation instead (T02.040), because talk about the emotion takes the focus off the purpose; Thank You for Arguing (T01.012) cuts it because it gives the reader nothing to act on. Difficult Conversations, Новые правила деловой переписки, The Jefferson Fisher Podcast and The Power of a Positive No allow a calm sentence about the feeling. Our reading: with an office, a supplier or a broken process, give the situation; with a person who matters to you, one line is useful.
+
+See also T01.012. Contradictions: R13 in RECONCILIATION.md. Cases: E1588, E0252, E0411, E0632, E0205, E0913.
 
 **Sources.** Difficult Conversations (3); The Next Conversation; Новые правила деловой переписки; Think Fast, Talk Smart (podcast); The Jefferson Fisher Podcast; The Power of a Positive No. Evidence: assertion 4, first-hand 3, research 1. Also called: describe, don't vent, articulating feelings, go to the balcony.
 
@@ -1945,7 +2047,9 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** I feel that you are ignoring me.
 
-**Where the sources differ.** Getting to Yes (T11.020) offers 'I feel let down' as a good sentence about yourself; Nonviolent Communication counts exactly this phrase as blame. In writing the safer choice is a plain state plus the fact.
+**Where the sources differ.** Getting to Yes (T11.020) offers 'I feel let down' as a good sentence about yourself; Nonviolent Communication counts exactly this phrase as blame and swaps it for a plain state plus the fact. Our decision: in writing we follow Nonviolent Communication.
+
+Contradictions: R13 in RECONCILIATION.md. Cases: E0201.
 
 **Sources.** Difficult Conversations (2); Nonviolent Communication (3rd ed.) (2). Evidence: assertion 4. Also called: feelings versus non-feelings, the four disguises of a feeling, judgements, attributions, characterizations, problem-solving (the four disguises of a feeling).
 
@@ -1972,10 +2076,12 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: The new time, 14 June at 11, is fine. I'd also like to be asked before the programme is fixed; could we agree on that for the autumn?
-- RU: Новое время, 14 июня в 11:00, подходит. На будущее мне важно, чтобы меня спрашивали до того, как программа утверждена; договоримся так на осень?
-- PL: Nowa godzina, 14 czerwca o 11:00, pasuje. Na przyszłość zależy mi na tym, żeby najpierw mnie zapytać, a potem zamykać program; czy możemy się tak umówić na jesień?
+- RU: Новое время, 14 июня в 11:00, подходит. На будущее мне важно, чтобы меня спрашивали до утверждения программы; договоримся так на осень?
+- PL: Nowa godzina, 14 czerwca o 11:00, pasuje. Na przyszłość zależy mi na tym, żeby pytano mnie, zanim program zostanie zamknięty; czy możemy się tak umówić na jesień?
 
 **Instead of.** Fine, whatever, 11 o'clock then.
+
+Cases: E0254, E0200, E0194, E0944, E0183, E0141.
 
 **Sources.** Difficult Conversations (3). Evidence: assertion 3. Also called: framing feelings out of the problem, Framing feelings out of the problem.
 
@@ -1998,10 +2104,12 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: I heard about the new price from the client and had no answer for him, and that disappointed me. I had hoped for a call from you first. How do we make sure of that next time?
-- RU: О новой цене мне сообщил клиент, и ответить ему было нечего. Меня это огорчило: хотелось сначала услышать об этом от вас. Как нам сделать так в следующий раз?
-- PL: O nowej cenie powiedział mi klient i zabrakło mi dla niego odpowiedzi. Było mi przykro, bo zależało mi, żeby usłyszeć to najpierw od Pana. Jak zadbamy o to następnym razem?
+- RU: О новой цене мне сообщил клиент, и ответить ему было нечего. Меня это огорчило: хотелось сначала услышать об этом от вас. Как сделать, чтобы в следующий раз так и было?
+- PL: O nowej cenie powiedział mi klient i trudno mi było mu odpowiedzieć. Zrobiło mi się przykro, bo zależało mi, żeby usłyszeć to najpierw od Pana. Jak zadbamy o to następnym razem?
 
 **Instead of.** It is a matter of basic professional courtesy to inform your partner first.
+
+Cases: E0200.
 
 **Sources.** Difficult Conversations (2). Evidence: assertion 1, anecdote 1. Also called: unexpressed feelings leak.
 
@@ -2023,7 +2131,7 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 - The teacher wrote kindly about my son after a hard year, and 'great' is too little of an answer.
 
 **Say.**
-- EN: I was surprised to see the old price on the slide, and a little embarrassed in front of the client. Could we check the slides together the day before next time?
+- EN: I was surprised to see the old price on the slide, and a little embarrassed in front of the client. Next time, could we check the slides together the day before?
 - RU: Старая цена на слайде стала для меня неожиданностью, и перед клиентом было немного неловко. Можем ли мы в следующий раз просмотреть слайды вместе накануне?
 - PL: Stara cena na slajdzie była dla mnie zaskoczeniem i przed klientem zrobiło mi się trochę niezręcznie. Czy następnym razem możemy przejrzeć slajdy razem dzień wcześniej?
 
@@ -2056,6 +2164,8 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 - PL: Martwię się o Olę: od tygodnia wraca do domu z płaczem. Czy możemy jutro porozmawiać?
 
 **Instead of.** I am experiencing a feeling of concern with regard to the current situation.
+
+Cases: E0686, E0709, E0684, E0712, E1089, E1092.
 
 **Sources.** Слово живое и мертвое (3); On Writing Well (30th anniversary ed.) (2). Evidence: first-hand 4, anecdote 1.
 
@@ -2091,7 +2201,9 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** Below is a list of your late deliveries in April.
 
-**Where the sources differ.** Crucial Conversations finds that a bare neutral fact already sounds like the start of a reproach, while our style often opens with the bare observation. What decides is how sensitive the topic is: on an everyday matter the fact goes first, on a sore one the intent does.
+**Where the sources differ.** Crucial Conversations finds that a neutral list of facts already sounds like the start of a reproach, so the intent comes first; our style often opens with the bare observation. Our decision: on an everyday matter the fact goes first, on a sore one the intent does.
+
+Cases: E0273, E0322, E0167, E0314, E0313, E0159.
 
 **Sources.** Crucial Conversations (2); Crucial Accountability (3rd ed.); Getting to Yes. Evidence: assertion 3, first-hand 1. Also called: share your good intent, relationship entangled with the problem, safety.
 
@@ -2123,6 +2235,8 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** Please send me all the statements for the last two years.
 
+Cases: E0161, E0226, E1332.
+
 **Sources.** Crucial Accountability (3rd ed.); Crucial Conversations; Thank You for Arguing (4th ed.); Difficult Conversations. Evidence: first-hand 2, assertion 2. Also called: Contrasting (don't/do), framing by antithesis.
 
 > contrast what they might be thinking with what you’re really thinking
@@ -2149,6 +2263,8 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** Why is nobody using the new system?
 
+Cases: E0570, E0182.
+
 **Sources.** Nonviolent Communication (3rd ed.). Evidence: first-hand 1.
 
 > I’m hopeful that you can help me understand what the problems are and what can be done about them.
@@ -2172,10 +2288,12 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: I'm grateful that you came on a Sunday within an hour. And the invoice puzzles me: 950 for twenty minutes. Can you walk me through it?
-- RU: Большое спасибо, что приехали в воскресенье в течение часа. И при этом меня озадачил счёт: 950 за двадцать минут. Поясните, пожалуйста, из чего он складывается.
+- RU: Большое спасибо, что приехали в воскресенье в течение часа. И при этом меня озадачил счёт: 950 злотых за двадцать минут. Поясните, пожалуйста, из чего он складывается.
 - PL: Bardzo dziękuję za przyjazd w niedzielę w ciągu godziny. A jednocześnie zaskoczyła mnie faktura: 950 zł za dwadzieścia minut. Czy może Pan wyjaśnić, co się na nią składa?
 
 **Instead of.** Thanks for coming, but the invoice is outrageous.
+
+See also T09.093, T04.063. Cases: E0226, E0202.
 
 **Sources.** Difficult Conversations (2). Evidence: first-hand 1, anecdote 1. Also called: Me-Me And.
 
@@ -2199,9 +2317,11 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 **Say.**
 - EN: The stage and the sound were ready on time. The guest list was the old one; I saw that on Tuesday and didn't say so. How do we make sure we both work from one list in June?
 - RU: Сцена и звук были готовы вовремя. Список гостей оказался старым; мне это было видно ещё во вторник, и стоило сразу вам написать. Как сделать, чтобы в июне мы работали по одному списку?
-- PL: Scena i dźwięk były gotowe na czas. Lista gości była stara; było to dla mnie widoczne już we wtorek i należało od razu do Państwa napisać. Jak zadbamy o to, żeby w czerwcu pracować na jednej liście?
+- PL: Scena i dźwięk były gotowe na czas. Lista gości była nieaktualna; wiem o tym już od wtorku i należało od razu dać Państwu znać. Jak zadbamy o to, żeby w czerwcu pracować na jednej liście?
 
 **Instead of.** The whole event was ruined because of your list.
+
+Cases: E0154.
 
 **Sources.** Crucial Conversations. Evidence: assertion 1. Also called: scan for other facts.
 
@@ -2237,7 +2357,9 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** If people read the instructions, this wouldn't happen.
 
-**Where the sources differ.** The sources offer an innocent reason freely. STYLE.md (move 4, 'Never') is stricter: an invented cause gives them something to dispute and may excuse what they owe. What decides: a small slip and a likely reason, offer it; money, damage or a reason you only guess, state the fact and ask.
+**Where the sources differ.** Crucial Accountability and The Power of a Positive No open with a possible innocent reason ('maybe you didn't notice'); Crucial Accountability adds that this was proven on a trivial problem and that serious or repeated issues need more. Our decision (STYLE.md) is stricter, because an invented cause gives them something to dispute: for a small slip with a true or very likely reason, offer it. Where money or damage is involved, or you would only be guessing, state the fact and ask.
+
+See also T10.094. Contradictions: R10 in RECONCILIATION.md. Cases: E0115, E0294, E0704, E0859, E0861, E1067.
 
 **Sources.** Crucial Accountability (3rd ed.); The Power of a Positive No; Getting Past No; Difficult Conversations; Pre-Suasion; Пиши, сокращай 2025. Evidence: assertion 4, research 1, anecdote 1. Also called: assumption of innocence, benefit of the doubt, bring it up, Отношение к себе и окружающим.
 
@@ -2267,6 +2389,8 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** I'm glad that you have finally changed your mind.
 
+**The main entry for this idea is T08.067.**
+
 **Sources.** Getting Past No; The Power of a Positive No. Evidence: first-hand 2. Also called: Face-saving, Help them save face.
 
 > I have seen many negotiations fail simply because the other’s face was not adequately protected.
@@ -2295,6 +2419,8 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** You undermine me in front of clients on purpose.
 
+Cases: E0191, E0230, E1214, E0297.
+
 **Sources.** Difficult Conversations (3); Talking from 9 to 5. Evidence: assertion 4. Also called: impact and intent.
 
 > say what the other person did, tell them what its impact was on you, and, if relevant, note that you don’t know their intentions
@@ -2317,11 +2443,13 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 **Say.**
 - EN: You understood that we would buy the paint, we understood that it was part of the price, and a working day was lost. Can we settle today who buys what?
 - RU: Вы исходили из того, что краску покупаем мы, а мы - что она входит в цену, и день работы потерян. Давайте сегодня договоримся, кто что покупает?
-- PL: Państwo przyjęli, że farbę kupujemy my, a my - że jest w cenie, i przepadł dzień pracy. Czy możemy dziś ustalić, kto co kupuje?
+- PL: Państwo przyjęli, że farbę kupujemy my, a my, że jest w cenie, i przez to przepadł dzień pracy. Czy możemy dziś ustalić, kto co kupuje?
 
 **Instead of.** You didn't stick to what we agreed.
 
-**Where the sources differ.** STYLE.md: if the record is clear, don't pretend there were two readings. Put their written promise beside the result instead (The Power of a Positive No (T06.059)).
+**Where the sources differ.** Difficult Conversations puts two different understandings side by side; The Power of a Positive No (T06.059) puts the promise as you understood it beside what you see now. Our decision: if the record is clear, don't pretend there were two readings; put their written promise beside the result.
+
+Contradictions: R11 in RECONCILIATION.md. Cases: E0216.
 
 **Sources.** Difficult Conversations. Evidence: anecdote 1.
 
@@ -2346,10 +2474,12 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: Two totals in the March statement don't match the bank. This surprised me, because your statements are always exact. Could you take a look today?
-- RU: В мартовской выписке две суммы расходятся с банком. Это неожиданно, потому что у вас всегда всё точно. Сможете посмотреть сегодня?
-- PL: W zestawieniu za marzec dwie sumy różnią się od banku. Zaskoczyło mnie to, bo Pani zestawienia zawsze się zgadzają. Czy da się to dziś sprawdzić?
+- RU: В мартовском отчёте две суммы не сходятся с банковской выпиской. Это неожиданно, потому что у вас всегда всё точно. Сможете посмотреть сегодня?
+- PL: W zestawieniu za marzec dwie sumy nie zgadzają się z wyciągiem z banku. Zaskoczyło mnie to, bo Pani zestawienia są zawsze dokładne. Czy da się to dziś sprawdzić?
 
 **Instead of.** I expected better from you.
+
+Cases: E1163.
 
 **Sources.** Difficult Conversations. Evidence: assertion 1.
 
@@ -2364,7 +2494,7 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **How.** One soft opening, then the specific gap, then a request to explain. The gap must stand in the message, otherwise only the softener arrives.
 
-**Limits.** Works with friends and near-equals who restore the balance; if the other doesn't do his part, you stay one down. The manager in the study used it less with junior and unfamiliar colleagues.
+**Limits.** Works with friends and near-equals who restore the balance; if the other doesn't do his part, you stay one down. The manager in the study used it less with junior and unfamiliar colleagues. With unfamiliar, hostile or formal readers, and in anything that can be forwarded, use the neutral fact (T03.082). If you already know the answer, say the fact: a question you know the answer to feels like a trap.
 
 **When.**
 - My colleague's plan has no budget for printing, and I want him to notice it himself.
@@ -2379,7 +2509,7 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** You seem to have misunderstood the plan.
 
-**Where the sources differ.** Talking from 9 to 5 (T03.082) and Talking from 9 to 5 (T03.082) warn against it with unfamiliar, hostile or formal readers, and wherever the mail can be forwarded. STYLE.md adds: if you already know the answer, say the fact; a question you know the answer to feels like a trap.
+Cases: E0572, E1153, E0575.
 
 **Sources.** Talking from 9 to 5; Nonviolent Communication (3rd ed.). Evidence: research 1, first-hand 1. Also called: ritual self-deprecation.
 
@@ -2394,7 +2524,7 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **How.** Replace the put-down with a fact about the thing: 'The instructions have several parts; here is the one still missing.' Then imagine the mail forwarded to somebody who knows neither of you.
 
-**Limits.** Harmless among people who all share the ritual.
+**Limits.** Harmless among people who all share the ritual. Among near-equals who restore the balance, 'I'm a little confused' plus the exact gap works well (T03.081).
 
 **When.**
 - The insurer forgot half of my questions, and I'm about to write 'sorry, I probably explained it badly'.
@@ -2404,12 +2534,12 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: The form has several parts: four have arrived, and the one with the policy number is missing. Could you send it by Wednesday?
-- RU: Форма состоит из нескольких частей: четыре уже у нас, не хватает той, где номер полиса. Сможете прислать ее до среды?
+- RU: Форма состоит из нескольких частей: четыре уже у нас, не хватает той, где номер полиса. Сможете прислать её до среды?
 - PL: Formularz ma kilka części: cztery już do nas dotarły, brakuje tej z numerem polisy. Czy do środy mogą ją Państwo przesłać?
 
 **Instead of.** Sorry, it's my fault, I probably explained it badly.
 
-**Where the sources differ.** Talking from 9 to 5 (T03.081) reports that 'I'm a little confused' works well among near-equals who restore the balance. Outside that circle use the neutral fact.
+Cases: E1153, E1181.
 
 **Sources.** Talking from 9 to 5 (2). Evidence: research 1, first-hand 1. Also called: ritual apology, ritual self-deprecation.
 
@@ -2432,10 +2562,12 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: Monday's mail was one bad decision on a hard day. It doesn't describe Anna, who has looked after this project for three years.
-- RU: Письмо в понедельник было одним неудачным решением в тяжелый день. Оно не говорит о том, какой Анна человек: этот проект она ведет три года.
-- PL: Poniedziałkowy mail to była jedna zła decyzja w trudnym dniu. Nie mówi ona, kim jest pani Anna, która prowadzi ten projekt od trzech lat.
+- RU: Письмо в понедельник было одним неудачным решением в тяжёлый день. Оно не говорит о том, какой Анна человек: этот проект она ведёт три года.
+- PL: Poniedziałkowy mail to była jedna zła decyzja w trudnym dniu. Nie świadczy on o pani Annie, która prowadzi ten projekt od trzech lat.
 
 **Instead of.** She's just like that, please don't take it personally.
+
+Cases: E0080, E0422.
 
 **Sources.** Magic Words. Evidence: assertion 1.
 
@@ -2460,10 +2592,12 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: I suggest that we close the project in good order by 30 June: the finished parts go to the service team, and the remaining budget stays with you.
-- RU: Предлагаю спокойно и в полном порядке завершить проект до 30 июня: готовые части переходят сервисной команде, остаток бюджета остается у вас.
-- PL: Proponuję zamknąć projekt w dobrym porządku do 30 czerwca: gotowe części przejmie serwis, a reszta budżetu zostaje u Państwa.
+- RU: Предлагаю до 30 июня спокойно и организованно завершить проект: готовые части переходят сервисной команде, остаток бюджета остаётся у вас.
+- PL: Proponuję do 30 czerwca spokojnie i w uporządkowany sposób zamknąć projekt: gotowe części przejmie serwis, a reszta budżetu zostaje u Państwa.
 
 **Instead of.** We have to give up on the project.
+
+See also T08.067.
 
 **Sources.** Thank You for Arguing (4th ed.). Evidence: assertion 1. Also called: changing the definition.
 
@@ -2494,12 +2628,14 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Say.**
 - EN: The shop has been working normally since 6 a.m. today and no orders were lost. The cause was an expired certificate; the details are below.
-- RU: Сегодня с шести утра магазин работает в обычном режиме, заказы не потеряны. Причина - истекший сертификат, подробности ниже.
-- PL: Od 6 rano sklep działa normalnie, żadne zamówienie nie przepadło. Przyczyną był wygasły certyfikat, szczegóły są poniżej.
+- RU: Сегодня с шести утра магазин работает в обычном режиме, заказы не потеряны. Причина - истёкший сертификат, подробности ниже.
+- PL: Dziś od 6 rano sklep działa normalnie, żadne zamówienie nie przepadło. Przyczyną był wygasły certyfikat, szczegóły są poniżej.
 
 **Instead of.** As you may remember, in April we changed the hosting company, which at first went quite well, but then...
 
-**Where the sources differ.** HBR Guide to Better Business Writing (T03.026), Пиши, сокращай 2025 (T03.026) and The Sense of Style (T03.026) want events in time order, because readers take the order of mention for the order of events. Result first suits news and status; time order suits the account that follows it.
+**Where the sources differ.** HBR Guide to Better Business Writing (T03.026) and The Sense of Style (T03.026) want events in time order: the reader is less immersed than you, and takes the order of mention for the order of events. Пиши, сокращай 2025 itself keeps time order inside a paragraph (T03.026). Our reading: result first suits news and status; time order suits the account that follows it.
+
+Cases: E0865, E0852, E0853, E0854, E0855.
 
 **Sources.** Пиши, сокращай 2025 (3). Evidence: assertion 2, anecdote 1. Also called: Пирамидальная структура, От сути к предыстории, История или отчет.
 
@@ -2531,6 +2667,8 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** We are doing our best, but the parts supplier let us down and two mechanics are on sick leave.
 
+See also T02.030, T13.021. Cases: E1291.
+
 **Sources.** Words That Work; Dr. Grace Lee (YouTube). Evidence: assertion 1, first-hand 1. Also called: escape the minutiae, results.
 
 > We have little patience for “ifs,” “ands,” “buts,” or excuses.
@@ -2557,7 +2695,9 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** Unfortunately, due to the algorithm change, the holidays and the late texts, we couldn't...
 
-**Where the sources differ.** Difficult Conversations (T10.009) wants the true reason given before the reader invents a worse one. Exactly What to Say speaks of a missed goal under review, Difficult Conversations (T10.009) of an inconvenience to somebody else. Both warn that a reason offered too early sounds like an excuse.
+**Where the sources differ.** Exactly What to Say, speaking of a missed expectation, keeps the reasons for later or until they ask, because at the start they sound like self-defence. Difficult Conversations (T10.009), speaking of a delay or another inconvenience, wants the true reason given before the reader invents a worse one; it warns only that, offered too early to someone who is hurt, it sounds like an excuse. Our reading: give the gap first in both cases, and add a short true reason when your delay costs the reader something.
+
+See also T10.008. Contradictions: R15 in RECONCILIATION.md. Cases: E0816.
 
 **Sources.** Exactly What to Say (YouTube). Evidence: assertion 1. Also called: half-time analysis.
 
@@ -2587,6 +2727,8 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** Exciting changes are coming! There is no need to worry.
 
+See also T10.082. Cases: E1377.
+
 **Sources.** Words That Work (2). Evidence: research 1, assertion 1. Also called: security over peace of mind.
 
 > peace of mind is simply not tangible and explicit enough for the workforce.
@@ -2615,6 +2757,8 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** Unfortunately this product is no longer available.
 
+Cases: E0837, E1138.
+
 **Sources.** Пиши, сокращай 2025. Evidence: first-hand 1. Also called: деятельная забота.
 
 > Но любая попытка помочь людям — это уже забота. Чем больше шагов в эту сторону, тем более человек удовлетворен и тем больше вам доверяет.
@@ -2640,6 +2784,8 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 - PL: Zajmuję się wyłącznie umowami, więc sprawy podatkowej nie poprowadzę. Takie sprawy prowadzi Ewa Lis, można do niej dzwonić do 16:00: [numer].
 
 **Instead of.** Unfortunately we don't do this, try somewhere else.
+
+Cases: E0929, E1649.
 
 **Sources.** The Power of a Positive No. Evidence: assertion 1.
 
@@ -2667,6 +2813,8 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** If there is anything I can do, please don't hesitate to let me know.
 
+See also T10.093, T05.097.
+
 **Sources.** Pre-Suasion; Exactly What to Say (YouTube). Evidence: research 1, assertion 1. Also called: customized favour.
 
 > don't offer to the person to explain to you what help looks like because they're dealing with enough
@@ -2691,9 +2839,11 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 **Say.**
 - EN: Could you print 200 leaflets by Wednesday noon? If not, tell me today and we'll go to the fair with a QR code; with your help people would have something in their hands.
 - RU: Сможете напечатать 200 листовок до полудня среды? Если нет, скажите сегодня, и мы поедем на выставку с QR-кодом, а с вашей помощью людям будет что взять в руки.
-- PL: Czy do środy w południe zdążą Państwo wydrukować 200 ulotek? Jeśli nie, wystarczy znak jeszcze dziś i pojedziemy na targi z kodem QR, a z Państwa pomocą goście dostaną coś do ręki.
+- PL: Czy do środy w południe zdążą Państwo wydrukować 200 ulotek? Jeśli nie, proszę dać znać jeszcze dziś i pojedziemy na targi z kodem QR, a z Państwa pomocą goście dostaną coś do ręki.
 
 **Instead of.** If you can't do this, we're completely lost.
+
+See also T05.080. Cases: E0579, E1258, E0760.
 
 **Sources.** Новые правила деловой переписки; Текст по полочкам. Evidence: anecdote 1, assertion 1. Also called: a request with the right to a no (просьба с правом на нет).
 
@@ -2721,6 +2871,8 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 
 **Instead of.** Maintenance of LV installation: 07.10-08.10.
 
+Cases: E0837, E0838.
+
 **Sources.** Пиши, сокращай 2025. Evidence: assertion 1.
 
 > расшифровать числовое обозначение даты, добавить день недели, время начала и окончания работ — ведь людям нужно планировать свои дела с учетом отключения воды.
@@ -2741,6 +2893,8 @@ The sources disagree on four points. Hedges: provable facts stand bare, only a r
 - The accident report names the colleague who left the ladder there, and it goes to the whole site.
 - The minutes say who shouted at whom, and the owners' association hangs them in the stairwell.
 - My summary for the management and the one for the client can't be the same text.
+
+Cases: E0823.
 
 **Sources.** Пиши, сокращай 2025. Evidence: assertion 1.
 

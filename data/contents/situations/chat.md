@@ -14,6 +14,48 @@
 - **11.3** Tell a group what reply you want. Otherwise you get stories or silence. End with the type: a decision, objections by Thursday, a volunteer, or "for information only". ... - `chapters/11-chat-and-meetings.md` lines 18-20
 - **03.9** Do the reader's work. Test: could they answer from a phone at a traffic light? Offer a proposed answer to confirm, or two real options and "which". After "the first or ... - `chapters/03-questions.md` lines 51-55
 
+## Canon (154 entries touch this situation; the most important)
+
+- **T12.039** One chat message, one thing to answer (core): In chat one message holds one thing the reader must react to. Each separate question gets its own message; a single task stays whole in one message, in short paragraphs.
+- **T06.012** When mail stops working, offer a short call (core): If two messages haven't brought out the reason, the thread is getting irritated, or your text runs past three paragraphs, don't send another long mail. Send two lines that propose a short ...
+- **T12.001** Pick the channel by speed and record (core): Choose the channel by what the message must do: chat or a call for something needed within hours, email for facts, details and anything that needs a record, paper for what must last.
+- **T12.038** No lone 'hi': greeting and request together (core): In chat put the greeting, the matter and the reason into one message. Don't send 'hi', 'how are you?' or 'are you there?' and wait.
+- **T13.155** Reread it as the reader on a bad day (core): When the content is right, read the draft once more as the person who gets it, tired or worried, with one question: how will my intention be read? Reword what could sound cold or be taken ...
+- **T06.037** No answer yet? Say so, and name the day (core): If the real answer needs time, send one or two lines by the next working day: it has arrived, what you are checking, when they will hear from you. Don't go quiet, and don't use silence as a ...
+- **T01.072** Write as if the person will read it (core): Write every message as if it will be forwarded to the person it talks about, to the client or to the group you would rather not have as readers. The text must stand up in front of them.
+- **T11.072** Criticised? Thank them and say when you'll answer (core): When criticism or another message knocks you off balance, send a short holding reply: thanks, what you will look at, and the day you will answer. Receiving criticism is not yet judging it. ...
+- **T13.008** Put model phrases into your own words (core): Take the idea of a model sentence, not its wording. Use one such phrase at the place where it matters, and write the rest as you would to this person on an ordinary day.
+- **T06.032** Confirm in full, never just 'ok' (core): When you agree to something, say that you agree and repeat everything you are agreeing to: what, when, where, in what form, who does the next step.
+- **T09.013** Send the no as soon as you know (core): Once you have decided, send a clear no the same day. A prompt no is kinder than silence, 'I'll think about it' or 'maybe later'.
+- **T09.166** Move a written conflict to a call (core): When a conflict grows in writing, stop explaining in text and propose a short call at a time that suits both.
+- **T12.034** Put warmth and intent into words, not emoji: Say the feeling or the intent in a short sentence instead of a smiley or a row of exclamation marks. In chat one emoji is fine with people whose use of it you know; leave it out of first ...
+- **T12.005** Write at night, reread and send in the morning: Write whenever you like, but let work messages go out in working hours. Anything written late waits as a draft and is read once more in the morning.
+- **T12.035** Cut the jokes; at most one light line: Take jokes and irony out of messages to people who don't know you well, and out of complaints and bad news. With people you know, one light remark about the situation can relax a tense ...
+- **T11.008** Raise it properly or leave it: no jabs: Do not drop a real problem as a passing jab, a hint or a joke, above all in front of others. Raise it privately and plainly while there is still time to act, or leave it.
+- **T12.033** Don't put on a buddy tone: Don't liven up a message with borrowed slang, jokes or closeness that isn't there. Plain friendliness in your own words is enough.
+- **T09.064** No time or strength now? Say so, and when: If you can't talk now or can't take any more today, say it in one sentence as your own state, with a short reason and the next contact. No hint and no blame.
+- **T09.148** Check how a short line sounds to them: Choose the tone of a short reply by the person and what has just happened, not by its literal content. A friendly, generous or neutral line can sting.
+- **T12.043** Ask before sending voice messages: Ask whether a voice message is all right, keep it short and planned, and put the gist and all dates, sums and addresses in text.
+- **T01.031** Use their word for the thing: Call the problem, the place and the process what the reader calls them, instead of bringing your own terms.
+- **T01.060** Keep one voice, also when money comes up: Choose one tone and keep it from the first line to the last and in every channel. Don't switch to official language when the matter turns to money or rules.
+- **T02.019** Drop greeting and signature in quick replies: Give the first message of the day a full greeting and signature. In quick replies within a live thread leave them out.
+- **T12.003** Ask early which channel and hours suit them: Use etiquette as a safe default with strangers. Ask once, early, where and when you may write to this person, and from then on follow their answer.
+
+## Cases
+
+- E0628 The printers read what Vladimir called them (A): Write about the work, never about the people, also to your closest colleague. Give the faults, what they prevent and an open question. Before you add someone to a ... - `data/cases/T01.md` lines 265-291
+- E1556 Three questions at a traffic light (A): Let each question travel in its own message when the answers take different amounts of time. Add your own proposal, so that 'yes' or '2' settles it. - `data/cases/T04.md` lines 201-224
+- E1515 Austin's holiday, stolen and given back (A): Take one noun from their last message and ask about that. If you must say something about yourself, give it one clause and hand the word back. - `data/cases/T04.md` lines 538-561
+- E0008 'Sounds good to me' to an either-or (A): Before you send a quick reply, find the question mark in their mail and answer exactly that. Add one line about their work, and if you leave the choice to them, say so. - `data/cases/T04.md` lines 562-585
+- E0126 Seven opinions are in, one is missing (A): If you know who is missing, write to that person alone, say that theirs is the last one and what it's needed for. To the group you write only if you don't know or if ... - `data/cases/T06.md` lines 587-611
+- E0062 The driver's licence ordered on an "I'll think about it" (A): If you already know the answer, don't say "I'll think about it". Write the no the same day, before the other side books, orders or pays. One reason about yourself is ... - `data/cases/T09.md` lines 77-100
+- E1174 The CEO is waiting, and nobody says so (A): If you have to stop, say it as a request with a reason and a next step. And if someone asks you directly what you want, never answer with another hint. - `data/cases/T09.md` lines 466-489
+- E0392 How are you? Great, and Marina's number? (A): If you need something, put it in the same message as the greeting. Ask how someone is only when you have time for a bad answer. If the bad answer comes anyway, stay with ... - `data/cases/T12.md` lines 423-446
+- E0548 Twenty minutes on 'I thought it was interesting' (A): When you bring something to a group, end with the answer you want: a decision, a volunteer, an opinion by a certain day, or 'just for your information'. If someone else ... - `data/cases/T12.md` lines 529-553
+- E1321 The quiet one who got better canteen food (A): In a tangled discussion let the others finish, then reply once: each concern in a few words, then one cheap trial step with an 'if yes' and an 'if no'. Make your own ... - `data/cases/T12.md` lines 554-578
+- E0636 One verb tense, three mails, one war (A): Describe a late delivery as one event with its date, in the past tense. Use the space you save for what the delay set in motion, and ask about the next date. No side ... - `data/cases/T03.md` lines 125-148
+- E1186 The curator with the stupid questions (A): If others are ashamed to ask, request the explanation for everyone as a matter of course, and tell the one who explains what it's for. When you're misunderstood in front ... - `data/cases/T04.md` lines 994-1018
+
 ## Where in the books
 
 - *Текст по полочкам*, Цифровой этикет: `data/books/tekst-po-polochkam.md` lines 1721-1814
@@ -41,7 +83,7 @@
 - *Nonviolent Communication (3rd ed.)*, Making Requests of a Group: `data/books/nonviolent-communication.md` lines 2318-2337
   - When you raise a topic with a group, say what response you want from them. (P1480, line 2332)
 
-## Examples
+## Short examples
 
 - E1234 (before-after; Текст по полочкам) The head of training at a large bank writes to the author on WhatsApp from a number he has not saved, while he is negotiating some ten projects. Lesson: In chat, name yourself, the matter and the period in the first message.
 - E0530 (story; The Next Conversation) Someone sends a four-sentence text and gets 'Ok' in return. Lesson: Do not answer a tone you imagined. If you are the one in a hurry, add a few words to your 'Ok'.
@@ -57,39 +99,6 @@
 - E1114 (before-after; Слово живое и мертвое) A man exhausted after trouble talks to himself. Lesson: Dropping pronouns and 'следовало бы' gives the live rhythm that suits chat messages.
 - E1136 (before-after; Smart Brevity) Someone moves a lunch with a friend or colleague to another place. Lesson: The gesture ('My treat') does the work of the apology, so the reasons can go.
 - E1137 (before-after; Smart Brevity) A manager tells a colleague that the Monday meeting will be smaller. Lesson: The decision is the message; the deliberation and the complaints are not needed to act on it.
-
-## Principles
-
-- P3660 (Writing for Busy Readers) Use emojis only when you know how the reader takes them; a smiley can read as warm or as patronising.
-- P0010 (Business Writing with Heart) When you agree, say explicitly that you agree instead of restating the other person's point.
-- P0265 (Crucial Accountability (3rd ed.)) Do not wrap a reproach in a joke, especially in front of others.
-- P0390 (Crucial Conversations) If invited people stay silent, argue against your own proposal yourself.
-- P1040 (Деловая переписка (Telegram)) Skip 'how are you?' as an opener for a request; state the request, or ask something specific you really want to know.
-- P1374 (The Next Conversation) Text strips out tone, so a short factual reply can read as bad attitude; put the warmth into words or call.
-- P1400 (The Next Conversation) Comment only when your input matters; people who remark on everything lose weight.
-- P1438 (The Next Conversation) Assume good intent behind a curt message until proven otherwise.
-- P1480 (Nonviolent Communication (3rd ed.)) When you raise a topic with a group, say what response you want from them.
-- P1499 (Nonviolent Communication (3rd ed.)) Interrupt a conversation that goes nowhere early and kindly, by naming the point or asking what is needed.
-- P1573 (Новые правила деловой переписки) Pick the channel by urgency: email for things that can wait a day, chat or phone for things needed within hours.
-- P1651 (Новые правила деловой переписки) A smiley does not soften a jab; it makes the sarcasm more visible.
-- P1904 (Smart Brevity; Writing for Busy Readers; HBR Guide; Crucial Accountability; Business Writing with Heart (pictures)) Say the feeling or intent in plain words rather than with an emoticon.
-- P2853 (Talking from 9 to 5) Ask about availability first; it lets the other person offer and spares both a refusal.
-- P3053 (Текст по полочкам) Ask in chat before you call, and say how long the call will take.
-- P3100 (Thank You for Arguing (4th ed.)) Wait, acknowledge that everyone has a point, then ask a future question that frames the decision.
-- P3738 (Yes! 50 Scientifically Proven Ways to Be Persuasive) Move to a call or a meeting when email is piling up or the relationship matters more than the information.
-- P3822 (The Black Swan Group (YouTube)) In chat, make one move per message and wait for the answer.
-- P4019 (Максим Ильяхов (YouTube): Деловая переписка) In chat, send one message when the text is one whole task, and split it into separate messages when each item needs its own discussion.
-- P4043 (Максим Ильяхов (YouTube): Деловая переписка) In work chats, put the greeting and the matter in one message, never a separate 'hi'.
-- P4074 (Максим Ильяхов (YouTube): Деловая переписка) Do not hold multi-person discussions by email; move them to a call or a chat at an agreed time.
-- P4080 (Максим Ильяхов (YouTube): Деловая переписка) In chat, make one message equal one thing the reader must react to.
-- P4081 (Максим Ильяхов (YouTube): Деловая переписка) Put long information into a shared document and use the chat only for a short message with the link and for discussion.
-- P4163 (The Jefferson Fisher Podcast) Satire and sarcasm make a point fast but are easily read as malice in public.
-- P2488 (The Sense of Style) Do not cut so far that the reader stumbles: keep small words such as 'that', 'which', 'who' and 'the'.
-- P0172 (Business Writing with Heart) Do not drop the greeting, or open with only the name: it sounds cold, also in a short text message.
-- P0266 (Crucial Accountability (3rd ed.)) If one person missed the deadline, write to that person, not a general reminder to the group.
-- P0591 (Difficult Conversations) A neutral question can be heard as an accusation, so phrase questions to leave no room for a hostile reading.
-- P0725 (Getting Past No) After asking a good question, stop and wait for the answer.
-- P1092 (Деловая переписка (Telegram)) When you confirm, confirm in full: what, by when and who does what, not just 'ok'.
 
 ## Lines
 

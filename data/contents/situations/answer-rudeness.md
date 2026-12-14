@@ -7,6 +7,48 @@
 - **08.13** In a rude message, find the factual claim and answer only that. Don't quote the jab, explain how it felt, or lecture. Stay warm, not icy: extra formality reads as ... - `chapters/08-no-and-boundaries.md` lines 62-65
 - **08.14** Don't send it hot, and don't go silent. Wait an hour, better overnight; if they need a sign of life, send one neutral line with the time of your answer. Name the tone ... - `chapters/08-no-and-boundaries.md` lines 66-70
 
+## Canon (98 entries touch this situation; the most important)
+
+- **T09.001** Never send while you are angry (core): Do not send a reply at the height of emotion. Put it away, send one neutral holding line if they are waiting, and write the real answer when you can name the issue and the result you want.
+- **T09.150** No counterattack, no defence: one question forward (core): Answer an attack neither by hitting back, nor by defending yourself, nor by giving in. Read it as concern about the matter, and ask one 'how' or 'what' question about the next step.
+- **T09.149** Answer the need or fear behind the rude message (core): Read a hostile, sarcastic or dismissive message as a badly expressed need or a fear of losing something. Put that into one neutral line and answer it; leave the form alone.
+- **T11.072** Criticised? Thank them and say when you'll answer (core): When criticism or another message knocks you off balance, send a short holding reply: thanks, what you will look at, and the day you will answer. Receiving criticism is not yet judging it. ...
+- **T09.152** Pure bait? Give it no reaction at all (core): Treat an insult or a bait as a bid for your reaction, and do not supply it. Continue with the matter in the same even tone as before.
+- **T09.002** Take the harmless reading first (core): When a message stings, remember that you don't know the sender's intention. Treat the tone you hear as a guess and answer what the message literally says.
+- **T09.151** Answer the matter, leave the insult without a word (core): A rude message usually holds two claims: one about the matter and one about you. Answer the one about the matter and leave the other without a word.
+- **T09.153** Name the crossed line once, then back to the matter (core): When a remark goes too far, or insults keep coming, say in one firm sentence what doesn't work for you. Then go straight back to the matter in neutral words.
+- **T09.166** Move a written conflict to a call (core): When a conflict grows in writing, stop explaining in text and propose a short call at a time that suits both.
+- **T10.077** First line about them, facts and fix second (core): Make the first line of your reply to an upset person about them: what happened to them and why it matters. Facts, corrections, reasons, the solution and your own ask come after it.
+- **T04.044** Say there's probably a good reason, and ask for it (core): When something looks wrong, write that they probably have a reason, or that you may not know everything, and ask for it.
+- **T06.014** Angry or hurt? Cool down, call, then record: Choose the channel by your own state first. If you or they are angry or hurt, or the topic is personal, don't argue in writing: calm down, offer a call, and use mail only to record the ...
+- **T01.073** Imagine their reply before you send: Before sending, write down the answer this draft will probably get. If it isn't the one you need, rewrite, and prepare for the hardest reaction that may still come.
+- **T09.168** Propose a pause with a return date: When a thread heats up or the setting is wrong, suggest stopping for today and say when and how you will go on. Don't push on, and don't just drop the topic.
+- **T12.057** Answer rudeness in the tone you want back: Answer rudeness in your normal calm tone, not in theirs: do not be rude back, do not lecture, do not coddle. Concede nothing on the substance because of the rudeness.
+- **T09.003** Can't tell the tone? Ask how it was meant: When a message can be read badly, ask in one short separate note how it was meant. Don't answer the worst reading.
+- **T09.004** Read bluntness as candour first: Take a blunt message or a sharp objection first as openness or as a test of your idea, not as hostility, and answer its substance.
+- **T09.155** Ask for their story before you defend yourself: When the reply is an attack, or far bigger than the topic, don't start with your defence. Repeat their point in neutral words and ask one open question about what happened on their side.
+- **T09.156** Attacked with others reading? Write for them: When you are attacked in front of others, answer for the people on copy, not for the attacker: the facts in an even tone, the next step, and an offer to talk directly.
+- **T09.163** Hostile strangers: explain once, then leave the thread: Against hostile criticism, explain your position once, calmly, and then stop. Do not fight for the last word, and do not answer at all where you need nothing from this person.
+- **T10.086** A venting letter with no claim: still answer it: When a message is all emotion and no concrete claim, do not take it personally and still answer it. Let them say everything, deal with the feeling first and the matter second.
+- **T01.016** Look at the quarrel as an outsider: Before you write in a tense situation, step back and look at it as a third person would.
+- **T01.047** Being right is no licence to be harsh: If a draft needs the defence 'I'm only telling the truth' or 'they deserved it', the truth is fine and the wording is not. Keep the first, change the second.
+- **T09.055** They threaten to call your boss? Give the contact: If someone may go over your head, agree the position with your boss first, then calmly give them the contact.
+
+## Cases
+
+- E0530 The "Ok" typed at a checkout counter (A): Treat a bare "Ok" as a receipt, not as a mood. If you still need something, ask for exactly that. When you are the hurried one, add the reason or the time of your real ... - `data/cases/T09.md` lines 5-28
+- E0274 The nice Mr. Maloney who would never sue (A): Retell the friendly message to yourself in one dry sentence: what he wants, what he offers, what he hints at. Answer the first two in writing and prepare quietly for the ... - `data/cases/T09.md` lines 368-392
+- E0469 The grumpy grandfather at the family table (A): Say the hurt behind the bad tone in one neutral sentence, at its real size and without excuses. Then say what you miss or want from this person. - `data/cases/T09.md` lines 972-995
+- E0087 Martin shouts in capitals, Henry answers from China (A): Answer a furious mail with what the person lost, the plain sequence of facts and the one slip that is really yours. Leave the insult unmentioned and let them find it ... - `data/cases/T09.md` lines 996-1019
+- E0336 'You just want money': Turnbull admits it (A): When somebody charges you with a selfish motive that is partly true, confirm that part first, calmly and in full. Then add what matters more to you and what standard you ... - `data/cases/T09.md` lines 1069-1092
+- E1239 'If you agree, just don't reply until tomorrow' (A): Describe the state of the thread without names, propose a pause until a fixed hour, and make silence the way to accept. Then open the thread again yourself at that hour. - `data/cases/T09.md` lines 1166-1189
+- E0282 Lightning can strike: Boeing walks out on AT&T (A): State their charge against you in their strength and ask if you have it right. Then split the demand: say yes outright to the part you owe anyway, and name the other ... - `data/cases/T10.md` lines 779-802
+- E1288 What a jerk. Red or white? (A): To an angry person write one line that takes the event seriously, one offer you can keep, and a choice that can be answered with one word. Save the analysis for another ... - `data/cases/T10.md` lines 827-850
+- E1449 I'm not upset, I'm angry (A): If they name their feeling, use exactly that word, once, and go straight on to what was promised and how it will be put right. - `data/cases/T10.md` lines 851-874
+- E0635 The engineer's smileys to the sales department (A): When a request makes you angry, write down the facts that are true in your anger: what has to be done, who is missing, which day is possible. Send only those, with a ... - `data/cases/T13.md` lines 1128-1151
+- E0485 The perfect payment script, lost on the phone (A): Keep a payment dispute to one question: which point of the agreement wasn't met? If they phone while you're angry, thank them and name a time later that day. Before ... - `data/cases/T01.md` lines 5-28
+- E0283 The broken answering machine and the insult (A): Repeat the facts, the need and the hurry, including what they have already tried. Leave out the insult and the threat in silence, let them confirm, and offer something ... - `data/cases/T04.md` lines 514-537
+
 ## Where in the books
 
 - *Thank You for Arguing (4th ed.)*, 16. Call a Foul: `data/books/thank-you-for-arguing.md` lines 4150-4613
@@ -34,7 +76,7 @@
 - *Business Writing with Heart*, 15 - Deal With Anger (Yours and Theirs) to Preserve Relationships — or End: `data/books/business-writing-with-heart.md` lines 3915-4118
   - Wait before answering an upsetting message: 24 hours if possible. (P0139, line 4031)
 
-## Examples
+## Short examples
 
 - E0180 (before-after; Crucial Conversations) A foreman is told by a worker that he is a control freak who never lets others do it their way. Lesson: To a rude but partly true message, answer the true part in three or four short sentences and leave the tone alone.
 - E0215 (before-after; Difficult Conversations) Jill attacks first: "We need to talk about how you ruin all our meals by being so obsessive about the dishes." Jason must answer. Lesson: Her attack is accepted as her half of the description and his half is added beside it, so he neither gives in nor hits back.
@@ -50,39 +92,6 @@
 - E0156 (story; Crucial Conversations) In a parents' online thread, Gloria insults people who disagree with her and Tally answers in kind. Lesson: A public insult in a good cause costs the writer the support of her own side. State the purpose of the discussion instead of answering the person.
 - E0209 (story; Difficult Conversations) Jade is ending a relationship and expects to hear that she used her partner to get through a lonely time. Lesson: Private, but a model for answering any accusation of motive: accept what is true, correct what is missing, claim no purity.
 - E0224 (story; Difficult Conversations) Janet, an experienced nonprofit finance manager, felt attacked by a board member over the budget and finally told her off. Lesson: Venting buys minutes of relief at the price of the relationship. Aim instead to learn why the person acts this way and share your own side.
-
-## Principles
-
-- P0140 (Business Writing with Heart) Look for the true part of a hurtful message and answer only that part.
-- P0199 (Letters to His Son (letters on suaviter in modo)) Let a jab pass as if you had not understood it when you cannot or should not answer it.
-- P0618 (Difficult Conversations) If a message makes you angry, do not answer for at least an hour, ideally overnight.
-- P0619 (Difficult Conversations) Do not try to resolve an email conflict by email; switch to phone, video or in person as soon as emotion enters.
-- P0728 (Getting Past No) In a rude message, answer the claim about the matter and leave the claim about you.
-- P1710 (Новые правила деловой переписки) Answer rudeness with respect, which means three refusals: do not be rude back, do not lecture, do not coddle.
-- P1732 (Новые правила деловой переписки) With an angry writer avoid four tones: counter-attack, exaggerated friendliness, jokes and robotic detachment.
-- P2242 (The Power of a Positive No) Answer insulting behaviour with 'this does not work for me', accept the criticism itself, and offer a professional way to discuss the issue.
-- P3776 (The Black Swan Group (YouTube)) Do not answer an email that angers you right away, but do not leave it without any reply for days either.
-- P0689 (Getting Past No) Choose getting what you want over getting even.
-- P1438 (The Next Conversation) Assume good intent behind a curt message until proven otherwise.
-- P1550 (Новые правила деловой переписки) Do not answer an accusation with regulations and bosses in copy; each such move makes the other side escalate too.
-- P3460 (Words That Work) Never repeat the accusation when you answer it.
-- P0329 (Crucial Conversations) Under pressure the motive goes bad before the wording does: you stop wanting the result and start wanting to win, save face or punish.
-- P0496 (Difficult Conversations) Prepare for the hardest reply before you send.
-- P0583 (Difficult Conversations) Do not hand over what is demanded just to avoid the hassle.
-- P1337 (Never Split the Difference) Answer an extreme opening number with a calm question, not with anger or your own maximum.
-- P2924 (Talking from 9 to 5) A sudden change in how you address someone is itself a message of displeasure or distance.
-- P1162 (Magic Words) Before writing in a tense situation, look at it as an outsider: ask yourself the questions using your own name or "you" instead of "I".
-- P3731 (Yes! 50 Scientifically Proven Ways to Be Persuasive) Check your own mood before answering an unfriendly email or an important offer, and wait if you are stirred up.
-- P0030 (Business Writing with Heart) If you cannot answer well now, it is better not to answer yet than to shoot back something careless.
-- P0139 (Business Writing with Heart) Wait before answering an upsetting message: 24 hours if possible.
-- P0141 (Business Writing with Heart) Keep the answer to a hostile message short and factual.
-- P0157 (Business Writing with Heart) Read a blunt message from another culture as candour, not as an insult.
-- P0184 (Letters to His Son (letters on suaviter in modo)) When you feel anger rising, say nothing until you can be soft again.
-- P0260 (Crucial Accountability (3rd ed.)) Use the same contrast to repair: if the reader takes offence, say what you did not mean and restate the purpose.
-- P0331 (Crucial Conversations) The first answer to 'what do I want?' is usually emotion; ask again until you get an outcome.
-- P0335 (Crucial Conversations) Do not excuse a harsh message with 'someone had to say it'.
-- P0338 (Crucial Conversations) Your assumption can create the behaviour you complain about.
-- P0352 (Crucial Conversations) Read a hostile or sarcastic reply as a sign that the person feels threatened, and reply to that rather than to the attack.
 
 ## Lines
 

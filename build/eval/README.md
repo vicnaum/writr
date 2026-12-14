@@ -18,4 +18,12 @@ Results while building (12 cases, of which 8 private ones aren't here; same mode
 | first full version, 8 cases, one judge | 3 : 5 - warm, but it softened away the strongest facts |
 | with the fist check, 12 cases, two judges | 7 : 5 and 8 : 4 |
 
+Later rounds, two judges each, against the previous version of the skill (not against the bare model):
+
+| Version | Cases | Votes new : previous |
+|---|---|---|
+| search by situation | A-J | 11 : 9 |
+| the chapters' lines searchable, stricter rules | A-J again, so partly tuned on them | 15 : 5 |
+| the canon and the cases | K-P, new | 6 : 6 |
+
 A small test: read the judges' reasons, not only the score. Most rules in "The fist check" of `STYLE.md` come from them.

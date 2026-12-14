@@ -35,6 +35,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** The deadline is Friday. No exceptions.
 
+See also T06.002, T08.097, T05.174, T06.011. Cases: E1548, E1230, E0638, E0729, E1231, E1566.
+
 **Sources.** Текст по полочкам (2); Максим Ильяхов (YouTube): Деловая переписка (2); Getting Past No; Getting to Yes; Новые правила деловой переписки. Evidence: assertion 6, first-hand 1. Also called: Natural deadlines, fading opportunity, срок и обоснование, Согласовать картины мира.
 
 > тебе нужно не просто сказать что это должно быть сделано к среде нужно объяснить что произойдет после этого
@@ -65,6 +67,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Where the sources differ.** Words That Work likes the word 'consequences' because the reader fills in the fear himself. Business Writing with Heart and Текст по полочкам want the effect named openly and neutrally. We follow the latter: name the real effect, don't hint.
 
+See also T06.001, T05.050. Cases: E0077, E1230, E1227, E0937, E1149.
+
 **Sources.** Business Writing with Heart; Текст по полочкам; Words That Work; Think Fast, Talk Smart (podcast). Evidence: assertion 2, first-hand 1, research 1. Also called: consequences, scarcity / loss aversion.
 
 > If negative consequences are stated with a matter-of-fact tone rather than a threatening one, they can be effective without threatening relationships.
@@ -88,11 +92,13 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 - The couple wants to move in by September, and the kitchen maker needs their decision now.
 
 **Say.**
-- EN: To have the catalogue ready by your Friday, we need the 12 missing photos tomorrow by noon. Can you manage that?
-- RU: Чтобы успеть с каталогом к вашей пятнице, нам нужны 12 недостающих фотографий завтра до полудня. Получится?
-- PL: Żeby katalog był gotowy na Państwa piątek, potrzebujemy 12 brakujących zdjęć jutro do południa. Czy to możliwe?
+- EN: To have the catalogue ready on Friday, as you'd like, we need the 12 missing photos by noon tomorrow. Can you manage that?
+- RU: Чтобы каталог был готов в пятницу, как вы хотите, 12 недостающих фотографий нужны нам завтра до полудня. Получится?
+- PL: Żeby katalog był gotowy w piątek, tak jak Państwo chcą, potrzebujemy 12 brakujących zdjęć jutro do południa. Czy to możliwe?
 
 **Instead of.** Hurry up, our offer expires soon!
+
+See also T08.097, T06.001. Cases: E0627, E0626.
 
 **Sources.** Новые правила деловой переписки (3); Текст по полочкам; Getting Past No. Evidence: assertion 4, first-hand 1. Also called: польза от напоминания.
 
@@ -118,9 +124,11 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 **Say.**
 - EN: I'm away from the 14th, so I'm counting on the appraisal before then. Could you confirm that it will be ready by the 12th?
 - RU: С 14-го меня не будет, поэтому я рассчитываю получить оценку раньше. Сможете подтвердить, что она будет готова к 12-му?
-- PL: Od 14 czerwca mnie nie będzie, więc liczę na wycenę przed tym dniem. Czy może Pan potwierdzić, że będzie gotowa na 12 czerwca?
+- PL: Od 14 czerwca mnie nie będzie, więc liczę na wycenę jeszcze przed wyjazdem. Czy może Pan potwierdzić, że będzie gotowa na 12 czerwca?
 
 **Instead of.** I was hoping to have this by now.
+
+Cases: E0250, E0879.
 
 **Sources.** Difficult Conversations; Talking from 9 to 5. Evidence: assertion 1, anecdote 1.
 
@@ -148,6 +156,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** I need this by Friday, it's really simple.
 
+Cases: E0729.
+
 **Sources.** Business Writing with Heart; The Sense of Style. Evidence: assertion 1, research 1.
 
 > To preserve your good relationships, place as much value on others’ time as you do on your own.
@@ -171,12 +181,14 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Say.**
 - EN: Could you send the figures by Friday noon, so that I can put them into the slides calmly before Monday's meeting?
-- RU: Сможете прислать цифры до полудня пятницы, чтобы спокойно внести их в слайды до встречи в понедельник?
+- RU: Сможете прислать цифры в пятницу до полудня, чтобы их можно было спокойно внести в слайды до встречи в понедельник?
 - PL: Czy może Pani przesłać dane do piątku do południa, żeby można je było spokojnie wstawić do slajdów przed poniedziałkowym spotkaniem?
 
 **Instead of.** I need the figures on Monday at 9 for the meeting at 9.
 
-**Where the sources differ.** Business Writing with Heart recommends slack and itself warns against always padding; Максим Ильяхов (T06.001) and Максим Ильяхов (T06.001) reject any hidden reserve. Keep it honest: give the real use of the time (checking, putting it into slides) and don't pretend that Friday is the last minute.
+**Where the sources differ.** Business Writing with Heart recommends slack and itself warns against always padding; Ilyakhov, in two of his talks (T06.001), rejects any hidden reserve. Our decision: keep it honest. Give the real use of the time (checking, putting it into slides) and don't pretend that Friday is the last minute.
+
+Cases: E0079, E0078.
 
 **Sources.** Business Writing with Heart. Evidence: anecdote 1. Also called: wiggle room.
 
@@ -200,9 +212,11 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 **Say.**
 - EN: The client is getting nervous about the website, and I'd like to calm him down today. Which date can I give him?
 - RU: Клиент начинает нервничать из-за сайта, хочу его сегодня успокоить. Какую дату ему назвать?
-- PL: Klient zaczyna się denerwować w sprawie strony i chcę go dziś uspokoić. Jaką datę mogę mu podać?
+- PL: Klient zaczyna się denerwować o stronę i chcę go dziś uspokoić. Jaką datę mogę mu podać?
 
 **Instead of.** The client is furious. When will you finally be done?
+
+Cases: E0581.
 
 **Sources.** Новые правила деловой переписки. Evidence: first-hand 1. Also called: мы с тобой заодно.
 
@@ -232,6 +246,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** How much longer is this going to take?
 
+Cases: E1536.
+
 **Sources.** Dr. Grace Lee (YouTube). Evidence: first-hand 1.
 
 > instead of asking how long does it take I'm asking what do I need to do
@@ -255,10 +271,12 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Say.**
 - EN: If we have your signature by Monday, we will deliver on 14 June.
-- RU: Если в понедельник договор будет подписан, мы доставим заказ 14 июня.
+- RU: Если до понедельника получим подписанный договор, доставим заказ 14 июня.
 - PL: Jeśli do poniedziałku dostaniemy podpisaną umowę, dostarczymy zamówienie 14 czerwca.
 
 **Instead of.** If you signed, we would perhaps be able to deliver in June.
+
+Cases: E1044, E1045.
 
 **Sources.** The Sense of Style. Evidence: assertion 1. Also called: open vs remote conditional.
 
@@ -287,6 +305,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 - PL: Potrzebuję 40 krzeseł w Poznaniu przed otwarciem targów 9 czerwca o 8:00. Jak możemy to zorganizować?
 
 **Instead of.** I insist on express delivery at your cost, nothing else is acceptable.
+
+Cases: E0317, E0315.
 
 **Sources.** Getting to Yes. Evidence: assertion 1. Also called: positional bargaining.
 
@@ -321,6 +341,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** URGENT!!! Please approve ASAP!
 
+See also T05.017, T13.078, T06.001. Cases: E0581, E0729, E0075, E1098, E1265, E1100.
+
 **Sources.** Деловая переписка (Telegram); Новые правила деловой переписки; Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы»; Текст по полочкам; Максим Ильяхов (YouTube): Деловая переписка; Science of People (YouTube); Polish email and plain-language guides; Слово живое и мертвое; Words That Work. Evidence: assertion 5, first-hand 3, anecdote 1. Also called: инфляция срочности, cry wolf, срочность как аргумент, crisis.
 
 > наше срочно важнее чем то чем вы сейчас занимаетесь
@@ -350,7 +372,9 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** As my two previous emails clearly state...
 
-**Where the sources differ.** The Black Swan Group takes every real negotiation or tense matter to a call from the start; Never Split the Difference and Yes! 50 Scientifically Proven Ways to Be Persuasive move only when mail has stopped working. Our style settles much by email, so the switch comes when writing no longer brings out the reason.
+**Where the sources differ.** The Black Swan Group takes every real negotiation or tense matter to a call from the start. Never Split the Difference also moves delicate matters out of email, at the latest when two mails haven't uncovered the reason; Yes! 50 Scientifically Proven Ways to Be Persuasive moves when email piles up or when the relationship matters more than the information. Our style settles much by email, so the switch comes when writing no longer brings out the reason or the tone heats up.
+
+See also T06.014, T12.002. Contradictions: R22 in RECONCILIATION.md. Cases: E0497, E1461.
 
 **Sources.** Деловая переписка (Telegram); Never Split the Difference; Yes! 50 Scientifically Proven Ways to Be Persuasive; The Black Swan Group (YouTube); Science of People (YouTube). Evidence: assertion 2, first-hand 2, anecdote 1. Also called: face time, no email Fridays, psychological guilt.
 
@@ -381,6 +405,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** EMERGENCY, please respond immediately to this email!
 
+Cases: E0641, E1558, E0006, E1559.
+
 **Sources.** Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы»; Business Writing with Heart; Максим Ильяхов (YouTube): Деловая переписка; Новые правила деловой переписки. Evidence: assertion 3, first-hand 1. Also called: в случае пожара.
 
 > когда пожар, нужно просто позвонить и все
@@ -410,7 +436,9 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** In reply to your eighth mail, let me once more go through all the points.
 
-**Where the sources differ.** Think Fast, Talk Smart sees good in a later email, because it lets emotions cool, but warns that with a close person it can read as distance and disrespect. How close the relationship is decides.
+**Where the sources differ.** Новые правила деловой переписки and Текст по полочкам answer anger with a pause and then a call. Think Fast, Talk Smart also accepts a later email, because the delay lets emotions cool, but it can read as distance and disrespect: if the relationship is close or the topic personal, it too wants you to talk first and use the email only to record.
+
+See also T09.001, T06.012, T12.002. Cases: E0635, E0677.
 
 **Sources.** Новые правила деловой переписки; Деловая переписка (Telegram), pictures; Think Fast, Talk Smart (podcast); Текст по полочкам; Пиши, сокращай 2025 (pictures); Текст по полочкам. Evidence: assertion 5. Also called: Позвоните!, Когда писать письмо?.
 
@@ -440,6 +468,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** Got a sec? Calling you now.
 
+See also T12.064, T12.040, T12.065. Cases: E1251, E0762.
+
 **Sources.** Текст по полочкам; The Black Swan Group (YouTube); Think Fast, Talk Smart (podcast). Evidence: first-hand 2, assertion 1. Also called: звонок - только с согласия, no-oriented question.
 
 > Фактически это навязывание своего общения.
@@ -465,6 +495,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 - PL: Newsletter wychodzi o 12:00 ze złą ceną. Może Pan go zatrzymać?
 
 **Instead of.** I am writing to you in connection with a matter which unfortunately does not admit of any delay.
+
+Cases: E1114, E1109.
 
 **Sources.** Слово живое и мертвое. Evidence: first-hand 1.
 
@@ -526,7 +558,9 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** Perfect, then it's settled. I'm counting on you!
 
-**Where the sources differ.** Never Split the Difference distrusts an early yes as an escape; Yes! 50 Scientifically Proven Ways to Be Persuasive wants the reader to say yes, because people act on what they confirmed. The question decides: a yes to a concrete step with a date binds, a yes to a leading question is often worthless.
+**Where the sources differ.** Never Split the Difference distrusts a quick yes as an escape and asks for a next step with a name and a date instead; Yes! 50 Scientifically Proven Ways to Be Persuasive wants the reader to say yes, because people act in line with what they have said. Our reading: the question decides. A yes to a concrete step with a date is worth something, a yes to a leading question often nothing.
+
+Cases: E0491, E1440, E0490, E0100.
 
 **Sources.** Never Split the Difference (6); Thank You for Arguing (4th ed.); Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: first-hand 6, assertion 1, anecdote 1. Also called: "Yes" is nothing without "How", Rule of Three, counterfeit, confirmation and commitment yes, That's right, Accommodator.
 
@@ -556,6 +590,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** If I don't hear from you, I'll assume you're coming.
 
+See also T04.111. Contradictions: R26 in RECONCILIATION.md. Cases: E0986, E1440, E1446.
+
 **Sources.** Yes! 50 Scientifically Proven Ways to Be Persuasive; Pre-Suasion. Evidence: research 2. Also called: active commitment, commitment-inducing wording.
 
 > commitments that are made actively have more staying power than those that are made passively.
@@ -583,6 +619,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** Great, then let's stay in touch!
 
+Cases: E0788.
+
 **Sources.** Exactly What to Say; Pre-Suasion. Evidence: assertion 1, research 1. Also called: locking in behaviorally.
 
 > please be certain that when you gain a reply, you work to schedule the precise next point of contact in order to keep control of the conversation in your hands.
@@ -606,10 +644,12 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Say.**
 - EN: Could you reply by tomorrow with the part you're taking and the day you'll have it ready? I'll put your dates into the summary as you write them.
-- RU: Сможете до завтра написать, какую часть берёте и к какому дню её закончите? Ваши даты внесу в итоги в том виде, как вы их назовёте.
+- RU: Сможете до завтра написать, какую часть берёте и к какому дню её закончите? Ваши даты внесу в итоги ровно так, как вы их назовёте.
 - PL: Czy może Pani do jutra odpisać, którą część Pani bierze i na jaki dzień będzie gotowa? Wpiszę te daty do podsumowania dokładnie tak, jak Pani je poda.
 
 **Instead of.** I've set the following deadlines for each of you.
+
+Cases: E0482, E1001, E0794.
 
 **Sources.** Pre-Suasion (2); Yes! 50 Scientifically Proven Ways to Be Persuasive; Never Split the Difference. Evidence: research 3, first-hand 1. Also called: active commitment, active, effortful, voluntary commitments.
 
@@ -635,11 +675,13 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 **Say.**
 - EN: By which day are you certain the bathroom will be finished? Let's write that day in, and add that if it slips for any reason, you cover my hotel from then on. It's not about trust; I simply have to plan the move.
 - RU: К какому дню ванная точно будет готова? Давайте впишем этот день и добавим: если он почему-либо сдвинется, дальше гостиницу оплачиваете вы. Дело не в доверии, мне просто нужно планировать переезд.
-- PL: Na jaki dzień łazienka będzie na pewno gotowa? Wpiszmy ten dzień i dodajmy, że gdyby z jakiegoś powodu się przesunął, od tej daty pokrywają Państwo mój hotel. Nie chodzi o brak zaufania, po prostu muszę zaplanować przeprowadzkę.
+- PL: Na jaki dzień łazienka będzie na pewno gotowa? Wpiszmy ten dzień i dodajmy, że gdyby z jakiegoś powodu się przesunął, od tej daty pokrywają Państwo koszt mojego hotelu. Nie chodzi o brak zaufania, po prostu muszę zaplanować przeprowadzkę.
 
 **Instead of.** A hundred percent certain? Good, then you won't mind signing a penalty.
 
-**Where the sources differ.** Getting to Yes's sample dialogue corners the other side ('a hundred percent certain?'). Take the useful part, the clause, and offer it openly, without the trap.
+**Where the sources differ.** The sample dialogue in Getting to Yes corners the other side ('A hundred percent certain?'). Our style takes the useful part, the clause, and offers it openly, without the trap.
+
+Cases: E0350, E0298, E0722.
 
 **Sources.** Getting Past No; Getting to Yes. Evidence: anecdote 2. Also called: contingent agreement.
 
@@ -669,6 +711,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** Please keep me posted.
 
+Cases: E0983.
+
 **Sources.** Pre-Suasion (3). Evidence: research 3. Also called: if/when-then plan.
 
 > It’s something they do by associating desirable goals and actions with cues that we will experience in regularly occurring future situations
@@ -692,6 +736,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 - EN: So the installers come on Monday at 8 and Piotr meets them. Who has the key to the server room that morning?
 - RU: Итак, монтажники приезжают в понедельник в 8:00, встречает их Пётр. У кого в это утро будет ключ от серверной?
 - PL: Czyli monterzy przyjeżdżają w poniedziałek o 8:00, a Piotr ich przyjmie. Kto będzie miał tego ranka klucz do serwerowni?
+
+Cases: E0457.
 
 **Sources.** Never Split the Difference; Crucial Accountability (3rd ed.). Evidence: first-hand 1, assertion 1. Also called: implementation phase, check both sides.
 
@@ -721,6 +767,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** No pressure at all, just get back to me whenever you're ready!
 
+Cases: E1293, E0264.
+
 **Sources.** Exactly What to Say. Evidence: first-hand 1.
 
 > What I want from their response is not a guaranteed commitment, but honesty in the discussion so that we both know what the true obstacles are.
@@ -747,6 +795,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** OK, thanks, let's hope it helps this time.
 
+Cases: E0146, E0132.
+
 **Sources.** Crucial Conversations. Evidence: assertion 1. Also called: you walk away skeptical.
 
 > Whatever agreement you came to is only so much window dressing because it won’t get you to what you really want.
@@ -769,9 +819,11 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 - My colleague said 'maybe I could', and I'm tempted to announce it to the whole department.
 
 **Say.**
-- EN: Thank you, Kasia! You're down for the training on Tuesday at 9, and I'll let the new colleagues know today.
+- EN: Thank you, Kasia! You're down to run the training on Tuesday at 9, and I'll let the new colleagues know today.
 - RU: Спасибо, Катя! Тренинг во вторник в 9:00 за вами, сегодня сообщу об этом новым коллегам.
-- PL: Dziękuję, Pani Kasiu! Szkolenie we wtorek o 9:00 jest zapisane na Panią, a nowym osobom dam dziś znać.
+- PL: Dziękuję, Pani Kasiu! Szkolenie we wtorek o 9:00 prowadzi więc Pani, a nowym osobom dam dziś znać.
+
+Cases: E1422.
 
 **Sources.** Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: assertion 1.
 
@@ -794,10 +846,12 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Say.**
 - EN: Let's take one small step first: Marek, could you upload the two new price lists by Tuesday noon?
-- RU: Давайте начнём с одного небольшого шага: Марк, сможете загрузить два новых прайс-листа до полудня вторника?
-- PL: Zacznijmy od jednego małego kroku: Panie Marku, czy może Pan wgrać dwa nowe cenniki do wtorku do południa?
+- RU: Давайте начнём с одного небольшого шага: Марк, сможете во вторник до полудня загрузить два новых прайс-листа?
+- PL: Zacznijmy od jednego małego kroku: Panie Marku, czy do wtorku do południa może Pan wgrać dwa nowe cenniki?
 
 **Instead of.** Guys, please finally do everything we agreed on!
+
+Cases: E1342.
 
 **Sources.** Thank You for Arguing (4th ed.). Evidence: first-hand 1. Also called: commitment ratio.
 
@@ -857,10 +911,12 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Say.**
 - EN: Here's what we agreed today: Piotr orders the stand by 5 May, Ewa sends the texts by 8 May, the budget stays at 6,000. If I've got something wrong, could you correct it by tomorrow?
-- RU: Вот о чём мы сегодня договорились: Пётр заказывает стенд до 5 мая, Ева присылает тексты до 8 мая, бюджет остаётся 6000. Если что-то передано неточно, поправьте, пожалуйста, до завтра.
-- PL: Nasze dzisiejsze ustalenia: Piotr zamawia stoisko do 5 maja, Ewa przesyła teksty do 8 maja, budżet zostaje na poziomie 6000 zł. Jeśli coś się nie zgadza, czy mogę prosić o poprawkę do jutra?
+- RU: Вот о чём мы сегодня договорились: Пётр заказывает стенд до 5 мая, Ева присылает тексты до 8 мая, бюджет прежний - 6000. Если что-то записано неточно, поправьте, пожалуйста, до завтра.
+- PL: Nasze dzisiejsze ustalenia: Piotr zamawia stoisko do 5 maja, Ewa przesyła teksty do 8 maja, budżet zostaje na poziomie 6000 zł. Jeśli coś się nie zgadza, czy do jutra mogę prosić o poprawkę?
 
 **Instead of.** Great meeting! I think we're all on the same page.
+
+Cases: E0742, E0138, E0763, E1568, E1251, E1561.
 
 **Sources.** Максим Ильяхов (YouTube): Деловая переписка (2); Crucial Accountability (3rd ed.); Getting Past No; Текст по полочкам; Smart Brevity; On Writing Well (30th anniversary ed.); Setting the Table. Evidence: assertion 4, first-hand 4. Also called: резюме встречи, резюме-манифест, Don't assume, agenda keeper.
 
@@ -883,10 +939,12 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Say.**
 - EN: Tomasz calls the caterer and confirms 40 people by Wednesday noon; on Thursday at 9 we go through the order together.
-- RU: Томаш звонит в кейтеринг и подтверждает 40 человек до полудня среды; в четверг в 9:00 вместе проходим по заказу.
+- RU: Томаш звонит в кейтеринг и в среду до полудня подтверждает заказ на 40 человек; в четверг в 9:00 вместе проверяем заказ.
 - PL: Tomasz dzwoni do firmy cateringowej i do środy do południa potwierdza 40 osób; w czwartek o 9:00 razem przejrzymy zamówienie.
 
 **Instead of.** Just a reminder that somebody still needs to call the caterer.
+
+Cases: E1063, E0140, E0742, E0138, E1064, E0975.
 
 **Sources.** Crucial Accountability (3rd ed.); Setting the Table. Evidence: first-hand 2. Also called: WWWF (who, what, when, follow-up).
 
@@ -910,11 +968,13 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 **Say.**
 - EN: Yes, agreed: viewing on Thursday 12 June at 17:30, at 8 Lipowa Street, flat 4. I'll bring the signed form; you'll bring the keys to the cellar.
 - RU: Да, договорились: осмотр в четверг, 12 июня, в 17:30, улица Липовая, 8, квартира 4. С меня подписанная анкета, с вас ключи от подвала.
-- PL: Tak, zgadzam się: oglądamy mieszkanie w czwartek 12 czerwca o 17:30, ul. Lipowa 8 m. 4. Ja przyniosę podpisany formularz, a Pani klucze do piwnicy.
+- PL: Tak, potwierdzam: oglądamy mieszkanie w czwartek 12 czerwca o 17:30, ul. Lipowa 8 m. 4. Ja przyniosę podpisany formularz, a Pani klucze do piwnicy.
 
 **Instead of.** Ok, agreed!
 
-**Where the sources differ.** The Black Swan Group's source wants a promise confirmed three times; the others (Деловая переписка, Максим Ильяхов) work with one full restatement. In a message thread one precise recap normally does it.
+**Where the sources differ.** The Black Swan Group wants a promise confirmed three times; Ilyakhov, in his Telegram channel Деловая переписка and in his talks, works with one full restatement. Our reading: in a message thread one precise recap normally does it.
+
+Cases: E1576, E0400, E1575, E1480, E1503, E1544.
 
 **Sources.** Максим Ильяхов (YouTube): Деловая переписка (2); Деловая переписка (Telegram); The Black Swan Group (YouTube); Business Writing with Heart. Evidence: first-hand 4, assertion 1. Also called: принцип полноты подтверждения, rule of three: counterfeit, confirmation and commitment yes.
 
@@ -940,10 +1000,12 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Say.**
 - EN: After Tuesday's launch meeting I need one thing from you: the login to the old shop, by Thursday. Without it the transfer can't start; everything else is below.
-- RU: После вторничной встречи о запуске мне нужно от вас одно: доступ к старому магазину до четверга. Без него не начать перенос; всё остальное ниже.
+- RU: После вторничной встречи о запуске мне до четверга нужно от вас одно: логин и пароль от старого магазина. Без них не начать перенос; всё остальное ниже.
 - PL: Po wtorkowym spotkaniu w sprawie startu potrzebuję od Pani do czwartku jednej rzeczy: dostępu do starego sklepu. Bez niego nie ruszy przenoszenie danych. Reszta ustaleń poniżej.
 
 **Instead of.** As stated in paragraph 4 of our message, you were to deliver the photos.
+
+Cases: E1252, E1233.
 
 **Sources.** Текст по полочкам (2). Evidence: assertion 1, anecdote 1. Also called: контракт с читателем.
 
@@ -966,7 +1028,7 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Say.**
 - EN: I'm writing this down to be sure I have it right. On my side: the drawings by Monday. On your side, as I understood it: the measurements by Thursday.
-- RU: Записываю, чтобы ничего не перепутать. С моей стороны: чертежи до понедельника. С вашей, насколько помню: замеры до четверга.
+- RU: Записываю, чтобы ничего не перепутать. С моей стороны: чертежи до понедельника. С вашей, как я понимаю: замеры до четверга.
 - PL: Zapisuję to, żeby niczego nie pomylić. Po mojej stronie: rysunki do poniedziałku. Po Pana stronie, jak rozumiem: wymiary do czwartku.
 
 **Instead of.** For the record, here is what you committed to:
@@ -999,6 +1061,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** First Mr Nowak said that..., then we discussed whether..., and after that...
 
+Cases: E1137, E1006, E1007, E0184.
+
 **Sources.** On Writing Well (30th anniversary ed.) (2); The Sense of Style. Evidence: first-hand 2, assertion 1. Also called: in other words.
 
 > But that’s a self-indulgence—no excuse for putting the reader to the same effort. Your job is to distill the essence.
@@ -1023,9 +1087,11 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 **Say.**
 - EN: We're switching to the Gdansk supplier, which was Ola's proposal on 3 March; Marcin worked out the figures.
 - RU: Переходим на поставщика из Гданьска: это предложила Оля 3 марта, а расчёты сделал Марцин.
-- PL: Przechodzimy na dostawcę z Gdańska, co 3 marca zaproponowała Ola, a Marcin przygotował wyliczenia.
+- PL: Przechodzimy na dostawcę z Gdańska: 3 marca zaproponowała go Ola, a wyliczenia przygotował Marcin.
 
 **Instead of.** We came up with the idea to change the supplier.
+
+Cases: E1221, E1215, E1216.
 
 **Sources.** Talking from 9 to 5 (2). Evidence: first-hand 2.
 
@@ -1063,6 +1129,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Where the sources differ.** Polish email and plain-language guides and Текст по полочкам give the next working day, The Black Swan Group about 24 hours with 48 as the outer limit.
 
+See also T10.049, T10.067, T04.064. Contradictions: R23 in RECONCILIATION.md. Cases: E0253, E0009, E1505.
+
 **Sources.** Yes! 50 Scientifically Proven Ways to Be Persuasive; Words That Work; On Writing Well (30th anniversary ed.); Difficult Conversations; Polish email and plain-language guides; Текст по полочкам; The Black Swan Group (YouTube); Business Writing with Heart; The Power of a Positive No. Evidence: first-hand 5, assertion 3, research 1. Also called: Silence = Guilt, code of honor, don't leave them hanging, letting them sweat, take a time-out.
 
 > Regardless of the facts, even if it’s unfair to do so, it’s only human nature for audiences to regard silence as a tacit admission of wrongdoing.
@@ -1088,6 +1156,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 - PL: Logo będzie u Pani we wtorek 16 września do 15:00. Postaram się skończyć wcześniej, ale tego nie obiecuję.
 
 **Instead of.** I'll do my best to send it within a week or so.
+
+Cases: E0864, E1576, E1575, E0799.
 
 **Sources.** Деловая переписка (Telegram); Максим Ильяхов (YouTube): Деловая переписка. Evidence: assertion 1, first-hand 1. Also called: Называть точный срок.
 
@@ -1115,6 +1185,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** Unfortunately there is a delay beyond our control. Thank you for your patience.
 
+Cases: E1512, E0785.
+
 **Sources.** Exactly What to Say (YouTube). Evidence: assertion 1. Also called: olive branch.
 
 > I'm going to present an olive branch in the direction of travel that says that I care about the outcome, too. And I'm going to make an offer.
@@ -1136,7 +1208,7 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Say.**
 - EN: The repair is planned for Friday; the part is expected on Thursday. I'll confirm on Thursday by 4 p.m.
-- RU: Ремонт запланирован на пятницу, деталь ждем в четверг. В четверг до 16:00 пришлю подтверждение.
+- RU: Ремонт запланирован на пятницу, деталь ждём в четверг. В четверг до 16:00 пришлю подтверждение.
 - PL: Naprawa jest zaplanowana na piątek, części spodziewamy się w czwartek. W czwartek do 16:00 potwierdzę.
 
 **Instead of.** The repair might possibly happen on Friday.
@@ -1169,6 +1241,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** We guarantee that this will never happen again.
 
+See also T06.042. Cases: E1356.
+
 **Sources.** Words That Work (2); Exactly What to Say (YouTube). Evidence: anecdote 2, assertion 1. Also called: next meaningful checkpoint.
 
 > The combination of broken promises and blown expectations is always a fatal concoction.
@@ -1192,10 +1266,12 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Say.**
 - EN: The window will be repaired within 14 days, so by 12 May. If it isn't, please book a glazier yourself and send me the bill.
-- RU: Окно будет отремонтировано за 14 дней, то есть до 12 мая. Если нет, вызовите, пожалуйста, стекольщика сами и пришлите мне счёт.
+- RU: Окно будет отремонтировано в течение 14 дней, то есть до 12 мая. Если нет, вызовите, пожалуйста, стекольщика сами и пришлите мне счёт.
 - PL: Okno będzie naprawione w ciągu 14 dni, czyli do 12 maja. Jeśli nie, proszę zamówić szklarza na mój koszt i przesłać mi rachunek.
 
 **Instead of.** We promise to do everything in our power as soon as possible.
+
+See also T10.032, T06.041, T10.034.
 
 **Sources.** Words That Work (3). Evidence: first-hand 3. Also called: Contract, not promise, The first hundred days.
 
@@ -1221,11 +1297,13 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 **Say.**
 - EN: From today your repair is my responsibility: the lift will be working by Thursday at 18:00. My direct number is [number].
 - RU: С сегодняшнего дня за ваш ремонт отвечаю я: лифт заработает в четверг к 18:00. Мой прямой номер: [номер].
-- PL: Od dziś za Państwa naprawę odpowiadam ja: winda będzie działać w czwartek do 18:00. Mój bezpośredni numer to [numer].
+- PL: Od dziś za naprawę u Państwa odpowiadam ja: winda ruszy najpóźniej w czwartek o 18:00. Mój bezpośredni numer to [numer].
 
 **Instead of.** Our company always strives to provide the highest quality of service.
 
-**Where the sources differ.** Luntz advises in Words That Work to take responsibility in the first person, and in Words That Work (T10.069) not to announce that you will "hold ourselves accountable". The first names a person and a task when trust is already damaged; the second warns against talk of blame before anything has gone wrong.
+**Where the sources differ.** Words That Work says both things: take responsibility in the first person when trust is at stake, and (T10.069) don't tell customers that you will "hold ourselves accountable", because they then expect something to go wrong. Before any problem exists, it wants you to state what you will do, not who will take the blame. Our reading: the two fit together, because "my responsibility" names a person and an exact task, while "accountable" only announces blame.
+
+Cases: E1370, E1514.
 
 **Sources.** Words That Work (2). Evidence: first-hand 2. Also called: personal commitment.
 
@@ -1254,6 +1332,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 - PL: Raport jest gotowy poza danymi za marzec: dostęp do systemu finansowego czeka na akceptację od 4 kwietnia. W tym czasie kończę część opisową.
 
 **Instead of.** Sorry for the delay, I'll somehow manage it over the weekend.
+
+See also T07.054.
 
 **Sources.** Talking from 9 to 5. Evidence: assertion 1.
 
@@ -1285,6 +1365,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** Thank you for your order. We will be in touch.
 
+Cases: E1520, E1518, E1252, E0617, E0369, E1604.
+
 **Sources.** Exactly What to Say (YouTube). Evidence: assertion 1. Also called: what happens next / future pacing.
 
 > the number one reason that you have to have a follow-up process is because you don't have a what happens next process
@@ -1313,6 +1395,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** That's all from my side.
 
+Cases: E1335, E0374, E1133, E1176.
+
 **Sources.** Thank You for Arguing (4th ed.). Evidence: first-hand 1. Also called: caring (disinterest).
 
 > When you’re done updating him on what you’re doing, ask him what he needs
@@ -1336,10 +1420,12 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Say.**
 - EN: The invoice backlog is cleared: 214 open cases in March, 6 today. I built the new checklist, and we agreed the payment days together with accounting.
-- RU: Завалы со счетами разобраны: в марте было 214 открытых случаев, сегодня 6. Новый чек-лист сделан мной, а дни оплаты мы согласовали вместе с бухгалтерией.
-- PL: Zaległości w fakturach są zamknięte: w marcu 214 otwartych spraw, dziś 6. Nowa lista kontrolna to moja praca, a dni płatności ustaliliśmy wspólnie z księgowością.
+- RU: Завалы со счетами разобраны: в марте было 214 незакрытых счетов, сегодня 6. Новый чек-лист составлен мной, а дни оплаты мы согласовали вместе с бухгалтерией.
+- PL: Zaległości w fakturach są nadrobione: w marcu było 214 otwartych spraw, dziś jest 6. Nowa lista kontrolna to moja praca, a dni płatności ustaliliśmy wspólnie z księgowością.
 
 **Instead of.** We've been quite busy with invoices lately, but it's getting better.
+
+Cases: E1187.
 
 **Sources.** Talking from 9 to 5 (4). Evidence: anecdote 2, first-hand 1, assertion 1.
 
@@ -1366,6 +1452,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 - PL: Dzięki Pani poleceniu mam za sobą dwie rozmowy w banku, a ostatnia jest we wtorek. Jeśli wie Pani, co jest ważne dla szefa zespołu, chętnie skorzystam z podpowiedzi.
 
 **Instead of.** Sorry to bother you again...
+
+See also T02.064. Cases: E0044, E0045, E0775.
 
 **Sources.** Business Writing with Heart. Evidence: first-hand 1.
 
@@ -1394,6 +1482,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 - PL: Do 14 lipca jestem na urlopie, moją pocztę czyta Anna: Państwa wiadomość już do niej trafiła i do jutra Anna odpowie.
 
 **Instead of.** I am out of the office. In urgent cases please write to info@...
+
+Cases: E0788.
 
 **Sources.** Деловая переписка (Telegram). Evidence: assertion 1. Also called: Автоответчики не помогают.
 
@@ -1427,6 +1517,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** Great, I'll check on you from time to time.
 
+Cases: E0140, E0237, E0988, E0176, E0178.
+
 **Sources.** Crucial Accountability (3rd ed.); Crucial Conversations; Difficult Conversations. Evidence: assertion 3. Also called: Follow-Up, WWWF, It Takes Time.
 
 > Remember, if you want people to feel accountable, you must give them an opportunity to account.
@@ -1452,6 +1544,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 - PL: Jutro o 9:00 przekazanie mieszkania, razem z trzema kompletami kluczy, tak jak ustaliliśmy.
 
 **Instead of.** Let me explain once again why it is so important to bring the keys.
+
+See also T06.053. Cases: E0983, E0879.
 
 **Sources.** Pre-Suasion (2); Yes! 50 Scientifically Proven Ways to Be Persuasive; Writing for Busy Readers. Evidence: research 3, assertion 1. Also called: top of mind, memory aids.
 
@@ -1479,6 +1573,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 - PL: Nie piszę po to, żeby Panią sprawdzać: zostały dwa tygodnie i chcę wiedzieć, czego Pani jeszcze ode mnie potrzebuje. Jak idzie praca nad raportem?
 
 **Instead of.** It will all be ready on time, right?
+
+Cases: E0667, E0669.
 
 **Sources.** Новые правила деловой переписки; Crucial Conversations; Talking from 9 to 5. Evidence: assertion 2, anecdote 1. Also called: Check in, not check up.
 
@@ -1508,7 +1604,9 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** Will it definitely be ready by Friday?
 
-**Where the sources differ.** Business Writing with Heart is strict: no reminder to an individual before the deadline unless you agreed on it. Новые правила деловой переписки allows it if it carries care and an honest reason. Other people's work that others wait for speaks for Новые правила деловой переписки; a reliable person with time left speaks for Business Writing with Heart.
+**Where the sources differ.** Business Writing with Heart is strict: no reminder to an individual before the deadline unless you agreed on it. Новые правила деловой переписки allows it if it carries care and an honest reason. Our reading: an early reminder is easier to justify when other people are waiting for the work; with a reliable person and time left, leave it out.
+
+See also T04.053, T06.051. Contradictions: R09 in RECONCILIATION.md. Cases: E0078.
 
 **Sources.** Business Writing with Heart; Новые правила деловой переписки. Evidence: first-hand 1, assertion 1. Also called: Незаботливое напоминание.
 
@@ -1538,7 +1636,7 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** Please confirm receipt of this email.
 
-**Where the sources differ.** Business Writing with Heart allows an open request for a "got it"; Деловая переписка says do not ask for confirmation at all, though its limits mention an earlier post in the same channel that allows it. What decides: must you know the message was seen, or are you really waiting for the answer?
+**Where the sources differ.** Business Writing with Heart allows an open request for a "got it", but only when you truly must know that the message was seen. The Telegram channel Деловая переписка says not to ask for confirmation and to explain honestly why the matter is important to you; an earlier post in the same channel allows the request if you expect a confirmation.
 
 **Sources.** Business Writing with Heart; Деловая переписка (Telegram). Evidence: assertion 2. Also called: не просить подтвердить письмо.
 
@@ -1570,11 +1668,13 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 **Say.**
 - EN: The article on heat pumps is due on Friday, because on Monday it goes to the printer; the brief and the photos are attached again. If you can see you won't make it, tell me today and we'll work something out.
 - RU: Статью о тепловых насосах ждём в пятницу: в понедельник она уходит в печать. Задание и фотографии снова во вложении; если видите, что не успеваете, напишите сегодня, что-нибудь придумаем.
-- PL: Na artykuł o pompach ciepła czekamy do piątku, bo w poniedziałek idzie do druku. Wytyczne i zdjęcia są jeszcze raz w załączniku, a jeśli termin jest zagrożony, proszę o znak dzisiaj i coś wymyślimy.
+- PL: Artykuł o pompach ciepła jest potrzebny na piątek, bo w poniedziałek idzie do druku. Wytyczne i zdjęcia załączam ponownie, a jeśli termin jest zagrożony, proszę o znak dzisiaj i coś wymyślimy.
 
 **Instead of.** As I already wrote in my previous two emails...
 
-**Where the sources differ.** Most say to restate the whole task (Деловая переписка, Текст по полочкам, Максим Ильяхов, Деловая переписка). Business Writing with Heart advises to forward or attach the original instead, because describing it again is where blame slips in. Deciding point: a task to be done is better restated in full; an unpaid invoice or a failure is better attached, with two new lines on top.
+**Where the sources differ.** The Telegram channel Деловая переписка, Текст по полочкам and Максим Ильяхов in his YouTube videos restate the whole task. Business Writing with Heart attaches or forwards the original request or invoice instead, because describing the failure again is where blame slips in. Our reading: restate a task that still has to be done; for an unpaid invoice or a failure, attach the original with two new lines on top.
+
+Contradictions: R09 in RECONCILIATION.md. Cases: E1543, E0399, E0786.
 
 **Sources.** Деловая переписка (Telegram) (2); Деловая переписка (Telegram), pictures (2); Максим Ильяхов (YouTube): Деловая переписка (2); Words That Work (2); Текст по полочкам; Business Writing with Heart; Dr. Grace Lee (YouTube). Evidence: assertion 9, anecdote 1, first-hand 1. Also called: Напоминаю, Удалось посмотреть?, Письмо начинается с претензии, боязнь повториться, Rule Four - Consistency Matters.
 
@@ -1605,7 +1705,9 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** I'm writing once again regarding the matter described in my previous email.
 
-**Where the sources differ.** Words That Work (T06.055) and Words That Work (T06.055) want every follow-up in the same words, because changing the argument weakens it; Business Writing with Heart and Words That Work want something new each time. They fit together: the ask and its key words stay the same, only the facts are fresh.
+**Where the sources differ.** Words That Work gives both pieces of advice: repeat the same ask in the same words, because changing the argument weakens it (T06.055), and give the reader a fact he did not know, especially in a follow-up. Business Writing with Heart also wants something new or a truly closing window instead of 'just following up'. Our reading: they fit together - the ask and its key words stay the same, only the facts are fresh.
+
+Contradictions: R09 in RECONCILIATION.md. Cases: E0079, E0077, E1352, E1133, E1416, E0733.
 
 **Sources.** Business Writing with Heart (2); Pre-Suasion; Words That Work. Evidence: first-hand 2, research 1, assertion 1. Also called: orienting response, Rule Five - Novelty: Offer Something New.
 
@@ -1632,6 +1734,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 - PL: W projekcie budżetu brakuje jeszcze Pani uwag. Czy może Pani spojrzeć na niego dziś albo jutro? W środę przedstawiam go komitetowi.
 
 **Instead of.** Hi, just following up - did you get a chance to look at it?
+
+**The main entry for this idea is T05.061.**
 
 **Sources.** The Black Swan Group (YouTube); Новые правила деловой переписки. Evidence: first-hand 1, assertion 1. Also called: пинок.
 
@@ -1660,6 +1764,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** You still haven't paid the rent.
 
+Cases: E0075, E0111.
+
 **Sources.** Business Writing with Heart (2); Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы». Evidence: assertion 1, first-hand 1, anecdote 1. Also called: I statements, полезли в бутылку.
 
 > The writer cannot be certain that the other person has not sent the information.
@@ -1686,6 +1792,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 - PL: Dostawa sofy była obiecana na 1 maja, dziś jest 20 maja. Którego dnia ją otrzymamy?
 
 **Instead of.** You broke your promise. This is the worst service I've ever experienced!
+
+See also T03.046, T03.045. Cases: E0121, E1184, E0914, E1566, E0917, E0915.
 
 **Sources.** Talking from 9 to 5; The Power of a Positive No. Evidence: anecdote 1, assertion 1.
 
@@ -1714,6 +1822,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 - PL: W notatkach z 3 czerwca mamy: po mojej stronie rysunki, po Państwa stronie wymiary. Rysunki są u Państwa od poniedziałku. Kiedy mogę się spodziewać wymiarów?
 
 **Instead of.** Just checking in on the measurements!
+
+See also T05.108. Cases: E1107, E0527, E0617, E0808.
 
 **Sources.** Crucial Conversations; Exactly What to Say (YouTube). Evidence: assertion 2. Also called: Document your work, lead, don't chase.
 
@@ -1744,6 +1854,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** Have you booked the room? Have you called the caterer? Did you print the agenda?
 
+See also T05.061. Cases: E0975.
+
 **Sources.** Pre-Suasion; The Black Swan Group (YouTube); Never Split the Difference. Evidence: research 1, assertion 1, first-hand 1. Also called: Zeigarnik effect, reciprocity.
 
 > unfinished tasks are the more memorable, hoarding attention so they can be performed and dispatched successfully. Once completed, attentional resources are diverted from the undertaking to other pursuits
@@ -1767,10 +1879,12 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Say.**
 - EN: I'm counting on your comments by tomorrow. Would it be easier to go through the report by phone? Fifteen minutes is enough, and I'll take the notes.
-- RU: Рассчитываю на ваши комментарии до завтра. Может, вам проще пройтись по отчёту по телефону? Хватит пятнадцати минут, записи возьму на себя.
+- RU: Рассчитываю на ваши комментарии до завтра. Может, вам проще обсудить отчёт по телефону? Хватит пятнадцати минут, записи возьму на себя.
 - PL: Liczę na Pani uwagi do jutra. Może łatwiej będzie przejść przez raport telefonicznie? Wystarczy kwadrans, a notatki biorę na siebie.
 
 **Instead of.** Where are the comments? Let me know if I can help somehow.
+
+See also T04.052. Cases: E0667, E0668, E0669, E0794, E0550, E0333.
 
 **Sources.** Новые правила деловой переписки (3). Evidence: assertion 3. Also called: пинок / забота, Как тебе помочь?.
 
@@ -1798,6 +1912,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** Dear all, those who haven't yet sent their slides, please do so.
 
+Cases: E0126.
+
 **Sources.** Crucial Accountability (3rd ed.). Evidence: assertion 1. Also called: Don't Attack the Group.
 
 > Don’t deal with individual gaps in meetings or public gatherings by chastising the entire group.
@@ -1821,10 +1937,12 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Say.**
 - EN: Forty-five of the fifty forms are in, thank you! We're waiting for the last five by Thursday noon.
-- RU: Сорок пять анкет из пятидесяти уже у нас, спасибо! Последние пять ждём до полудня четверга.
+- RU: Сорок пять анкет из пятидесяти уже у нас, спасибо! Последние пять ждём в четверг до полудня.
 - PL: Mamy już czterdzieści pięć z pięćdziesięciu ankiet, dziękujemy! Na ostatnie pięć czekamy do czwartku do południa.
 
 **Instead of.** Unfortunately many of you still haven't filled in the form.
+
+Cases: E1433, E1616, E1615.
 
 **Sources.** Yes! 50 Scientifically Proven Ways to Be Persuasive (2); Think Fast, Talk Smart (podcast). Evidence: research 3. Also called: negative social proof.
 
@@ -1853,6 +1971,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 - PL: W zeszłym tygodniu nie udało się nam porozmawiać, więc pytanie o umowę zadaję tutaj: czy możemy ją przedłużyć do grudnia?
 
 **Instead of.** I understand that you're very busy, but I still need an answer.
+
+Cases: E0435.
 
 **Sources.** Деловая переписка (Telegram); Magic Words. Evidence: assertion 2. Also called: Я понимаю, что вы заняты, но..., accusatory "you"s.
 
@@ -1888,7 +2008,9 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** This is outrageous! I'm writing for the third time today!
 
-**Where the sources differ.** Letters to His Son trusts in the same courteous ask, repeated until it is settled; Talking from 9 to 5 (T06.071) says that reminders without any result teach the other side that delay costs nothing. What decides: do you have a step of your own that you are ready to take? If yes, name it once. If not, keep asking, but more precisely each time: one deed, a nearer day, a named person.
+**Where the sources differ.** Letters to His Son trusts in the same courteous ask, repeated until the matter is settled. Talking from 9 to 5 (T06.071) says that if nothing ever follows, the other side learns that delay costs nothing, so after ignored messages you should state the next step. Our reading: if you have a step of your own that you are ready to take, name it once. If not, keep asking, but more precisely each time: one deed, a nearer day, a named person.
+
+See also T07.071. Contradictions: R09 in RECONCILIATION.md. Cases: E1429.
 
 **Sources.** Letters to His Son (letters on suaviter in modo) (2); Complaint-letter guides; Setting the Table; Writing for Busy Readers. Evidence: first-hand 3, assertion 1, research 1. Also called: Decent tenaciousness, Patience and persistence, constant, gentle pressure, Frequency.
 
@@ -1920,6 +2042,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** I will say it ONE MORE TIME: as I already mentioned, the logo is too big!!!
 
+See also T13.115, T10.024, T06.070. Cases: E1152, E1143, E1414, E1404, E1465, E1403.
+
 **Sources.** Writing for Busy Readers (2); Talking from 9 to 5 (2); Exactly What to Say (YouTube); Author talks: Berger, Rogers, Ury; Think Fast, Talk Smart (podcast); Words That Work; Pre-Suasion; The Black Swan Group (YouTube). Evidence: anecdote 4, assertion 4, research 1, first-hand 1. Also called: it's on the writer, thought pattern interrupt, ghosting.
 
 > They investigated whether many people fail to appear simply because the written summons is difficult to understand.
@@ -1949,6 +2073,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** It would be really wonderful if perhaps, at some point, someone could maybe look at the railing.
 
+See also T05.061. Contradictions: R03 in RECONCILIATION.md. Cases: E1220, E1171.
+
 **Sources.** Talking from 9 to 5 (4). Evidence: research 3, first-hand 1.
 
 > not only can indirectness be sincerely misunderstood, but it is also easier to be deliberately ignored.
@@ -1972,11 +2098,13 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 - My boss read my message about a raise and wrote nothing back.
 
 **Say.**
-- EN: I sent you our offer for the garden on 3 April; where does it stand on your side? One line is enough, also if the decision has moved.
+- EN: I sent you our offer for the garden on 3 April; where does it stand on your side? One line is enough, even if the decision has been put off.
 - RU: 3 апреля мы отправили вам предложение по саду - на какой стадии оно сейчас? Достаточно одной строки, даже если решение отложено.
-- PL: 3 kwietnia wysłaliśmy Państwu ofertę na ogród - na jakim etapie jest sprawa? Wystarczy jedno zdanie, także jeśli decyzja się przesunęła.
+- PL: 3 kwietnia wysłaliśmy Państwu ofertę dotyczącą ogrodu - na jakim etapie jest sprawa? Wystarczy jedno zdanie, także jeśli decyzja się przesunęła.
 
 **Instead of.** Since you haven't replied, I assume you are not interested.
+
+See also T06.075. Cases: E1598, E0559.
 
 **Sources.** Crucial Conversations; Never Split the Difference; Nonviolent Communication (3rd ed.). Evidence: first-hand 2, assertion 1. Also called: empathy for silence, the "I am normal" paradox, ask for more data.
 
@@ -2002,10 +2130,12 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Say.**
 - EN: You'd like the garden sorted before winter, and we can come to that next. Before we do, I want to finish one thing: on which day will the 3,000 deposit be back in my account?
-- RU: Вам важно привести сад в порядок до зимы, к этому мы можем вернуться следующим шагом. Сначала хочу закончить одно: в какой день залог, 3000, вернётся на мой счёт?
+- RU: Вам важно привести сад в порядок до зимы, к этому мы можем перейти следующим шагом. Сначала хочу закрыть один вопрос: в какой день залог, 3000, вернётся на мой счёт?
 - PL: Zależy Państwu, żeby ogród był gotowy przed zimą, i możemy do tego przejść za chwilę. Najpierw chcę zamknąć jedną sprawę: którego dnia kaucja 3000 zł wróci na moje konto?
 
 **Instead of.** You're dodging my question again. What has the garden got to do with it?
+
+See also T09.167, T06.067. Cases: E0235, E0521, E0240, E0241.
 
 **Sources.** Difficult Conversations (3); The Next Conversation. Evidence: anecdote 2, research 1, assertion 1. Also called: Be persistent about listening, The End of Interruptions.
 
@@ -2035,7 +2165,9 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** Just another tiny little nudge about the contract, whenever you find a moment :)
 
-**Where the sources differ.** Letters to His Son (T06.066) trusts in the same courteous ask, repeated until it is settled; Talking from 9 to 5 says that reminders without any result teach the other side that delay costs nothing. What decides: do you have a step of your own that you are ready to take? If yes, name it once. If not, keep asking, but more precisely each time: one deed, a nearer day, a named person.
+**Where the sources differ.** Letters to His Son (T06.066) trusts in the same courteous ask, repeated until the matter is settled. Talking from 9 to 5 says that if nothing ever follows, the other side learns that delay costs nothing, so after ignored messages you should state the next step. Our reading: if you have a step of your own that you are ready to take, name it once. If not, keep asking, but more precisely each time: one deed, a nearer day, a named person.
+
+**The main entry for this idea is T07.071.** Contradictions: R09 in RECONCILIATION.md.
 
 **Sources.** Talking from 9 to 5. Evidence: anecdote 1. Also called: stonewalling.
 
@@ -2065,6 +2197,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** You promised me an answer three weeks ago. What is going on?
 
+See also T04.052, T06.075. Cases: E0497, E1543, E1151.
+
 **Sources.** Never Split the Difference; The Black Swan Group (YouTube). Evidence: first-hand 2. Also called: constraints, ghosting diagnosis.
 
 > Not surprisingly, he was embarrassed to admit it. That’s why he was avoiding my client.
@@ -2093,7 +2227,9 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Instead of.** Just checking in again! We could also offer you 10% off.
 
-**Where the sources differ.** The Black Swan Group insist on the exact line 'Have you given up on...?' alone and say that softer versions fail. Never Split the Difference admits that it can look rude, though its author finds being ignored ruder. The Black Swan Group needs no fixed words, only a question that calls for a decision: go on or stop. Our house rule sides with a plain question without a hidden threat: send it only when you really would close the matter, and say so.
+**Where the sources differ.** The Black Swan Group insists on the exact line 'Have you given up on...?', alone, and says that softer versions fail; elsewhere it asks more generally for one question that needs a decision: go on or stop. Never Split the Difference admits that the line can look rude, though its author finds being ignored ruder. Our decision: a plain question without a hidden threat, sent only when you really would close the matter, and saying so.
+
+Cases: E0465, E1479, E1510, E1483, E1507, E0759.
 
 **Sources.** The Black Swan Group (YouTube) (4); Never Split the Difference. Evidence: first-hand 5. Also called: email magic, no-oriented question, chasing is not negotiating.
 
@@ -2118,12 +2254,14 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 
 **Say.**
 - EN: My mail of 2 June may have landed in spam, so here is the question again in full: would you test our wooden train with your readers' children, free of charge and with no duty to write about it?
-- RU: Моё письмо от 2 июня могло попасть в спам, поэтому повторю вопрос целиком: хотите бесплатно проверить нашу деревянную железную дорогу с детьми ваших читателей, без обязательства о ней писать?
+- RU: Моё письмо от 2 июня могло попасть в спам, поэтому повторю вопрос целиком: хотите бесплатно испытать нашу деревянную железную дорогу с детьми ваших читателей, без обязательства о ней писать?
 - PL: Mój mail z 2 czerwca mógł trafić do spamu, więc powtarzam pytanie w całości: czy chciałaby Pani bezpłatnie przetestować naszą drewnianą kolejkę z dziećmi czytelników, bez obowiązku pisania o niej?
 
 **Instead of.** REPEATED: I wrote to you a week ago and have received no answer.
 
-**Where the sources differ.** How long to wait: Текст по полочкам says two or three days, Деловая переписка well beyond two days, Business Writing with Heart about a month before the final try. The weaker the tie, the longer the wait. What to add: Текст по полочкам sends the same text with no comment, Деловая переписка, Новые правила деловой переписки and Business Writing with Heart add an innocent reason (spam, travel). Give a reason only if it is plausible.
+**Where the sources differ.** How long to wait: Текст по полочкам says two or three days, Деловая переписка well beyond two days for a stranger; Business Writing with Heart waits about a month between the second message and a final try. What to add: Текст по полочкам repeats the original text with no reproach on top; Деловая переписка and Новые правила деловой переписки add that the first mail may have got lost, Business Writing with Heart that the reader may have been busy. Our reading: the weaker the tie, the longer the wait, and give a reason only if it is plausible.
+
+Contradictions: R09, R10 in RECONCILIATION.md. Cases: E0625, E0786.
 
 **Sources.** Деловая переписка (Telegram); Новые правила деловой переписки; Текст по полочкам; Business Writing with Heart. Evidence: assertion 3, first-hand 1. Also called: Пишу повторно.
 
@@ -2150,6 +2288,8 @@ With silence the relationship decides. A stranger owes you nothing, so write onc
 - PL: Dobrze, że Pani pisze. Z Pani strony wygląda to pewnie tak: wysoka cena, środek sezonu i brak pewności, czy to się zwróci. Co by Pani dodała do tej listy?
 
 **Instead of.** Great that you're back! So, as I said, our offer includes...
+
+See also T06.072, T06.069. Cases: E1505, E0035, E1482.
 
 **Sources.** The Black Swan Group (YouTube) (2). Evidence: assertion 1, first-hand 1. Also called: one-shot reset.
 

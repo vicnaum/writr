@@ -14,6 +14,48 @@
 - **02.7** Assume a missing piece, and say so. A foreman accused of "picking on" a worker had chosen him because he was the best. One line ("there may be something I don't know") ... - `chapters/02-facts-and-expectations.md` lines 30-31
 - **02.11** Save their face without taking the fault. "My note was probably unclear" is kind between friends and evidence once forwarded. Blame the week or the number of versions, ... - `chapters/02-facts-and-expectations.md` lines 38-39
 
+## Canon (207 entries touch this situation; the most important)
+
+- **T03.076** Offer a true circumstance as the way out (core): When somebody slipped or broke a rule, name an outside circumstance that really may explain it: a sign that is hard to see, a schedule that ran into the holidays. Put the plain fact and the ...
+- **T08.066** Give your contact the words for their boss (core): The person you write to has to defend a yes to a boss, client or family. Write to that one person by name and give them the reason, the number and the answer to the hardest question, ready ...
+- **T12.051** Take the delicate point out of the group (core): Settle sensitive points, final commitments and blunt truths with one person at a time, nobody in copy. Then send the result to everybody.
+- **T08.067** Build them an honourable way to say yes (core): If they hold out because agreeing would look like defeat, keep the terms and change what the yes looks like: their own rule, their earlier idea, a new occasion, or their announcement.
+- **T11.011** Find the line that threatens their self-image (core): Before a sensitive message, check which sentence could tell the reader they are incapable, unfair, not trusted or about to lose something. Reword it to be about the one event, and say what ...
+- **T05.163** Grant the old decision, then show what changed (core): When you want somebody to change a decision or a rule, say first that it was right with what was known then. Then the new fact, then the question.
+- **T06.055** Send the ask again in full, without 'as I wrote' (core): Write the follow-up as if you were asking for the first time: the matter, the deed, the day, the materials. No 'you haven't answered', no 'per my last email', no 'friendly reminder', and no ...
+- **T05.100** Fix the result, let them choose how or when (core): Say what is settled and why, then leave the reader a real choice in how or when: two ways or two days you can both accept. This also replaces a verdict on how a decent supplier behaves.
+- **T06.067** Missed or misunderstood? Fix the message, not the volume (core): If the reader missed the point or answered beside it, look for the fault in your message first. Send the one point again: shorter, plainer, calmer. Not louder, and not with 'it was all in ...
+- **T09.102** Give your view as yours, not as a verdict (core): Say 'I see it differently', 'I think' or 'I'm convinced', and your reason at once. Leave out 'you're wrong', 'it's obvious' and a 'we all think' the reader hasn't signed.
+- **T05.080** A favour: ask plainly, and say that a no is fine (core): When the reader owes you nothing, ask for one small, specific thing and say openly that they may refuse. Don't press with flattery, importance, bonuses or "it's only five minutes".
+- **T08.010** Honour the person in one line, keep the money line plain (core): Give the person one separate, true sentence: thanks for a real favour, credit for their work, or their right to decide. Then state the figure or the objection in neutral words, without ...
+- **T11.001** Criticise one to one, with nobody in copy (core): Criticism, a correction or a dispute goes to the one person concerned: not to the group, not to everyone in the thread, not with their boss in copy. This holds even if they asked for ...
+- **T07.048** Write to the one who can change it, alone (core): Send a difficult message first only to the person who can change the matter, with nobody in copy, least of all their boss.
+- **T04.072** Two things don't fit? Put both side by side and ask (core): When two statements, or a statement and a fact, contradict each other, write both down neutrally and ask one question about how they fit together. Accuse nobody.
+- **T09.103** Criticise the plan, not its author (core): Aim the objection at the proposal, the document or the step, never at the person. Use 'you' for the praise and drop it for the flaw.
+- **T09.115** Contradict in private, not in front of the group (core): Don't contradict someone in front of others, and don't make people name a figure or a fixed position in a group at the start. Do it one to one.
+- **T03.016** Take out every line that makes them feel small: Say the truth, but delete whatever works through shame, guilt or a lesson: 'shame on you', 'we don't tolerate such behaviour', and also the single word such as 'simply' or 'as I already ...
+- **T09.132** Misread? Say what you didn't mean, then what you do: When someone hears an insult or an accusation in your message, say what you did not mean and repeat plainly why you raised it. Be sorry for a clumsy wording, not for having the question.
+- **T03.017** Write 'you wrote', never 'you claim': Report what somebody said with plain verbs: said, wrote, mentioned. 'You claim', 'you complain', 'you fail to understand' judge the words before you have answered them.
+- **T03.081** Own the confusion, name the exact gap: With people close to your level, present a gap as something you can't follow ('I don't see how this connects to X') and name the exact missing item. Never tell them that they don't ...
+- **T03.082** Save their face without taking the blame: With strangers, in formal matters and in anything that can be forwarded, don't lower yourself to be kind: no 'maybe I'm being slow', no 'sorry, my fault' for something that isn't. A neutral ...
+- **T04.095** Decision reopened? Ask what they had in mind: When someone goes back on a decision, mention the earlier approval as a neutral fact and ask what they had in mind when they approved it.
+- **T05.118** Ask them in as the expert or partner: Give the reader a role worth having in solving the problem: the adviser, the partner, the one who can make it happen. Show that you want the same thing and need their knowledge to get there.
+
+## Cases
+
+- E0115 Two ways to stop a cinema queue-jumper (A): Offer the innocent explanation in half a sentence, then put one hard, checkable fact behind it. Use it the first time, while you still mean it. - `data/cases/T03.md` lines 585-608
+- E0572 The trainer who hadn't understood the patient (A): When an answer makes no sense to you, make yourself the subject and name the two things you can't connect. Ask for the link before you decide whose gap it is. - `data/cases/T03.md` lines 609-632
+- E0221 Ketanji closed the sale you gave up (A): Put their statement in their own sense, then the fact that doesn't fit, then 'how do you see that?'. Hunt through your sentence for words that already judge, such as ... - `data/cases/T04.md` lines 610-633
+- E0453 Two paper copies of everything (A): Repeat the order as you understood it, ask what each part is for, then ask the one practical question that carrying it out will raise anyway. Let them change the order. - `data/cases/T04.md` lines 946-969
+- E1186 The curator with the stupid questions (A): If others are ashamed to ask, request the explanation for everyone as a matter of course, and tell the one who explains what it's for. When you're misunderstood in front ... - `data/cases/T04.md` lines 994-1018
+- E0004 A private question answered before the whole choir (A): Answer the person alone. If everybody needs the information, write a fresh message that starts from a public reason and contains no trace of the question. - `data/cases/T04.md` lines 1019-1042
+- E0649 The nephew who tells his uncle how to refuse (A): Name the connection as a fact, once. Then release them from it in plain words, and name the smaller thing you'd be glad of if the answer is no. - `data/cases/T05.md` lines 591-614
+- E0300 The lawyer who could change without being wrong (A): Say what the old decision was right for, name the fact that has changed since, and ask for the new decision on that ground. The person must be able to say yes without ... - `data/cases/T05.md` lines 1243-1266
+- E1543 'Ping' to someone who may not have forgotten (A): Don't remind, ask again as if for the first time: days left, the whole task, the materials, and an easy way to say that it's getting tight. End with one question that ... - `data/cases/T06.md` lines 515-538
+- E0497 The Coca-Cola contact who went silent in November (A): When a reliable person ignores a fair question, stop repeating it and ask yourself what they might be ashamed to write. Then offer a way out that costs no confession: a ... - `data/cases/T06.md` lines 636-659
+- E0303 Lines the boss can use on his partners (A): Ask yourself whom your reader has to face after saying yes. Give him the one objection he will hear there and a one-line answer with a number, written so that he can ... - `data/cases/T08.md` lines 487-511
+- E0316 The mayor announces the terms he had refused (A): If someone refuses terms he could live with, leave the terms alone and change whose act it is. Find something he has said or promised himself, and offer him the same ... - `data/cases/T08.md` lines 512-535
+
 ## Where in the books
 
 - *Talking from 9 to 5*, The Glass Ceiling: `data/books/talking-from-9-to-5.md` lines 1005-1188
@@ -41,7 +83,7 @@
 - *Crucial Conversations*, 5 - MASTER MY STORIES: `data/books/crucial-conversations.md` lines 1081-1546
   - Look for facts that contradict your view, and include your own part in what happened. (P0342, line 1333)
 
-## Examples
+## Short examples
 
 - E0579 (story; Новые правила деловой переписки) The same request in a messenger: Ivan writes to Olya alone, admits he forgot and asks for help. Lesson: No blame, no pressure, an offer of help and a right to refuse made her look for a solution wider than her duty.
 - E0766 (before-after; Деловая переписка (Telegram), pictures) The head of a training centre feels that the other side misses the point and wants a call. Lesson: Same goal, but the fault moves from the reader to the medium and the order becomes a proposal.
@@ -57,39 +99,6 @@
 - E0316 (story; Getting to Yes) A city and its Hispanic community had negotiated terms on access to municipal jobs, but the mayor found them unacceptable. Lesson: The obstacle was looking as if he had backed down, not the content. Offer the same substance as their own decision or the fulfilment of their own promise.
 - E0342 (story; Getting to Yes) At the Law of the Sea talks India proposed a $60 million initial fee per mining site, and the United States wanted none. Both dug in. Lesson: A neutral calculation let both move without losing face. Offer a third source that both can believe.
 - E0348 (story; Getting to Yes) The landlady asks when the tenants plan to move out, while the refund is not yet confirmed. Lesson: Answer a question with a generous offer tied to your main condition; their gain becomes the face-saving story.
-
-## Principles
-
-- P0790 (Getting to Yes) Describe the symptoms apart from the person: facts with a count, the need, then a request for advice with options.
-- P0474 (Difficult Conversations) Do not demand an admission or an apology.
-- P0594 (Difficult Conversations) Help the other person describe their part in a way that keeps their self-image intact.
-- P0616 (Difficult Conversations) Remember the audience: people in cc, and anyone it may be forwarded to, raise the stakes.
-- P0748 (Getting Past No) Treat saving the other side's face as a core part of the request, not as politeness added at the end.
-- P1508 (Nonviolent Communication (3rd ed.)) An admission of guilt is not the goal: a reader busy with being at fault does not hear how the problem affects you.
-- P2204 (The Power of a Positive No) Offer an innocent reason for the behaviour before you ask for it to stop.
-- P2814 (Talking from 9 to 5) Do not simply 'accept' an apology; it leaves the apologizer below you.
-- P2872 (Talking from 9 to 5) A face-saving apology can be quoted against you by someone outside the conversation.
-- P3695 (Yes! 50 Scientifically Proven Ways to Be Persuasive) When you want someone to change an earlier decision, say first that it was right with the information they had then.
-- P2866 (Talking from 9 to 5) Warn about a likely mistake as something people in general stumble on, not as something this person will do.
-- P2932 (Talking from 9 to 5) Do not boast how quickly you could fix what the other person has been struggling with.
-- P2971 (Talking from 9 to 5) Sound people out privately before a decision meeting, so that differences are settled without anyone having to back down in public.
-- P3698 (Yes! 50 Scientifically Proven Ways to Be Persuasive) Say explicitly that a small contribution is enough to be useful.
-- P0090 (Business Writing with Heart) Point out a person's mistake to them privately, not in an email copied to their boss.
-- P0144 (Business Writing with Heart) Use 'you' for praise and drop it for criticism.
-- P0347 (Crucial Conversations) Assuming a decent reason does not excuse the act; it lets you ask before you judge.
-- P0366 (Crucial Conversations) Do not apologize for something you did not do wrong; clear up the misunderstanding instead.
-- P0368 (Crucial Conversations) When a remark hits harder than meant, give it its true size; do not take it back.
-- P0442 (Difficult Conversations) Assume there is important information you do not have yet, and say so.
-- P0756 (Getting Past No) Tell a wary counterpart that nothing is final until the whole package is agreed.
-- P0769 (Getting Past No) Keep your best offer on the table, and keep saying so, while you raise the consequences.
-- P0835 (Getting to Yes) Leave the other side satisfied enough to want to keep the agreement.
-- P1019 (Деловая переписка (Telegram)) Do not decide for the reader what he thinks, has or feels, for example 'you surely have many questions'.
-- P1357 (Never Split the Difference) Silence often hides a constraint the person is embarrassed to admit; make it easy to tell you or to pass you on.
-- P1639 (Новые правила деловой переписки) Raise criticism in private, never in front of colleagues or with extra people in copy.
-- P1754 (On Writing Well (30th anniversary ed.)) When correcting someone's text, offer the cut as a suggestion with a test and leave the decision to them.
-- P2099 (Пиши, сокращай 2025) Say 'perhaps' and 'as far as I understand' where you really do not know the other side's situation.
-- P2147 (Polish email and plain-language guides) Do not copy in a superior without a reason just to lean on their authority or to harm someone.
-- P2196 (The Power of a Positive No) Word a refusal so that it cannot be heard as a rejection of the person: say No to the request and Yes to the person.
 
 ## Lines
 

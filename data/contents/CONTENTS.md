@@ -5,6 +5,26 @@ book chapters with line numbers, examples and ready lines. Search (`scripts/sear
 
 Line numbers point into `data/books/`, the private book layer. Without it the pages still show rules, principles, examples and lines.
 
+## By topic: the canon
+
+| Topic | Entries | Core | File | Cases |
+|---|---|---|---|---|
+| T01 Stance: the reader, respect, tone, when not to write | 73 | 14 | `data/canon/T01-stance-the-reader-respect-tone-when-not-to-write.md` | `data/cases/T01.md` |
+| T02 Openings, subject lines, thanks and closings | 81 | 15 | `data/canon/T02-openings-subject-lines-thanks-and-closings.md` | `data/cases/T02.md` |
+| T03 Facts, worries, expectations and ways out | 91 | 18 | `data/canon/T03-facts-worries-expectations-and-ways-out.md` | `data/cases/T03.md` |
+| T04 Questions and their side of the story | 119 | 22 | `data/canon/T04-questions-and-their-side-of-the-story.md` | `data/cases/T04.md` |
+| T05 Requests, tasks, persuasion, shared goals | 202 | 39 | `data/canon/T05-requests-tasks-persuasion-shared-goals.md` | `data/cases/T05.md` |
+| T06 Deadlines, commitments and follow-ups | 73 | 15 | `data/canon/T06-deadlines-commitments-and-follow-ups.md` | `data/cases/T06.md` |
+| T07 Complaints and escalation | 82 | 16 | `data/canon/T07-complaints-and-escalation.md` | `data/cases/T07.md` |
+| T08 Money and negotiation | 128 | 23 | `data/canon/T08-money-and-negotiation.md` | `data/cases/T08.md` |
+| T09 No, limits, disagreement and rudeness | 179 | 35 | `data/canon/T09-no-limits-disagreement-and-rudeness.md` | `data/cases/T09.md` |
+| T10 Bad news, own mistakes, answering complaints | 99 | 20 | `data/canon/T10-bad-news-own-mistakes-answering-complaints.md` | `data/cases/T10.md` |
+| T11 Feedback and praise | 75 | 14 | `data/canon/T11-feedback-and-praise.md` | `data/cases/T11.md` |
+| T12 Strangers, chat and meetings | 79 | 15 | `data/canon/T12-strangers-chat-and-meetings.md` | `data/cases/T12.md` |
+| T13 Clear style and editing | 187 | 36 | `data/canon/T13-clear-style-and-editing.md` | `data/cases/T13.md` |
+
+Contradictions between the authors and how to choose: `data/canon/RECONCILIATION.md`.
+
 ## By situation
 
 | Label | What it is | Chapters | Best book chapters |

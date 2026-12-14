@@ -31,7 +31,9 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 **Say.**
 - EN: I'm putting today's agreement in a mail so that we both find it later: 3,200 for the two rooms, start on 6 May. Could you confirm by reply?
 - RU: Фиксирую сегодняшнюю договорённость в письме, чтобы мы оба потом её нашли: 3200 за две комнаты, начало 6 мая. Подтвердите, пожалуйста, ответом.
-- PL: Zapisuję dzisiejsze ustalenia w mailu, żebyśmy oboje mogli je potem znaleźć: 3200 zł za dwa pokoje, start 6 maja. Czy może Pan to potwierdzić w odpowiedzi?
+- PL: Zapisuję dzisiejsze ustalenia w mailu, żeby łatwo było je potem znaleźć: 3200 zł za dwa pokoje, początek prac 6 maja. Czy może Pan to potwierdzić w odpowiedzi?
+
+Cases: E0641.
 
 **Sources.** Thank You for Arguing (4th ed.) (2); Новые правила деловой переписки; Writing for Busy Readers; Exactly What to Say (YouTube). Evidence: assertion 4, research 1. Also called: right medium, modality.
 
@@ -57,9 +59,11 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 **Say.**
 - EN: I'd like to talk with you about how we share the work, and I'd rather do it by voice than in a mail. Would Thursday at 5 suit you, by phone or over coffee?
 - RU: Хочу поговорить с вами о том, как мы делим работу, и лучше голосом, чем в письме. Удобно ли вам в четверг в 17:00, по телефону или за кофе?
-- PL: Chcę z Panem porozmawiać o tym, jak dzielimy się pracą, i wolę to zrobić na żywo niż w mailu. Czy pasuje Panu czwartek o 17:00, przez telefon albo przy kawie?
+- PL: Chcę z Panem porozmawiać o tym, jak dzielimy się pracą, a to lepiej omówić w rozmowie niż w mailu. Czy pasuje Panu czwartek o 17:00, przez telefon albo przy kawie?
 
-**Where the sources differ.** Crucial Accountability and Difficult Conversations rule out raising such matters in writing at all; Crucial Conversations accepts that often only writing is possible; Difficult Conversations and Getting to Yes add that some people prefer distance for upsetting news and that tough questions can be easier by mail. Deciding circumstance: a checkable gap (date, amount, defect) can be written, a matter about the person or the relationship is talked through.
+**Where the sources differ.** Crucial Accountability wants nobody confronted by text or chat. Difficult Conversations uses the message to arrange the talk, though it grants that writing has real strengths. Crucial Conversations accepts that often there is no choice of channel, and Getting to Yes finds phone or email better for tougher questions. Our reading: a checkable gap (date, amount, defect) can be written, a matter about the person or the relationship is talked through.
+
+See also T06.012, T06.014. Contradictions: R22 in RECONCILIATION.md. Cases: E0353, E0773.
 
 **Sources.** Crucial Conversations (2); Difficult Conversations (2); Crucial Accountability (3rd ed.); Getting to Yes. Evidence: assertion 5, research 1. Also called: serial monologue, expand your data stream, choosing your forum, Speak in Private.
 
@@ -86,6 +90,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 - EN: What's the best way to reach you during the renovation, phone, messenger or mail, and until what time may I write?
 - RU: Как с вами удобнее держать связь во время ремонта: телефон, мессенджер или почта? И до какого часа можно писать?
 - PL: Jak najlepiej się z Panem kontaktować podczas remontu: telefon, komunikator czy mail? I do której godziny mogę pisać?
+
+Cases: E0402.
 
 **Sources.** Деловая переписка (Telegram); Текст по полочкам. Evidence: first-hand 1, assertion 1. Also called: цифровой этикет.
 
@@ -140,6 +146,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Instead of.** Sorry for the late hour! Just a few thoughts on tomorrow...
 
+Cases: E1570, E1548, E1250.
+
 **Sources.** Максим Ильяхов (YouTube): Деловая переписка (2); Текст по полочкам; Деловая переписка (Telegram); Деловая переписка (Telegram), pictures. Evidence: first-hand 3, assertion 2. Also called: the rule of twenty-two (правило двадцати двух), сообщения в отложке, рабочие вопросы - в рабочее время.
 
 > напишите тогда Когда вам удобно но отправьте с 9 до 8 по Москве
@@ -166,6 +174,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 - RU: Договор отправляю вам на почту biuro@example.com: для чата файл слишком большой. Адрес ещё актуален?
 - PL: Umowę wysyłam na biuro@example.com, bo plik jest za duży na czat. Czy ten adres jest nadal aktualny?
 
+Cases: E0395.
+
 **Sources.** Деловая переписка (Telegram); Деловая переписка (Telegram), pictures. Evidence: assertion 2. Also called: Отвечайте там, где вас спросили.
 
 > Если для ответа удобен другой канал связи, то сообщите, где будете отправлять ответ.
@@ -189,10 +199,12 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Say.**
 - EN: Hello, we haven't met: I'm [name] from the Gdańsk office, and I need last year's delivery list for the audit on the 20th. May I send you the details by email?
-- RU: Здравствуйте, мы не знакомы: меня зовут [имя], офис в Гданьске, к аудиту 20-го мне нужен прошлогодний список поставок. Можно прислать вам подробности письмом?
-- PL: Dzień dobry, jeszcze się nie znamy: [imię i nazwisko], biuro w Gdańsku, na audyt 20 czerwca potrzebuję zeszłorocznej listy dostaw. Czy mogę przesłać Pani szczegóły mailem?
+- RU: Здравствуйте! Мы не знакомы: меня зовут [имя], я из офиса в Гданьске. К аудиту 20-го мне нужен прошлогодний список поставок. Можно прислать вам подробности письмом?
+- PL: Dzień dobry, jeszcze się nie znamy: nazywam się [imię i nazwisko] i pracuję w biurze w Gdańsku. Na audyt 20 czerwca potrzebuję zeszłorocznej listy dostaw. Czy mogę przesłać Pani szczegóły mailem?
 
 **Instead of.** Hello, I sent you an email, have you seen it?
+
+Cases: E1558.
 
 **Sources.** Максим Ильяхов (YouTube): Деловая переписка. Evidence: assertion 1. Also called: ну ты мне напиши.
 
@@ -223,12 +235,14 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Say.**
 - EN: I'd like to ask you to illustrate a children's book about a lighthouse, 24 pages, this autumn. If that interests you in general, let me know and I'll send the text and the terms.
-- RU: Хочу предложить вам проиллюстрировать детскую книгу о маяке: 24 страницы, эта осень. Если вам это в принципе интересно, дайте знать, и я пришлю текст и условия.
-- PL: Szukam kogoś do zilustrowania książki dla dzieci o latarni morskiej: 24 strony, ta jesień. Jeśli to Panią w ogóle interesuje, proszę dać znać, a prześlę tekst i warunki.
+- RU: Хочу предложить вам проиллюстрировать этой осенью детскую книгу о маяке, 24 страницы. Если вам это в принципе интересно, дайте знать, и я пришлю текст и условия.
+- PL: Chcę zaproponować Pani zilustrowanie tej jesieni książki dla dzieci o latarni morskiej, 24 strony. Jeśli wstępnie to Panią interesuje, proszę dać znać, a prześlę tekst i warunki.
 
 **Instead of.** Attached are the contract, the schedule and the full brief; please sign by Friday.
 
-**Where the sources differ.** How much to say at once? Новые правила деловой переписки leave details and pay for later messages; Новые правила деловой переписки (T12.015) wants the facts about the work in the first one, and Новые правила деловой переписки (T12.017) the practical facts of an invitation. What decides: a fact the reader needs to see whether it interests them at all (time, size, fee of a talk) goes in; a fact that serves only the final deal waits.
+**Where the sources differ.** How much to say at once? Новые правила деловой переписки answers differently in different places: a cold message leaves details and pay for later, but the reader should get facts about the work instead of self-praise (T12.015), and an invitation gives the logistics (T12.017). Our reading: a fact the reader needs to see whether it interests them at all (time, size, fee of a talk) goes in; a fact that serves only the final deal waits.
+
+See also T12.047. Cases: E0670, E0647, E0648, E0872, E0671, E0034.
 
 **Sources.** Новые правила деловой переписки (3); Пиши, сокращай 2025. Evidence: assertion 4. Also called: принципиальное согласие, простое действие, Простое действие, without details.
 
@@ -255,10 +269,12 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Say.**
 - EN: You need a kitchen for a room with sloping walls by August. I've built four like that, photos are attached; July is free.
-- RU: Вам нужна кухня к августу в комнату со скошенными стенами. На моём счету четыре такие, фото во вложении; июль у меня свободен.
+- RU: Вам нужна кухня к августу в комнату со скошенными стенами. У меня уже есть четыре такие работы, фото во вложении; июль у меня свободен.
 - PL: Szukają Państwo kogoś, kto do sierpnia zrobi kuchnię pod skosami. Mam na koncie cztery takie, zdjęcia są w załączniku; lipiec mam wolny.
 
 **Instead of.** Let me start by telling you a little about myself and our company. I have a very interesting proposal, please call me for details.
+
+See also T05.041, T13.130, T12.011. Cases: E0646, E0030, E0819, E0031, E0817, E0818.
 
 **Sources.** Новые правила деловой переписки (2); Пиши, сокращай 2025 (2); Текст по полочкам; Thank You for Arguing (4th ed.); Деловая переписка (Telegram); Business Writing with Heart. Evidence: assertion 7, first-hand 1. Also called: Метафора свидания, hook, Полезное действие, Дело - сразу, Как представляться.
 
@@ -284,11 +300,13 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 - He wrote in a group that he's looking for a translator, and I'd like the job.
 
 **Say.**
-- EN: I have your number from Dr Lis, whose shelves you built last year. As I understood her, you also take small jobs; do you have time for one in June?
+- EN: I got your number from Dr Lis, whose shelves you built last year. She says you also take small jobs; do you have time for one in June?
 - RU: Ваш номер мне дала доктор Лис: вы в прошлом году делали ей полки. Если верно понимаю, вы берётесь и за небольшие заказы - найдётся ли у вас время в июне?
 - PL: Pana numer mam od doktor Lis, której w zeszłym roku robił Pan półki. O ile dobrze wiem, przyjmuje Pan też małe zlecenia - czy znajdzie Pan czas w czerwcu?
 
 **Instead of.** I am contacting several experts in your field with a great proposal.
+
+See also T12.011, T05.187. Cases: E0030, E0647, E0870, E0031, E0042, E0041.
 
 **Sources.** Business Writing with Heart (2); Новые правила деловой переписки; Пиши, сокращай 2025; Текст по полочкам. Evidence: assertion 4, first-hand 1. Also called: Сделать «холодное» письмо «теплым», Потепление, История отношений.
 
@@ -316,9 +334,11 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 **Say.**
 - EN: You said in March that every summer you train new waiters from scratch. That is why I'm writing now: the ordering screen I showed you takes about an hour to learn.
 - RU: В марте вы говорили, что каждое лето обучаете официантов с нуля. Поэтому и пишу сейчас: экран заказов, который мы тогда смотрели, осваивают примерно за час.
-- PL: W marcu wspominał Pan, że co lato szkoli Pan kelnerów od zera. Dlatego piszę właśnie teraz: ekranu zamówień, który wtedy oglądaliśmy, można nauczyć się w około godzinę.
+- PL: W marcu wspominał Pan, że co roku latem szkoli Pan kelnerów od zera. Dlatego piszę właśnie teraz: obsługi ekranu zamówień, który wtedy oglądaliśmy, można się nauczyć w mniej więcej godzinę.
 
 **Instead of.** Dear Sir or Madam, we offer a wide range of services for companies like yours.
+
+See also T12.009, T05.044, T01.057, T12.010. Cases: E1581, E0602, E0670, E1251, E0973, E0472.
 
 **Sources.** Pre-Suasion (2); Setting the Table (2); Новые правила деловой переписки; Пиши, сокращай 2025; Words That Work; Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы»; Think Fast, Talk Smart (podcast); Never Split the Difference. Evidence: assertion 4, first-hand 4, research 1, anecdote 1. Also called: self-relevance, персонализация, Личное письмо, ABCD - always be collecting dots, turning over the rocks.
 
@@ -344,9 +364,11 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 **Say.**
 - EN: After your lecture on 3 October I checked our old wiring and found the fault you described. May I ask you one question about it?
 - RU: После вашей лекции 3 октября мы проверили старую проводку и нашли ту самую неисправность, о которой вы говорили. Можно задать вам один вопрос о ней?
-- PL: Po Pana wykładzie 3 października sprawdziliśmy starą instalację i znaleźliśmy usterkę, o której Pan mówił. Czy mogę zadać o nią jedno pytanie?
+- PL: Po Pana wykładzie 3 października sprawdziliśmy starą instalację i znaleźliśmy usterkę, o której Pan mówił. Czy mogę zadać Panu jedno pytanie na jej temat?
 
 **Instead of.** Your noble work is of great importance to society.
+
+Cases: E1643, E1644.
 
 **Sources.** Деловая переписка (Telegram); Живой как жизнь. Evidence: assertion 1, first-hand 1. Also called: Навязчивая оценка.
 
@@ -376,6 +398,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Instead of.** Clients often wonder how to optimise their processes.
 
+Cases: E0973.
+
 **Sources.** Pre-Suasion. Evidence: research 1. Also called: self-relevant cue.
 
 > when you have a good case to make, you can employ—as openers—simple self-relevant cues (such as the word you) to predispose your audience toward a full consideration of that strong case before they see or hear it
@@ -403,8 +427,10 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Say.**
 - EN: On your page guests ask whether the fish soup has nuts in it; the English menu doesn't say. I may be wrong that this matters to you, but I've translated the first page as a sample - shall I do the rest?
-- RU: На вашей странице гости спрашивают, есть ли в рыбном супе орехи: в английском меню этого нет. Возможно, для вас это не важно, но первая страница уже переведена как образец. Перевести остальное?
+- RU: На вашей странице гости спрашивают, есть ли в рыбном супе орехи: в английском меню об этом не сказано. Возможно, для вас это не важно, но первая страница уже переведена как образец. Перевести остальное?
 - PL: Na Państwa stronie goście pytają, czy w zupie rybnej są orzechy, bo angielskie menu o tym nie mówi. Może to dla Państwa drobiazg, ale pierwsza strona jest już na próbę przetłumaczona - czy zająć się resztą?
+
+Cases: E0870, E0644.
 
 **Sources.** Текст по полочкам; Пиши, сокращай 2025 (pictures); Пиши, сокращай 2025. Evidence: assertion 2. Also called: Потепление, Польза, Возможность ошибки, Сделать авансом, Простое действие, Гигиена, Холодное письмо.
 
@@ -418,6 +444,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 **Why.** Urging shows the writer's need, and the reader starts to suspect that the offer is weak. Assumed consent with self-praise makes you look like a petty tyrant and hides the facts needed to decide. A condition leaves nothing to refuse, and the reader can come back when it suits them.
 
 **How.** Delete 'a unique opportunity' and 'I look forward to your questions'. Give the facts of the matter, then one conditional line ('if this interests you', 'I'm not sure it's for you, but') before one concrete proposal, or a real question: would that interest you? Add your contact. In a cold approach you can also ask for nothing now and follow up later.
+
+**Limits.** In our style an open door is for offers and favours only. What somebody owes you is never put with an 'if this interests you'.
 
 **When.**
 - I'd love to buy my neighbour's old van, but he's never said he wants to sell it.
@@ -434,7 +462,7 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Instead of.** I'm offering you a unique opportunity. Believe me, you won't regret it, and I look forward to your questions!
 
-**Where the sources differ.** Our style: an open door is for offers and favours only. What somebody owes you is never put with an 'if this interests you'.
+Contradictions: R05 in RECONCILIATION.md. Cases: E0670, E0646, E0648, E0816, E1053.
 
 **Sources.** Новые правила деловой переписки (2); Exactly What to Say; Setting the Table. Evidence: assertion 3, first-hand 1. Also called: I'm Not Sure If It's for You, But, Не уговаривать; давать право захотеть.
 
@@ -464,6 +492,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Instead of.** We know that your delivery costs are far too high.
 
+See also T04.085, T12.063. Cases: E0646, E0645, E0871, E1245.
+
 **Sources.** Текст по полочкам (2); Новые правила деловой переписки; Пиши, сокращай 2025; Talking from 9 to 5. Evidence: assertion 4, anecdote 1. Also called: Не предполагать и не решать за читателя, Возможность ошибки, холодное КП.
 
 > В холодном письме нельзя ничего утверждать — в лучшем случае предполагать.
@@ -487,10 +517,12 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Say.**
 - EN: Sixty of our readers have just finished your novel and would like to ask you about the ending. It would be 14 May at 6 pm, one hour, travel and a fee of 800 paid; what would you need from us to say yes?
-- RU: Шестьдесят наших читателей только что закончили ваш роман и хотят расспросить вас о финале. Это 14 мая в 18:00, один час, дорога и гонорар 800 за наш счёт. Что нужно от нас, чтобы вы согласились?
+- RU: Шестьдесят наших читателей только что закончили ваш роман и хотят расспросить вас о финале. Встреча 14 мая в 18:00, на час; дорогу оплачиваем, гонорар - 800. Что нужно от нас, чтобы вы согласились?
 - PL: Sześćdziesięcioro naszych czytelników właśnie skończyło Pani powieść i chce zapytać o zakończenie. Spotkanie: 14 maja o 18:00, godzina, honorarium 800 zł i zwrot kosztów podróży - czego potrzebuje Pani od nas, żeby się zgodzić?
 
 **Instead of.** Our prestigious festival, awarded three times, gives you the opportunity to appear.
+
+Cases: E1581, E0675.
 
 **Sources.** Новые правила деловой переписки; Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы». Evidence: assertion 1, first-hand 1. Also called: в мире читателя, персонализация.
 
@@ -520,7 +552,9 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Instead of.** Our lamps are modern, reliable and highly efficient.
 
-**Where the sources differ.** Пиши, сокращай 2025 attaches the sample to the first message; Новые правила деловой переписки only offers to prepare it; Новые правила деловой переписки says to raise interest first, because in a cold message the person does not yet want to look at your pictures. Deciding circumstance: whether the reader can see at a glance that the sample is about his own case.
+**Where the sources differ.** Пиши, сокращай 2025 does the sample in advance and attaches it. Новые правила деловой переписки is more careful: in one place it only offers to prepare it, in another it links to a sample after raising interest, because in a cold message the person does not yet want to look at your pictures. Our reading: attach it at once only if the reader can see at a glance that it is about his own case.
+
+Cases: E0647, E0649, E0873, E0872, E0871, E0650.
 
 **Sources.** Новые правила деловой переписки (2); Пиши, сокращай 2025. Evidence: assertion 2, first-hand 1. Also called: Взяли на себя смелость и сделали заранее, Акт доброй воли, показывать, а не рассказывать.
 
@@ -547,6 +581,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 - PL: Z naszych czterdziestu kuchni dwie są najbliższe Państwa lokalowi: bistro na 30 miejsc i piekarnia w starej kamienicy. Zdjęcia i koszty obu są poniżej, resztę chętnie prześlę.
 
 **Instead of.** Attached are all our materials, I'm sure you'll find something.
+
+Cases: E0767, E0304.
 
 **Sources.** Новые правила деловой переписки; Деловая переписка (Telegram), pictures. Evidence: assertion 2. Also called: do the work for the reader (проделайте работу за читателя).
 
@@ -576,6 +612,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Instead of.** I'm terribly sorry to bother you, I know how busy you must be, but maybe you could share some thoughts?
 
+Cases: E0695.
+
 **Sources.** On Writing Well (30th anniversary ed.) (3). Evidence: first-hand 3.
 
 > Many beginning interviewers are inhibited by the fear that they are imposing on other people and have no right to invade their privacy. This fear is almost wholly unfounded.
@@ -603,6 +641,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 - PL: Pierwsza wersja jest gotowa tydzień po otrzymaniu tekstów od Państwa. Cena obejmuje dwie rundy poprawek.
 
 **Instead of.** No, it can't be done faster, and no, I don't make endless free changes.
+
+Cases: E0864.
 
 **Sources.** Пиши, сокращай 2025. Evidence: assertion 1. Also called: Стелить соломку.
 
@@ -636,6 +676,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Instead of.** We are an outstanding team famous for our exceptional punctuality.
 
+See also T13.094, T12.024.
+
 **Sources.** Business Writing with Heart; Letters to His Son (letters on suaviter in modo). Evidence: assertion 2.
 
 > A man of sense knows it, exerts it, avails himself of it, but never boasts of it
@@ -660,9 +702,11 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 **Say.**
 - EN: From May Marta Zych will look after your accounts. She has done the books of two clinics like yours for six years, and I'll be in copy for the first month.
 - RU: С мая вашу бухгалтерию ведёт Марта Зых. Она шесть лет вела учёт двух таких же клиник, а я первый месяц остаюсь в копии.
-- PL: Od maja Państwa księgowość prowadzi Marta Zych. Przez sześć lat zajmowała się dwiema podobnymi klinikami, a ja przez pierwszy miesiąc zostaję w kopii.
+- PL: Od maja Państwa księgowość prowadzi Marta Zych. Przez sześć lat prowadziła księgi dwóch podobnych klinik, a ja przez pierwszy miesiąc zostaję w kopii.
 
 **Instead of.** I am a highly experienced expert with an excellent reputation.
+
+Cases: E1444, E1279, E1613.
 
 **Sources.** Talking from 9 to 5; Thank You for Arguing (4th ed.); Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: first-hand 1, assertion 1, research 1. Also called: character reference.
 
@@ -686,9 +730,11 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 **Say.**
 - EN: People usually come to us when another contractor has missed the date and the flat has to be ready in a month. Last year there were eleven such flats.
 - RU: К нам обычно приходят, когда другой подрядчик сорвал срок, а квартира нужна через месяц. В прошлом году таких квартир было одиннадцать.
-- PL: Zwykle trafiają do nas osoby, którym poprzedni wykonawca nie dotrzymał terminu, a mieszkanie musi być gotowe za miesiąc. W zeszłym roku było jedenaście takich mieszkań.
+- PL: Zwykle trafiają do nas osoby, u których poprzedni wykonawca nie dotrzymał terminu, a mieszkanie musi być gotowe za miesiąc. W zeszłym roku było jedenaście takich mieszkań.
 
 **Instead of.** We are a leading company offering the highest quality.
+
+See also T13.094, T12.022.
 
 **Sources.** Новые правила деловой переписки. Evidence: assertion 1. Also called: Понятное позиционирование.
 
@@ -742,6 +788,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Instead of.** Adding Marta in copy, she will be happy to help you!
 
+See also T09.072. Cases: E0609, E0039.
+
 **Sources.** Новые правила деловой переписки. Evidence: assertion 1. Also called: сначала советуемся, потом включаем.
 
 > У человека были свои дела, он не обязан срываться на любую шальную встречу. То же с перепиской: сначала советуемся, потом включаем.
@@ -771,6 +819,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Instead of.** Anna, meet Mark. Mark, meet Anna. I'm sure you'll have lots to talk about!
 
+Cases: E0029, E0608, E0047, E0607.
+
 **Sources.** Business Writing with Heart; Новые правила деловой переписки. Evidence: first-hand 1, assertion 1.
 
 > Ask permission from each party before making the introduction unless you know that the individuals are open to introductions.
@@ -797,7 +847,9 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Instead of.** From now on you can contact Jane and me, or whoever is available.
 
-**Where the sources differ.** Business Writing with Heart tells a person who leaves to say how they can still be reached; Talking from 9 to 5 warns against naming yourself beside the new contact. If you stay in the firm, leave yourself out; if you go, give your address for staying in touch, not for the matter.
+**Where the sources differ.** Business Writing with Heart tells a person who hands over or leaves to say how they can still be reached; Talking from 9 to 5 warns against adding yourself as a second contact. Our reading: if you stay in the firm, leave yourself out; if you go, give your address for staying in touch, not for the matter.
+
+Cases: E0036, E1197, E1195, E0038.
 
 **Sources.** Business Writing with Heart; Talking from 9 to 5. Evidence: first-hand 1, anecdote 1. Also called: positioning.
 
@@ -827,6 +879,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Instead of.** Please welcome our new colleague Julia!
 
+Cases: E0047.
+
 **Sources.** Business Writing with Heart. Evidence: assertion 1.
 
 > Let the individual know that you will publish the introduction, and give him or her a chance to approve the content.
@@ -849,9 +903,11 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 **Say.**
 - EN: Anna Nowak from your Kraków office suggested that I write to you about the school roof. Could you spare ten minutes for a call next week?
 - RU: Написать вам о школьной крыше мне посоветовала Анна Новак из вашего краковского офиса. Найдётся ли у вас десять минут для звонка на следующей неделе?
-- PL: Napisać do Pana w sprawie dachu szkoły doradziła mi Anna Nowak z krakowskiego biura. Czy znajdzie Pan w przyszłym tygodniu dziesięć minut na rozmowę?
+- PL: Anna Nowak z Państwa krakowskiego biura poradziła mi, żeby napisać do Pana w sprawie dachu szkoły. Czy znajdzie Pan w przyszłym tygodniu dziesięć minut na rozmowę?
 
 **Instead of.** You don't know me, but I've already written to you twice.
+
+Cases: E0998.
 
 **Sources.** Pre-Suasion. Evidence: research 1. Also called: leveraging existing unities.
 
@@ -886,6 +942,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Instead of.** Knock knock! Guess who's about to change your life?
 
+See also T01.035. Cases: E0661, E0645, E0606, E0644.
+
 **Sources.** Новые правила деловой переписки (3); Пиши, сокращай 2025. Evidence: assertion 3, first-hand 1. Also called: Не перегибать, Спокойный тон, Нужно выделиться, Задать правильные ожидания.
 
 > Хочется, чтобы из письма было с первого взгляда понятно, что вы предлагаете, почему это полезно и что делать дальше.
@@ -914,6 +972,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Instead of.** Pursuant to our telephone conversation, please find enclosed herewith the aforementioned documents.
 
+See also T13.128, T01.042, T13.089. Cases: E0372.
+
 **Sources.** On Writing Well (30th anniversary ed.) (2); HBR Guide to Better Business Writing; Words That Work. Evidence: assertion 2, first-hand 2. Also called: bizspeak, the sound of your voice.
 
 > Bizspeak may seem like a convenient shorthand, but it suggests to readers that you’re on autopilot, thoughtlessly using boilerplate phrases that people have heard over and over.
@@ -941,6 +1001,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 - PL: Od 1 czerwca pakiet będzie kosztował 39 zamiast 35 zł miesięcznie. Jego zawartość się nie zmienia, a na mniejszy można przejść w każdej chwili.
 
 **Instead of.** Hey hey! So, not gonna lie, we've got some teeny-tiny news about the price (don't hit us!) ;)
+
+Cases: E0717.
 
 **Sources.** On Writing Well (30th anniversary ed.); Слово живое и мертвое; Thank You for Arguing (4th ed.); Words That Work. Evidence: assertion 2, first-hand 1, anecdote 1. Also called: breeziness, развязность, authenticity.
 
@@ -971,7 +1033,9 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Instead of.** Still waiting for that file :) :)
 
-**Where the sources differ.** Smart Brevity finds a well-placed emoji useful in a friendly message, and Science of People counts one emoji or exclamation mark as a warm signal. Thank You for Arguing and Business Writing with Heart want none in formal mail and first contacts, Business Writing with Heart and Smart Brevity replace the symbol by a sentence. Writing for Busy Readers and Think Fast, Talk Smart make it depend on the reader, and that decides: do you know how this person takes it?
+**Where the sources differ.** Smart Brevity finds one well-placed emoji useful in a friendly message, and Science of People counts a single emoji or exclamation mark as a warm signal. Thank You for Arguing wants none in formal email and Business Writing with Heart none in first contacts; the latter would rather say the feeling in words. Writing for Busy Readers and Think Fast, Talk Smart make it depend on whether you know how this reader takes it, and we follow them.
+
+See also T13.142, T01.054.
 
 **Sources.** Business Writing with Heart (2); Smart Brevity; Thank You for Arguing (4th ed.); Writing for Busy Readers; Think Fast, Talk Smart (podcast); Smart Brevity; Writing for Busy Readers; HBR Guide; Crucial Accountability; Business Writing with Heart (pictures); Science of People (YouTube). Evidence: assertion 3, anecdote 2, research 2, first-hand 1. Also called: emoticons.
 
@@ -986,7 +1050,7 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **How.** Take out every line that is only funny if the reader is in a good mood, and say the same point straight. If one dry line stays, it is about the situation, never about the reader. Recall first what this person has been through; if the joke comes near their trouble, it goes. Keep the facts straight around it and the ask serious.
 
-**Limits.** None at all if somebody has been harmed. Humour is subjective, fails when strained or repeated, and banter can make enemies.
+**Limits.** None at all if somebody has been harmed, or if the joke comes near the reader's own trouble. Humour is subjective, fails when strained or repeated, and banter can make enemies.
 
 **When.**
 - My complaint to the airline has a joke about my suitcase seeing more of the world than I do.
@@ -1003,7 +1067,7 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Instead of.** Apparently my suitcase is having a better holiday than I am.
 
-**Where the sources differ.** Thank You for Arguing wants jokes and irony cut; On Writing Well, Слово живое и мертвое, Thank You for Arguing allow a light touch within limits. What decides: how well you know the reader, and whether anybody has been harmed.
+Cases: E1294, E1276, E1371.
 
 **Sources.** Thank You for Arguing (4th ed.) (3); On Writing Well (30th anniversary ed.); Слово живое и мертвое. Evidence: assertion 4, anecdote 1. Also called: wit, душевная глухота.
 
@@ -1032,6 +1096,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 - PL: Gratuluję zdanego egzaminu! Uczyła się Pani po każdej zmianie i oto efekt.
 
 **Instead of.** Congratulations, fifth time lucky!
+
+Cases: E0022.
 
 **Sources.** Business Writing with Heart; Talking from 9 to 5. Evidence: assertion 1, research 1.
 
@@ -1062,6 +1128,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 - PL: Współpracujemy od 2014 roku, dlatego piszę do Państwa osobno: od czerwca płacimy w ciągu 30 dni zamiast 14.
 
 **Instead of.** The company would like to thank all its valued customers for another successful year.
+
+See also T13.114. Cases: E1541.
 
 **Sources.** Business Writing with Heart; Максим Ильяхов (YouTube): Деловая переписка; Thank You for Arguing (4th ed.); Текст по полочкам; Words That Work. Evidence: assertion 3, first-hand 1, research 1. Also called: формализм, postscript.
 
@@ -1097,6 +1165,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Instead of.** Hi! How are you? (and then silence)
 
+Cases: E0392, E1549, E1174, E1175, E0527.
+
 **Sources.** Максим Ильяхов (YouTube): Деловая переписка (2); Деловая переписка (Telegram); Talking from 9 to 5. Evidence: assertion 2, anecdote 1, first-hand 1. Also called: Не спрашивайте, как дела, цифровой этикет.
 
 > гораздо вежливее будет не тратить время собеседника, а сразу изложить просьбу.
@@ -1127,7 +1197,9 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Instead of.** Is 9 ok and who brings the keys and did you pay the deposit and what about the dog?
 
-**Where the sources differ.** The Black Swan Group sends one move and always waits for the answer. Деловая переписка waits only if the reader is online and otherwise sends all the questions, one per message. What decides: whether the next question depends on the answer, and whether the reader is there.
+**Where the sources differ.** The Black Swan Group makes one move per message and holds the next until the reply, because each reply shows what the next move should be. Деловая переписка waits only if the reader is online and otherwise sends all the questions, one per message. Our reading: wait if the next question depends on the answer; if not, do as Деловая переписка says.
+
+Contradictions: R06 in RECONCILIATION.md. Cases: E1538, E0750.
 
 **Sources.** Максим Ильяхов (YouTube): Деловая переписка (2); Деловая переписка (Telegram); The Black Swan Group (YouTube); Пиши, сокращай 2025; Текст по полочкам. Evidence: assertion 5, first-hand 1. Also called: Один вопрос - одно сообщение, монолит / дробность, chess by text.
 
@@ -1152,10 +1224,12 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Say.**
 - EN: Is now a bad time for a short question about the VAT form?
-- RU: Сейчас неудачный момент для короткого вопроса о декларации по НДС?
+- RU: Я сейчас не вовремя? У меня короткий вопрос о декларации по НДС.
 - PL: Czy to zły moment na krótkie pytanie o deklarację VAT?
 
 **Instead of.** Hi! Do you have a few minutes?
+
+See also T06.015. Cases: E1496.
 
 **Sources.** The Black Swan Group (YouTube). Evidence: first-hand 1. Also called: no-oriented question.
 
@@ -1185,6 +1259,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Instead of.** Mark: where are you?
 
+See also T02.019. Cases: E0089.
+
 **Sources.** Business Writing with Heart (2); Talking from 9 to 5. Evidence: anecdote 1, assertion 1, research 1.
 
 > Many respondents commented that an initial email should include a greeting, but when email becomes a back-and-forth discussion, the greeting can be dropped.
@@ -1209,6 +1285,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 - RU: План переезда собран в одном документе, две страницы: [ссылка]. Сможете до среды оставить комментарии прямо в нём?
 - PL: Plan przeprowadzki jest w jednym dokumencie, dwie strony: [link]. Czy do środy mogą Państwo wpisać uwagi bezpośrednio w nim?
 
+Cases: E0803.
+
 **Sources.** Максим Ильяхов (YouTube): Деловая переписка. Evidence: first-hand 1.
 
 > мы используем тот носитель который Удобнее всего для этой задачи
@@ -1218,7 +1296,7 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Rule.** Ask whether a voice message is all right, keep it short and planned, and put the gist and all dates, sums and addresses in text.
 
-**Why.** Voice is easy for the sender, but the listener needs headphones, time and the thread of your thoughts. Nothing can be searched or copied in it.
+**Why.** Voice is easy for the sender, but the listener needs headphones, time and the thread of your thoughts. It is harder to search and forward than text, and in a long unplanned recording nothing can be found.
 
 **How.** One line with the reason and a real choice: 'Is voice OK? It's about the route'. Then short pieces of under a minute each: situation, problem, proposal, request, each with a one-word caption. Record again if it goes wrong. If they prefer text, write.
 
@@ -1323,7 +1401,9 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Instead of.** While I'm writing anyway, there are a few more topics...
 
-**Where the sources differ.** Most authors split strictly by matter. Writing for Busy Readers reports that 72% of surveyed professionals preferred one message with three items to three messages. What decides: same event or action - together; different matters - apart; and ask the reader's preference when you can. Максим Ильяхов finds email a poor place to set deadlines and control several people's tasks and wants a task tracker for that; our style does set a day and an owner by email.
+**Where the sources differ.** The sources agree on splitting by matter, but Writing for Busy Readers calls it no fixed rule: 72% of surveyed professionals preferred one message with three items to three messages. It combines points about the same event or action, sends the rest separately, and advises asking the reader's preference when you can. Максим Ильяхов finds email a poor place to set deadlines and control several people's tasks and wants a task tracker for that; our style does set a day and an owner by email.
+
+See also T04.024. Contradictions: R06 in RECONCILIATION.md. Cases: E1578, E0591, E1223, E0588, E0589, E0585.
 
 **Sources.** Новые правила деловой переписки; Деловая переписка (Telegram), pictures; Pre-Suasion; Текст по полочкам; Writing for Busy Readers; Максим Ильяхов (YouTube): Деловая переписка; Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы». Evidence: assertion 3, research 2, first-hand 2. Also called: one message, one matter (одно сообщение - одно дело).
 
@@ -1353,6 +1433,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Instead of.** Please log in to the portal, download the form and send it back signed.
 
+See also T05.103, T12.008. Cases: E1425, E1424, E1466, E1455, E1426.
+
 **Sources.** Writing for Busy Readers (3); Пиши, сокращай 2025; Words That Work; Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы»; Think Fast, Talk Smart (podcast). Evidence: anecdote 2, assertion 2, research 2, first-hand 1. Also called: simplify the steps required to act, convenience, care (забота).
 
 > Even if the readers understand your request, and even if they engage with it enough to want to fulfill it, they may still fail to do so if it is too difficult or time-consuming.
@@ -1375,8 +1457,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Say.**
 - EN: I've put your question about parking into a separate mail, so that it doesn't get lost here. In this thread one thing is open: your yes to the budget.
-- RU: Ваш вопрос о парковке теперь в отдельном письме, чтобы здесь он не потерялся. В этой переписке открыто одно: ваше «да» по бюджету.
-- PL: Pytanie o parking jest teraz w osobnym mailu, żeby tu nie zginęło. W tym wątku otwarta jest jedna sprawa: Państwa „tak” dla budżetu.
+- RU: Ваш вопрос о парковке теперь в отдельном письме, чтобы здесь он не потерялся. В этой переписке осталось одно: ваше согласие на бюджет.
+- PL: Pytanie o parking jest teraz w osobnym mailu, żeby tu nie zginęło. W tym wątku została jedna sprawa: Państwa zgoda na budżet.
 
 **Instead of.** Please read the subject line and do not discuss other topics in this thread!
 
@@ -1406,6 +1488,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Instead of.** Have you tried turning it off and on again?
 
+Cases: E0395.
+
 **Sources.** Деловая переписка (Telegram). Evidence: anecdote 1. Also called: Дочитать письмо, прежде чем отвечать.
 
 > Лишние полминуты в переписке ничего не решают, а вот пара лишних писем могут раздражать.
@@ -1433,6 +1517,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 - PL: Widzę, że w szarej kurtce już drugiego dnia zepsuł się zamek, i to tuż przed Pani wyjazdem w góry. Nową możemy wysłać dzisiaj; czy rozmiar M nadal jest właściwy?
 
 **Instead of.** Thank you for contacting us. We have received your enquiry regarding our product.
+
+See also T04.065, T10.078. Cases: E0446.
 
 **Sources.** Magic Words (2). Evidence: research 1, assertion 1. Also called: linguistic concreteness.
 
@@ -1466,6 +1552,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Instead of.** (reply to all) Tom, you're the only one blocking this.
 
+See also T11.001, T05.188, T04.119. Cases: E1459, E0783.
+
 **Sources.** Getting to Yes (2); Новые правила деловой переписки; Smart Brevity; Difficult Conversations. Evidence: assertion 4, anecdote 1. Also called: челночная дипломатия.
 
 > лучше договориться лично или методом челночной дипломатии: сначала с кем-то одним, потом со вторым и далее с остальными.
@@ -1487,10 +1575,12 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Say.**
 - EN: The gate gets repaired on Thursday between 8 and 12. I only need one thing from the group: who can open the yard at 8?
-- RU: Ворота чинят в четверг с 8 до 12. От группы нужно только одно: кто сможет открыть двор в 8?
-- PL: Brama będzie naprawiana w czwartek między 8 a 12. Potrzebuję od grupy tylko jednego: kto może otworzyć podwórko o 8?
+- RU: Ворота чинят в четверг с 8 до 12. От вас нужно только одно: кто сможет открыть двор в 8?
+- PL: Brama będzie naprawiana w czwartek między 8 a 12. Mam do Państwa tylko jedno pytanie: kto może otworzyć wjazd na podwórko o 8?
 
 **Instead of.** The gate is broken again, any thoughts?
+
+See also T12.053. Cases: E0548.
 
 **Sources.** Nonviolent Communication (3rd ed.). Evidence: first-hand 1. Also called: bas-consciousness.
 
@@ -1516,9 +1606,11 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 **Say.**
 - EN: Which colour do you prefer, A or B? I'm collecting answers until Sunday evening, and on Monday the painter gets the colour with the most votes.
 - RU: Какой цвет вам ближе, А или Б? Собираю ответы до вечера воскресенья, в понедельник маляр получит тот вариант, за который больше голосов.
-- PL: Który kolor Pani woli, A czy B? Zbieram odpowiedzi do niedzieli wieczorem, a w poniedziałek malarz dostanie ten, który ma więcej głosów.
+- PL: Który kolor Państwo wolą, A czy B? Zbieram odpowiedzi do niedzieli wieczorem, a w poniedziałek malarz dostanie ten, który zbierze więcej głosów.
 
 **Instead of.** So what does everybody think about the colours?
+
+See also T12.052, T05.191. Cases: E0996.
 
 **Sources.** Деловая переписка (Telegram). Evidence: assertion 1. Also called: Не проводите планерки в почте.
 
@@ -1533,7 +1625,7 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **How.** Wait until the main points are out. Credit each person's point in half a line, put the shared goal into one question ('how are we going to...?'), or name one next step with a condition: if it works, A; if not, B.
 
-**Limits.** The summary has to be one the others would sign; summing up in your own favour is spin. The purpose is to help people reach the point, not to take the floor, and a blunt 'is this useful?' silences people.
+**Limits.** The summary has to be one the others would sign; summing up in your own favour is spin. The purpose is to help people reach the point, not to take the floor, and a blunt 'is this meeting your needs?' can meet with stunned silence.
 
 **When.**
 - Thirty-five messages about the office move and we still don't know who orders the van.
@@ -1544,11 +1636,13 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 **Say.**
 - EN: Anna's point is the cost, Marek's is that it must last ten years, and both are right. How do we get a roof that lasts within the 40,000 we have - shall I ask two roofers for quotes by Friday?
 - RU: Анне важна цена, Мареку - чтобы крыша простояла десять лет, и оба правы. Как нам уложиться в 40 000 и получить надёжную крышу: запросить до пятницы две сметы?
-- PL: Annie zależy na kosztach, Markowi na tym, żeby dach wytrzymał dziesięć lat, i oboje mają rację. Jak zmieścić trwały dach w 40 000 zł - czy poprosić do piątku dwóch dekarzy o wycenę?
+- PL: Annie zależy na kosztach, Markowi na tym, żeby dach wytrzymał dziesięć lat, i oboje mają rację. Jak zrobić trwały dach i zmieścić się w 40 000 zł - czy mam do piątku poprosić dwóch dekarzy o wycenę?
 
 **Instead of.** Can we please stop going round in circles?
 
-**Where the sources differ.** Nonviolent Communication advises stepping in early, because waiting makes it harder to stay civil; Thank You for Arguing advise waiting until everybody has spoken. Deciding circumstance: step in early when one person has lost the point, wait when several real positions still have to come out.
+**Where the sources differ.** Nonviolent Communication advises stepping in early, because waiting makes it harder to stay civil; Thank You for Arguing advises waiting until the others run out of steam. Our rule: step in early when one person has lost the point, wait when several real positions still have to come out.
+
+See also T12.059, T12.058. Cases: E1321, E1269.
 
 **Sources.** Thank You for Arguing (4th ed.) (2); Nonviolent Communication (3rd ed.). Evidence: first-hand 1, assertion 1, anecdote 1. Also called: another moment spotter.
 
@@ -1573,10 +1667,12 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Say.**
 - EN: One point from me, on the delivery date: the warehouse is closed on 2 May. I can ask them today for a slot on the 3rd.
-- RU: У меня одно замечание, о дате доставки: 2 мая склад закрыт. Могу сегодня же спросить у них про 3-е.
-- PL: Mam jedną uwagę, o dacie dostawy: 2 maja magazyn jest zamknięty. Mogę dziś zapytać ich o 3 maja.
+- RU: У меня одно замечание, по дате доставки: 2 мая склад закрыт. Могу сегодня же спросить у них про 3-е.
+- PL: Mam jedną uwagę, do terminu dostawy: 2 maja magazyn jest zamknięty. Mogę dziś zapytać ich o 4 maja.
 
 **Instead of.** Just my two cents on everything above...
+
+Cases: E1218, E0518.
 
 **Sources.** The Next Conversation; Talking from 9 to 5. Evidence: first-hand 1, anecdote 1. Also called: Speak when it matters.
 
@@ -1602,9 +1698,11 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 **Say.**
 - EN: I'd like to come back to what Eva suggested on Monday: moving the launch to a Tuesday. It would give support one full day to prepare.
 - RU: Хочу вернуться к тому, что в понедельник предложила Ева: перенести запуск на вторник. Так у поддержки будет целый день на подготовку.
-- PL: Chcę wrócić do tego, co w poniedziałek zaproponowała Ewa: przenieść start na wtorek. Dział wsparcia miałby cały dzień na przygotowanie.
+- PL: Chcę wrócić do poniedziałkowej propozycji Ewy, żeby przenieść start na wtorek. Dział wsparcia miałby wtedy cały dzień na przygotowanie.
 
 **Instead of.** I've been thinking, and I have an idea: what about Tuesday?
+
+Cases: E1219, E1221, E1215, E0737.
 
 **Sources.** Talking from 9 to 5. Evidence: anecdote 1.
 
@@ -1623,7 +1721,7 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **How.** Write calm, slightly detached sentences. Admit that you see the matter differently, state your position and stop. Aim each sentence at your objective, not at their last line.
 
-**Limits.** Some relationships run on mutual shouting and both sides are fine with it. It is hard to do while you feel the impact.
+**Limits.** Some relationships run on mutual shouting and both sides are fine with it. It is hard to do while you feel the impact. To somebody who is only venting and makes no concrete claim, a detached tone feels mocking: there, take the feeling first (T10.086).
 
 **When.**
 - A supplier replied to my polite question with 'read the contract', and I want to answer the same way.
@@ -1634,11 +1732,11 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 **Say.**
 - EN: We see the price differently: it covers the delivery and two years of service, and it stays at 4,200. If that works for you, a short yes by Friday is enough.
 - RU: Мы по-разному смотрим на цену: в неё входят доставка и два года обслуживания, и она остаётся прежней, 4200. Если вам это подходит, достаточно короткого «да» до пятницы.
-- PL: Inaczej patrzymy na tę cenę: obejmuje dostawę i dwa lata serwisu i pozostaje bez zmian, 4200 zł. Jeśli to Panu odpowiada, wystarczy krótkie 'tak' do piątku.
+- PL: Inaczej patrzymy na tę cenę: obejmuje dostawę i dwa lata serwisu i pozostaje bez zmian, 4200 zł. Jeśli to Panu odpowiada, wystarczy krótkie „tak” do piątku.
 
 **Instead of.** Perhaps you should learn some manners before doing business.
 
-**Where the sources differ.** Новые правила деловой переписки recommends a detached tone, but the same book warns that detachment feels mocking to somebody who is only venting and makes no concrete claim. For that letter, take the feeling first (Новые правила деловой переписки (T10.086)).
+See also T09.151, T10.086. Contradictions: R28 in RECONCILIATION.md. Cases: E1594, E1096.
 
 **Sources.** Difficult Conversations; Getting to Yes; Dr. Grace Lee (YouTube); Новые правила деловой переписки. Evidence: assertion 4. Also called: уважение: не хамить, не учить жизни, не нянчиться, calm humility.
 
@@ -1653,6 +1751,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **How.** Write what their complaint is, in their terms. Say 'you are right about that'. Suggest a talk. Raise your own point separately.
 
+**Limits.** Our style: confirm a checkable fact, but write no statement of fault where money, a contract or liability is in dispute.
+
 **When.**
 - For a week he has been writing about the late start and I about the unpaid invoice.
 - My colleague is angry that I went to the boss, and I'm angry that the file was wrong.
@@ -1666,7 +1766,7 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Instead of.** Yes, but you still haven't paid!
 
-**Where the sources differ.** Our style: confirm a checkable fact, but write no statement of fault where money, a contract or liability is in dispute.
+See also T12.054. Contradictions: R27 in RECONCILIATION.md. Cases: E0637.
 
 **Sources.** Новые правила деловой переписки. Evidence: anecdote 1. Also called: претензии к разным вещам.
 
@@ -1693,6 +1793,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 - PL: Wygląda na to, że obie strony utknęły między lipcem a wrześniem. Jakich możliwości jeszcze nie braliśmy pod uwagę?
 
 **Instead of.** I've already told you September is the only option.
+
+See also T07.025, T12.054.
 
 **Sources.** Think Fast, Talk Smart (podcast). Evidence: first-hand 1. Also called: pace, space, grace.
 
@@ -1744,10 +1846,12 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Say.**
 - EN: Thank you for telling me, that doesn't sound like an easy call. Would you like me to do something about it, or is it enough that I know?
-- RU: Спасибо, что рассказали, разговор явно был не из лёгких. Вы хотите, чтобы мы что-то предприняли, или достаточно, что я об этом знаю?
+- RU: Спасибо, что рассказали, разговор явно был не из лёгких. Мне что-то предпринять или достаточно, что я об этом знаю?
 - PL: Dziękuję, że Pani o tym mówi, to nie była łatwa rozmowa. Czy mam coś z tym zrobić, czy wystarczy, że o tym wiem?
 
 **Instead of.** Why? What exactly did he say? Why didn't you tell me earlier?
+
+See also T05.121. Cases: E1204, E0260, E1492.
 
 **Sources.** Talking from 9 to 5. Evidence: research 1.
 
@@ -1773,9 +1877,11 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 **Say.**
 - EN: You know these customers better than I do. How would you run the first month, and what would you like to decide with me?
 - RU: Вы знаете этих клиентов лучше меня. Как бы вы построили первый месяц и какие решения хотите принимать вместе со мной?
-- PL: Zna Pani tych klientów lepiej niż ja. Jak ułożyłaby Pani pierwszy miesiąc i które decyzje podejmujemy wspólnie?
+- PL: Zna Pani tych klientów lepiej niż ja. Jak ułożyłaby Pani pierwszy miesiąc i o czym chce Pani decydować wspólnie ze mną?
 
 **Instead of.** Don't worry, you'll do just fine, I'll make sure you can't hurt yourself.
+
+See also T11.068. Cases: E1180, E1186.
 
 **Sources.** Talking from 9 to 5 (2). Evidence: research 1, anecdote 1.
 
@@ -1801,11 +1907,13 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 **Say.**
 - EN: You may feel that the documentation is below your level and that it landed on you unfairly. Tell me how you see it.
 - RU: Возможно, вам кажется, что документация - задача не вашего уровня и досталась она вам несправедливо. Расскажите, как это видите вы.
-- PL: Może ma Pan poczucie, że dokumentacja jest poniżej Pana poziomu i że trafiła do Pana niesprawiedliwie. Proszę powiedzieć, jak Pan to widzi.
+- PL: Może ma Pan poczucie, że dokumentacja jest poniżej Pana poziomu i że niesłusznie trafiła właśnie do Pana. Proszę powiedzieć, jak Pan to widzi.
 
 **Instead of.** Why is the documentation still not done?
 
-**Where the sources differ.** The Black Swan Group words the guess quite firmly ('you probably feel'). Our style doesn't tell people what they feel and prefers their version first. So use it only with someone you know, with 'may', and leave it out where you have no sign for the guess.
+**Where the sources differ.** The Black Swan Group begins with the guess itself, worded as a statement ('You probably feel this task is below your level', 'You may feel the assignment was not fair'). Our style doesn't tell people what they feel and prefers their version first. Our decision: use it only with someone you know, with 'may', and leave it out where you have no sign for the guess.
+
+See also T12.016. Cases: E1504, E0785, E1503, E0210, E1480.
 
 **Sources.** The Black Swan Group (YouTube). Evidence: first-hand 1. Also called: accusation audit for feedback.
 
@@ -1822,9 +1930,9 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Why.** After an unexplained 'we need to talk' people assume they did something wrong, prepare for the worst and come with a defence. 'Got a second?' for a serious matter hides its weight and leaves them watching the clock. With topic and length they can prepare instead of feeling ambushed.
 
-**How.** Name the topic without a verdict, the purpose and the minutes, with a day in the near future: 'Are you available Thursday at 2 for 30 minutes to go over the lease?'. If it is serious, say so and take an hour rather than a quarter. Add that it's nothing alarming only if that is true. Don't argue the case in the invitation.
+**How.** Name the topic without a verdict, the purpose and the minutes, with a day in the near future: 'Are you available Thursday at 2 for 30 minutes to go over the lease?'. Give a serious or sensitive topic more time, and say honestly how much. Add that it's nothing alarming only if that is true. Don't argue the case in the invitation: pay, dismissal, conflict and results belong in the talk itself.
 
-**Limits.** Serious topics such as pay or dismissal are harder to announce openly, but safer that way.
+**Limits.** Talking about a serious topic is harder for you than writing about it, but safer: in writing you can't see the other person's mood and easily cause anger.
 
 **When.**
 - I wrote 'can we talk tomorrow?' to an employee, and she didn't sleep all night.
@@ -1841,7 +1949,9 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Instead of.** We need to talk. Do you have a minute tomorrow?
 
-**Where the sources differ.** The Next Conversation offers one narrow slot for a hard talk, because few options are easy to decide; Exactly What to Say asks 'when would be a good time?'; for ordinary meetings Деловая переписка (T12.065) and Writing for Busy Readers (T12.065) want several slots. The Next Conversation calls its own advice not a hard-and-fast rule. The topic matters more than the number of slots.
+**Where the sources differ.** The Next Conversation offers one narrow slot for a hard talk, because few options are easy to decide, but calls this not a hard-and-fast rule; Exactly What to Say asks 'when would be a good time?'; for ordinary meetings Деловая переписка (T12.065) and Writing for Busy Readers (T12.065) want several slots. All of them name the topic. Our reading: that matters more than the number of slots.
+
+See also T06.015, T08.012, T07.044. Cases: E0642, E1520, E1521, E0534, E0533, E1353.
 
 **Sources.** The Next Conversation (3); Деловая переписка (Telegram); Exactly What to Say (YouTube); Dr. Grace Lee (YouTube). Evidence: assertion 4, first-hand 2. Also called: Set aside real, undistracted time, create a moment, no sneak attack, we have to talk, create a moment; no sneak attack.
 
@@ -1869,11 +1979,13 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 **Say.**
 - EN: Could we talk about the plans for 20 minutes, on Tuesday 6 May at 10:00, Wednesday at 14:00 or Thursday at 9:00? If none of these fits, just name a time that does.
 - RU: Найдётся у вас 20 минут обсудить чертежи: во вторник, 6 мая, в 10:00, в среду в 14:00 или в четверг в 9:00? Если ничего не подходит, предложите своё время.
-- PL: Czy znajdzie Pani 20 minut na rozmowę o projekcie: we wtorek 6 maja o 10:00, w środę o 14:00 albo w czwartek o 9:00? Jeśli żaden termin nie pasuje, wystarczy podać swój.
+- PL: Czy znajdzie Pani 20 minut na rozmowę o projekcie: we wtorek 6 maja o 10:00, w środę o 14:00 albo w czwartek o 9:00? Jeśli żaden termin nie pasuje, wystarczy zaproponować inny.
 
 **Instead of.** Let me know when it suits you! Or book a slot in my calendar: [link]
 
-**Where the sources differ.** Деловая переписка wants your free times followed by an open question, because one slot sounds like 'this or never'; Текст по полочкам and Writing for Busy Readers want the list instead of an open question. All agree on several options with a way to suggest another. Think Fast, Talk Smart accepts a booking link in place of slots, Writing for Busy Readers only beside a normal question: what decides is who wants the meeting.
+**Where the sources differ.** Деловая переписка wants your free times followed by an open question, because one slot sounds like 'this or never'; Текст по полочкам and Writing for Busy Readers want the list instead of an open question. All of them offer several options; the opening for another time comes from Business Writing with Heart. Think Fast, Talk Smart accepts a booking link in place of slots, Writing for Busy Readers only beside a normal question, because the link offends some people, mainly when the sender is the one who wants the meeting.
+
+See also T06.015. Cases: E1425, E0030, E1247, E1248, E0033, E1001.
 
 **Sources.** Writing for Busy Readers (2); Business Writing with Heart; Деловая переписка (Telegram); Текст по полочкам; Think Fast, Talk Smart (podcast). Evidence: assertion 5, research 1. Also called: options to choose from (предложить варианты на выбор).
 
@@ -1925,6 +2037,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Instead of.** Meeting: decision regarding ownership of the house.
 
+Cases: E0118.
+
 **Sources.** Crucial Accountability (3rd ed.); Words That Work. Evidence: anecdote 1, first-hand 1.
 
 > A much different topic than “my right to deal with school discipline as I see fit.”
@@ -1950,6 +2064,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 - PL: Pani Anno, pozostałym pięciu osobom pasuje czwartek 14 maja, o 10:00 albo o 15:00. Czy któraś z tych godzin Pani odpowiada?
 
 **Instead of.** So when can everybody make it?
+
+Cases: E0722.
 
 **Sources.** Author talks: Berger, Rogers, Ury. Evidence: assertion 1. Also called: make responding easy.
 
@@ -1979,9 +2095,11 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 **Say.**
 - EN: On Monday at 10 we choose one of three builders; the offers are attached, four pages in all. Could you read them by then, so that we only talk about the open questions?
 - RU: В понедельник в 10 выбираем одного из трёх подрядчиков, предложения во вложении, всего четыре страницы. Сможете прочитать их заранее, чтобы на встрече обсуждать только открытые вопросы?
-- PL: W poniedziałek o 10 wybieramy jednego z trzech wykonawców; oferty są w załączniku, razem cztery strony. Czy mogą je Państwo wcześniej przeczytać, żebyśmy na miejscu omówili tylko otwarte pytania?
+- PL: W poniedziałek o 10 wybieramy jednego z trzech wykonawców; oferty są w załączniku, razem cztery strony. Czy mogą je Państwo wcześniej przeczytać, żebyśmy na miejscu omówili tylko to, co wymaga wyjaśnienia?
 
 **Instead of.** Let's meet on Monday to talk about the builders.
+
+Cases: E0874, E0876, E1565, E1564, E1567, E1420.
 
 **Sources.** Smart Brevity (2); Пиши, сокращай 2025; Максим Ильяхов (YouTube): Деловая переписка. Evidence: assertion 3, first-hand 1. Also called: The pregame show, повестка, Ошибка: чтение с экрана.
 
@@ -1994,7 +2112,7 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Why.** Under pressure people don't improvise well; they fall back on what they prepared. Hesitation costs you: in a study a lower-status speaker who did not hesitate was rated above a higher-status speaker who did. A talk can hardly be repaired afterwards, but it can be changed a lot beforehand.
 
-**How.** One page. An ambitious but legitimate goal; the key line written out in full; what they may say, with a short answer to each; two or three 'how' or 'what' questions; the words of your no. Say the key line without fillers, and if you get stuck, pause instead of filling the gap.
+**How.** One page. An ambitious but legitimate goal; the key line written out; what they may say, with a short answer to each; two or three 'how' or 'what' questions; the words of your no. If you plan questions that push for a yes, write the version that can be answered with 'no' beside them and use that one. Say the key line without fillers, and if you get stuck, pause instead of filling the gap.
 
 **Limits.** One 'um' once in a while is fine; it can show that you are thinking or haven't finished.
 
@@ -2011,6 +2129,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 - PL: Przy tym zakresie nie zejdę poniżej 4200 zł. Z czego możemy zrezygnować, żeby zmieścić się w Państwa budżecie?
 
 **Instead of.** So, um, I wanted to, like, maybe talk about, you know, the money thing.
+
+Cases: E1498, E0438.
 
 **Sources.** Never Split the Difference; The Black Swan Group (YouTube); Exactly What to Say (YouTube); Magic Words. Evidence: first-hand 2, assertion 1, research 1. Also called: You fall to your highest level of preparation, go-to list, pre-brief, don't hesitate.
 
@@ -2034,11 +2154,13 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 - I'm the guest speaker at an association I know nothing about.
 
 **Say.**
-- EN: What would you like to have settled by the end of Thursday's meeting? Send me one question by Tuesday, and I'll build the agenda around them.
-- RU: Какой вопрос вы хотели бы решить на встрече в четверг? Пришлите его до вторника, и повестка будет построена вокруг ваших вопросов.
-- PL: Jaką sprawę chcą Państwo rozstrzygnąć na czwartkowym spotkaniu? Czekam na jedno pytanie od każdej osoby do wtorku i wokół nich ułożę program.
+- EN: What would you like to have settled by the end of Thursday's meeting? Send me one question each by Tuesday, and I'll build the agenda around them.
+- RU: Какой вопрос вы хотели бы решить на встрече в четверг? Пришлите до вторника по одному вопросу, на их основе я составлю повестку.
+- PL: Jaką sprawę chcą Państwo rozstrzygnąć na czwartkowym spotkaniu? Do wtorku czekam na jedno pytanie od każdej osoby i na tej podstawie ułożę program.
 
 **Instead of.** Attendance is mandatory. I will present the new strategy.
+
+See also T01.023, T05.192.
 
 **Sources.** Words That Work; Yes! 50 Scientifically Proven Ways to Be Persuasive; Think Fast, Talk Smart (podcast). Evidence: first-hand 3. Also called: Talk to Me, commitment and consistency.
 
@@ -2064,9 +2186,11 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 **Say.**
 - EN: You have the list of nine points, and point 1, the foundation, looks most urgent to me. Which one shall we take first on Thursday, and which ones need no discussion at all?
 - RU: Список из девяти пунктов у вас есть, самым срочным мне кажется первый, фундамент. С какого начнём в четверг и какие можно вообще не обсуждать?
-- PL: Mają Państwo listę dziewięciu punktów, najpilniejszy wydaje mi się pierwszy, fundament. Od którego zaczniemy w czwartek i których w ogóle nie trzeba omawiać?
+- PL: Mają Państwo listę dziewięciu punktów, najpilniejszy wydaje mi się pierwszy, fundament. Od którego zaczniemy w czwartek, a których w ogóle nie trzeba omawiać?
 
 **Instead of.** On Thursday we will go through all nine points one by one.
+
+Cases: E0874, E0876, E0974.
 
 **Sources.** Пиши, сокращай 2025. Evidence: assertion 1.
 
@@ -2092,6 +2216,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 - RU: Вы упомянули весенние задержки, и это важнее моего списка вопросов. Что тогда произошло?
 - PL: Wspomniał Pan o wiosennych opóźnieniach i to jest ważniejsze niż moja lista pytań. Co się wtedy wydarzyło?
 
+Cases: E1107, E1550.
+
 **Sources.** On Writing Well (30th anniversary ed.). Evidence: first-hand 1.
 
 > Make a list of likely questions—it will save you the vast embarrassment of going dry in mid-interview.
@@ -2115,6 +2241,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 - EN: Could you move my item to the second half of the meeting, after the break? The proposal, one page, is attached so that everyone can see it beforehand.
 - RU: Можно перенести мой пункт на вторую половину встречи, после перерыва? Предложение на одну страницу во вложении, чтобы все могли посмотреть его заранее.
 - PL: Czy można przenieść mój punkt na drugą część spotkania, po przerwie? Propozycja, jedna strona, jest w załączniku, żeby wszyscy mogli ją wcześniej zobaczyć.
+
+Cases: E0974.
 
 **Sources.** Pre-Suasion. Evidence: research 1. Also called: next-in-line effect.
 
@@ -2147,6 +2275,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Instead of.** It was lovely to meet you! As discussed, please find the links and our presentation attached.
 
+Cases: E0663, E0662, E0406, E0034.
+
 **Sources.** Новые правила деловой переписки (2). Evidence: assertion 2. Also called: Добавить контекст.
 
 > Благодарим за встречу. Ниже наши соображения по организации видеоконференцсвязи в офисах «Мегапрома», сроки и цена.
@@ -2175,6 +2305,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Instead of.** It was nice meeting you. Let's stay in touch!
 
+Cases: E0042, E0400, E0763, E1546, E0033.
+
 **Sources.** Business Writing with Heart. Evidence: first-hand 1.
 
 > Refer to something specific that came up in the conversation, especially a mutual interest.
@@ -2196,10 +2328,12 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Say.**
 - EN: At today's meeting you asked why our offer is higher: it includes two years of service, which the other one lists separately. I'll send you both calculations side by side tomorrow.
-- RU: Сегодня на встрече вы спросили, почему наше предложение дороже: в него входят два года обслуживания, а в другом они указаны отдельно. Завтра пришлю оба расчёта рядом.
+- RU: Сегодня на встрече вы спросили, почему наше предложение дороже: в него входят два года обслуживания, а в другом они указаны отдельно. Завтра пришлю оба расчёта, чтобы их было удобно сравнить.
 - PL: Na dzisiejszym spotkaniu padło pytanie, dlaczego nasza oferta jest droższa: obejmuje dwa lata serwisu, które w drugiej są osobną pozycją. Jutro prześlę oba wyliczenia obok siebie.
 
 **Instead of.** I was too polite to say it in the meeting, but your comment was absurd.
+
+Cases: E0500, E0754, E0187.
 
 **Sources.** Thank You for Arguing (4th ed.). Evidence: assertion 1.
 
@@ -2222,10 +2356,12 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 
 **Say.**
 - EN: Here is what we agreed today: the surveyor comes on Tuesday at 10, I send the documents on Wednesday, and you don't have to do anything until then.
-- RU: Коротко о том, о чём мы сегодня договорились: во вторник в 10 придёт оценщик, в среду документы отправляю я. До этого от вас ничего не нужно.
+- RU: Коротко о сегодняшних договорённостях: во вторник в 10 придёт оценщик, в среду документы отправляю я. До этого от вас ничего не нужно.
 - PL: Krótko o tym, co dziś ustaliliśmy: we wtorek o 10 przyjdzie rzeczoznawca, w środę ja wysyłam dokumenty. Do tego czasu nic nie musi Pani robić.
 
-**Where the sources differ.** Smart Brevity drops every pleasantry. Our style keeps one warm line that fits this reader, but no more.
+**Where the sources differ.** Smart Brevity stays polite but drops small talk such as 'hope you're having a good day'. Our style keeps one warm line that fits this reader, but no more.
+
+Cases: E1144.
 
 **Sources.** Smart Brevity. Evidence: first-hand 1. Also called: no fluff.
 
@@ -2254,6 +2390,8 @@ Our own line through all of it: an open door ("if this interests you") is for pe
 - PL: Dla porządku zapisuję moją rekomendację z dzisiejszego spotkania: przed podpisaniem rocznej umowy sprawdzić dostawcę B na jednym zamówieniu, bo dwie z jego ostatnich pięciu dostaw przyszły po terminie.
 
 **Instead of.** I told you so back in spring.
+
+Cases: E1191.
 
 **Sources.** Talking from 9 to 5. Evidence: anecdote 1.
 

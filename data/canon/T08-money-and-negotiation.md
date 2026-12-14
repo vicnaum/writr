@@ -30,6 +30,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 - My employer's counter-offer sounds nice, but the one thing I asked for isn't in it.
 - I want to tell our only supplier that the new prices don't work, but what if they stop delivering?
 
+Cases: E0900, E0901, E0346.
+
 **Sources.** The Power of a Positive No (3); Getting Past No (2); Getting to Yes; Never Split the Difference. Evidence: first-hand 4, assertion 3. Also called: BATNA (best alternative to a negotiated agreement), Plan B, Ready-to-walk mindset, BATNA.
 
 > The greater your willingness to break off negotiations, the more forcefully you can present your interests and the basis on which you believe an agreement should be reached.
@@ -77,6 +79,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** Can you decide this at all, or do I have to speak to your boss?
 
+See also T04.032. Cases: E0953, E0952, E0955, E0954.
+
 **Sources.** Getting Past No; Getting to Yes; Деловая переписка (Telegram); The Power of a Positive No. Evidence: first-hand 2, assertion 2. Also called: ambiguous authority.
 
 > Before starting on any give-and-take, find out about the authority on the other side.
@@ -122,9 +126,11 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 **Say.**
 - EN: New windows would cut the heating bill you pay by about 2,000 a year. Could we agree on a date for a quote?
 - RU: Новые окна сократят ваши расходы на отопление примерно на 2000 в год. Давайте назначим день для замера и сметы?
-- PL: Nowe okna obniżą rachunki za ogrzewanie, które Pan opłaca, o około 2000 zł rocznie. Czy możemy umówić dzień na wycenę?
+- PL: Nowe okna obniżą rachunki za ogrzewanie, które Pan opłaca, o około 2000 zł rocznie. Czy możemy ustalić termin wyceny?
 
 **Instead of.** I really need new windows because it's cold in my flat.
+
+Cases: E0900, E0544, E1395, E1394, E0747, E0333.
 
 **Sources.** Getting to Yes; Think Fast, Talk Smart (podcast); Words That Work. Evidence: assertion 1, research 1, first-hand 1. Also called: currently perceived choice.
 
@@ -152,6 +158,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** Sure, we'll manage it a week earlier!
 
+Cases: E0391.
+
 **Sources.** Деловая переписка (Telegram). Evidence: assertion 1. Also called: не страдать в одиночку.
 
 > Даже если вы сами разберетесь, возможно, это решение будет неправильным.
@@ -175,6 +183,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 - EN: Before we talk terms, two facts that decide everything: is a kitchen vent allowed here, and is there a 25 kW connection?
 - RU: Прежде чем обсуждать условия, уточним два решающих момента: разрешена ли здесь вытяжка для кухни и есть ли подключение на 25 кВт?
 - PL: Zanim przejdziemy do warunków, dwie rzeczy, od których wszystko zależy: czy można tu zrobić wyciąg z kuchni i czy jest przyłącze 25 kW?
+
+Cases: E1061.
 
 **Sources.** Setting the Table. Evidence: first-hand 1.
 
@@ -204,6 +214,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** We have to settle this once and for all.
 
+See also T09.005. Cases: E0522.
+
 **Sources.** The Next Conversation. Evidence: assertion 1. Also called: Is it worth it? filter.
 
 > Asking to postpone is a quick way to defuse disagreement by grounding the conversation on what really matters in the moment.
@@ -215,11 +227,11 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 ### T08.009 Open with the goal you share, from the subject line on (core)
 
-**Rule.** Let the subject line and the first sentence name the result both sides want, not the other side's failure and not your claims. Terms, prices and complaints come after it, as points to work out together.
+**Rule.** Let the subject line name the shared matter and the first sentence the result both sides want, not the other side's failure and not your claims. Terms, prices and complaints come after it, as points to work out together.
 
 **Why.** The other side answers in the mode you use: a demand invites a counter-demand, and a topic named as their fault starts the defence before the first sentence ends. Once both have agreed on the larger result, conflicting interests become parts of one task.
 
-**How.** Subject: the matter, such as 'Delivery days for the summer', not 'Your delay'. First sentence: the common aim, with a date if there is one. Then the open points. Attach the list, plan, contract or photo that you will both be looking at. Before sending, check which game the message starts: haggling, blame or joint work.
+**How.** Subject: the matter, such as 'Delivery days for the summer', not 'Your delay'. First sentence: the common aim. In a negotiation also ask whether they agree to it before you go into prices and terms. Then the open points, in the next paragraph or the next message. Attach the list, plan, contract or photo that you will both be looking at. Before sending, check which game the message starts: haggling, blame or joint work.
 
 **When.**
 - The first mail about the new contract sets the tone, and mine starts with a list of demands.
@@ -235,6 +247,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 - PL: Obu stronom zależy, żeby sklep ruszył 1 września. Przejdźmy razem przez to, co jeszcze stoi na przeszkodzie, i przy okazji ustalmy koszty opóźnienia.
 
 **Instead of.** Subject: Your constant delays. We hereby present our claims.
+
+See also T05.125, T05.126. Cases: E1061, E0324, E0384, E0326, E0175.
 
 **Sources.** Getting to Yes (2); Words That Work (2); Setting the Table; Crucial Conversations. Evidence: first-hand 3, assertion 2, anecdote 1. Also called: side by side, meta-game.
 
@@ -266,7 +280,9 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** With all due respect, we really appreciate your help, but your invoice is way too high.
 
-**Where the sources differ.** The source behind 'gain the man' also wants you to yield no point until forced to. That is harder bargaining than most daily mail needs; here the respect line only stands beside the firm point, it doesn't replace moving for a good reason.
+**Where the sources differ.** Letters to His Son, which advises winning over the person while you contend with the position, also wants you to give up no point until forced to. Our decision: that is harder bargaining than most daily mail needs. The respect line stands beside the firm point; it doesn't replace moving for a good reason.
+
+Cases: E0102, E0337, E1400.
 
 **Sources.** Getting to Yes (2); Letters to His Son (letters on suaviter in modo); Never Split the Difference; Think Fast, Talk Smart (podcast); Words That Work. Evidence: anecdote 2, research 2, first-hand 1, assertion 1. Also called: Gain the man, Ultimatum Game, cultural intelligence, show it rather than say it, basic human needs.
 
@@ -296,6 +312,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** Our conditions are as follows.
 
+Cases: E0353, E1460.
+
 **Sources.** Yes! 50 Scientifically Proven Ways to Be Persuasive; Getting to Yes. Evidence: research 2. Also called: schmooze, mutual self-disclosure.
 
 > by taking the time to disclose something personal about yourself and to learn something personal about your online counterpart, you’ll likely be able to increase the size of the pie for you both to share
@@ -320,9 +338,11 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 **Say.**
 - EN: I'd like to talk about the cleaning of the stairs, about 20 minutes. By the end I'd like us to have a schedule we can both live with. Does Wednesday at five work for you?
 - RU: Хочу обсудить уборку лестницы, минут на двадцать. К концу разговора хорошо бы составить график, который устроит нас обоих. Вам удобно в среду в пять?
-- PL: Chcę porozmawiać o sprzątaniu klatki, jakieś 20 minut. Na koniec dobrze byłoby mieć grafik, który odpowiada nam obojgu. Czy pasuje Pani środa o siedemnastej?
+- PL: Chcę porozmawiać o sprzątaniu klatki, jakieś 20 minut. Na koniec dobrze byłoby mieć grafik, który odpowiada obu stronom. Czy pasuje Pani środa o siedemnastej?
 
 **Instead of.** We need to talk.
+
+See also T12.064. Cases: E0526, E0938.
 
 **Sources.** The Next Conversation (2). Evidence: assertion 2. Also called: conversational frame, call your shot.
 
@@ -350,6 +370,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** Here is our new offer. We trust that this time you will be more reasonable.
 
+Cases: E0956, E0904.
+
 **Sources.** The Power of a Positive No. Evidence: anecdote 1. Also called: Rebuild confidence.
 
 > A sincere acknowledgment, apology, or expression of regret can go a long way.
@@ -371,10 +393,12 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Say.**
 - EN: Could you take the shift on Saturday, 17 October? Two people are ill, and you know the cash desk.
-- RU: Сможете выйти в субботу, 17 октября? Двое болеют, а вы знаете кассу.
-- PL: Czy może Pani wziąć zmianę w sobotę, 17 października? Dwie osoby chorują, a Pani zna kasę.
+- RU: Сможете выйти в субботу, 17 октября? Двое болеют, а вы умеете работать на кассе.
+- PL: Czy może Pani wziąć zmianę w sobotę, 17 października? Dwie osoby chorują, a Pani umie obsługiwać kasę.
 
 **Instead of.** You're our irreplaceable star, only you can save us on Saturday!
+
+**The main entry for this idea is T05.070.**
 
 **Sources.** Пиши, сокращай 2025. Evidence: assertion 1.
 
@@ -399,8 +423,10 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Say.**
 - EN: I want you to feel treated fairly all the way through. If at any point you don't, please stop me and say so, and we'll go back to it.
-- RU: Мне важно, чтобы наши отношения были честными на каждом этапе. Если в какой-то момент это будет не так, остановите меня и скажите, и мы к этому вернёмся.
-- PL: Zależy mi, żeby przez cały czas czuli się Państwo traktowani uczciwie. Jeśli kiedyś będzie inaczej, proszę mnie zatrzymać i powiedzieć, a wrócimy do sprawy.
+- RU: Мне важно, чтобы наши отношения были честными на каждом этапе. Если в какой-то момент это будет не так, сразу скажите мне, и мы к этому вернёмся.
+- PL: Zależy mi, żeby przez cały czas czuli się Państwo traktowani uczciwie. Jeśli w którymś momencie będzie inaczej, proszę od razu mi o tym powiedzieć, a wrócimy do sprawy.
+
+Cases: E0476, E0489, E0461.
 
 **Sources.** Never Split the Difference. Evidence: first-hand 1.
 
@@ -425,10 +451,12 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Say.**
 - EN: I'd like to show you the fabric samples, because the colours don't come out in photos. I can come to you; which day and time next week suits you?
-- RU: Хочу показать вам образцы ткани: на фото цвета не видны. Могу приехать к вам - какой день и час на следующей неделе вам удобен?
-- PL: Chcę pokazać Pani próbki tkanin, bo na zdjęciach nie widać kolorów. Mogę przyjechać do Pani - jaki dzień i godzina w przyszłym tygodniu pasują?
+- RU: Хочу показать вам образцы ткани: фото плохо передают цвета. Могу приехать к вам - в какой день и во сколько вам удобно на следующей неделе?
+- PL: Chcę pokazać Pani próbki tkanin, bo zdjęcia nie oddają kolorów. Mogę przyjechać do Pani - jaki dzień i jaka godzina w przyszłym tygodniu Pani odpowiadają?
 
 **Instead of.** Please come to our office on Tuesday at 8 so that we can present our offer.
+
+Cases: E0810.
 
 **Sources.** Деловая переписка (Telegram). Evidence: assertion 1. Also called: Подстраивается тот, кто инициирует встречу.
 
@@ -459,10 +487,12 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Say.**
 - EN: Full prepayment is new for us and difficult, because our own clients pay after 30 days. What makes it important for you now?
-- RU: Полная предоплата для нас новость, и непростая: наши клиенты сами платят через 30 дней. Почему это стало для вас важно сейчас?
+- RU: Полная предоплата для нас в новинку, и это непросто: наши клиенты сами платят через 30 дней. Почему это стало для вас важно сейчас?
 - PL: Pełna przedpłata to dla nas nowość i kłopot, bo nasi klienci płacą po 30 dniach. Co sprawia, że teraz jest to dla Państwa ważne?
 
 **Instead of.** Why do you insist on that? We will never agree to it.
+
+See also T04.091, T08.018, T04.035. Cases: E0953, E0281, E0299, E0899, E0356, E0165.
 
 **Sources.** Getting to Yes (4); Getting Past No (2); The Power of a Positive No (2); Crucial Conversations; Never Split the Difference; Think Fast, Talk Smart (podcast). Evidence: first-hand 4, assertion 4, anecdote 3. Also called: positions vs interests, wants vs needs, Reframe, Interests, not positions, ask why.
 
@@ -477,7 +507,7 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **How.** First message: 'What matters most to you here: the price, the payment date or the length?' or 'How would you like this to look by the end of next year?', plus one line on your own priority. Next message: the full offer, tied to their words. A first step can be 'I would agree to X if Y'.
 
-**Limits.** Where trust is low, ask indirectly. If they have no picture at all, have your own ready and take it as a sign of how serious they are. If both sides are well prepared on the price, it matters less who goes first.
+**Limits.** Where trust is low, ask indirectly. If they have no picture at all, have your own ready and take it as a sign of how serious they are. If both sides are well prepared on the price, it matters less who goes first. This is about the order of the talk, needs before offer; who should name the first figure is a separate question.
 
 **When.**
 - A lead wrote 'tell me more', and I'm about to send a full price quote.
@@ -489,12 +519,12 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Say.**
 - EN: What matters most to you in this contract: the price, the payment date or the length? For us it is the delivery within 24 hours.
-- RU: Что для вас в этом договоре важнее всего: цена, срок оплаты или длительность? Для нас это доставка в течение суток.
+- RU: Что для вас в этом договоре важнее всего: цена, срок оплаты или срок действия? Для нас это доставка в течение суток.
 - PL: Co jest dla Państwa najważniejsze w tej umowie: cena, termin płatności czy czas jej trwania? Dla nas to dostawa w ciągu 24 godzin.
 
 **Instead of.** Attached is our best offer, along with twelve reasons to accept it.
 
-**Where the sources differ.** This is about the order of the talk: needs first, offer later. Who should name the first figure is a separate question, see the entries on opening with your target and on asking for their budget.
+See also T08.017. Cases: E1609, E1460, E1608, E0320, E1454, E1079.
 
 **Sources.** Getting to Yes (2); Think Fast, Talk Smart (podcast); Never Split the Difference; The Black Swan Group (YouTube); Thank You for Arguing (4th ed.). Evidence: assertion 3, research 2, first-hand 1. Also called: win-win / integrative agreement, reactive devaluation, vision label.
 
@@ -520,10 +550,14 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Say.**
 - EN: You need Friday covered, and I need to fetch my daughter at two. What if I start at seven on Fridays and Marta takes the phone from two?
-- RU: Вам важно, чтобы в пятницу кто-то был на месте, а мне - забирать дочь в два. Что, если по пятницам начинать в семь, а с двух телефон возьмёт Марта?
+- RU: Вам важно, чтобы в пятницу кто-то был на месте, а мне нужно в два забирать дочь. Что, если по пятницам я буду начинать в семь, а с двух телефон возьмёт Марта?
 - PL: Panu zależy na obsadzie w piątki, a ja odbieram córkę o czternastej. Co Pan na to, że w piątki zacznę o siódmej, a od czternastej telefon przejmie Marta?
 
 **Instead of.** I can't stay on Fridays, that's just how it is.
+
+**Where the sources differ.** Living Nonviolent Communication and Nonviolent Communication hold proposals back until the needs of both sides are on the table; Difficult Conversations and Crucial Conversations put the ideas right beside the two needs. Our rule: while you are guessing at their need, ask first; when it is clear, propose in the same message.
+
+See also T08.027. Cases: E0236, E0416, E0165, E0409, E0323, E0567.
 
 **Sources.** Living Nonviolent Communication (2); Getting to Yes; Nonviolent Communication (3rd ed.); Think Fast, Talk Smart (podcast); Difficult Conversations; Crucial Conversations; Words That Work. Evidence: first-hand 4, assertion 2, anecdote 2. Also called: acknowledge their interests as part of the problem, invent options, Balanced approach, brainstorm new strategies.
 
@@ -548,10 +582,12 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Say.**
 - EN: You wanted a fixed price, got an offer with three open items from us, and were left with the risk of explaining extra costs to your board. Have I got that right?
-- RU: Вам нужна была твёрдая цена, а от нас пришло предложение с тремя открытыми пунктами, и риск объяснять совету лишние расходы остался на вас. Всё верно?
-- PL: Zależało Państwu na stałej cenie, a dostali Państwo od nas ofertę z trzema otwartymi pozycjami i ryzyko tłumaczenia się zarządowi z dodatkowych kosztów. Czy dobrze to ujmuję?
+- RU: Вам нужна была твёрдая цена, а в нашем предложении три позиции остались без цены, и объяснять правлению лишние расходы пришлось бы вам. Всё верно?
+- PL: Zależało Państwu na stałej cenie, a w naszej ofercie trzy pozycje zostały bez ceny i to Państwo musieliby tłumaczyć zarządowi dodatkowe koszty. Czy dobrze to ujmuję?
 
 **Instead of.** Great to hear from you! So, shall we sign?
+
+See also T04.061. Cases: E0338, E1486, E1484.
 
 **Sources.** The Black Swan Group (YouTube) (2); Never Split the Difference. Evidence: first-hand 3. Also called: That's right, Tactical empathy.
 
@@ -581,6 +617,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** I have decided that from Monday you will use the side exit.
 
+See also T10.096. Contradictions: R12 in RECONCILIATION.md. Cases: E1312, E1340.
+
 **Sources.** Thank You for Arguing (4th ed.) (2); Getting Past No. Evidence: anecdote 2, assertion 1. Also called: Ask for their ideas, putting your argument in the other person's mouth.
 
 > Negotiation is more about asking than it is about telling. The simplest way to involve the other side is to ask for their ideas.
@@ -607,6 +645,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** We have the right to this room, as I keep saying.
 
+Cases: E0318, E0315, E0317.
+
 **Sources.** Getting to Yes. Evidence: anecdote 1.
 
 > the more attention that is paid to positions, the less attention is devoted to meeting the underlying concerns of the parties.
@@ -629,9 +669,11 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 **Say.**
 - EN: How fixed is 1 June for you: does something depend on that day, or would 5 June be fine too?
 - RU: Насколько для вас важна именно дата 1 июня: от неё что-то зависит или 5 июня тоже подойдёт?
-- PL: Na ile sztywna jest dla Państwa data 1 czerwca: czy coś od niej zależy, czy 5 czerwca też by pasował?
+- PL: Na ile sztywny jest dla Państwa termin 1 czerwca: czy coś od niego zależy, czy 5 czerwca też by pasował?
 
 **Instead of.** Could we maybe move the deadline a bit?
+
+See also T08.097. Cases: E1512, E0479.
 
 **Sources.** Exactly What to Say (YouTube). Evidence: assertion 1.
 
@@ -661,6 +703,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** We could go down by another 5,000 if you sign today.
 
+Cases: E0094.
+
 **Sources.** Exactly What to Say (YouTube). Evidence: assertion 1.
 
 > It's almost impossible to say no to a would it help if question if the offer is helpful.
@@ -689,6 +733,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** To be honest, I'm not convinced you are up to this.
 
+Cases: E0329.
+
 **Sources.** Setting the Table. Evidence: first-hand 1.
 
 > You may say you want nothing more than to have our painting hanging in your hotel, but as much as I admire your style, it’s quite different from ours.
@@ -710,7 +756,7 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Say.**
 - EN: The offer stands as described: a 30-minute talk on 9 May, with the fee and travel covered. What would make it interesting for you? A no is fine too.
-- RU: Предложение такое: выступление на 30 минут 9 мая, гонорар и дорога за наш счёт. Что сделало бы его интересным для вас? Отказ тоже нормальный ответ.
+- RU: Предложение такое: выступление на 30 минут 9 мая, гонорар и дорогу оплачиваем мы. Что сделало бы его интересным для вас? Отказ тоже нормальный ответ.
 - PL: Propozycja jest taka: 30-minutowe wystąpienie 9 maja, honorarium i podróż po naszej stronie. Co sprawiłoby, że byłaby dla Pani interesująca? Odmowa też jest w porządku.
 
 **Instead of.** You really can't miss this opportunity! Please, please say yes!
@@ -738,8 +784,10 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Say.**
 - EN: I'm not taking sides, I want both needs on the table. Sales needs a firm date for the client, production needs five working days; have I put each of you correctly?
-- RU: Я не занимаю ничью сторону, мне важно, чтобы были видны обе потребности. Продажам нужна твёрдая дата для клиента, производству - пять рабочих дней. Правильно ли переданы обе позиции?
-- PL: Nie staję po żadnej stronie, chcę, żeby było widać obie potrzeby. Sprzedaż potrzebuje pewnej daty dla klienta, a produkcja pięciu dni roboczych - czy dobrze to ujmuję po obu stronach?
+- RU: Я не встаю ни на чью сторону, мне важно, чтобы были видны обе потребности. Отделу продаж нужна точная дата для клиента, производству - пять рабочих дней. Правильно ли переданы обе позиции?
+- PL: Nie staję po żadnej stronie, chcę, żeby było widać obie potrzeby. Sprzedaż potrzebuje wiążącej daty dla klienta, a produkcja pięciu dni roboczych - czy dobrze oddaję oba stanowiska?
+
+See also T08.019. Cases: E0569.
 
 **Sources.** Nonviolent Communication (3rd ed.). Evidence: first-hand 1. Also called: follow the bouncing ball.
 
@@ -773,6 +821,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** Your price is far too high and we simply can't accept it.
 
+Cases: E0341, E0292, E0188, E0342.
+
 **Sources.** Getting to Yes (3); Difficult Conversations (2); Getting Past No; Never Split the Difference. Evidence: assertion 3, anecdote 2, first-hand 1, research 1. Also called: objective criteria, legitimacy, fair standards.
 
 > In short, the approach is to commit yourself to reaching a solution based on principle, not pressure.
@@ -801,7 +851,9 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** I'd take anything from 9,000 up.
 
-**Where the sources differ.** Getting to Yes and Think Fast, Talk Smart open first; Never Split the Difference (T08.030) and The Black Swan Group (T08.030) prefer to let the other side name the price. Getting to Yes itself warns not to rely on their first figure when badly prepared, but to research first.
+**Where the sources differ.** Getting to Yes opens with the highest figure you could justify. Never Split the Difference (T08.030) lets the other side name the price first when you don't know the market, The Black Swan Group (T08.030) whenever you can. Think Fast, Talk Smart doesn't say who should go first, only that your opening should rest on your target and not on your minimum. For the badly prepared, Getting to Yes advises research first, not relying on the other side's figure.
+
+See also T08.030. Contradictions: R32 in RECONCILIATION.md. Cases: E0477.
 
 **Sources.** Getting to Yes; Think Fast, Talk Smart (podcast); Never Split the Difference. Evidence: research 2, assertion 1. Also called: anchor, aspiration, bolstering range.
 
@@ -831,7 +883,9 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** I usually charge 500, but I can do it for less.
 
-**Where the sources differ.** Never Split the Difference and The Black Swan Group want the other side to name the price first; Getting to Yes (T08.029) and Think Fast, Talk Smart (T08.029) open with their own well-founded target, and The Black Swan Group admits that academics advise anchoring first. What decides: how well you know the market. Little information - ask; well prepared - open.
+**Where the sources differ.** Never Split the Difference lets the other side name the price first when you don't know the market; The Black Swan Group does so whenever it can, and admits that academics advise anchoring first. Getting to Yes (T08.029) opens with its own well-founded figure, and if you are badly prepared it tells you to research first, not to rely on their number. Our reading: little information - ask; well prepared - open.
+
+See also T08.029, T08.037, T04.033. Contradictions: R32 in RECONCILIATION.md. Cases: E0477, E0474.
 
 **Sources.** Never Split the Difference; The Black Swan Group (YouTube). Evidence: anecdote 1, assertion 1. Also called: anchoring, who names price first loses.
 
@@ -862,6 +916,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** For us this is a matter of principle.
 
+Cases: E0340, E0926.
+
 **Sources.** Getting to Yes (4); Difficult Conversations; Pre-Suasion. Evidence: assertion 5, research 1. Also called: joint search for objective criteria, agree first on principles, honesty pledge.
 
 > Before even considering possible terms, you may want to agree on the standard or standards to apply.
@@ -890,7 +946,9 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** We could pay around 320,000, more or less.
 
-**Where the sources differ.** Never Split the Difference shows the parts of a final sum at once; Pre-Suasion (T08.043) warns that an itemised price invites an argument about each item. Parts help when the sum is owed or disputed; with a price you are selling, keep the breakdown until asked.
+**Where the sources differ.** Never Split the Difference shows the parts of a sum at once; Pre-Suasion (T08.043) warns that an itemised price invites an argument about each item, and keeps the breakdown until asked. Our reading: parts help when the sum is owed or disputed; with a price you are selling, wait until they ask.
+
+Contradictions: R07 in RECONCILIATION.md. Cases: E1502, E0487, E0488, E0486, E0496.
 
 **Sources.** Never Split the Difference (3); The Black Swan Group (YouTube). Evidence: anecdote 2, assertion 1, first-hand 1. Also called: odd numbers.
 
@@ -942,9 +1000,11 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 **Say.**
 - EN: We've lived here for four years, and the rent has come on time every month. Similar flats nearby go for 2,700; yours has the better kitchen. Could we sign for another two years at 2,800?
 - RU: Мы живём здесь четыре года, и оплата всегда приходила вовремя. Похожие квартиры рядом сдают за 2700, но в вашей лучше кухня. Можем ли мы продлить договор ещё на два года за 2800?
-- PL: Mieszkamy tu od czterech lat, a czynsz co miesiąc był na czas. Podobne mieszkania w okolicy są po 2700 zł, Państwa ma lepszą kuchnię. Czy możemy podpisać umowę na kolejne dwa lata po 2800 zł?
+- PL: Mieszkamy tu od czterech lat i czynsz zawsze płaciliśmy w terminie. Podobne mieszkania w okolicy kosztują 2700 zł, ale Państwa ma lepszą kuchnię. Czy możemy podpisać umowę na kolejne dwa lata po 2800 zł?
 
 **Instead of.** Everything else is cheaper, so you have to lower the rent.
+
+Cases: E0493, E0357, E0082.
 
 **Sources.** Never Split the Difference. Evidence: anecdote 1.
 
@@ -955,7 +1015,7 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Rule.** Start from the boss's goals and what you will deliver on them, use one or two past results as proof, then ask for the amount directly. Leave out what colleagues earn.
 
-**Why.** The boss is most concerned with the next client and the next project, and sees a raise as an investment in that. A comparison is easy to counter: somebody always earns less.
+**Why.** The boss is most concerned with the next client and the next project, so past work counts only as proof of what is coming. Once he has confirmed that your help is valuable, the money follows from it. A comparison is easy to counter: somebody always earns less.
 
 **How.** Brief thanks. One or two results with numbers. The coming projects and your part in them, at least half of the text. Then the figure and a request for a talk on a day.
 
@@ -969,12 +1029,14 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Say.**
 - EN: In autumn I'll take over the Hansen account and train two new people. Last year's projects closed 8% under budget. I'd like to raise my salary to 9,400; can we talk about it on Tuesday?
-- RU: Осенью я беру на себя клиента Hansen и обучение двух новых сотрудников. Прошлогодние проекты закрыты на 8% дешевле бюджета. Предлагаю повысить мой оклад до 9400; обсудим во вторник?
+- RU: Осенью я беру на себя клиента Hansen и обучение двух новых сотрудников. Прошлогодние проекты обошлись на 8% дешевле, чем было заложено в бюджете. Предлагаю повысить мой оклад до 9400; обсудим во вторник?
 - PL: Jesienią przejmuję klienta Hansen i wdrożenie dwóch nowych osób. Zeszłoroczne projekty zamknęły się 8% poniżej budżetu. Proponuję podwyżkę do 9400 zł. Czy możemy porozmawiać o tym we wtorek?
 
 **Instead of.** Tom earns more than I do, and that's not fair.
 
-**Where the sources differ.** Words That Work and Exactly What to Say build the case on future value; Talking from 9 to 5 says value before comparison, and Words That Work admits that some bosses reward the past. Exactly What to Say ends with a question that corners the boss ('do you think it's fair to pay me less?'); ask for the amount instead.
+**Where the sources differ.** Exactly What to Say (YouTube) leads up to the question 'do you think it's fair to pay me the same, less or more?'. Our decision: ask for the amount directly, because that question corners the boss.
+
+Cases: E1522, E1395, E0309, E1139, E0277.
 
 **Sources.** Words That Work; Exactly What to Say (YouTube); Talking from 9 to 5. Evidence: first-hand 1, assertion 1, anecdote 1.
 
@@ -997,10 +1059,12 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Say.**
 - EN: I'd like to explore whether a salary of 5,200 makes sense. From what I can see it does: since January I've been running two projects instead of one. How do you see it?
-- RU: Хочу обсудить, оправдан ли оклад 5200. Насколько я вижу, да: с января на мне два проекта вместо одного. Как это видите вы?
-- PL: Czy możemy porozmawiać o tym, czy uzasadniona byłaby pensja 5200? Z tego, co wiem, tak: od stycznia prowadzę dwa projekty zamiast jednego. Jak Pani to widzi?
+- RU: Хочу обсудить, обоснован ли оклад в 5200. На мой взгляд, да: с января на мне два проекта вместо одного. А что думаете вы?
+- PL: Chcę porozmawiać o tym, czy uzasadniona byłaby pensja 5200 zł. Moim zdaniem tak: od stycznia prowadzę dwa projekty zamiast jednego. Jak Pani to widzi?
 
 **Instead of.** I want 5,200 from next month.
+
+Cases: E0219, E0218, E1101.
 
 **Sources.** Difficult Conversations. Evidence: assertion 1. Also called: I'd Like to Discuss Whether.
 
@@ -1028,6 +1092,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** Before we start: I don't work for peanuts and expect at least 2,000.
 
+See also T08.030. Cases: E0660.
+
 **Sources.** Новые правила деловой переписки. Evidence: anecdote 1.
 
 > Человек не показал свою работу, не встретился, не узнал задачи компании, а уже начинает торговаться.
@@ -1051,8 +1117,10 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Say.**
 - EN: Offers for the workbench start at 100 and are open to everybody until Sunday, 8 p.m. The highest one gets it.
-- RU: Предложения по верстаку принимаются от 100, для всех желающих, до воскресенья, 20:00. Он достанется тому, кто предложит больше всех.
-- PL: Oferty na stół warsztatowy przyjmujemy od 100 zł, od wszystkich chętnych, do niedzieli do 20:00. Wygrywa najwyższa.
+- RU: Предложения по верстаку принимаем от всех желающих до 20:00 воскресенья, начальная цена - 100. Он достанется тому, кто предложит больше всех.
+- PL: Oferty na stół warsztatowy, od 100 zł w górę, może składać każdy do niedzieli do 20:00. Wygrywa najwyższa.
+
+Cases: E1444.
 
 **Sources.** Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: research 1.
 
@@ -1086,6 +1154,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** The price is 18,400. Details are in the attachment.
 
+Cases: E0877, E0401, E1517, E0362, E1454.
+
 **Sources.** Exactly What to Say (YouTube) (2); Пиши, сокращай 2025; Words That Work; Текст по полочкам. Evidence: assertion 3, first-hand 1, anecdote 1. Also called: the things that go with the thing.
 
 > price comes out ahead of value which one looks bigger but if I can get the value out ahead of the price which one looks bigger
@@ -1115,7 +1185,9 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** You may want to sit down before we talk about the price. I'll call you next week.
 
-**Where the sources differ.** Never Split the Difference exaggerates the self-blame and plays on the fear of losing the job to somebody else; The Black Swan Group builds up the fear and holds the number back. Keep only the honest warning, with the figure beside it.
+**Where the sources differ.** Never Split the Difference exaggerates the self-blame and plays on the fear of losing the job to somebody else; The Black Swan Group builds up the fear and holds the number back. Our decision: keep only the honest warning, with the figure beside it.
+
+Cases: E0474, E1240, E0188, E0404, E0281, E0328.
 
 **Sources.** Текст по полочкам; Never Split the Difference; The Black Swan Group (YouTube). Evidence: first-hand 2, assertion 1. Also called: мягкий отказ, emotional anchoring.
 
@@ -1143,6 +1215,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** Please find our price list attached.
 
+Cases: E0740.
+
 **Sources.** Новые правила деловой переписки. Evidence: assertion 1.
 
 > Но помимо этого мы вынесли в письмо ключевое число: общий бюджет, рассчитанный под запрос клиента. Сам запрос тоже привели для справки.
@@ -1169,7 +1243,9 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** I think this is a more than fair offer.
 
-**Where the sources differ.** Never Split the Difference and Words That Work ban the word for your own offer. Getting to Yes (T05.020) uses it softly: 'one fair solution seems to be...', followed by an open question. The difference: there the solution is offered for discussion, not praised.
+**Where the sources differ.** Never Split the Difference and Words That Work advise against the word for your own offer. Getting to Yes (T05.020) uses it: 'one fair solution seems to be...', followed by an open question. Our reading: there the solution is offered for discussion, not praised.
+
+Cases: E0475, E1374, E0476, E0489, E1292.
 
 **Sources.** Never Split the Difference (2); Words That Work. Evidence: anecdote 2, first-hand 1. Also called: the F-word.
 
@@ -1199,7 +1275,9 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** The paper is 1,900 because prices went up, the design is 2,300 because it takes a lot of time, and...
 
-**Where the sources differ.** Pre-Suasion keeps the breakdown back; Never Split the Difference (T08.032) gives the parts of a sum at once to make it solid. The first is about a price you offer, the second about a sum that is owed or disputed.
+**Where the sources differ.** Pre-Suasion keeps the breakdown back until asked; Never Split the Difference (T08.032) gives the parts of a sum at once, so that it looks calculated and final. Our reading: the first suits a price you offer, the second a sum that is owed or disputed.
+
+Contradictions: R07 in RECONCILIATION.md. Cases: E0960, E0480.
 
 **Sources.** Pre-Suasion. Evidence: anecdote 1.
 
@@ -1227,7 +1305,9 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 - RU: Новый котёл обойдётся примерно в 9000. Ремонт стоит 1100, и на него даётся гарантия два года.
 - PL: Nowy kocioł to koszt około 9000 zł. Naprawa kosztuje 1100 zł i jest objęta dwuletnią gwarancją.
 
-**Where the sources differ.** Pre-Suasion reports that even an irrelevant large number works; Yes! 50 Scientifically Proven Ways to Be Persuasive allows only a comparison the reader would call fair. Our style goes with Yes! 50 Scientifically Proven Ways to Be Persuasive.
+**Where the sources differ.** Pre-Suasion reports that a large number works as a reference point even when it is obviously unrealistic; Yes! 50 Scientifically Proven Ways to Be Persuasive allows only a comparison the reader would accept as fair. Our style goes with the second.
+
+Cases: E0960.
 
 **Sources.** Pre-Suasion; Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: anecdote 1, research 1. Also called: perceptual contrast, anchor.
 
@@ -1257,6 +1337,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** The works will cost 96,000.
 
+Cases: E1384, E0764.
+
 **Sources.** Words That Work (2). Evidence: first-hand 1, research 1. Also called: personalized approach.
 
 > Numbers with the smallest denominators and applied per individual are therefore almost always the most effective.
@@ -1280,12 +1362,14 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Say.**
 - EN: I'm asking for 6,000 for the new cutter. It saves about 900 a month in outside orders, so it pays for itself in seven months.
-- RU: Прошу выделить 6000 на новый резак. Он экономит около 900 в месяц на внешних заказах, то есть окупится за семь месяцев.
-- PL: Wnioskuję o 6000 zł na nową krajarkę. Oszczędza około 900 zł miesięcznie na zleceniach zewnętrznych, więc zwróci się w siedem miesięcy.
+- RU: Прошу выделить 6000 на новый резак. Он позволит экономить около 900 в месяц на внешних заказах, то есть окупится за семь месяцев.
+- PL: Wnioskuję o 6000 zł na nową krajarkę. Pozwoli oszczędzać około 900 zł miesięcznie na zleceniach zewnętrznych, więc zwróci się w siedem miesięcy.
 
 **Instead of.** It's not a cost, it's an investment!
 
-**Where the sources differ.** Words That Work advises swapping 'spending' for 'investment' as such; Pre-Suasion and Words That Work tie a word to what is really there. Our style needs a return you can name.
+**Where the sources differ.** Words That Work advises calling money put into something useful an 'investment', not 'spending', though its author also says that a new name should show the matter in a more accurate light. Pre-Suasion uses a gain word only where there is a real return. Our style goes one step further: you must be able to name that return.
+
+Cases: E1401, E1361.
 
 **Sources.** Words That Work (2); Pre-Suasion. Evidence: research 2, assertion 1. Also called: positioning, investment.
 
@@ -1309,7 +1393,7 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 **Say.**
 - EN: We cover the hall and the trainer; your part would be the travel, 1,200.
 - RU: Зал и тренера оплачиваем мы, а за вами была бы дорога, 1200.
-- PL: My pokrywamy salę i trenera, a po Państwa stronie byłby dojazd, 1200 zł.
+- PL: My pokrywamy koszt sali i trenera, a po Państwa stronie byłby dojazd, 1200 zł.
 
 **Instead of.** You would have to pay 1,200.
 
@@ -1337,9 +1421,11 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 **Say.**
 - EN: My father was born in this house and turns eighty in May; your photo would be the heart of his present. I'll gladly pay for the scan and your time.
 - RU: Мой отец родился в этом доме, и в мае ему восемьдесят: ваша фотография стала бы главной частью подарка. Расходы на скан и ваше время с радостью оплачу.
-- PL: Mój tata urodził się w tym domu i w maju kończy osiemdziesiąt lat, a Pana zdjęcie byłoby sercem prezentu. Chętnie pokryję koszt skanu i Pana czas.
+- PL: Mój tata urodził się w tym domu i w maju kończy osiemdziesiąt lat, a Pana zdjęcie byłoby najważniejszą częścią prezentu. Chętnie zapłacę za skan i za Pana czas.
 
 **Instead of.** I'll pay you 200 for the photo.
+
+Cases: E0968, E1320.
 
 **Sources.** Pre-Suasion. Evidence: research 1.
 
@@ -1375,6 +1461,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** That's ridiculous. The most we can pay is 4,000.
 
+Cases: E0292, E0493, E0356, E0475, E0495.
+
 **Sources.** Getting to Yes (3); Never Split the Difference (3); Getting Past No; Author talks: Berger, Rogers, Ury. Evidence: assertion 4, anecdote 2, first-hand 2. Also called: What makes that fair?, good-guy/bad-guy routine, extreme anchor, calibrated question.
 
 > Treat the problem as though the seller too is looking for a fair price based on objective criteria.
@@ -1397,9 +1485,11 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 **Say.**
 - EN: Thank you for the detailed quote. For this project we can pay 3,000; we can also be flexible on dates and gladly name you as the author.
 - RU: Спасибо за подробный расчёт. На этот проект у нас есть 3000; со своей стороны можем подстроиться под ваши сроки и с удовольствием укажем ваше авторство.
-- PL: Dziękuję za szczegółową wycenę. Na ten projekt możemy przeznaczyć 3000 zł, a z naszej strony dochodzi elastyczny termin i chętnie podamy Państwa jako autorów.
+- PL: Dziękuję za szczegółową wycenę. Na ten projekt możemy przeznaczyć 3000 zł; możemy też dostosować się do Państwa terminów i chętnie podamy Państwa jako autorów.
 
 **Instead of.** Your prices are well above the market.
+
+See also T08.052. Cases: E1502, E1582, E0672.
 
 **Sources.** Новые правила деловой переписки; Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы». Evidence: assertion 1, anecdote 1. Also called: ключевое слово «для нас».
 
@@ -1429,7 +1519,9 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** OK, let's just meet in the middle and be done with it.
 
-**Where the sources differ.** Never Split the Difference rejects splitting in general; Getting to Yes (T08.077) accept the midpoint between two figures that each rest on a legitimate standard. What decides is whether both numbers are justified and whether the half still works.
+**Where the sources differ.** Never Split the Difference warns against splitting out of habit and wants you to check first what result you need. Getting to Yes (T08.077) accepts the midpoint between two figures that each rest on a legitimate standard. Our reading: ask both questions - are both numbers justified, and does the half still work?
+
+Cases: E1609, E0330.
 
 **Sources.** Never Split the Difference; Think Fast, Talk Smart (podcast); Getting to Yes. Evidence: assertion 2, research 1. Also called: never split the difference.
 
@@ -1455,9 +1547,11 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 **Say.**
 - EN: It sounds as if the price looks high for what you would get. For a shop, what counts is how fast the till works again: we come within four hours, weekends included, and that is in the price.
 - RU: Похоже, цена кажется высокой для такого набора услуг. Для магазина главное, как быстро снова заработает касса: мы приезжаем в течение четырёх часов, в том числе в выходные, и это уже входит в цену.
-- PL: Rozumiem, że cena wydaje się wysoka jak na ten zakres. Dla sklepu liczy się, jak szybko kasa znów działa: przyjeżdżamy w ciągu czterech godzin, także w weekend, i to jest już w cenie.
+- PL: Rozumiem, że cena wydaje się wysoka jak na ten zakres. Dla sklepu liczy się, jak szybko kasa znów zacznie działać: przyjeżdżamy w ciągu czterech godzin, także w weekend, i to jest już w cenie.
 
 **Instead of.** OK, we can go down 10 percent.
+
+See also T08.050. Cases: E1058, E0327.
 
 **Sources.** The Black Swan Group (YouTube); Pre-Suasion. Evidence: assertion 1, research 1.
 
@@ -1483,9 +1577,11 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 **Say.**
 - EN: Thank you for the offer of 4,200. I'd like to go through it calmly and will come back to you on Thursday.
 - RU: Спасибо за предложение в 4200. Мне нужно спокойно его обдумать, вернусь с ответом в четверг.
-- PL: Dziękuję za propozycję 4200 zł. Potrzebuję ją spokojnie przeanalizować i wrócę z odpowiedzią w czwartek.
+- PL: Dziękuję za propozycję 4200 zł. Chcę ją spokojnie przeanalizować i wrócę z odpowiedzią w czwartek.
 
 **Instead of.** OK, let's just do it.
+
+Cases: E0346, E0176.
 
 **Sources.** Getting to Yes; Think Fast, Talk Smart (podcast). Evidence: assertion 1, first-hand 1. Also called: Trip wire.
 
@@ -1511,9 +1607,11 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 **Say.**
 - EN: Thank you, that's a generous step, and I'd really like us to work on this together. I'm sorry, I can't do it at that price.
 - RU: Спасибо, это щедрый шаг, и мне очень хочется поработать над этим вместе с вами. К сожалению, за такую цену не получится.
-- PL: Dziękuję, to hojny gest i bardzo mi zależy, żebyśmy popracowali nad tym razem. Przykro mi, w tej cenie nie mogę tego zrobić.
+- PL: Dziękuję, to hojny gest i bardzo mi zależy, żebyśmy popracowali nad tym razem. Niestety w tej cenie nie mogę się tego podjąć.
 
 **Instead of.** That price is a joke.
+
+See also T08.060, T08.055. Cases: E0487, E1470, E0494, E0488, E0486, E0492.
 
 **Sources.** Never Split the Difference (2); The Black Swan Group (YouTube). Evidence: first-hand 3.
 
@@ -1543,6 +1641,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Where the sources differ.** Never Split the Difference uses the steps to make the other side raise its own offer; The Black Swan Group uses them to avoid a surprise. Our style takes only the second: each step must be true and understandable.
 
+See also T08.054. Cases: E0487, E1233, E0492.
+
 **Sources.** Never Split the Difference; The Black Swan Group (YouTube). Evidence: first-hand 2. Also called: Phases of no, Letting no out a little at a time.
 
 > your job is to not let them get blindsided by it where they feel like they were clotheslined and caught off guard so you let it out a little at a time
@@ -1564,8 +1664,10 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Say.**
 - EN: You write that we would save 30%. Compared with which tariff, and over what period? An amount in kWh and money per month would help us most.
-- RU: Вы пишете об экономии 30%. По сравнению с каким тарифом и за какой период? Удобнее всего будет сумма и количество кВт·ч в месяц.
+- RU: Вы пишете об экономии 30%. По сравнению с каким тарифом и за какой период? Удобнее всего, если вы укажете сумму и количество кВт·ч в месяц.
 - PL: Piszą Państwo o oszczędności 30%. W porównaniu z jaką taryfą i w jakim okresie? Najbardziej pomoże nam kwota i liczba kWh miesięcznie.
+
+Cases: E1442, E1299.
 
 **Sources.** Yes! 50 Scientifically Proven Ways to Be Persuasive; Thank You for Arguing (4th ed.). Evidence: research 1, assertion 1. Also called: unit fallacy.
 
@@ -1593,6 +1695,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** Great, tyres included, then we have a deal!
 
+Cases: E0083, E1434, E1058, E1003.
+
 **Sources.** Yes! 50 Scientifically Proven Ways to Be Persuasive (2). Evidence: research 2.
 
 > if you write down “free,” numerically the number is $0.00—not a message you would want to send to prospective customers about the worth of your products.
@@ -1619,6 +1723,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** We can't afford to give you a discount.
 
+Cases: E1078.
+
 **Sources.** Setting the Table. Evidence: first-hand 1.
 
 > But we can’t ask you to do less than Evian did. That wouldn’t be fair to Evian, or to Share Our Strength.
@@ -1644,6 +1750,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 - PL: Przykro mi, że odbiera to Pan jako niesprawiedliwe, bo zależy mi na rozwiązaniu dobrym dla obu stron. Wróćmy do miejsca, w którym przestało być w porządku: który to punkt?
 
 **Instead of.** All right, all right, I'll take off another ten percent.
+
+Cases: E0475.
 
 **Sources.** Never Split the Difference. Evidence: assertion 1.
 
@@ -1672,6 +1780,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 - PL: Na tym etapie wolę nie mówić o naszych limitach. Czy może Pani powiedzieć, na czym zależy właścicielowi? Zobaczymy, czy jesteśmy blisko.
 
 **Instead of.** 280,000 is really our absolute maximum. (It isn't.)
+
+See also T08.054.
 
 **Sources.** Getting to Yes. Evidence: assertion 1. Also called: less than full disclosure.
 
@@ -1727,6 +1837,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** Just tell me who is telling you not to lower the price.
 
+Cases: E1484, E1486.
+
 **Sources.** The Black Swan Group (YouTube). Evidence: assertion 1. Also called: accusation audit.
 
 > People can't help but respond when you label what they feel, especially if being well-intentioned, you label it incorrectly because they want to correct you.
@@ -1759,6 +1871,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** You have to buy a new boiler, full stop.
 
+Cases: E0341, E0323, E0331, E0566.
+
 **Sources.** Getting to Yes (2); Nonviolent Communication (3rd ed.). Evidence: assertion 2, first-hand 1. Also called: hard on the problem, soft on the people, needs vs strategies.
 
 > When a proposal is challenged, don't defend the proposal; rather explain again your underlying interests. Ask if the other side can think of a better way to meet those interests, as well as their own.
@@ -1780,10 +1894,12 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Say.**
 - EN: Let's leave the price for a moment. We could pay within three days and leave the start date to you. Would that help you to come down to 8,500?
-- RU: Давайте на минуту отложим цену. Мы можем заплатить в течение трёх дней и оставить дату начала за вами. Поможет ли это вам снизить цену до 8500?
-- PL: Zostawmy na chwilę cenę. Możemy zapłacić w trzy dni i zostawić Państwu wybór daty rozpoczęcia. Czy to pozwoliłoby zejść do 8500 zł?
+- RU: Давайте на время отложим вопрос цены. Мы можем заплатить в течение трёх дней и оставить дату начала за вами. Поможет ли это вам снизить цену до 8500?
+- PL: Zostawmy na chwilę cenę. Możemy zapłacić w ciągu trzech dni i zostawić Państwu wybór daty rozpoczęcia. Czy to pozwoliłoby Państwu zejść do 8500 zł?
 
 **Instead of.** So is that really your best price?
+
+Cases: E0299, E0302, E0968.
 
 **Sources.** Never Split the Difference (2); Getting Past No; Getting to Yes. Evidence: first-hand 2, anecdote 1, assertion 1. Also called: low-cost, high-benefit trades, dovetailing, pivot to nonmonetary terms.
 
@@ -1809,11 +1925,13 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 **Say.**
 - EN: Here is the whole picture: if delivery is on 1 June, we accept 14-day payment and the 11,300. Nothing is final for either side until we agree on all three.
 - RU: Предлагаю посмотреть на всё сразу: если поставка 1 июня, мы согласны на оплату в течение 14 дней и на 11 300. Пока не согласованы все три пункта, никто ничем не связан.
-- PL: Proponuję spojrzeć na całość: jeśli dostawa będzie 1 czerwca, zgadzamy się na płatność w 14 dni i kwotę 11 300 zł. Dopóki nie uzgodnimy wszystkich trzech punktów, nic nikogo nie wiąże.
+- PL: Proponuję spojrzeć na całość: jeśli dostawa będzie 1 czerwca, zgadzamy się na płatność w ciągu 14 dni i kwotę 11 300 zł. Dopóki nie uzgodnimy wszystkich trzech punktów, nic nikogo nie wiąże.
 
 **Instead of.** OK, the price is agreed. Now about the delivery date...
 
-**Where the sources differ.** Think Fast, Talk Smart negotiates all points at once, not one by one; Getting to Yes goes point by point but leaves each as a range. They meet when nothing is closed until the end.
+**Where the sources differ.** Think Fast, Talk Smart negotiates all points as one package, not one by one; Getting to Yes goes point by point but narrows each only to a range before moving on. Our reading: the line from Getting Past No joins the two - nothing is final until the whole package is agreed.
+
+Contradictions: R06 in RECONCILIATION.md. Cases: E1459.
 
 **Sources.** Think Fast, Talk Smart (podcast); Getting Past No; Getting to Yes. Evidence: research 1, anecdote 1, assertion 1. Also called: nothing is agreed until everything is agreed, package.
 
@@ -1843,6 +1961,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 - PL: Jeśli przyda się to w rozmowie z dyrektorem: naprawa kosztuje 2400 zł, wymiana 11 000 zł, a gwarancja jest ta sama, dwa lata. Co jeszcze powinien zobaczyć?
 
 **Instead of.** Surely you can see that your boss is being unreasonable.
+
+See also T10.058, T11.058, T05.155. Cases: E0303, E1494, E0921, E0955, E0828.
 
 **Sources.** Getting to Yes (3); Getting Past No; The Power of a Positive No; The Black Swan Group (YouTube). Evidence: assertion 3, anecdote 2, first-hand 1. Also called: constituency, victory speech, acceptance speech test, whose shoes.
 
@@ -1874,6 +1994,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** So you finally agree that I was right.
 
+See also T05.152, T03.084. Cases: E0316, E0301, E0498, E0954.
+
 **Sources.** Getting Past No; Never Split the Difference; Getting to Yes. Evidence: first-hand 2, anecdote 1. Also called: Golden bridge, face-saving.
 
 > Even if you can satisfy their interests, they may fear losing face if they have to back down. And if it is your idea, they may reject it for that reason alone.
@@ -1904,6 +2026,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** Either you raise the budget or there is no deal.
 
+Cases: E0331.
+
 **Sources.** Getting to Yes (2); Getting Past No; Thank You for Arguing (4th ed.). Evidence: assertion 2, first-hand 1, anecdote 1. Also called: ask 'what if?', Invent before you decide, Tentative Draft - No Commitments, proposals as a vision.
 
 > To introduce a host of possible solutions without challenging their position, use one of the most powerful phrases in the English language: “What if?”
@@ -1928,9 +2052,11 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 **Say.**
 - EN: The front desk doesn't have to retype anything: we move all bookings ourselves over one weekend. From Monday guests can change their dates online.
 - RU: Администраторам не придётся ничего переносить вручную: все брони мы перенесём сами за одни выходные. А с понедельника гости смогут менять даты онлайн.
-- PL: Recepcja nie będzie musiała niczego przepisywać: wszystkie rezerwacje przeniesiemy sami w jeden weekend. Od poniedziałku goście zmienią termin przez internet.
+- PL: Recepcja nie będzie musiała niczego przepisywać: wszystkie rezerwacje przeniesiemy sami w jeden weekend. Od poniedziałku goście będą mogli zmieniać termin przez internet.
 
 **Instead of.** Our system has 40 great features!
+
+Cases: E1488.
 
 **Sources.** Never Split the Difference; The Black Swan Group (YouTube); The Power of a Positive No. Evidence: first-hand 2, research 1. Also called: golden bridge.
 
@@ -1957,10 +2083,12 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Say.**
 - EN: As soon as the second instalment arrives (4,200, due on 3 May), I'll send you the final files the same day. Can you tell me when the transfer will go out?
-- RU: Как только поступит второй платёж (4200, срок был 3 мая), в тот же день отправлю вам итоговые файлы. Когда вы планируете сделать перевод?
+- RU: Как только поступит второй платёж (4200, срок - 3 мая), в тот же день отправлю вам итоговые файлы. Когда вы планируете сделать перевод?
 - PL: Gdy tylko wpłynie druga rata (4200 zł, termin 3 maja), tego samego dnia wyślę Państwu gotowe pliki. Kiedy planują Państwo przelew?
 
 **Instead of.** We can't send any files until you pay.
+
+See also T08.071, T09.035. Cases: E0067, E0016, E0931, E0065, E0930, E0928.
 
 **Sources.** Business Writing with Heart; The Power of a Positive No; Thank You for Arguing (4th ed.); Words That Work. Evidence: anecdote 3, first-hand 1. Also called: if...then, Speak aspirationally.
 
@@ -1986,9 +2114,11 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 **Say.**
 - EN: If the room is empty by Monday morning, can you start on Monday and finish by Friday? Or is there something else I should know about?
 - RU: Если к утру понедельника комната будет свободна, сможете начать в понедельник и закончить к пятнице? Или есть ещё что-то, о чём мне стоит знать?
-- PL: Jeśli w poniedziałek rano pokój będzie pusty, czy zaczną Państwo tego dnia i skończą do piątku? A może jest coś jeszcze, o czym warto mi powiedzieć?
+- PL: Jeśli w poniedziałek rano pokój będzie pusty, czy mogą Państwo tego dnia zacząć i skończyć do piątku? A może jest coś jeszcze, o czym warto mi powiedzieć?
 
 **Instead of.** OK, I'll empty the room then.
+
+See also T08.070. Cases: E0268, E0432, E0223.
 
 **Sources.** Exactly What to Say; Crucial Accountability (3rd ed.). Evidence: assertion 2. Also called: If I can, will you?.
 
@@ -2016,7 +2146,9 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** The garden really isn't an issue, let's talk about the price.
 
-**Where the sources differ.** Getting to Yes says to grant the easy wish early, before the hard point. In Getting to Yes the landlord's side gets flexibility only once the main point, the rent, is agreed. What decides: whether the wish costs you nothing (give it now) or is worth something as part of the deal (give it on agreement).
+**Where the sources differ.** Getting to Yes shows both orders: grant an easy wish early, before the hard point; and, in its rent example, offer the landlord's side flexibility only on condition that the rent is agreed. Our reading: if the wish costs you nothing, give it now; if it is worth something as part of the deal, give it on agreement.
+
+See also T09.076. Cases: E0347, E0348, E0403.
 
 **Sources.** Getting to Yes (2). Evidence: anecdote 2. Also called: joint gain.
 
@@ -2074,7 +2206,9 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** Re 1: This is not correct. Re 2: See above. Re 3: We have already explained...
 
-**Where the sources differ.** The source keeps the points apart. Our house rule for a negotiation is one deal with all open terms together; so agree the whole set in the call, not by arguing it point by point in writing.
+**Where the sources differ.** The Black Swan Group sends one point in writing and keeps the rest for the conversation. Our house rule for a negotiation is one deal with all open terms together; so agree the whole set in the call, not by arguing it point by point in writing.
+
+Cases: E1470.
 
 **Sources.** The Black Swan Group (YouTube) (2). Evidence: assertion 2.
 
@@ -2104,6 +2238,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** But why not? Please, think again, it's really a great offer!
 
+Cases: E0268.
+
 **Sources.** Exactly What to Say. Evidence: assertion 1. Also called: Before You Make Your Mind Up.
 
 > Before you can move some-one to full agreement, your first action is to move them to a position of “maybe.”
@@ -2129,6 +2265,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 - EN: Between a new roof and leaving it as it is, a repair of the north side with a five-year warranty looks workable.
 - RU: Между новой крышей и «оставить как есть» разумным выглядит ремонт северной стороны с гарантией на пять лет.
 - PL: Między nowym dachem a pozostawieniem go bez zmian rozsądna wydaje się naprawa strony północnej z pięcioletnią gwarancją.
+
+Cases: E1285.
 
 **Sources.** Thank You for Arguing (4th ed.) (2). Evidence: assertion 2. Also called: virtue lies in a mean.
 
@@ -2158,9 +2296,11 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 **Say.**
 - EN: We see the cause differently, so I'd suggest an independent plumber looks at the pipe by Friday and we both go by his report. Would that work for you?
 - RU: Причину мы видим по-разному, поэтому предлагаю до пятницы пригласить независимого сантехника, и пусть обе стороны примут его заключение. Вам подходит такой вариант?
-- PL: Przyczynę widzimy różnie, dlatego proponuję, by do piątku rurę obejrzał niezależny hydraulik i żeby obie strony przyjęły jego opinię. Czy takie rozwiązanie Państwu odpowiada?
+- PL: Różnie oceniamy przyczynę, dlatego proponuję, żeby do piątku rurę obejrzał niezależny hydraulik i żeby obie strony przyjęły jego opinię. Czy takie rozwiązanie Państwu odpowiada?
 
 **Instead of.** I've told you three times that it isn't our pipe.
+
+See also T08.078, T08.079. Cases: E0301, E0236, E0300, E0302, E0340.
 
 **Sources.** Getting to Yes (2); Difficult Conversations; Getting Past No. Evidence: anecdote 3, assertion 1. Also called: crafting a test, fair procedures.
 
@@ -2186,9 +2326,11 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 **Say.**
 - EN: We differ on the yearly price, and the season starts on 1 May. Until that's settled, could we agree on last year's price for the May deliveries?
 - RU: По цене на год мы пока расходимся, а сезон начинается 1 мая. Пока вопрос открыт, можем ли мы договориться о прошлогодней цене на майские поставки?
-- PL: Co do ceny na cały rok jeszcze się różnimy, a sezon zaczyna się 1 maja. Czy do czasu ustalenia możemy przyjąć na majowe dostawy cenę z ubiegłego roku?
+- PL: Co do ceny na cały rok jeszcze się różnimy, a sezon zaczyna się 1 maja. Czy do czasu porozumienia możemy przyjąć na majowe dostawy cenę z ubiegłego roku?
 
 **Instead of.** No, it is not, and that's the last time I'm saying it.
+
+See also T08.077.
 
 **Sources.** Getting to Yes; Thank You for Arguing (4th ed.). Evidence: assertion 2. Also called: agreements of different strengths.
 
@@ -2214,9 +2356,11 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 **Say.**
 - EN: We're stuck between your date and our budget. I want us to find a version that works for both; could we go through the terms together on Thursday at ten?
 - RU: Мы застряли между вашим сроком и нашим бюджетом. Хочу, чтобы мы нашли вариант, который устроит обе стороны; давайте в четверг в десять вместе пройдёмся по условиям?
-- PL: Utknęliśmy między Państwa terminem a naszym budżetem. Zależy mi na rozwiązaniu dobrym dla obu stron; czy możemy w czwartek o dziesiątej przejść razem przez warunki?
+- PL: Utknęliśmy między Państwa terminem a naszym budżetem. Zależy mi na rozwiązaniu dobrym dla obu stron; czy możemy w czwartek o dziesiątej omówić razem warunki?
 
 **Instead of.** Then I really don't know what we can do.
+
+See also T08.077. Cases: E0931, E0175, E0930.
 
 **Sources.** Crucial Conversations; The Power of a Positive No. Evidence: assertion 1, anecdote 1. Also called: mutual purpose.
 
@@ -2246,6 +2390,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** But you haven't even seen our offer!
 
+See also T04.090, T09.084. Cases: E0309, E0311, E1343, E0310, E1290, E1341.
+
 **Sources.** Thank You for Arguing (4th ed.) (2); Getting Past No. Evidence: assertion 3. Also called: Step to their side, The rejection, Identity strategy.
 
 > The employee has not yet won agreement on a raise, but she has defused some of her boss’s resistance.
@@ -2268,7 +2414,7 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 **Say.**
 - EN: Thank you for agreeing that the late fee doesn't belong on this invoice. Could the three of us, with your manager, settle it in a short call tomorrow?
 - RU: Спасибо, что согласились: пени в этом счёте быть не должно. Сможем ли мы завтра коротко созвониться втроём, вместе с вашим руководителем, и закрыть вопрос?
-- PL: Dziękuję za potwierdzenie, że opłaty za zwłokę nie powinno być na tej fakturze. Czy możemy jutro krótko porozmawiać we troje, z Pani przełożonym, i to zamknąć?
+- PL: Dziękuję za potwierdzenie, że opłaty za zwłokę nie powinno być na tej fakturze. Czy możemy jutro krótko porozmawiać we trójkę, z Pani przełożonym, i zamknąć tę sprawę?
 
 **Instead of.** Then give me somebody who can decide.
 
@@ -2297,10 +2443,12 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Say.**
 - EN: Twice this month I heard of a decision only after it was made, and to me it looked as if my view wasn't needed. How do you see it, and could we agree that orders above 2,000 go past both of us?
-- RU: Дважды за месяц решения доходили до меня уже готовыми, и с моей стороны это выглядело так, будто моё мнение не нужно. Как это видите вы, и можем ли договориться, что заказы дороже 2000 согласуем вдвоём?
+- RU: Дважды за месяц решения доходили до меня уже готовыми, и с моей стороны это выглядело так, будто моё мнение не нужно. Что вы об этом думаете и можем ли мы договориться, что заказы дороже 2000 согласуем вдвоём?
 - PL: Dwa razy w tym miesiącu decyzje docierały do mnie już gotowe i z mojej strony wyglądało to tak, jakby moje zdanie nie było potrzebne. Jak Pan to widzi i czy możemy ustalić, że zamówienia powyżej 2000 zł zatwierdzamy wspólnie?
 
 **Instead of.** You always go behind my back, and this order is the best proof.
+
+Cases: E0243, E0219, E0294, E0293, E0246, E0720.
 
 **Sources.** Getting Past No; Difficult Conversations; Getting to Yes. Evidence: assertion 2, first-hand 1. Also called: negotiate about the negotiation, naming the dynamic, negotiate the relationship.
 
@@ -2325,10 +2473,12 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Say.**
 - EN: As I understand it, you don't want another meeting where everyone criticises the work; have I got that right? We could also settle the plaster in writing, or with the site manager present.
-- RU: Если верно понимаю, вам не хочется ещё одной встречи, где будут только критиковать работу, так? Вопрос со штукатуркой можно решить и письменно или вместе с прорабом.
+- RU: Если я верно понимаю, вам не хочется ещё одной встречи, где будут только критиковать работу, так? Вопрос со штукатуркой можно решить и письменно или вместе с прорабом.
 - PL: Jak rozumiem, nie chce Pan kolejnego spotkania, na którym wszyscy krytykują prace, czy tak? Sprawę tynku możemy też załatwić pisemnie albo z udziałem kierownika budowy.
 
 **Instead of.** Refusing to talk is simply childish.
+
+See also T04.109, T08.084. Cases: E0408.
 
 **Sources.** Getting to Yes; Living Nonviolent Communication. Evidence: assertion 1, anecdote 1. Also called: Refusal to negotiate.
 
@@ -2356,6 +2506,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** Since you don't bother to answer, I really don't know what to do anymore.
 
+See also T08.083. Cases: E0083, E0084, E0408.
+
 **Sources.** Business Writing with Heart. Evidence: assertion 1.
 
 > Jude cannot control Darlene, the client, or anyone else involved in the project — only himself. So the email does not attempt to control them.
@@ -2377,7 +2529,7 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Say.**
 - EN: You're right that the spring was slow, and we agree on the scope and the price. Do you mean that 1 June isn't realistic for the first stage?
-- RU: Вы правы, весна прошла медленно, а по объёму и цене мы согласны. Вы имеете в виду, что 1 июня - нереальный срок для первого этапа?
+- RU: Вы правы, весной дело шло медленно, а по объёму и цене у нас разногласий нет. Вы имеете в виду, что 1 июня - нереальный срок для первого этапа?
 - PL: Ma Pan rację, wiosną szło powoli, a co do zakresu i ceny jesteśmy zgodni. Czy chodzi o to, że 1 czerwca to nierealny termin na pierwszy etap?
 
 **Instead of.** What exactly is supposed to be a joke here?
@@ -2404,7 +2556,7 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 **Say.**
 - EN: Thank you for explaining how you see the lease. For now I'll stop here; if we decide to go forward, I'll come back with a fresh proposal.
 - RU: Спасибо, что подробно объяснили свой взгляд на аренду. Пока остановимся на этом; если решим двигаться дальше, вернусь к вам с новым предложением.
-- PL: Dziękuję za przedstawienie Państwa spojrzenia na najem. Na razie na tym poprzestaniemy; jeśli zdecydujemy się iść dalej, wrócę z nową propozycją.
+- PL: Dziękuję za wyjaśnienie, jak widzą Państwo kwestię najmu. Na razie na tym poprzestaniemy; jeśli zdecydujemy się iść dalej, wrócę z nową propozycją.
 
 **Instead of.** Well, then there's nothing more to discuss.
 
@@ -2438,11 +2590,13 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 **Say.**
 - EN: The amount on the invoice stays at 4,200, as in the offer of 12 March. If your calculation comes out differently, could you send it to me, and I'll go through it line by line?
 - RU: Сумма в счёте остаётся прежней: 4200, как в предложении от 12 марта. Если по вашему расчёту выходит иначе, пришлите его, и я пройдусь по каждой строке.
-- PL: Kwota na fakturze pozostaje bez zmian: 4200 zł, jak w ofercie z 12 marca. Jeśli z Państwa wyliczeń wynika coś innego, proszę o ich przesłanie, sprawdzę każdą pozycję.
+- PL: Kwota na fakturze pozostaje bez zmian: 4200 zł, jak w ofercie z 12 marca. Jeśli z Państwa wyliczeń wynika coś innego, proszę je przesłać, a sprawdzę każdą pozycję.
 
 **Instead of.** All right, all right, let's make it 3,500 and be done with it.
 
-**Where the sources differ.** Thank You for Arguing (T09.079) (in its own entry) says that giving in on a small matter can persuade better than winning. What decides: a small favour given freely is fine, a concession squeezed out by tone is not.
+**Where the sources differ.** Thank You for Arguing (T09.079) says that giving in on a small matter can persuade better than winning it, where the relationship is worth more than the point. Our reading: a small favour given freely is fine, a concession squeezed out by tone is not.
+
+See also T05.158. Contradictions: R27 in RECONCILIATION.md. Cases: E0243, E0328, E0104.
 
 **Sources.** Getting to Yes (2); Getting Past No; Difficult Conversations. Evidence: assertion 3, first-hand 1. Also called: giving in, never yield to pressure, only to principle, being nice is no answer.
 
@@ -2467,10 +2621,12 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Say.**
 - EN: I have an offer from another firm for 1,200 a month more. I'd rather stay here with this team. What do you think might be possible?
-- RU: У меня есть предложение от другой компании, на 1200 в месяц больше. Мне хочется остаться здесь, с этой командой. Как вы думаете, что возможно?
+- RU: У меня есть предложение от другой компании, на 1200 в месяц больше. Мне хочется остаться здесь, с этой командой. Как вы думаете, что здесь можно сделать?
 - PL: Mam ofertę z innej firmy, o 1200 zł miesięcznie wyższą. Wolę zostać tutaj, z tym zespołem. Jak Pani myśli, co byłoby możliwe?
 
 **Instead of.** If you don't match it, I'm leaving.
+
+See also T08.096. Cases: E0357.
 
 **Sources.** Getting to Yes (2); Getting Past No. Evidence: assertion 2, anecdote 1. Also called: BATNA.
 
@@ -2496,12 +2652,14 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Say.**
 - EN: As soon as the two doors are adjusted, I'll sign the handover and transfer the last 1,500 euros the same day. Which day this week suits you?
-- RU: Как только две двери будут отрегулированы, я подпишу акт и в тот же день переведу последние 1500 евро. Какой день на этой неделе вам удобен?
-- PL: Gdy tylko dwoje drzwi będzie wyregulowanych, podpiszę odbiór i tego samego dnia przeleję ostatnie 1500 euro. Który dzień w tym tygodniu Panu pasuje?
+- RU: Как только обе двери будут отрегулированы, я подпишу акт приёмки и в тот же день переведу последние 1500 евро. Какой день на этой неделе вам удобен?
+- PL: Gdy tylko dwoje drzwi zostanie wyregulowanych, podpiszę protokół odbioru i tego samego dnia przeleję ostatnie 1500 euro. Który dzień w tym tygodniu Panu pasuje?
 
 **Instead of.** If you don't come this week, you won't see the rest of your money.
 
 **Where the sources differ.** Getting to Yes leaves the alternative as a possibility. Our house style states a next step as a plain fact once it has been decided. Before the decision use this form, after it the plain one with a day.
+
+See also T07.082. Cases: E0347, E0348.
 
 **Sources.** Getting to Yes (2). Evidence: anecdote 1, assertion 1. Also called: If we agree... if we disagree..., making threats is not enough.
 
@@ -2527,9 +2685,11 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 **Say.**
 - EN: These six years of working together matter to me, and I should explain the new price properly, so here are the costs behind it. The price itself stays as announced from 1 July.
 - RU: Шесть лет нашей совместной работы для меня много значат, поэтому объясняю новую цену подробно, расчёт ниже. Сама цена с 1 июля остаётся такой, как объявлено.
-- PL: Sześć lat naszej współpracy wiele dla mnie znaczy, dlatego dokładnie wyjaśniam nową cenę, koszty są poniżej. Sama cena od 1 lipca pozostaje taka, jak w zapowiedzi.
+- PL: Sześć lat naszej współpracy wiele dla mnie znaczy, dlatego dokładnie wyjaśniam nową cenę, zestawienie kosztów jest poniżej. Sama cena się nie zmienia: od 1 lipca obowiązuje tak, jak zapowiadaliśmy.
 
 **Instead of.** If you really valued our partnership, you would simply accept this.
+
+Contradictions: R27 in RECONCILIATION.md. Cases: E0274, E0272, E0224.
 
 **Sources.** Getting to Yes (3); Getting Past No. Evidence: assertion 3, first-hand 1. Also called: disentangle the relationship from the substance, breaking off.
 
@@ -2559,6 +2719,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** Take it or leave it.
 
+See also T08.092. Cases: E0922, E1493, E0921, E0494.
+
 **Sources.** The Power of a Positive No; Getting to Yes. Evidence: anecdote 1, assertion 1. Also called: Plan B.
 
 > Your Plan B does not need to be stated, but it is nevertheless implied, underscoring the limit you are setting.
@@ -2584,6 +2746,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 - PL: Cena obowiązuje do 15 czerwca, bo od 16 czerwca nasz dostawca drewna podnosi ceny o 12%.
 
 **Instead of.** This offer won't last long!
+
+See also T08.091.
 
 **Sources.** Getting to Yes. Evidence: assertion 1. Also called: fading opportunity.
 
@@ -2613,6 +2777,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** Just order whatever you need! (and a week later: that was a bit much)
 
+Cases: E1206, E1202.
+
 **Sources.** Канон Галиева по методике Тарасова (skill tarasov); Talking from 9 to 5. Evidence: first-hand 2. Also called: необратимость уступок.
 
 > Необратимость уступок и «право привычки»
@@ -2640,6 +2806,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 - PL: Niższa cena nie jest możliwa. Mogę zaproponować płatność w trzech ratach, pierwszą 1 lipca.
 
 **Instead of.** A discount isn't possible, but we can always come back to it.
+
+See also T09.035, T09.037. Cases: E0812, E1081.
 
 **Sources.** The Power of a Positive No. Evidence: assertion 1. Also called: As you close one door, open another.
 
@@ -2669,6 +2837,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** Nobody else can do it before August, so we depend on you.
 
+Contradictions: R31 in RECONCILIATION.md.
+
 **Sources.** Getting to Yes (2). Evidence: assertion 2. Also called: disclosing your BATNA.
 
 > If they think you lack a good alternative when in fact you have one, then you should almost certainly let them know.
@@ -2697,6 +2867,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** Fine, then maybe I should just resign.
 
+See also T07.073, T08.088. Contradictions: R29 in RECONCILIATION.md. Cases: E1284.
+
 **Sources.** Talking from 9 to 5. Evidence: anecdote 1.
 
 > He did not predict the impact that personalizing his argument would have on her.
@@ -2721,11 +2893,11 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 **Say.**
 - EN: I have to give the owner my answer on Friday. Could you send me your final rate by Thursday?
 - RU: В пятницу мне нужно дать ответ собственнику. Сможете прислать окончательную ставку до четверга?
-- PL: W piątek muszę dać odpowiedź właścicielowi. Czy może Pan przesłać ostateczne oprocentowanie do czwartku?
+- PL: W piątek muszę dać odpowiedź właścicielowi. Czy może Pan przesłać ostateczną stawkę do czwartku?
 
 **Instead of.** No rush, we have plenty of time.
 
-**Where the sources differ.** Never Split the Difference advises to reveal your deadline; Never Split the Difference describes how stalling against the other side's deadline gives leverage. The second is against our law as a tactic and stays here only to be recognised.
+See also T06.001, T08.023, T06.003. Contradictions: R33 in RECONCILIATION.md. Cases: E0479, E1259, E1053.
 
 **Sources.** Never Split the Difference (2). Evidence: research 1, first-hand 1.
 
@@ -2752,6 +2924,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 - PL: Mnie też zależy na starcie 14 maja. Jednocześnie potrzebuję jednego wolnego dnia w tygodniu, bo bez niego błędy trafią do tej części, którą klienci zobaczą najpierw.
 
 **Instead of.** I'm not going to ruin my weekends because somebody planned this badly.
+
+Cases: E0278.
 
 **Sources.** Crucial Conversations. Evidence: anecdote 1.
 
@@ -2813,6 +2987,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** All right then, if it has to be now, yes.
 
+See also T09.050, T05.072. Contradictions: R22, R23 in RECONCILIATION.md. Cases: E1310, E0984.
+
 **Sources.** Pre-Suasion (2); Getting to Yes; Thank You for Arguing (4th ed.). Evidence: research 2, first-hand 1, assertion 1.
 
 > when people can’t deliberate carefully, can’t concentrate fully, they are much more likely to respond automatically to whatever decision-making cues are present in the situation.
@@ -2843,7 +3019,9 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** Do you seriously expect us to work for free?
 
-**Where the sources differ.** The Black Swan Group leave the problem entirely with the other side; Новые правила деловой переписки (T05.101) in this topic advises bringing your own options to a price gap. If they created the gap with a new demand, ask; if you want to save the deal, bring options.
+**Where the sources differ.** The Black Swan Group hands the problem back to the other side and advises offering no solution after the question; Новые правила деловой переписки (T05.101) advises bringing your own ready options to a price gap. Our reading: if they created the gap with a new demand, ask; if you want to save the deal, bring options.
+
+See also T09.036, T08.125. Contradictions: R12 in RECONCILIATION.md. Cases: E0482, E0454, E1497, E0481.
 
 **Sources.** The Black Swan Group (YouTube) (2); Never Split the Difference. Evidence: first-hand 2, anecdote 1. Also called: calibrated question, How am I supposed to do that?, phase of no.
 
@@ -2877,6 +3055,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Where the sources differ.** Getting to Yes also reports the advice to make a threat public and turn it against the sender. That is far from our tone; we pass over it and answer the substance.
 
+See also T09.053, T08.113. Cases: E0311, E0281, E0310, E0351, E1161.
+
 **Sources.** Getting to Yes (3); Getting Past No (2). Evidence: assertion 3, first-hand 1, anecdote 1. Also called: go around stone walls, lock-in tactics, take it or leave it, respond to threats on principle, reframe.
 
 > If you do bring up the tactic specifically, let them know what they have to lose if no agreement is reached and look for a face-saving way, such as a change in circumstances, for them to get out of the situation.
@@ -2898,11 +3078,13 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 - My employer agreed to four days a week, and the contract now says five.
 
 **Say.**
-- EN: We started in March, and on Tuesday we agreed on all the clauses, including payment within 14 days. Today I read 60 days; please correct me if I've missed something, and what has changed?
-- RU: Мы начали в марте, а во вторник согласовали все пункты, включая оплату за 14 дней. Сегодня вижу 60 дней; поправьте меня, если что-то ускользнуло. Что изменилось?
-- PL: Zaczęliśmy w marcu, a we wtorek uzgodniliśmy wszystkie punkty, także płatność w 14 dni. Dziś widzę 60 dni. Proszę mnie poprawić, jeśli coś mi umknęło. Co się zmieniło?
+- EN: We started in March, and on Tuesday we agreed on all the clauses, including payment within 14 days. Today I read 60 days. Please correct me if I've missed something. What has changed?
+- RU: Мы начали в марте, а во вторник согласовали все пункты, включая оплату в течение 14 дней. Сегодня вижу 60 дней; поправьте меня, если что-то от меня ускользнуло. Что изменилось?
+- PL: Zaczęliśmy w marcu, a we wtorek uzgodniliśmy wszystkie punkty, także płatność w ciągu 14 dni. Dziś widzę 60 dni. Proszę mnie poprawić, jeśli coś mi umknęło. Co się zmieniło?
 
 **Instead of.** This is blackmail. We had a deal!
+
+Cases: E0271, E0351.
 
 **Sources.** Getting Past No; Getting to Yes. Evidence: first-hand 1, assertion 1. Also called: rewind the tape, escalating demands.
 
@@ -2925,10 +3107,12 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Say.**
 - EN: On Friday we agreed on 12,000 without the furniture. Would you like to keep that, or open the terms again for both sides?
-- RU: В пятницу мы договорились о 12 000 без мебели. Вы хотите оставить эту договорённость или снова открыть условия для обеих сторон?
-- PL: W piątek ustaliliśmy 12 000 zł bez mebli. Czy zostajemy przy tym, czy otwieramy warunki na nowo, dla obu stron?
+- RU: В пятницу мы договорились о 12 000 без мебели. Оставляем эту договорённость или обсуждаем условия заново, причём с обеих сторон?
+- PL: W piątek ustaliliśmy 12 000 zł bez mebli. Czy zostajemy przy tym, czy negocjujemy warunki od nowa, po obu stronach?
 
 **Instead of.** You can't keep changing your mind after we've agreed!
+
+Cases: E0293.
 
 **Sources.** Getting Past No; Getting to Yes. Evidence: first-hand 1, assertion 1. Also called: last-minute demand.
 
@@ -2976,11 +3160,13 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 - HR tells me the policy forbids working from home on Fridays, but the policy doesn't mention it.
 
 **Say.**
-- EN: I've read the contract again, and it sounds like there's no clause that requires your insurance. Can we go ahead with the one I already have?
-- RU: По договору, который лежит передо мной, похоже, что страховка именно у вас не обязательна. Можем продолжить с той, которая у меня уже есть?
+- EN: I've read the contract again, and I can't find a clause that requires your insurance. Can we go ahead with the one I already have?
+- RU: В договоре, который лежит передо мной, я не вижу пункта, который обязывает страховаться именно у вас. Можем продолжить с полисом, который у меня уже есть?
 - PL: W umowie, którą mam przed sobą, nie widzę punktu, który wymaga ubezpieczenia u Państwa. Czy możemy iść dalej z polisą, którą już mam?
 
 **Instead of.** You lied to me, there's no such rule.
+
+Cases: E0473, E0958.
 
 **Sources.** Never Split the Difference. Evidence: anecdote 1.
 
@@ -3033,12 +3219,14 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Say.**
 - EN: When it's either the old price or the end of our work together, we both lose options. What else, apart from the price, would make it worth staying?
-- RU: Когда выбор только между старой ценой и прекращением работы, вариантов меньше у нас обоих. Что ещё, кроме цены, помогло бы вам остаться?
+- RU: Когда выбор только между старой ценой и прекращением сотрудничества, вариантов меньше у нас обоих. Что ещё, кроме цены, убедило бы вас остаться?
 - PL: Gdy do wyboru jest tylko stara cena albo koniec współpracy, obie strony mają mniej możliwości. Co poza ceną sprawiłoby, że warto zostać?
 
 **Instead of.** Fine, then go to the competition.
 
-**Where the sources differ.** The source's line speaks of feeling cornered. STYLE.md leaves out feelings about the other side, so the model sentence names the effect on the options.
+**Where the sources differ.** The Black Swan Group's own line speaks of a feeling: 'When I get an either-or, I feel backed into a corner, because it limits the options we have.' Our style leaves out feelings about the other side and names only the effect on the options.
+
+Cases: E1018.
 
 **Sources.** The Black Swan Group (YouTube). Evidence: assertion 1. Also called: I-message.
 
@@ -3122,7 +3310,9 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** Why do you want to know?
 
-**Where the sources differ.** The sources teach deflection as a defence, because it keeps a better price and more trust than a refusal. In a lasting relationship an open 'I would rather not share that' is more honest, so we only recognise it.
+**Where the sources differ.** Magic Words teaches this deflection as a defence: people who used it got a better price than those who answered honestly, and were trusted more than those who refused to answer. Our decision: we only recognise the move, because in a lasting relationship an open 'I would rather not share that' is more honest.
+
+Cases: E0441, E0447.
 
 **Sources.** Magic Words (2). Evidence: research 1, assertion 1. Also called: deflection.
 
@@ -3153,6 +3343,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** You're not really happy with your current provider, are you? So you'd want to change that, right?
 
+Cases: E0963, E0964.
+
 **Sources.** Exactly What to Say (2); Pre-Suasion; Words That Work; The Black Swan Group (YouTube). Evidence: assertion 3, research 1, first-hand 1. Also called: Open-Minded, Rule of questioning, yes momentum, mere agreement, tie-down.
 
 > “Well, if you’re unhappy, you’d want to change that, right?”
@@ -3177,10 +3369,12 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Say.**
 - EN: Yes, paying on time matters to us, and invoice 118 is disputed, not late. What exactly happens on your side if it stays open after 30 May?
-- RU: Да, платить вовремя для нас важно; счёт 118 не просрочен, он оспорен. Что именно произойдёт с вашей стороны, если после 30 мая он останется открытым?
-- PL: Tak, terminowe płatności są dla nas ważne; faktura 118 nie jest zaległa, tylko sporna. Co dokładnie stanie się po Państwa stronie, jeśli po 30 maja pozostanie otwarta?
+- RU: Да, платить вовремя для нас важно; счёт 118 не просрочен, он оспорен. Что именно произойдёт с вашей стороны, если после 30 мая он останется неоплаченным?
+- PL: Tak, terminowe płatności są dla nas ważne; faktura 118 nie jest zaległa, tylko sporna. Co dokładnie stanie się po Państwa stronie, jeśli po 30 maja pozostanie nieopłacona?
 
 **Instead of.** It seems like your good reputation in the industry means a lot to you.
+
+See also T08.102. Cases: E0294, E0811.
 
 **Sources.** Never Split the Difference; Words That Work. Evidence: first-hand 2. Also called: label, Imagine if.
 
@@ -3204,7 +3398,7 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 **Say.**
 - EN: You mention the lost file. If there is an open question about it, please tell me which one, and I'll answer it today.
 - RU: Вы упомянули потерянный файл. Если по нему есть вопрос, напишите, пожалуйста, какой именно, отвечу сегодня.
-- PL: Wspomina Pan o zgubionym pliku. Jeśli jest w tej sprawie jakieś pytanie, proszę napisać jakie, odpowiem jeszcze dziś.
+- PL: Wspomina Pan o zgubionym pliku. Jeśli jest w tej sprawie jakieś pytanie, proszę napisać jakie, a odpowiem jeszcze dziś.
 
 **Instead of.** I'm certainly not going to say that this was amateurish.
 
@@ -3235,8 +3429,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Say.**
 - EN: We agree on the price (8,400) and on the start on 1 June; what's open is the payment dates and the warranty. I'm confident we'll settle both this week: shall we start with the payment dates?
-- RU: Мы договорились о цене (8400) и о старте 1 июня, открыты сроки оплаты и гарантия. Думаю, на этой неделе закроем и то и другое: начнём со сроков оплаты?
-- PL: Ustaliliśmy cenę (8400 zł) i start 1 czerwca, otwarte są terminy płatności i gwarancja. Wierzę, że jedno i drugie zamkniemy w tym tygodniu - czy zaczniemy od terminów płatności?
+- RU: Мы договорились о цене (8400) и о старте 1 июня, осталось согласовать сроки оплаты и гарантию. Думаю, на этой неделе закроем и то и другое: начнём со сроков оплаты?
+- PL: Ustaliliśmy cenę (8400 zł) i start 1 czerwca, do uzgodnienia zostają terminy płatności i gwarancja. Wierzę, że jedno i drugie zamkniemy w tym tygodniu - czy zaczniemy od terminów płatności?
 
 **Instead of.** Great that we agree! We're starting right away.
 
@@ -3264,9 +3458,11 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 **Say.**
 - EN: I'm looking forward to working together. As with every new project, we start once a 30% deposit has arrived; the rest is due on delivery.
 - RU: С радостью берёмся за ваш проект. Как и со всеми новыми заказами, начинаем после предоплаты 30%, остальное - при сдаче работы.
-- PL: Cieszymy się na tę współpracę. Jak przy każdym nowym zleceniu zaczynamy po wpłacie 30% zaliczki, a reszta jest płatna przy odbiorze.
+- PL: Cieszymy się na tę współpracę. Jak przy każdym nowym zleceniu zaczynamy po wpłacie zaliczki w wysokości 30%, a reszta jest płatna przy odbiorze.
 
 **Instead of.** How do I know you won't cheat me?
+
+Cases: E0350, E0295, E0307.
 
 **Sources.** Getting Past No (2); Difficult Conversations; Getting to Yes. Evidence: assertion 3, first-hand 1. Also called: reasonable request test, proceed independent of trust.
 
@@ -3296,6 +3492,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** Great, we're starting!
 
+Cases: E0643, E0642, E1544, E1543, E1005.
+
 **Sources.** Максим Ильяхов (YouTube): Деловая переписка; Новые правила деловой переписки. Evidence: assertion 1, anecdote 1.
 
 > перед тем как вы оформляете документ выписать хотя бы основные параметры этого проекта
@@ -3317,10 +3515,12 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Say.**
 - EN: As we said on the phone today: 10% off, so 108 EUR per chair, for an order of at least 50 chairs placed by 30 June.
-- RU: Как договорились сегодня по телефону: скидка 10 %, то есть 108 евро за стул, при заказе от 50 стульев до 30 июня.
-- PL: Zgodnie z dzisiejszą rozmową telefoniczną: 10% rabatu, czyli 108 euro za krzesło, przy zamówieniu co najmniej 50 krzeseł do 30 czerwca.
+- RU: Как договорились сегодня по телефону: скидка 10%, то есть 108 евро за стул, если до 30 июня вы закажете не менее 50 стульев.
+- PL: Zgodnie z dzisiejszą rozmową telefoniczną: 10% rabatu, czyli 108 euro za krzesło, jeśli do 30 czerwca zamówią Państwo co najmniej 50 krzeseł.
 
 **Instead of.** As discussed, we'll give you a discount.
+
+Cases: E0404.
 
 **Sources.** Деловая переписка (Telegram). Evidence: anecdote 1. Also called: По телефону вы сказали другое.
 
@@ -3348,6 +3548,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** Finally! So you see now that I was right from the beginning.
 
+See also T09.079. Cases: E1308.
+
 **Sources.** Getting Past No; Getting to Yes; Thank You for Arguing (4th ed.). Evidence: assertion 2, first-hand 1. Also called: reaffirm the relationship.
 
 > Although you may feel elated at your success, don’t crow.
@@ -3371,7 +3573,7 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Say.**
 - EN: We'll include the first service in March at no charge. With that our offer is complete, and I'd be glad to sign this week.
-- RU: Первое обслуживание в марте включаем бесплатно. На этом наше предложение окончательное, и мы готовы подписать договор на этой неделе.
+- RU: Первое обслуживание в марте включаем бесплатно. Это наше окончательное предложение, и мы готовы подписать договор на этой неделе.
 - PL: Pierwszy serwis w marcu dokładamy bez opłaty. To już nasza ostateczna oferta i możemy podpisać umowę w tym tygodniu.
 
 **Instead of.** And maybe we could still add something else, if that helps.
@@ -3425,6 +3627,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 - EN: One more line for the agreement: if either of us feels it isn't being kept, we talk within a week, and after 30 days we ask a mediator. Is that fine with you?
 - RU: Предлагаю добавить ещё один пункт: если кому-то из нас покажется, что условия не соблюдаются, в течение недели мы это обсуждаем, а через 30 дней обращаемся к медиатору. Согласны?
 - PL: Proponuję dopisać jeszcze jeden punkt: jeśli któraś strona uzna, że umowa nie jest dotrzymywana, rozmawiamy w ciągu tygodnia, a po 30 dniach prosimy o pomoc mediatora. Czy to Pani odpowiada?
+
+Cases: E0350, E0908.
 
 **Sources.** Getting Past No. Evidence: first-hand 1. Also called: dispute resolution procedure.
 
@@ -3482,6 +3686,8 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Instead of.** We need our money by Friday because we have to close our books.
 
+See also T08.127. Cases: E0460.
+
 **Sources.** Never Split the Difference. Evidence: anecdote 1.
 
 > It was all “me, me, me” from TJ, with no acknowledgment of the ticket holder’s situation. No empathy. No connection. Just give me the money.
@@ -3505,10 +3711,12 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Say.**
 - EN: I'd love to do the update. Invoice 27 for 1,350 has been open since 10 April. How can we sort that out so that I can start this week?
-- RU: С удовольствием возьмусь за обновление. Счёт 27 на 1350 открыт с 10 апреля. Как нам закрыть его, чтобы начать уже на этой неделе?
-- PL: Chętnie zajmę się aktualizacją. Faktura 27 na 1350 zł jest otwarta od 10 kwietnia. Jak możemy ją zamknąć, żeby ruszyć z pracą jeszcze w tym tygodniu?
+- RU: С удовольствием возьмусь за обновление. Счёт 27 на 1350 ждёт оплаты с 10 апреля. Как нам закрыть его, чтобы начать уже на этой неделе?
+- PL: Chętnie zajmę się aktualizacją. Faktura 27 na 1350 zł czeka na zapłatę od 10 kwietnia. Jak możemy to załatwić, żeby ruszyć z pracą jeszcze w tym tygodniu?
 
 **Instead of.** First pay the old invoice, then we can talk.
+
+See also T08.101. Cases: E0482.
 
 **Sources.** Never Split the Difference. Evidence: first-hand 1.
 
@@ -3534,9 +3742,11 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 **Say.**
 - EN: The attached table lists all 46 extra hours with dates and your approvals, 9,200 in total. If the invoice is still open on 30 June, we will pause the work from 1 July.
 - RU: В приложенной таблице все 46 дополнительных часов с датами и вашими согласованиями, всего 9200. Если к 30 июня счёт не будет оплачен, с 1 июля мы приостановим работу.
-- PL: W załączonej tabeli są wszystkie 46 dodatkowych godzin z datami i Państwa akceptacjami, łącznie 9200 zł. Jeśli do 30 czerwca faktura nie będzie opłacona, od 1 lipca wstrzymamy prace.
+- PL: Załączona tabela obejmuje wszystkie 46 dodatkowych godzin z datami i Państwa akceptacjami, łącznie 9200 zł. Jeśli do 30 czerwca faktura nie będzie opłacona, od 1 lipca wstrzymamy prace.
 
 **Instead of.** Pay up or we stop working. You know very well how much it is.
+
+See also T07.079. Cases: E0077, E0949, E0950, E0892.
 
 **Sources.** The Power of a Positive No. Evidence: anecdote 1.
 
@@ -3562,9 +3772,11 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 **Say.**
 - EN: Invoice 118 for 3,000 is due on 1 June. A client's payment to me has moved to the 20th. Could I pay 1,000 on 1 June and 2,000 on 21 June? Our last 14 invoices were paid on time.
 - RU: 1 июня срок оплаты счёта 118 на 3000. Платёж от нашего клиента перенесён на 20-е. Можно ли заплатить 1 июня 1000, а 21 июня - остальные 2000? Предыдущие 14 счетов оплачены в срок.
-- PL: 1 czerwca mija termin faktury 118 na 3000 zł. Wpłata od naszego klienta przesunęła się na 20 czerwca. Czy możemy zapłacić 1 czerwca 1000 zł, a 21 czerwca pozostałe 2000 zł? Poprzednie 14 faktur opłaciliśmy w terminie.
+- PL: 1 czerwca mija termin płatności faktury 118 na 3000 zł. Wpłata od naszego klienta przesunęła się na 20 czerwca. Czy możemy zapłacić 1 czerwca 1000 zł, a 21 czerwca pozostałe 2000 zł? Poprzednie 14 faktur opłaciliśmy w terminie.
 
 **Instead of.** Please help me, I'm in a terrible situation, I promise I'll pay!
+
+See also T08.124, T10.001. Cases: E0449, E1078.
 
 **Sources.** Setting the Table; Magic Words. Evidence: assertion 1, research 1.
 
@@ -3587,10 +3799,12 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 
 **Say.**
 - EN: You have already moved twice on the price, and we both want the school finished by September. The budget is now 80,000 instead of 100,000. How would you change the contract so that it works for both of us?
-- RU: Вы уже дважды уступили в цене, и мы вместе хотим закончить школу к сентябрю. Бюджет теперь 80 000 вместо 100 000. Как бы вы изменили договор, чтобы он устроил обе стороны?
-- PL: Dwa razy ustąpili już Państwo z ceny i wspólnie chcemy skończyć szkołę do września. Budżet wynosi teraz 80 000 zł zamiast 100 000. Jak zmieniliby Państwo umowę, żeby była dobra dla obu stron?
+- RU: Вы уже дважды уступили в цене, и мы вместе хотим достроить школу к сентябрю. Бюджет теперь 80 000 вместо 100 000. Как бы вы изменили договор, чтобы он устроил обе стороны?
+- PL: Dwa razy ustąpili już Państwo z ceny i wspólnie chcemy skończyć budowę szkoły do września. Budżet wynosi teraz 80 000 zł zamiast 100 000 zł. Jak zmieniliby Państwo umowę, żeby była dobra dla obu stron?
 
 **Instead of.** We have to cut your fee by 20%. Please confirm.
+
+Cases: E0461, E1592, E0464, E0166, E0281.
 
 **Sources.** Never Split the Difference. Evidence: anecdote 1.
 
@@ -3612,9 +3826,9 @@ Some sources also teach invented precision, staged scares, silent stalling and b
 - The tenant says he couldn't pay because the account number wouldn't copy.
 
 **Say.**
-- EN: Here are the details, each on its own line for easy copying: account number, amount, transfer title.
+- EN: Here are the details, each on its own line for easy copying: account number, amount, payment reference.
 - RU: Отправляю реквизиты, каждый отдельной строкой, чтобы было удобно скопировать: номер счёта, сумма, назначение платежа.
-- PL: Przesyłam dane do przelewu, każdą w osobnej linii, żeby łatwo było skopiować: numer konta, kwota, tytuł.
+- PL: Przesyłam dane do przelewu, każdą pozycję w osobnej linii, żeby łatwo było skopiować: numer konta, kwota, tytuł.
 
 **Instead of.** All payment details are in the attached PDF.
 

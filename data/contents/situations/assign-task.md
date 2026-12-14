@@ -14,6 +14,48 @@
 - **04.3** Ask for something a third person could see done. "More care", "support", "flexibility" can only be answered with "but I do". Name verb, object, date and what counts as ... - `chapters/04-requests.md` lines 22-25
 - **04.12** Turn the yes into a commitment. "Ok" proves neither understanding nor intent. Ask one "how" or "who" question, tie steps to a trigger ("when the part arrives, then...") ... - `chapters/04-requests.md` lines 60-63
 
+## Canon (136 entries touch this situation; the most important)
+
+- **T05.013** One sentence: who does what by when (core): Reduce every ask and every task to one short sentence with a named person, a verb and a day. "We should" and "it will be checked" mean nobody.
+- **T05.116** Bring them the problem before your solution (core): When you need experienced people, or people who will live with the result, bring them in before the plan is finished: give the goal, the limit and the problem and ask how they would handle ...
+- **T05.173** Brief a task: context, result, materials, day, contact (core): Begin a written task with why it is needed and where the result will be used. Then the task, what the result looks like, the materials, the day with its reason, and whom to ask.
+- **T05.174** Say who uses the result, and for what (core): When you give a task, add one or two sentences on what happens to the result: who gets it, what they do with it and why they need it by then.
+- **T06.031** One line per task: who, what, by when, check (core): Close every agreement with one line per task: one named person, the result, the date, and when you will look at it together. If reminders haven't worked, send this line instead of another ...
+- **T13.075** Turn nouns back into people doing things (core): Find the verb hidden in the noun and the person who does it: 'inspect', not 'carry out an inspection'; 'clients refuse more often', not 'a growth of refusals'. It holds in English, Russian ...
+- **T05.059** Ask courteously; let the day and the reason command (core): Word every ask as a courteous request, also to people below you. The softness is in the form; a day and a reason leave no doubt that it will be done.
+- **T06.018** After a yes or 'I'll try', ask how (core): A yes is worth little until the other side has said how it will be done. Ask for the first step, with a name and a day, and for what could get in the way. Do it above all after a quick ...
+- **T06.001** Justify the deadline by what happens right after it (core): Never give a bare date. Say which real event comes next, when, and who is waiting for the result.
+- **T05.187** Ask one named person, and say why them (core): Address a request to one named person, with one task and one date, and say why you are asking this person. If several people must act, write to each of them.
+- **T05.014** Ask for a visible deed, not a quality (core): Ask for an action that a camera could record. Do not ask for an attitude such as responsibility, respect, listening or "better communication".
+- **T05.001** Decide if you need a nod or a deed (core): Before drafting, decide what must change in the reader: the mood, the opinion or an action. If it is an action, write the action itself: a verb, an owner, a date and what counts as done.
+- **T05.003** Can you accept a no? Then ask; if not, say so (core): Before you ask, decide whether you can accept a no. If you can, say so; if you can't, state the expectation and its reason plainly.
+- **T05.175** Describe the result: form, examples, what wouldn't work: Say what you want as something one can see: the format, two or three examples from the reader's own world, and what would not count. Never leave an abstract word alone.
+- **T05.062** Write to the doer as an ally, rank left out: Give a task as one professional to another, even if you pay for it or outrank them. Keep the result and the date; drop commands, threats and reminders of your position.
+- **T05.085** State the task, not "are you busy?": Describe the task at once. Do not first ask how busy they are or what their plans are, and do not decide for them that it takes "five minutes".
+- **T06.021** Let them set and write the date themselves: Have the other person choose the date, describe the steps and write them down, instead of sending them a finished plan.
+- **T13.131** Don't write 'we' when you mean 'you': If the other person is to do it, say so politely and by name. Keep "we" for what both of you will really do.
+- **T04.112** Make 'I can't' an easy answer: People hide 'I can't', 'I don't know how' or 'I don't want to', above all from someone they depend on. Ask so that such an answer is normal.
+- **T05.176** Give steps in the order of doing: If the action takes more than one step, write one simple line per step, in the exact order of doing, with preparation as its own first step.
+- **T05.181** Warn of the usual mistake, not of theirs: Add to your instructions the one mistake that usually happens and how to avoid it. Present it as something people in general trip over, without saying who did.
+- **T05.190** Give everyone their own paragraph: In a message to several people, give the shared context first, then a separate named paragraph or block with what each person is asked to do.
+- **T05.178** Talk a new task through, write routine ones: Explain a new or unusual task in a conversation. Send only routine tasks in writing, best from a fixed template.
+- **T05.179** Ask for a playback to check your clarity: For an important agreement, ask the other person to write how they understand the next steps, and present it as a check on your wording, not on their attention.
+
+## Cases
+
+- E0549 The perfect request that died at the first no (A): Before you ask, write down what you will answer to a no. If that answer would be a reproach, you are not asking: state the expectation with a reason and a time, and ... - `data/cases/T05.md` lines 5-28
+- E0568 "I do listen": one quarrel for twelve years (A): When a request keeps getting "but I do", replace the quality with a deed both of you can see, and ask for that deed once. - `data/cases/T05.md` lines 79-102
+- E1171 "Don't forget, you're the president!" (A): Put the courtesy into the verb and the authority into the thing, the hour and the reason. Then check that a stranger could still tell what has to be done by when. - `data/cases/T05.md` lines 374-398
+- E0963 "Do you consider yourself a helpful person?" (A): Name one thing the person really did, then ask for something of the same kind. Make it a statement, not a question with only one answer. - `data/cases/T05.md` lines 543-566
+- E1192 The operator with fifteen years at the machine (A): Fix the goal and the limit, ask the experienced person how, and say whose idea is tried first and when you'll switch to the other. - `data/cases/T05.md` lines 903-926
+- E1170 Sid describes Sunday, and Rita makes it happen (A): Describe the finished result in use: who holds it, when, and what it spares them. Then close with a real question about the day, so that it is also a request. - `data/cases/T05.md` lines 1316-1339
+- E1229 Emergency steps that hid an 'only if' (A): Give every action its own numbered step, verb first, in the order of doing. If a step is allowed only under a condition, keep the condition as a step with a clear stop. - `data/cases/T05.md` lines 1364-1393
+- E0547 Peter said okay and heard 'no soccer' (A): When an 'ok' comes too quickly, ask for the content in their words and say that you are checking your own wording. Thank them for the wrong version, put the fault on ... - `data/cases/T05.md` lines 1422-1445
+- E1548 The Monday deadline that everybody knew was Wednesday (A): Give the true date and the event that follows right after it. If you need a reserve, name it openly as the time you need for checking. - `data/cases/T06.md` lines 5-28
+- E0140 They had stood up to leave already (A): When the other side agrees and everybody wants to go, stay for five more minutes. Take each point agreed and ask who does what by when, and on which day you will look at ... - `data/cases/T06.md` lines 270-293
+- E1063 Great idea, said the manager, and no spoons came (A): When someone says 'great idea', ask at once who does it, by which day, and when you will look at it together. If a reminder has already failed, send that line and not ... - `data/cases/T06.md` lines 294-318
+- E0667 Katya asks Vika: so, will it be ready tomorrow? (A): Before a due date state what was agreed as a given, ask how it's going and what they need from you. If they bristle, say sorry for the poke and give the real reason you ... - `data/cases/T06.md` lines 491-514
+
 ## Where in the books
 
 - *Talking from 9 to 5*, “Why Don’t You Say What You Mean?”: Indirectness at Work: `data/books/talking-from-9-to-5.md` lines 541-811
@@ -41,7 +83,7 @@
 - *yt-ewts*, Ask The Right Questions to Lead Others: `data/books/yt-ewts.md` lines 101-127
   - To move a colleague, use their reasons, not yours. (P3908, line 107)
 
-## Examples
+## Short examples
 
 - E1232 (story; Текст по полочкам) A manager asked for a data export by 10:00 on Monday without saying why that hour mattered. Lesson: A bare deadline is read through the other person's assumptions. Naming the 10:00 meeting that needs the data would have prevented both the delay and the argument.
 - E0139 (before-after; Crucial Accountability (3rd ed.)) In a performance review Adam asks his direct report Levi to be more creative. Lesson: Concrete behaviour, place and rhythm set both the expectation and its limits.
@@ -57,39 +99,6 @@
 - E0831 (before-after; Пиши, сокращай 2025) A bank manager sets a service goal for branch staff. Lesson: Person, action and situation make the expectation usable. The authors warn that the umbrella detail will also draw questions about cost, staffing and limits.
 - E0841 (before-after; Пиши, сокращай 2025) A ministry tells several authorities to prepare a plan by a date. Lesson: Deadline, actor and action go into the first sentence; owners and basis each get their own sentence.
 - E0983 (before-after; Pre-Suasion) Hospital patients in withdrawal were asked to write an employment history by the end of the day, with or without tying it to a moment. Lesson: With only the request nobody did it; with a trigger and first step 80 percent did. Give a task a moment and a place, not just a deadline.
-
-## Principles
-
-- P2372 (Pre-Suasion) Agree on actions as 'when X happens, then I do Y', not as intentions.
-- P2866 (Talking from 9 to 5) Warn about a likely mistake as something people in general stumble on, not as something this person will do.
-- P0303 (Crucial Accountability (3rd ed.)) Put one person's name on each task; 'we' means nobody.
-- P0304 (Crucial Accountability (3rd ed.)) Describe the expected result as concrete behaviour and say where its limits are.
-- P0606 (Difficult Conversations) If you hold power over the reader, say whether something is a real question, because they may feel unable to refuse.
-- P1080 (Деловая переписка (Telegram)) Setting a task is work in itself: describe the situation, the task, what the result should look like, and the deadline with its reason.
-- P1314 (Never Split the Difference) A 'yes' is worth nothing until the other side has said how it will be carried out.
-- P1548 (Новые правила деловой переписки) Ask one named person for one decision instead of asking a group for opinions.
-- P1600 (Новые правила деловой переписки) In a message to several people, give the shared context first, then a separate named paragraph telling each person what is needed from them.
-- P2831 (Talking from 9 to 5) An order put as 'What would you think about...?' can be agreed to as a thought, not as a task.
-- P3875 (The Black Swan Group (YouTube)) Do not write 'we' when you mean 'you'.
-- P4038 (Максим Ильяхов (YouTube): Деловая переписка) Describe the result you expect as a physical object: format, columns, where it goes.
-- P2427 (Pre-Suasion) A commitment lasts when it is active, takes some effort and is freely chosen.
-- P2837 (Talking from 9 to 5) Give an instruction by speaking as if the thing is of course going to be ready.
-- P3718 (Yes! 50 Scientifically Proven Ways to Be Persuasive) Attach a reason to every request, even when the reason seems obvious to you.
-- P0011 (Business Writing with Heart) Read the draft aloud exactly as written, without adding warmth in your voice.
-- P0301 (Crucial Accountability (3rd ed.)) End every agreement with who does what by when and how you will follow up.
-- P0418 (Crucial Conversations) Say why you are writing the recap, and list your own commitments first.
-- P0604 (Difficult Conversations) When an instruction has not worked, do not repeat it harder; find out why it is not happening.
-- P1047 (Деловая переписка (Telegram)) Address by name only those who must act; do not open with 'Colleagues'.
-- P1135 (Living Nonviolent Communication) Leave the reader visible room to choose: people resist a single-minded push even when they agree with its purpose.
-- P1140 (Living Nonviolent Communication) Polite wording does not turn a demand into a request; what happens after a 'no' does.
-- P1141 (Living Nonviolent Communication) Do not take a quick 'OK' as a commitment: someone who heard a demand may agree and then not do it, or do it with resentment.
-- P1273 (Never Split the Difference) A 'yes' is worth little until it is clear how it will be done.
-- P1474 (Nonviolent Communication (3rd ed.)) Ask for concrete actions someone can carry out, not for qualities such as fairness, responsibility or help.
-- P1590 (Новые правила деловой переписки) When asking for something outside a person's duties, admit it is not their job, give the reason, name the size of the task, take a part yourself and ask what would make it easier.
-- P1599 (Новые правила деловой переписки) Address a group by names or with a simple hello, not with "Colleagues".
-- P1929 (Деловая переписка (Telegram), pictures) Greet by name the people who must act, and keep those who only need to know in copy.
-- P1931 (Деловая переписка (Telegram), pictures) Explain why the task matters instead of declaring that it is important or a priority.
-- P1934 (Деловая переписка (Telegram), pictures) Do not judge for the other person how long a task takes or whether they have capacity; describe the task and ask them for the estimate.
 
 ## Lines
 

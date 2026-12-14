@@ -37,6 +37,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Instead of.** @everyone please note that Anna sent the wrong price list.
 
+See also T07.048, T12.051. Contradictions: R30 in RECONCILIATION.md. Cases: E0630, E0049, E0048, E0737.
+
 **Sources.** Business Writing with Heart; Новые правила деловой переписки; The Power of a Positive No; Максим Ильяхов (YouTube): Деловая переписка; Polish email and plain-language guides. Evidence: anecdote 2, assertion 2, first-hand 1. Also called: saving face.
 
 > Хорошая идея — критиковать человека приватно, а не публично, чтобы ему не нужно было «сохранять лицо» перед коллегами
@@ -59,9 +61,11 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 **Say.**
 - EN: The plan works, and I have no changes. Please go ahead and book the room for the 12th.
 - RU: План рабочий, правок у меня нет. Можно бронировать зал на 12-е.
-- PL: Plan jest dobry, nie mam poprawek. Można rezerwować salę na 12.
+- PL: Plan jest dobry, nie mam poprawek. Można rezerwować salę na dwunastego.
 
 **Instead of.** Good plan! I'd only reorder the agenda, change the title, and maybe use another font...
+
+Cases: E0090, E0091.
 
 **Sources.** Business Writing with Heart. Evidence: assertion 1. Also called: adding too much value.
 
@@ -83,6 +87,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 - The new designer isn't on my team, but I don't like what she's doing.
 
 **Instead of.** You didn't ask, but here are a few things I'd change in your talk.
+
+Cases: E0769.
 
 **Sources.** Максим Ильяхов (YouTube): Деловая переписка. Evidence: assertion 1. Also called: авторитет и запрос.
 
@@ -108,12 +114,12 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Say.**
 - EN: This isn't my project, so forgive me for stepping in: the permit for that street takes six weeks, and your start is planned in four. The decision is of course yours; I only wanted you to have the date.
-- RU: Это не мой проект, поэтому прошу прощения, что вмешиваюсь: разрешение на эту улицу выдают шесть недель, а начало у вас через четыре. Решать, конечно, вам, мне важно, чтобы этот срок был у вас перед глазами.
-- PL: To nie mój projekt, więc przepraszam, że się wtrącam: na pozwolenie dla tej ulicy czeka się sześć tygodni, a start planują Państwo za cztery. Decyzja oczywiście należy do Państwa, zależy mi tylko, żeby mieli Państwo ten termin.
+- RU: Это не мой проект, поэтому прошу прощения, что вмешиваюсь: разрешение для этой улицы оформляют шесть недель, а начало у вас через четыре. Решать, конечно, вам, мне просто важно, чтобы вы знали об этом сроке.
+- PL: To nie mój projekt, więc przepraszam, że się wtrącam: na pozwolenie dla tej ulicy czeka się sześć tygodni, a start planują Państwo za cztery. Decyzja oczywiście należy do Państwa, zależy mi tylko, żeby wiedzieli Państwo o tym terminie.
 
 **Instead of.** If I were you, I'd plan this completely differently.
 
-**Where the sources differ.** The entry 'Comment only if it's your role or they asked' (T11.003) says not to comment at all without a role, a request or an agreement; T11.004 allows it when you hold a fact. What decides: a fact that saves them from harm may be offered once, an opinion on their work stays with you.
+**Where the sources differ.** Максим Ильяхов (T11.003) gives feedback only where you have the standing or a request for it; Деловая переписка allows uninvited advice when it is competent and grounded. Our decision: a fact that saves them from harm may be offered once, an opinion on their work stays with you.
 
 **Sources.** Деловая переписка (Telegram); Nonviolent Communication (3rd ed.). Evidence: assertion 1, first-hand 1. Also called: informal mediation.
 
@@ -137,9 +143,11 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 **Say.**
 - EN: May I share one observation from today's meeting while it's fresh? The client started twice to talk about the budget, and both times we moved on to the next slide.
 - RU: Можно поделиться одним наблюдением с сегодняшней встречи, пока она свежа в памяти? Клиент дважды начинал говорить о бюджете, и оба раза мы переходили к следующему слайду.
-- PL: Czy mogę podzielić się jedną obserwacją z dzisiejszego spotkania, póki jest świeże? Klient dwa razy zaczynał mówić o budżecie i za każdym razem przechodziliśmy do kolejnego slajdu.
+- PL: Czy mogę na świeżo podzielić się jedną obserwacją z dzisiejszego spotkania? Klient dwa razy zaczynał mówić o budżecie i za każdym razem przechodziliśmy do kolejnego slajdu.
 
 **Instead of.** By the way, at that meeting in spring you interrupted the client a few times.
+
+Cases: E1602.
 
 **Sources.** Think Fast, Talk Smart (podcast). Evidence: anecdote 1. Also called: instant feedback.
 
@@ -154,6 +162,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **How.** Ask about the status before you comment. If it is done, start with 'Next time...' or 'In future...' and add the reason why it helps.
 
+**Limits.** If there will be no next time, leave it out.
+
 **When.**
 - The brochure is already printed, and only now I see that the photo on page two is weak.
 - My colleague ran the client event yesterday, and the registration queue was far too long.
@@ -167,7 +177,7 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Instead of.** The registration should have been opened much earlier.
 
-**Where the sources differ.** Business Writing with Heart says not to criticise at all when nothing can be changed; Business Writing with Heart still makes the point, as advice for the next time. If there will be a next time, use the advice; if not, leave it out.
+Cases: E0093, E0759.
 
 **Sources.** Business Writing with Heart (2). Evidence: assertion 2.
 
@@ -189,13 +199,15 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 - My contractor didn't show up today, and I have no idea why, but I'm already writing him off.
 
 **Say.**
-- EN: The price list that went to the client today has last year's prices. What do you know about how it got there, and can we talk for ten minutes at 9 tomorrow?
-- RU: В прайсе, который сегодня ушёл клиенту, стоят прошлогодние цены. Что вам известно о том, как он туда попал, и сможем ли мы поговорить десять минут завтра в 9:00?
-- PL: W cenniku, który dziś poszedł do klienta, są zeszłoroczne ceny. Co Pani wiadomo o tym, jak się tam znalazł, i czy możemy porozmawiać dziesięć minut jutro o 9:00?
+- EN: The price list that went to the client today has last year's prices. What do you know about how they got there, and can we talk for ten minutes at 9 tomorrow?
+- RU: В прайсе, который сегодня ушёл клиенту, стоят прошлогодние цены. Вы не знаете, как они туда попали? И сможем ли мы завтра в 9:00 поговорить минут десять?
+- PL: W cenniku, który dziś poszedł do klienta, są zeszłoroczne ceny. Czy wie Pani, jak się tam znalazły, i czy możemy jutro o 9:00 porozmawiać przez dziesięć minut?
 
 **Instead of.** How could you send out the old prices? This is unacceptable!
 
-**Where the sources differ.** The source sends all real criticism to a call; most other entries here write it down. What decides: comments on a piece of work can be written, with the place and the fix. When you are angry, the facts are missing or the person is the subject, the mail only notes, asks and proposes the call. A reprimand that has to be on paper follows its own order (T11.042).
+**Where the sources differ.** Business Writing with Heart moves real criticism to a call; other entries here write it down. Our decision: comments on a piece of work can be written, with the place and the fix. When you are angry, the facts are missing or the person is the subject, the mail only notes, asks and proposes the call. A reprimand that has to be on paper follows its own order (T11.042).
+
+Cases: E0006, E0007.
 
 **Sources.** Business Writing with Heart. Evidence: anecdote 1. Also called: flaming.
 
@@ -219,13 +231,15 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 - I added a PS to the nanny about the dishes, though it really bothers me.
 
 **Say.**
-- EN: On Monday and today we started without you, and I had to take your part. Can we talk for ten minutes after lunch about how to make the 9 o'clock start work?
-- RU: В понедельник и сегодня мы начинали без вас, и вашу часть приходилось вести мне. Сможем после обеда за десять минут обсудить, как сделать, чтобы начало в 9:00 получалось?
-- PL: W poniedziałek i dziś zaczynaliśmy bez Pani, a Pani część spadła na mnie. Czy możemy po obiedzie przez dziesięć minut porozmawiać, co zrobić, żeby start o 9:00 się udawał?
+- EN: On Monday and today we started without you, and I had to cover your part. Can we talk for ten minutes after lunch about how to make the 9 o'clock start work?
+- RU: В понедельник и сегодня мы начинали без вас, и вашу часть приходилось вести мне. Сможем после обеда минут десять поговорить о том, как сделать так, чтобы в 9:00 начинать всем вместе?
+- PL: W poniedziałek i dziś zaczynaliśmy bez Pani, a Pani część spadła na mnie. Czy możemy po obiedzie przez dziesięć minut porozmawiać o tym, co zrobić, żebyśmy o 9:00 zaczynali w komplecie?
 
 **Instead of.** Good evening, how nice of you to join us! Just kidding :)
 
-**Where the sources differ.** Difficult Conversations says a real difficult conversation cannot be held by text, so the message should only ask for the talk; Difficult Conversations and Crucial Accountability accept a plain private message. Deciding circumstance: how hard the matter is for the person.
+**Where the sources differ.** Difficult Conversations says a real difficult conversation cannot be held by text, yet another passage only asks that the concern be sent in time and plainly; Crucial Accountability accepts a plain private message. Our decision: the harder the matter is for the person, the more the message should only ask for the talk.
+
+See also T09.141, T01.052. Cases: E1586, E1066.
 
 **Sources.** Difficult Conversations (2); Crucial Accountability (3rd ed.); The Jefferson Fisher Podcast. Evidence: assertion 3, first-hand 1. Also called: Hit-and-Run, Self-Sabotage, Avoid Inappropriate Humor.
 
@@ -249,9 +263,11 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 **Say.**
 - EN: In the last two meetings we ran out of time before the last point, and I needed a decision there. Could we keep each update to three minutes on Thursday?
 - RU: На двух последних встречах нам не хватило времени на последний пункт, а мне нужно было решение именно по нему. Сможем в четверг уложить каждый отчёт в три минуты?
-- PL: Na dwóch ostatnich spotkaniach zabrakło czasu na ostatni punkt, a właśnie tam była mi potrzebna decyzja. Czy w czwartek możemy zmieścić każde podsumowanie w trzech minutach?
+- PL: Na dwóch ostatnich spotkaniach zabrakło czasu na ostatni punkt, a właśnie w tej sprawie była mi potrzebna decyzja. Czy w czwartek możemy zmieścić każde podsumowanie w trzech minutach?
 
 **Instead of.** I don't mind it myself, but people are saying you talk too much.
+
+Cases: E1210.
 
 **Sources.** Talking from 9 to 5. Evidence: anecdote 1.
 
@@ -281,7 +297,9 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Instead of.** By the way, that word doesn't exist.
 
-**Where the sources differ.** Живой как жизнь say not to comment on the other side's wording at all; Живой как жизнь allow it after a check, as a suggestion with a reason. What decides is whether the meaning suffers: if it's only taste, let it pass.
+**Where the sources differ.** Живой как жизнь says in some places not to comment on the other side's wording, in others to offer a better version with a reason once you have checked. It also names what decides: if the word matters for the meaning, ask what they meant; if it is only your taste, let it pass or offer it as a suggestion.
+
+Cases: E1650, E0716.
 
 **Sources.** Живой как жизнь (4). Evidence: first-hand 3, assertion 1. Also called: purism.
 
@@ -311,9 +329,11 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 **Say.**
 - EN: This is about one line in the March statement; the other eleven months agree to the cent. Could you check the 480 euros on 14 March?
 - RU: Речь об одной строке в мартовском отчёте, остальные одиннадцать месяцев сходятся до цента. Сможете проверить 480 евро от 14 марта?
-- PL: Chodzi o jedną pozycję w zestawieniu za marzec, pozostałe jedenaście miesięcy zgadza się co do centa. Czy możemy sprawdzić kwotę 480 euro z 14 marca?
+- PL: Chodzi o jedną pozycję w zestawieniu za marzec, pozostałe jedenaście miesięcy zgadza się co do centa. Czy może Pani sprawdzić kwotę 480 euro z 14 marca?
 
 **Instead of.** I'm starting to wonder whether we can rely on your numbers at all.
+
+Cases: E0210, E0189.
 
 **Sources.** Difficult Conversations; Getting to Yes; The Next Conversation. Evidence: assertion 3. Also called: identity threat, three core identities, psychological triggers.
 
@@ -328,7 +348,7 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **How.** Look at the reader's own messages. For a blunt writer put the point and the ask first, with few words. For a careful or indirect one add a line about the good cooperation you want, and around the same point use questions, facts and a joint solution. With a new partner ask how they prefer to discuss things that need fixing. If you don't know the reader, keep the criticism exact and add a line that keeps the door open.
 
-**Limits.** Neither style is right in itself, and cultures are a spectrum, not two boxes. Straight criticism fits where the person asked for it or takes it well.
+**Limits.** Neither style is right in itself, and cultures are a spectrum, not two boxes. Straight criticism fits where the person asked for it or takes it well. With a reader you don't know, keep the criticism exact and add a line that keeps the door open.
 
 **When.**
 - I write to a new freelancer exactly as I talk to my old team, and she has gone quiet.
@@ -345,7 +365,7 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Instead of.** I'm just being direct, don't take it personally.
 
-**Where the sources differ.** Текст по полочкам allows blunt criticism with people who asked for it or take it well; Talking from 9 to 5 warns that bluntness silently loses those who don't share the convention; Talking from 9 to 5 says neither style is right in itself. The reader and the relationship decide, and with an unknown reader the door-open line is the safe choice.
+See also T11.016, T11.017. Cases: E1154, E0790.
 
 **Sources.** Talking from 9 to 5 (2); Текст по полочкам; Dr. Grace Lee (YouTube); Crucial Conversations. Evidence: first-hand 2, assertion 2, anecdote 1. Also called: conversational style, explicit vs implicit communication style.
 
@@ -420,8 +440,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Say.**
 - EN: Tomorrow morning you'll get my notes on the layout. Some points are critical, because it goes to the client on Friday; could you read them before our call at 2 and mark what is unclear?
-- RU: Завтра утром пришлю вам замечания по макету. Среди них будут и критические, потому что в пятницу он уходит клиенту. Сможете прочитать их до созвона в 14:00 и отметить, что непонятно?
-- PL: Jutro rano dostanie Pani moje uwagi do projektu. Będą też krytyczne, bo w piątek idzie on do klienta. Czy może je Pani przeczytać przed rozmową o 14 i zaznaczyć, co jest niejasne?
+- RU: Завтра утром пришлю вам замечания по макету. Среди них будут и критические, потому что в пятницу макет уходит клиенту. Сможете прочитать их до созвона в 14:00 и отметить, что непонятно?
+- PL: Jutro rano dostanie Pani moje uwagi do projektu. Będą też krytyczne, bo w piątek projekt idzie do klienta. Czy może je Pani przeczytać przed rozmową o 14 i zaznaczyć, co jest niejasne?
 
 **Sources.** Максим Ильяхов (YouTube): Деловая переписка. Evidence: assertion 1. Also called: contract before feedback.
 
@@ -449,6 +469,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 - RU: Вы любите коротко, поэтому: бюджет в норме, срок сдвигается на 12 июня, нужно ваше «да» до пятницы.
 - PL: Wiem, że lubi Pani krótko: budżet się zgadza, termin przesuwa się na 12 czerwca, potrzebuję Pani „tak” do piątku.
 
+See also T01.024, T01.028, T11.012.
+
 **Sources.** Talking from 9 to 5 (2); Thank You for Arguing (4th ed.). Evidence: assertion 2, first-hand 1.
 
 > this does not mean that all styles work equally well in every situation. And that is why, in the end, the best style is one that is flexible.
@@ -462,7 +484,7 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **How.** Ask yourself how this reader would refuse you. If indirectly, leave out the word 'no' and say what makes it difficult and what is possible. If directly, say it outright. Check that the decision itself hasn't changed.
 
-**Limits.** According to the source the principles hold across cultures; only the techniques vary.
+**Limits.** According to the source the principles hold across cultures; only the techniques vary. However indirect the wording, the no must be understood: readers from direct cultures easily miss one wrapped in thanks.
 
 **When.**
 - Our Japanese partner asked for exclusivity; we won't give it and I don't want to offend him.
@@ -472,10 +494,10 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Say.**
 - EN: Exclusivity would be very difficult for us this year. What we can do is give you the new models a month before everyone else.
-- RU: Эксклюзив в этом году был бы для нас очень затруднителен. Что мы можем: передавать вам новые модели на месяц раньше остальных.
+- RU: Дать эксклюзив в этом году нам было бы очень трудно. Зато мы можем передавать вам новые модели на месяц раньше остальных.
 - PL: Wyłączność byłaby dla nas w tym roku bardzo trudna. Możemy natomiast udostępniać Państwu nowe modele miesiąc przed innymi.
 
-**Where the sources differ.** Author talks (T09.011) (entry on the plain no) warns that readers from direct cultures miss a polite no. The reader's culture decides how open the words are; that the no must be understood stays.
+See also T11.012, T09.011. Cases: E1464.
 
 **Sources.** The Power of a Positive No. Evidence: assertion 1.
 
@@ -511,6 +533,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Instead of.** The layout is disappointing and needs more care.
 
+See also T01.052, T11.020. Cases: E0090, E1065, E1217, E1069, E0089.
+
 **Sources.** Business Writing with Heart; Setting the Table; Think Fast, Talk Smart (podcast); Talking from 9 to 5. Evidence: first-hand 3, assertion 1. Also called: constructive feedback.
 
 > I couldn’t find a scintilla of usefulness in being told by a critic that our hospitality was not sincere, or that it was executed by rote
@@ -537,9 +561,11 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 **Say.**
 - EN: Each report needs a source for every figure; three on page 2 have none yet. Could you add them by Thursday? If it helps, we can go through the first one together today.
 - RU: В отчёте у каждой цифры должен быть источник; на странице 2 у трёх его пока нет. Сможете до четверга добавить их? Если удобно, первую разберём вместе сегодня.
-- PL: W raporcie każda liczba ma podane źródło; na stronie 2 przy trzech jeszcze go brakuje. Czy do czwartku uda się je uzupełnić? Jeśli to pomoże, pierwszą możemy zrobić dziś razem.
+- PL: W raporcie każda liczba powinna mieć podane źródło; na stronie 2 przy trzech jeszcze go brakuje. Czy do czwartku uda się je uzupełnić? Jeśli to pomoże, pierwszą możemy zrobić dziś razem.
 
 **Instead of.** Honestly, you don't seem to understand how to write for customers.
+
+See also T09.103. Cases: E0389, E0618, E0616, E0774, E1069.
 
 **Sources.** Setting the Table (2); Деловая переписка (Telegram); Новые правила деловой переписки. Evidence: assertion 3, first-hand 1. Also called: judge the work, not the person, correction with dignity.
 
@@ -567,11 +593,13 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 **Say.**
 - EN: We can't send this offer to the client yet, because the delivery dates for two of the five items are missing. Once they are in, it can go out the same day.
 - RU: Отправить это предложение клиенту пока не можем: у двух позиций из пяти нет сроков поставки. Как только они появятся, оно уйдёт в тот же день.
-- PL: Tej oferty nie możemy jeszcze wysłać klientowi, bo przy dwóch z pięciu pozycji brakuje terminów dostawy. Gdy tylko się pojawią, wyjdzie tego samego dnia.
+- PL: Tej oferty nie możemy jeszcze wysłać klientowi, bo przy dwóch z pięciu pozycji brakuje terminów dostawy. Gdy tylko się pojawią, oferta wyjdzie tego samego dnia.
 
 **Instead of.** This offer is unprofessional, I don't like it at all.
 
-**Where the sources differ.** Getting to Yes accepts 'I feel let down' as a statement about yourself; Nonviolent Communication (T03.066) counts 'let down' as an accusation in disguise; Новые правила деловой переписки ranks a stated consequence above any impression. Where there is a checkable consequence, use it instead of a feeling.
+**Where the sources differ.** Getting to Yes accepts 'I feel let down' as a statement about yourself; Nonviolent Communication (T03.066) counts 'let down' as an accusation in disguise; Новые правила деловой переписки ranks a stated consequence above any impression. Our decision: where there is a checkable consequence, use it instead of a feeling.
+
+See also T05.065, T03.012, T11.018. Contradictions: R13 in RECONCILIATION.md. Cases: E1554, E1611, E0618.
 
 **Sources.** Новые правила деловой переписки (2); Максим Ильяхов (YouTube): Деловая переписка; Текст по полочкам; Пиши, сокращай 2025 (pictures); Слово живое и мертвое; Crucial Conversations; Difficult Conversations; Getting Past No; Getting to Yes; Think Fast, Talk Smart (podcast). Evidence: assertion 6, first-hand 3, anecdote 1. Also called: facts and consequences instead of a verdict, I-statement, impact versus intention.
 
@@ -597,10 +625,12 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Say.**
 - EN: Most of the monthly reports arrive on time; two of twelve came more than a week late, both in the holiday season.
-- RU: Большинство ежемесячных отчётов приходит вовремя; два из двенадцати пришли больше чем на неделю позже, оба в сезон отпусков.
-- PL: Większość raportów miesięcznych przychodzi na czas; dwa z dwunastu dotarły ponad tydzień później, oba w sezonie urlopowym.
+- RU: Большинство ежемесячных отчётов приходит вовремя; два из двенадцати пришли с опозданием больше чем на неделю, оба в сезон отпусков.
+- PL: Większość raportów miesięcznych przychodzi na czas; dwa z dwunastu dotarły z ponadtygodniowym opóźnieniem, oba w sezonie urlopowym.
 
 **Instead of.** You're always late and can never be relied on.
+
+**The main entry for this idea is T03.010.** Contradictions: R24 in RECONCILIATION.md.
 
 **Sources.** Difficult Conversations; HBR Guide to Better Business Writing. Evidence: assertion 2. Also called: all-or-nothing syndrome.
 
@@ -631,7 +661,9 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Instead of.** Never mind, I've rewritten it myself, see attached.
 
-**Where the sources differ.** On Writing Well offers the concrete cut and lets the author decide; Слово живое и мертвое holds back its own solution and only hints at the direction. T11.022 asks for the repaired version. What decides: if it can't go out as it is, the repair is an ask with a day; if it is taste, the author chooses.
+**Where the sources differ.** On Writing Well offers the concrete cut and lets the author decide; Слово живое и мертвое holds back its own solution and only hints at the direction. Our decision: if the work can't go out as it is, ask the author for the repair with a day; if it is taste, the author chooses.
+
+Cases: E0687, E1123.
 
 **Sources.** Слово живое и мертвое (2); On Writing Well (30th anniversary ed.). Evidence: first-hand 3. Also called: mentor-editor (редактор-наставник).
 
@@ -660,6 +692,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 - PL: Cały akapit o projekcie może zostać, tylko zamiast „premiera” mówimy „pilotaż”, bo sprzedaż rusza dopiero w maju.
 
 **Instead of.** You are not to use the word 'launch'.
+
+Cases: E0073, E0977.
 
 **Sources.** Business Writing with Heart; Pre-Suasion. Evidence: assertion 1, first-hand 1.
 
@@ -693,7 +727,9 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Instead of.** Great job, we loved everything! Just a few tiny remarks...
 
-**Where the sources differ.** Smart Brevity drops praise altogether, Crucial Accountability keeps a compliment that is true and relevant, and Talking from 9 to 5 puts it after the verdict. Business Writing with Heart (T11.025) and The Power of a Positive No (T11.025) (entry 'Start from one good thing you really saw') open with the good. What decides: if the changes are required or the reader takes words literally, the verdict goes first; if the changes are suggestions, a true good word may open.
+**Where the sources differ.** Smart Brevity leaves praise out of corrective feedback, Crucial Accountability keeps a compliment only if it is true and relevant, and Talking from 9 to 5 puts the verdict before the praise or right next to it. Business Writing with Heart (T11.025) and The Power of a Positive No (T11.025) (entry 'Start from one good thing you really saw') open with the good. Talking from 9 to 5 names one circumstance: praise first fails with people who read it literally. Our reading: required changes also go first; if the changes are only suggestions, a true good word may open.
+
+See also T11.026. Contradictions: R25 in RECONCILIATION.md. Cases: E1152, E0127, E1135, E1134, E0734, E0128.
 
 **Sources.** Talking from 9 to 5; Деловая переписка (Telegram); Crucial Accountability (3rd ed.); Smart Brevity. Evidence: assertion 3, anecdote 1. Also called: sandwiching.
 
@@ -725,7 +761,9 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Instead of.** I've looked at the form. Here is what's wrong with it:
 
-**Where the sources differ.** Crucial Accountability (T11.024), Smart Brevity (T11.024) and Деловая переписка (T11.024) (entry 'Put the verdict before the praise') warn that praise in front looks false or hides the point. The members here answer with two conditions: the praise is specific and sincere, and it is no substitute for the change. For work that cannot go out as it is, use the other order.
+**Where the sources differ.** Crucial Accountability (T11.024), Smart Brevity (T11.024) and Деловая переписка (T11.024) (entry 'Put the verdict before the praise') warn that praise in front looks false or hides the point. The members here ask for praise that is specific and sincere. Our style adds: the praise is no substitute for the change, and for work that cannot go out as it is the verdict comes first.
+
+Contradictions: R25 in RECONCILIATION.md. Cases: E0897, E1601.
 
 **Sources.** Business Writing with Heart (2); The Power of a Positive No; Think Fast, Talk Smart (podcast); Thank You for Arguing (4th ed.). Evidence: first-hand 3, anecdote 1, assertion 1. Also called: begin on a positive note, say what you like and what you would like, even better.
 
@@ -738,7 +776,7 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Why.** 'But' wipes out what came before it. The reader takes the praise as a lead-in to criticism and remembers only the second half.
 
-**How.** Search the draft for 'but' after a kind sentence. Put a full stop there, add what the good thing achieved, then state the correction neutrally: 'A few mistakes need to be corrected.' If you do use 'but', put the softener first and the part you want remembered after it.
+**How.** Search the draft for 'but' after a kind sentence. Put a full stop there, add what the good thing achieved, then state the correction neutrally: 'A few mistakes need to be corrected.' If you use 'but' elsewhere, not between praise and criticism, put the softener first and the part you want remembered after it.
 
 **When.**
 - The intern's report is really good, and three figures in it are wrong.
@@ -753,7 +791,9 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Instead of.** Great report, but there are mistakes in it.
 
-**Where the sources differ.** Most members want a full stop. Getting to Yes also allows 'and', and Exactly What to Say allows 'but' when the softer part comes first and the important one last. Grammar advice (On Writing Well (T13.065), The Sense of Style (T13.065)) likes 'But' as a sentence opener: fine for a turn in an argument, not after praise.
+**Where the sources differ.** Business Writing with Heart wants a full stop and a new sentence. Getting to Yes also allows 'and'. Exactly What to Say advises against 'but' in general and makes one exception, the low-pressure introduction, where the softer part comes first and the important one last. Grammar advice (On Writing Well (T13.065), The Sense of Style (T13.065)) likes 'But' as a sentence opener: fine for a turn in an argument, not after praise.
+
+See also T11.024. Contradictions: R25 in RECONCILIATION.md. Cases: E0018, E0090.
 
 **Sources.** Business Writing with Heart (2); Exactly What to Say; Getting to Yes. Evidence: assertion 4. Also called: the great eraser.
 
@@ -781,6 +821,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Instead of.** Another weak concept, as expected.
 
+Cases: E0714.
+
 **Sources.** On Writing Well (30th anniversary ed.). Evidence: assertion 1.
 
 > If he is more often disappointed than pleased, it’s because the film has failed to live up to its best possibilities.
@@ -807,11 +849,11 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 **Say.**
 - EN: In five years your bread has never given us a reason to write. On Saturday 40 of the 200 rolls were burnt; can you replace them by Thursday?
 - RU: За пять лет ваш хлеб ни разу не дал нам повода написать. В субботу 40 булочек из 200 оказались подгоревшими; сможете заменить их до четверга?
-- PL: Przez pięć lat Państwa pieczywo ani razu nie dało nam powodu do pisania. W sobotę 40 z 200 bułek było przypalonych; czy mogą je Państwo wymienić do czwartku?
+- PL: Przez pięć lat ani razu nie mieliśmy powodu, żeby pisać do Państwa w sprawie pieczywa. W sobotę 40 z 200 bułek było przypalonych; czy mogą je Państwo wymienić do czwartku?
 
 **Instead of.** The quality of your rolls was frankly unacceptable.
 
-**Where the sources differ.** Thank You for Arguing (T05.100) warns against telling people that they fall short of a standard; here the standard is the person's own good record, so their image stays intact. Without a good record to point to, offer a choice instead.
+**Where the sources differ.** Both pieces of advice come from Thank You for Arguing. Elsewhere the same book warns against telling people that they fall short of a standard and gives them a choice instead (T05.100). Our reading: here the standard is the person's own good record, so their image stays intact; without a good record to point to, offer the choice.
 
 **Sources.** Thank You for Arguing (4th ed.). Evidence: assertion 1. Also called: admonish by flattering.
 
@@ -838,6 +880,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 - PL: Dotarła do mnie lista z marca; przy czterech plikach o prawie tej samej nazwie łatwo o pomyłkę. Czy może mi Pani dziś przesłać majową?
 
 **Instead of.** You sent me the wrong list again.
+
+Contradictions: R10 in RECONCILIATION.md. Cases: E1195, E1194, E0602, E0787.
 
 **Sources.** Talking from 9 to 5. Evidence: first-hand 1. Also called: saving face.
 
@@ -867,6 +911,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Instead of.** Wrong date in line 2. Fix.
 
+Cases: E1194, E0791.
+
 **Sources.** Talking from 9 to 5. Evidence: research 1.
 
 > complimenting this piece of work (“It was done very nicely”) or their work in general (“I know you can do a really good job because you’ve done it before”), and belittling the significance of the errors
@@ -880,7 +926,7 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **How.** 'From what you were told, this is right. But the task turned out to be different: ... Let us change X.'
 
-**Limits.** If the problem is still there afterwards, direct feedback with facts follows.
+**Limits.** Say it only if the starting point really was wrong or has changed; if the brief was clear and the work misses it, our style says the verdict about the work. If the problem is still there afterwards, direct feedback with facts follows.
 
 **When.**
 - The designer made exactly what I asked for, and now the client wants something else.
@@ -889,13 +935,11 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 - A colleague wrote the report for experts, and it will be read by the city council.
 
 **Say.**
-- EN: For experts, as you were told, this report is right; it turns out that the city council will read it. Could you add half a page that explains the three main terms?
-- RU: Для специалистов, как и было в задании, отчет подходит, но выяснилось, что читать его будет городской совет. Сможете добавить полстраницы с объяснением трех главных терминов?
+- EN: For experts, as you were told, this report is right, but it turns out that the city council will read it. Could you add half a page that explains the three main terms?
+- RU: Для специалистов, как и было в задании, отчёт подходит, но выяснилось, что читать его будет городской совет. Сможете добавить полстраницы с объяснением трёх главных терминов?
 - PL: Dla specjalistów, tak jak było w zleceniu, ten raport jest w porządku, ale okazało się, że przeczyta go rada miasta. Czy może Pani dodać pół strony z wyjaśnieniem trzech głównych pojęć?
 
 **Instead of.** This report is far too complicated.
-
-**Where the sources differ.** The new starting point has to be true. If the brief was clear and the work misses it, say the verdict about the work (STYLE.md, move 1).
 
 **Sources.** Максим Ильяхов (YouTube): Деловая переписка. Evidence: assertion 1. Also called: корректировать вводные.
 
@@ -920,12 +964,14 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Say.**
 - EN: The date is not ideal for us: on 14 June we do the yearly stocktaking and the warehouse is closed. Would the 16th work?
-- RU: Дата для нас не самая удачная: 14 июня у нас инвентаризация и склад закрыт. Подойдет ли 16-е?
+- RU: Дата для нас не самая удачная: 14 июня у нас инвентаризация и склад закрыт. Подойдёт ли 16-е?
 - PL: Ten termin nie jest dla nas najlepszy: 14 czerwca mamy inwentaryzację i magazyn jest zamknięty. Czy pasuje 16 czerwca?
 
 **Instead of.** This is the worst possible date you could have chosen.
 
-**Where the sources differ.** Getting to Yes (T07.014): an understated problem gets an understated response. Soften the verdict only, never the damage or the danger.
+**Where the sources differ.** Getting to Yes (T07.014) warns against understating a problem: a polite understatement gets a response sized to the understatement. Thank You for Arguing and Exactly What to Say use the mild word, with the plain fact behind it. Our reading: soften the verdict only, never the damage or the danger.
+
+See also T07.014. Contradictions: R04 in RECONCILIATION.md. Cases: E1319, E1523, E1649.
 
 **Sources.** Thank You for Arguing (4th ed.); Exactly What to Say (YouTube). Evidence: assertion 2. Also called: litotes, go negative.
 
@@ -948,10 +994,12 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Say.**
 - EN: On Saturday 40 of 100 seats were taken, and my invitation went out only ten days before. How did it look from your side?
-- RU: В субботу было занято 40 мест из 100, а моё приглашение ушло всего за десять дней. Как это выглядело с вашей стороны?
+- RU: В субботу было занято 40 мест из 100, а моё приглашение ушло всего за десять дней до встречи. Как это выглядело с вашей стороны?
 - PL: W sobotę zajętych było 40 miejsc na 100, a moje zaproszenie wyszło tylko dziesięć dni wcześniej. Jak to wyglądało z Pani strony?
 
 **Instead of.** Let's all try to do better next time.
+
+Cases: E0190.
 
 **Sources.** Difficult Conversations. Evidence: assertion 1. Also called: implicit blame.
 
@@ -966,7 +1014,7 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **How.** 'Good start; of course you'll want to... when you revise.' If the change is required, add by when, or 'before it goes out'.
 
-**Limits.** A literal reader may hear only the praise. Then state plainly that the change is required.
+**Limits.** A literal reader may hear only the praise and take the rest as optional. If the change is required, say so plainly and add by when.
 
 **When.**
 - A student sent me a first chapter without sources, and I don't want to scare her off.
@@ -975,13 +1023,13 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 - Our agency sent a rough concept without a budget, and I want the numbers in the next round.
 
 **Say.**
-- EN: A good start, the structure holds. In the next version, before it goes to the client on Friday, the prices for each stage will of course come in.
-- RU: Хорошее начало, структура держится. В следующей версии, до отправки клиенту в пятницу, конечно, появятся и цены по этапам.
+- EN: A good start, the structure holds. In the next version, before it goes to the client on Friday, the prices for each stage will of course be added.
+- RU: Хорошее начало, структура удачная. В следующей версии, до отправки клиенту в пятницу, конечно, появятся и цены по этапам.
 - PL: Dobry początek, struktura się broni. W następnej wersji, zanim w piątek trafi do klienta, dojdą oczywiście ceny poszczególnych etapów.
 
 **Instead of.** You forgot the prices.
 
-**Where the sources differ.** Talking from 9 to 5 (T11.024) (entry 'Put the verdict before the praise') shows the risk: a reader who takes opening praise as the verdict treats the rest as optional. The deadline inside the sentence is what makes the change binding.
+Contradictions: R25 in RECONCILIATION.md. Cases: E1154, E1155, E0480.
 
 **Sources.** Talking from 9 to 5. Evidence: first-hand 1.
 
@@ -1006,10 +1054,12 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Say.**
 - EN: Could you add the amounts in euros next to the pounds? The board in Lyon will read it, and they think in euros.
-- RU: Сможете добавить рядом с фунтами суммы в евро? Отчет будет читать правление в Лионе, а там считают в евро.
+- RU: Сможете добавить рядом с фунтами суммы в евро? Отчёт будет читать правление в Лионе, а там считают в евро.
 - PL: Czy może Pani dodać obok funtów kwoty w euro? Raport będzie czytał zarząd w Lyonie, a tam liczy się w euro.
 
 **Instead of.** Could you add the euros for slow people like me?
+
+Cases: E1169, E1642.
 
 **Sources.** Talking from 9 to 5. Evidence: research 1.
 
@@ -1036,6 +1086,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 - PL: W folderze zespołu jest teraz jednostronicowa ściąga do maili do klientów: nazwiska, netto i brutto, daty. Proszę korzystać, kiedy się przyda.
 
 **Instead of.** Some of us apparently still can't tell net from gross.
+
+Cases: E1645.
 
 **Sources.** Живой как жизнь. Evidence: first-hand 1. Also called: барьер стыдливости.
 
@@ -1067,6 +1119,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Instead of.** You always make me look stupid in front of clients.
 
+See also T07.010. Cases: E1611.
+
 **Sources.** Think Fast, Talk Smart (podcast). Evidence: first-hand 1. Also called: AIR feedback model.
 
 > the a stands for action and in some ways the way I like to talk about that is very simply can we share data that is accessible to both parties
@@ -1092,10 +1146,12 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Say.**
 - EN: I can see the route leaves you little time. Without signed papers the customer isn't paying for Tuesday's delivery; from tomorrow every delivery needs a signature, and if there's no time for it, call me from the spot.
-- RU: Вижу, что маршрут у вас плотный. Без подписанных документов клиент не оплачивает поставку за вторник; с завтрашнего дня подпись нужна на каждой доставке, а если времени не хватает, звоните мне прямо с места.
-- PL: Widzę, że trasa jest napięta. Bez podpisanych dokumentów klient nie płaci za wtorkową dostawę; od jutra podpis jest potrzebny przy każdej dostawie, a jeśli brakuje na to czasu, proszę dzwonić do mnie z miejsca.
+- RU: Вижу, что маршрут у вас плотный. Без подписанных документов клиент не оплачивает поставку за вторник; с завтрашнего дня подпись нужна при каждой доставке, а если времени не хватает, звоните мне прямо с места.
+- PL: Widzę, że trasa jest napięta. Bez podpisanych dokumentów klient nie płaci za wtorkową dostawę; od jutra podpis jest potrzebny przy każdej dostawie, a jeśli brakuje na to czasu, proszę dzwonić do mnie od razu, jeszcze od klienta.
 
 **Instead of.** You're always cancelling, you have no respect for my time.
+
+See also T09.061. Cases: E1508, E1021.
 
 **Sources.** The Black Swan Group (YouTube) (3). Evidence: first-hand 3. Also called: I-message, tactical empathy first, goal last.
 
@@ -1126,6 +1182,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Instead of.** @everyone Could certain people please stop writing at night?
 
+Cases: E0613, E1250, E0796.
+
 **Sources.** Текст по полочкам; Новые правила деловой переписки; Деловая переписка (Telegram), pictures. Evidence: assertion 3.
 
 > Если вы увидели, что кто-то из коллег разжигает рабочую дискуссию в нерабочее время, напишите ему лично
@@ -1154,6 +1212,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Instead of.** Your work has really gone downhill lately.
 
+Cases: E0148, E0147, E0149.
+
 **Sources.** Crucial Conversations. Evidence: anecdote 1.
 
 > As I see it, those from the past six months aren’t at the same level of creativity as your previous work. Technically, they are right on target.
@@ -1175,10 +1235,12 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Say.**
 - EN: Before we pay the second part, I need a confirmed date for the windows and a photo of the finished frames. Can you send me both by Wednesday?
-- RU: Прежде чем перевести вторую часть, мне нужны подтвержденная дата установки окон и фото готовых рам. Сможете прислать и то и другое до среды?
+- RU: Чтобы перевести вторую часть, мне нужны подтверждённая дата установки окон и фото готовых рам. Сможете прислать и то и другое до среды?
 - PL: Zanim zapłacimy drugą część, potrzebuję potwierdzonego terminu montażu okien i zdjęcia gotowych ram. Czy do środy mogę dostać jedno i drugie?
 
 **Instead of.** After all this I simply can't trust you any more.
+
+Cases: E0208, E1275.
 
 **Sources.** Crucial Conversations. Evidence: assertion 1. Also called: Trust the issue, not the person.
 
@@ -1206,6 +1268,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Instead of.** I'm shocked and furious. What were you thinking?
 
+Cases: E0377, E0092.
+
 **Sources.** HBR Guide to Better Business Writing. Evidence: assertion 1.
 
 > The tone of the second version won’t immediately put the recipient on the defensive.
@@ -1227,10 +1291,12 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Say.**
 - EN: There is something personal I'd rather tell you myself than leave unsaid; it isn't easy for me to raise, and I don't want to hurt you. Could we talk for ten minutes, just the two of us, tomorrow at 4?
-- RU: Есть один личный вопрос: поднимать его мне непросто, и обидеть вас я точно не хочу, но лучше вы услышите это от меня. Найдёте десять минут завтра в 16:00, только вдвоём?
-- PL: Jest osobista sprawa, o której trudno mi mówić i którą wolę przekazać Panu bezpośrednio, bez chęci sprawienia przykrości. Czy znajdzie Pan jutro o 16 dziesięć minut na rozmowę w cztery oczy?
+- RU: Есть один личный вопрос: поднимать его мне непросто, и обидеть вас я точно не хочу, но лучше вы услышите это от меня. Найдёте завтра в 16:00 десять минут, чтобы поговорить наедине?
+- PL: Jest osobista sprawa, o której trudno mi mówić. Nie chcę sprawić Panu przykrości, ale wolę, żeby dowiedział się Pan o niej ode mnie. Czy znajdzie Pan jutro o 16 dziesięć minut na rozmowę w cztery oczy?
 
 **Instead of.** Haha, somebody should tell you that deodorant has been invented :)
+
+Cases: E0117.
 
 **Sources.** Crucial Conversations. Evidence: assertion 1.
 
@@ -1261,12 +1327,14 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Say.**
 - EN: Let me put my note in perspective: we're happy with the deliveries and the quality, and we want to continue. The one thing that needs to change is the invoice date, and there is nothing else behind it.
-- RU: Уточню масштаб моего замечания: поставками и качеством мы довольны и хотим работать дальше. Изменить нужно одно, дату выставления счёта, и ничего другого за этим не стоит.
-- PL: Doprecyzuję skalę mojej uwagi: z dostaw i jakości jesteśmy zadowoleni i chcemy współpracować dalej. Do zmiany jest jedna rzecz, data wystawiania faktur, i nic więcej się za tym nie kryje.
+- RU: Не хочу, чтобы моё замечание показалось серьёзнее, чем оно есть: поставками и качеством мы довольны и хотим работать дальше. Изменить нужно одно, дату выставления счёта, и ничего другого за этим не стоит.
+- PL: Nie chcę, żeby moja uwaga zabrzmiała poważniej, niż powinna: z dostaw i jakości jesteśmy zadowoleni i chcemy współpracować dalej. Do zmiany jest jedna rzecz, data wystawiania faktur, i nic więcej się za tym nie kryje.
 
 **Instead of.** Oh no, forget I said anything, it really doesn't matter!
 
-**Where the sources differ.** Our style expects careful wording to steer the reaction; Crucial Conversations reports that it decides less than one hopes. The authors still demand respectful delivery, so the wording stays careful and the fact stays in.
+**Where the sources differ.** Our style expects careful wording to steer the reaction. Crucial Conversations reports that neither content nor delivery predicted how much feedback hurt; what mattered was how far the receiver's sense of safety and worth depended on others' opinion. The authors still demand respectful delivery, and they keep the fact in.
+
+Cases: E0161, E0180.
 
 **Sources.** Crucial Conversations (2). Evidence: research 1, anecdote 1. Also called: context and proportion, the feedback puzzle, The feedback puzzle.
 
@@ -1289,8 +1357,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Say.**
 - EN: You put a year into this project, and Monday's decision was a hard one to hear. How do you see it now, before we talk about what comes next?
-- RU: Вы вложили в этот проект год, и решение в понедельник было тяжёлым. Как вы видите ситуацию сейчас, прежде чем мы заговорим о том, что дальше?
-- PL: Włożyła Pani w ten projekt rok pracy i poniedziałkowa decyzja była trudna. Jak Pani to teraz widzi, zanim porozmawiamy o tym, co dalej?
+- RU: Вы вложили в этот проект год, и услышать в понедельник такое решение было тяжело. Прежде чем говорить о том, что дальше, хочу спросить: как вы видите ситуацию сейчас?
+- PL: Włożyła Pani w ten projekt rok pracy i poniedziałkowa decyzja na pewno była trudna do przyjęcia. Zanim porozmawiamy o tym, co dalej: jak Pani to teraz widzi?
 
 **Instead of.** Here are five things you should do differently with the next client.
 
@@ -1320,6 +1388,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Instead of.** Sorry about earlier, forget what I said, the date is fine.
 
+See also T09.175. Cases: E0906.
+
 **Sources.** The Black Swan Group (YouTube). Evidence: assertion 1.
 
 > seems like i may have put you on the spot in there
@@ -1341,10 +1411,12 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Say.**
 - EN: It seems that telling me about a delay early feels like admitting a failure, so it's safer to wait and try to fix it alone. Is that close?
-- RU: Похоже, сообщить о задержке заранее для вас почти то же, что признать неудачу, и спокойнее сначала попробовать всё исправить в одиночку. Это близко к правде?
-- PL: Wygląda na to, że wczesna informacja o opóźnieniu kojarzy się Panu z przyznaniem się do porażki, więc bezpieczniej jest najpierw próbować samemu. Czy to bliskie prawdy?
+- RU: Похоже, сообщить о задержке заранее для вас почти то же, что признать неудачу, и спокойнее сначала попробовать всё исправить в одиночку. Верно ли я понимаю?
+- PL: Wygląda na to, że wczesna informacja o opóźnieniu kojarzy się Panu z przyznaniem się do porażki, więc bezpieczniej jest najpierw próbować zaradzić temu samemu. Czy dobrze to rozumiem?
 
 **Instead of.** As I've told you many times, you need to tell me earlier.
+
+Cases: E0471, E0472.
 
 **Sources.** Never Split the Difference. Evidence: anecdote 1.
 
@@ -1367,10 +1439,12 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Say.**
 - EN: Let's leave aside for now whether the guests are right about the waiting time. If they were, what would that mean for how we staff the desk on Friday evenings?
-- RU: Давайте пока отложим вопрос, правы ли гости насчёт ожидания. Если бы они были правы, что это значило бы для смен на стойке в пятницу вечером?
+- RU: Давайте пока отложим вопрос, правы ли гости насчёт ожидания. Если бы они были правы, что это значило бы для состава смены на ресепшене в пятницу вечером?
 - PL: Zostawmy na razie pytanie, czy goście mają rację co do czasu oczekiwania. Gdyby mieli, co by to oznaczało dla obsady recepcji w piątkowe wieczory?
 
 **Instead of.** You never accept any criticism.
+
+Cases: E0245.
 
 **Sources.** Difficult Conversations. Evidence: assertion 1.
 
@@ -1406,6 +1480,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Instead of.** (no answer, because there was nothing to correct)
 
+See also T11.057. Cases: E0021, E1177, E0017, E0711, E1646.
+
 **Sources.** Business Writing with Heart; Nonviolent Communication (3rd ed.); Dr. Grace Lee (YouTube); Think Fast, Talk Smart (podcast); Talking from 9 to 5. Evidence: research 3, anecdote 2. Also called: 5 to 1 ratio (Gottman), positive feedback.
 
 > When a sticky issue comes up in the future, that trust helps you work through the problem together.
@@ -1438,6 +1514,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Where the sources differ.** Pre-Suasion reports research in which even preprinted, insincere flattery made people friendlier; Getting Past No and Живой как жизнь say empty praise is dismissed or is a lie. Pre-Suasion itself recommends true compliments in the end, and so does our style.
 
+See also T11.051. Cases: E1636, E0017, E0451, E1634, E1648.
+
 **Sources.** Живой как жизнь (4); Getting Past No; Pre-Suasion. Evidence: assertion 4, research 1, first-hand 1. Also called: фальшивый шаблон.
 
 > приучены к тому, чтобы к каждой прочитанной книге, даже не вникая в ее содержание, применять один и тот же фальшивый шаблон
@@ -1466,6 +1544,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Instead of.** You did a highly professional job, well done!
 
+See also T02.056, T11.050. Cases: E0827, E1261, E1539, E0651, E1260, E1262.
+
 **Sources.** Новые правила деловой переписки (2); Пиши, сокращай 2025; Текст по полочкам; Максим Ильяхов (YouTube): Деловая переписка; Talking from 9 to 5. Evidence: assertion 5, research 1. Also called: не оценивать, а описывать эффект, Карнеги-парень.
 
 > когда тебя хвалит некомпетентный человек тебе Это похвала ничего не стоит
@@ -1489,9 +1569,11 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 **Say.**
 - EN: Your handover list covered all eleven open orders, so every client got an answer the same day while you were away. Thank you for that.
 - RU: В вашем списке для передачи дел были все одиннадцать открытых заказов, и в ваше отсутствие каждый клиент получил ответ в тот же день. Спасибо вам за это.
-- PL: Pani lista na czas urlopu obejmowała wszystkie jedenaście otwartych zamówień, dzięki czemu każdy klient dostał odpowiedź tego samego dnia. Bardzo za to dziękuję.
+- PL: Lista spraw, którą zostawiła Pani na czas urlopu, obejmowała wszystkie jedenaście otwartych zamówień, dzięki czemu każdy klient dostał odpowiedź tego samego dnia. Bardzo za to dziękuję.
 
 **Instead of.** Good to see the report on time for once, but next time please add the phone numbers.
+
+See also T02.065. Cases: E0017, E1307, E0019, E0020, E0021, E0789.
 
 **Sources.** Business Writing with Heart; Thank You for Arguing (4th ed.). Evidence: assertion 1, first-hand 1. Also called: four elements of motivating feedback, innuendo.
 
@@ -1523,6 +1605,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Instead of.** You're a born presenter!
 
+Cases: E0451, E0018, E0012.
+
 **Sources.** Business Writing with Heart (2); Magic Words. Evidence: assertion 2, research 1. Also called: process praise vs person praise.
 
 > Telling someone they’re smart, good at math, or a great presenter implies that their performance depends on a stable trait.
@@ -1549,6 +1633,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Instead of.** Congratulations on the award! By the way, we now also offer lighting design.
 
+See also T02.065. Cases: E0022, E0387, E0023.
+
 **Sources.** Business Writing with Heart. Evidence: assertion 1. Also called: do one job in the message.
 
 > As with all relationship-building messages, congratulations are most powerful when they have one purpose.
@@ -1571,7 +1657,7 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 **Say.**
 - EN: The whole office was moved in one day, and not a single box got lost. How did you organise it?
 - RU: Весь офис переехал за один день, и ни одна коробка не потерялась. Как вам удалось это организовать?
-- PL: Całe biuro przeprowadzone w jeden dzień i nie zginęło ani jedno pudło. Jak Państwo to zorganizowali?
+- PL: Całe biuro przeprowadziło się w jeden dzień i nie zginęło ani jedno pudło. Jak Państwo to zorganizowali?
 
 **Instead of.** Thanks, everything was fine.
 
@@ -1603,6 +1689,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Instead of.** You're so thorough! By the way, could you approve our form today?
 
+Cases: E1450.
+
 **Sources.** Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: anecdote 1. Also called: Search others for their virtues.
 
 > If, instead, we try to search their character for what we like about them, we’ll like them more; and, as a result, they’ll like us more.
@@ -1631,11 +1719,13 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 **Say.**
 - EN: Your driver, Mr Lis, came back on Friday at 7 pm with the missing table, and the wedding started on time. I'd like you to know that as his manager.
 - RU: Ваш водитель Андрей Лис вернулся в пятницу в семь вечера с недостающим столом, и свадьба началась вовремя. Хочу, чтобы вы как руководитель об этом знали.
-- PL: Państwa kierowca, Pan Lis, wrócił w piątek o 19 z brakującym stołem i wesele zaczęło się punktualnie. Chcę, żeby wiedział Pan o tym jako jego przełożony.
+- PL: Państwa kierowca, pan Lis, wrócił w piątek o 19 z brakującym stołem i wesele zaczęło się punktualnie. Chcę, żeby wiedział Pan o tym jako jego przełożony.
 
 **Instead of.** If you help me with this refund, I'll write something nice to your boss.
 
 **Where the sources differ.** Yes! 50 Scientifically Proven Ways to Be Persuasive advises praising a support agent before the hardest part of the request, because recognition is returned; our style keeps praise unconditional, so it doesn't stand next to the ask as a trade.
+
+See also T11.049. Cases: E0014, E0010, E1210, E0576.
 
 **Sources.** Business Writing with Heart; Setting the Table; Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: assertion 2, first-hand 1. Also called: catching people doing things right.
 
@@ -1660,10 +1750,12 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Say.**
 - EN: As you suggested on Tuesday, we split the delivery into two parts: the first on 12 October, the second on 26 October. That saves the opening date.
-- RU: Как вы предложили во вторник, делим поставку на две части: первая 12 октября, вторая 26 октября. Это спасает дату открытия.
+- RU: Как вы предложили во вторник, делим поставку на две части: первая 12 октября, вторая 26 октября. Благодаря этому открытие не придётся переносить.
 - PL: Tak jak zaproponował Pan we wtorek, dzielimy dostawę na dwie części: pierwsza 12 października, druga 26 października. To ratuje termin otwarcia.
 
 **Instead of.** I finally managed to convince Mr. Brown to split the delivery.
+
+See also T08.066. Cases: E0303, E1000, E0275.
 
 **Sources.** Getting Past No; Getting to Yes; Pre-Suasion. Evidence: anecdote 1, assertion 1, research 1.
 
@@ -1687,9 +1779,11 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 **Say.**
 - EN: For your conversation with the owner, in two sentences: a new boiler costs 9,000 and the last three repairs came to 5,200. With an order by the end of May it can be fitted before the heating season.
 - RU: Для разговора с владельцем, в двух фразах: новый котёл стоит 9000, а три последних ремонта обошлись в 5200. При заказе до конца мая его успеют поставить до отопительного сезона.
-- PL: Do rozmowy z właścicielem, w dwóch zdaniach: nowy kocioł kosztuje 9000 zł, a trzy ostatnie naprawy 5200 zł. Przy zamówieniu do końca maja montaż zdąży się przed sezonem grzewczym.
+- PL: Do rozmowy z właścicielem, w dwóch zdaniach: nowy kocioł kosztuje 9000 zł, a trzy ostatnie naprawy kosztowały razem 5200 zł. Przy zamówieniu do końca maja można go zamontować jeszcze przed sezonem grzewczym.
 
 **Instead of.** Please make it clear to the owner that this can't go on like this.
+
+**The main entry for this idea is T08.066.**
 
 **Sources.** Think Fast, Talk Smart (podcast). Evidence: research 1. Also called: social currency.
 
@@ -1763,10 +1857,12 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Say.**
 - EN: Ewa is warm with clients, and she knows her numbers: she took over 60 accounts and cut the unpaid invoices by half in one year.
-- RU: Ева внимательна к клиентам и отлично знает цифры: она приняла 60 клиентов и за год вдвое сократила число неоплаченных счетов.
-- PL: Pani Ewa jest serdeczna wobec klientów i świetnie zna liczby: przejęła 60 klientów i w ciągu roku zmniejszyła o połowę liczbę niezapłaconych faktur.
+- RU: Ева внимательна к клиентам и отлично разбирается в цифрах: она взяла на себя 60 клиентов и за год вдвое сократила число неоплаченных счетов.
+- PL: Pani Ewa jest serdeczna wobec klientów i świetnie radzi sobie z liczbami: przejęła obsługę 60 klientów i w ciągu roku zmniejszyła o połowę liczbę niezapłaconych faktur.
 
 **Instead of.** Ewa is a lovely, helpful person and a ray of sunshine in the office.
+
+Cases: E0450.
 
 **Sources.** Magic Words. Evidence: research 1. Also called: warmth and competence.
 
@@ -1796,6 +1892,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Instead of.** Our system is excellent and everyone will love it.
 
+Cases: E0727.
+
 **Sources.** Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: first-hand 1. Also called: social proof / testimonials.
 
 > After all, it wasn’t just me telling them how great the training department was. I now had the written testimonials of two hundred staff saying so as well.
@@ -1823,6 +1921,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 - PL: Pani Julia z recepcji o północy znalazła nam lekarza i tego nie zapomnimy. Pokój był idealnie czysty, natomiast przy śniadaniu dwa razy poproszono nas o zwolnienie stolika i czuliśmy się jak intruzi.
 
 **Instead of.** Everything was fine, but the service could be better.
+
+Cases: E1056, E0999, E1060.
 
 **Sources.** Setting the Table (2). Evidence: first-hand 2. Also called: service vs hospitality, monologue vs dialogue.
 
@@ -1852,6 +1952,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Instead of.** Absolutely amazing, delightful service!!!
 
+Cases: E1646.
+
 **Sources.** Magic Words. Evidence: research 1. Also called: hedonic vs utilitarian, emotionality vs positivity.
 
 > In fact, such emotional language often backfires because it violates people’s expectations around what they are looking for. So much so that it may even lower trust in what was said and the person who said it.
@@ -1874,7 +1976,7 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 **Say.**
 - EN: Tomasz is reserved at first and says little in large meetings. Once he knows the team, he is the one people go to with a hard question.
 - RU: Томаш поначалу сдержан и на больших встречах говорит мало. Когда он узнаёт команду поближе, со сложным вопросом идут именно к нему.
-- PL: Pan Tomasz jest na początku powściągliwy i na dużych spotkaniach mówi niewiele. Kiedy pozna zespół, to do niego idzie się z trudnym pytaniem.
+- PL: Pan Tomasz jest na początku powściągliwy i na dużych spotkaniach mówi niewiele. Kiedy jednak pozna zespół, to właśnie do niego wszyscy przychodzą z trudnymi pytaniami.
 
 **Instead of.** Tomasz displays a low communication level but high team compatibility.
 
@@ -1905,10 +2007,12 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Say.**
 - EN: In the autumn you moved the whole archive in ten days, also without a manual. I'm still counting on you for this one: what do you need this week?
-- RU: Осенью вы за десять дней перевезли весь архив, и тоже без инструкции. Я по-прежнему рассчитываю на вас: что вам нужно на этой неделе?
-- PL: Jesienią w dziesięć dni przeniosła Pani całe archiwum, też bez instrukcji. Nadal na Panią liczę: czego Pani potrzebuje w tym tygodniu?
+- RU: Осенью вы за десять дней перевезли весь архив, и тоже без инструкции. Я и в этот раз рассчитываю на вас: что вам нужно на этой неделе?
+- PL: Jesienią w dziesięć dni przeniosła Pani całe archiwum, też bez instrukcji. Tym razem również na Panią liczę: czego Pani potrzebuje w tym tygodniu?
 
 **Instead of.** Come on, chin up, you'll manage somehow!
+
+See also T11.068. Cases: E0771.
 
 **Sources.** Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: assertion 1.
 
@@ -1936,6 +2040,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Instead of.** Don't worry, you can do it! I believe in you!
 
+See also T11.067, T12.062.
+
 **Sources.** Exactly What to Say (YouTube). Evidence: assertion 1.
 
 > encouragement will not outperform a belief
@@ -1961,6 +2067,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 - PL: Dobrze to znam: mnie ten system też potrafi zaskoczyć pod koniec miesiąca. Jeśli Pani chce, we wtorek zamkniemy czerwiec razem.
 
 **Instead of.** You just have to follow the manual step by step, then it's quite simple.
+
+Cases: E1311.
 
 **Sources.** Thank You for Arguing (4th ed.). Evidence: anecdote 1.
 
@@ -1989,6 +2097,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 - PL: Już dziś mogę powiedzieć, że wszystkie umowy obowiązują do grudnia. Plan na przyszły rok właśnie powstaje, napiszę o nim 15 października.
 
 **Instead of.** We have no idea yet what will happen, and I can't discuss it anyway.
+
+See also T04.064, T09.035. Cases: E0060, E0057, E0510.
 
 **Sources.** Business Writing with Heart. Evidence: assertion 1.
 
@@ -2045,10 +2155,12 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Say.**
 - EN: Thank you, I've read your comments on the report. I want to answer them properly, so I'll check the figures first and write to you by Thursday noon.
-- RU: Спасибо, ваши замечания к отчёту у меня. Хочу ответить по существу, поэтому сначала проверю цифры и напишу вам до полудня четверга.
-- PL: Dziękuję, mam Pana uwagi do raportu. Chcę odpowiedzieć rzetelnie, więc najpierw sprawdzę liczby i napiszę najpóźniej w czwartek w południe.
+- RU: Спасибо за замечания к отчёту. Хочу ответить по существу, поэтому сначала проверю цифры и напишу вам до полудня четверга.
+- PL: Dziękuję za uwagi do raportu. Chcę odpowiedzieć rzetelnie, więc najpierw sprawdzę liczby i napiszę najpóźniej w czwartek w południe.
 
 **Instead of.** Well, your own brief wasn't exactly clear either.
+
+See also T09.001, T11.073. Contradictions: R23 in RECONCILIATION.md. Cases: E0180, E0260.
 
 **Sources.** Difficult Conversations (2); Getting Past No; Living Nonviolent Communication; The Next Conversation; Crucial Conversations. Evidence: first-hand 4, assertion 1, anecdote 1. Also called: take a time-out, recover (CURE), the pause.
 
@@ -2071,10 +2183,12 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Say.**
 - EN: Thank you for telling me that the report was hard to follow. Which part made you stop, and what did you need to find there?
-- RU: Спасибо, что сказали: отчёт читается тяжело. На каком месте вы остановились и что вам нужно было там найти?
+- RU: Спасибо, что написали, что отчёт тяжело читать. На каком месте вы остановились и что вам нужно было там найти?
 - PL: Dziękuję za informację, że raport trudno się czyta. W którym miejscu się Pan zatrzymał i czego Pan tam szukał?
 
 **Instead of.** I'm surprised, because everyone else found the report perfectly clear.
+
+See also T04.078, T11.072.
 
 **Sources.** Think Fast, Talk Smart (podcast). Evidence: first-hand 1. Also called: agency of the receiver.
 
@@ -2098,9 +2212,11 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 **Say.**
 - EN: Two questions about the draft: what is missing that the board will ask about, and which paragraph could go?
 - RU: Два вопроса по черновику: чего в нём не хватает для совета директоров и какой абзац можно убрать?
-- PL: Dwa pytania o szkic: czego zabraknie w nim zarządowi i który akapit można usunąć?
+- PL: Dwa pytania dotyczące szkicu: czego będzie w nim brakowało zarządowi i który akapit można usunąć?
 
 **Instead of.** Would love your feedback!
+
+See also T04.021, T05.115. Cases: E1177.
 
 **Sources.** HBR Guide to Better Business Writing; Пиши, сокращай 2025; Talking from 9 to 5. Evidence: first-hand 1, assertion 1, anecdote 1.
 
@@ -2152,9 +2268,11 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 **Say.**
 - EN: I suggest Thursday the 12th at 6 pm at our office, because everyone who decides is in town that day. Does that work for you? Friday would also be possible.
 - RU: Предлагаю четверг, 12-е, 18:00, у нас в офисе: в этот день в городе все, кто принимает решение. Вам подходит? Можно и в пятницу.
-- PL: Proponuję czwartek 12., godz. 18, u nas w biurze: tego dnia są w mieście wszyscy, którzy podejmują decyzję. Czy to Pani odpowiada? Możliwy jest też piątek.
+- PL: Proponuję czwartek, dwunastego, o 18:00, u nas w biurze: tego dnia są w mieście wszyscy, którzy podejmują decyzję. Czy to Pani odpowiada? Możliwy jest też piątek.
 
 **Instead of.** So what do you think we should do? I'm open to anything.
+
+**The main entry for this idea is T05.099.**
 
 **Sources.** Think Fast, Talk Smart (podcast); Pre-Suasion. Evidence: first-hand 1, research 1. Also called: unitary assessment, satisficing, avoiding responsibility.
 
@@ -2179,10 +2297,12 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 
 **Say.**
 - EN: Could you help Marta with the invoices this week, until Thursday? If something of yours has to wait, tell me what and I'll move it.
-- RU: Сможете на этой неделе, до четверга, помочь Марте со счетами? Если из-за этого что-то ваше придется отложить, напишите что, сроки передвинем.
+- RU: Сможете на этой неделе, до четверга, помочь Марте со счетами? Если из-за этого что-то ваше придётся отложить, напишите, что именно, и я передвину срок.
 - PL: Czy może Pani w tym tygodniu, do czwartku, pomóc Marcie przy fakturach? Jeśli coś będzie musiało przez to poczekać, proszę dać znać co, a zmienię termin.
 
 **Instead of.** What would you think about maybe helping Marta a bit?
+
+Cases: E1166, E1173, E1105, E0761, E0800.
 
 **Sources.** Talking from 9 to 5 (2). Evidence: anecdote 2. Also called: indirectness.
 
@@ -2204,11 +2324,13 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 - The client asks why he should believe our new date after the last one slipped.
 
 **Say.**
-- EN: Thank you for raising the cost, it is the main question here. The quote covers the whole roof, and I've attached two others for comparison.
-- RU: Спасибо, что спросили о цене: это здесь главный вопрос. Смета покрывает всю крышу, для сравнения прикладываю ещё две.
+- EN: Thank you for raising the cost; it is the main question here. The quote covers the whole roof, and I've attached two others for comparison.
+- RU: Спасибо, что спросили о цене: это здесь главный вопрос. В смету входит вся крыша, для сравнения прикладываю ещё две.
 - PL: Dziękuję za pytanie o koszt, to tutaj najważniejsza sprawa. Wycena obejmuje cały dach, a do porównania załączam dwie inne.
 
 **Instead of.** If you knew what a roof costs, you wouldn't be asking.
+
+Cases: E1337.
 
 **Sources.** Thank You for Arguing (4th ed.). Evidence: anecdote 1. Also called: decorum.
 
@@ -2237,6 +2359,8 @@ The other choice is whether to write at all. Comments on a piece of work can be 
 - PL: Dziękuję za wiadomość. Poprawiona faktura jest w załączniku, a raport prześlę w czwartek.
 
 **Instead of.** As for your remark about my speed, I find it quite unfair.
+
+**The main entry for this idea is T09.151.**
 
 **Sources.** Letters to His Son (letters on suaviter in modo); The Next Conversation; Words That Work. Evidence: assertion 2, first-hand 1. Also called: Stop attending every argument you're invited to.
 

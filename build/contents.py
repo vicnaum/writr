@@ -30,6 +30,11 @@ tags = lambda r: r.get("moments") or ([r["moment"]] if r.get("moment") else [])
 flat = lambda t: re.sub(r"\s*\n\s*", " / ", (t or "").strip())
 short = lambda t, n: t if len(t) <= n else t[:n].rsplit(" ", 1)[0] + " ..."
 RULES = rules()
+cj = ROOT / "data/canon/canon.json"
+CANON = [e for e in json.loads(cj.read_text(encoding="utf-8")) if not e.get("same_as")] if cj.exists() else []
+kj = ROOT / "data/cases/cases.json"
+CASES = [c for c in json.loads(kj.read_text(encoding="utf-8")) if c["grade"] != "C"] if kj.exists() else []
+TIER = {"core": 0, "standard": 1, "niche": 2}
 cited = collections.Counter(i for r in RULES for i in r["cites"])
 
 # every located entry -> its chapter
@@ -94,12 +99,21 @@ for t, name in NAMES.items():
     f = [f"# {t}: {name}", "", f"{len(P)} principles, {len(L)} lines, {len(E)} examples. Full entry: `python3 scripts/search.py P0123`. "
          f"More: `uv run scripts/search.py \"the situation\" --moment {t}`", ""]
     f += ["## Rules (read these first)", ""] + [f"- **{r['id']}** {short(re.sub(r'^[0-9]+[.] ', '', r['text']), 170)} - `{r['file']}` lines {r['l0']}-{r['l1']}" for r in R] + [""]
+    K = sorted((e for e in CANON if t in e["moments"]), key=lambda e: (TIER[e["tier"]], e["moments"].index(t), -len(e["members"])))
+    core = [e for e in K if e["moments"].index(t) < 2]
+    f += [f"## Canon ({len(K)} entries touch this situation; the most important)", ""]
+    f += [f"- **{e['id']}** {e['title']}{' (core)' if e['tier'] == 'core' else ''}: {short(e['claim'], 190)}" for e in core[:24]] + [""]
+    own = {e["id"] for e in core}
+    X = sorted((c for c in CASES if any(i in own for i in c["entries"])), key=lambda c: (c["grade"], min(k for k, i in enumerate(c["entries"]) if i in own)))
+    if X:
+        f += ["## Cases", ""] + [f"- {c['id']} {c['title']} ({c['grade']}): {short(c['move'], 170)} - `{c['file']}` lines {c['l0']}-{c['l1']}" for c in X[:12]] + [""]
     f += ["## Where in the books", ""]
     for _, stem, b, c in top[:12]:
         mine = [r for r in c["p"] if t in tags(r)]
         f.append(f"- *{b['title']}*, {c['title'] or 'whole text'}: {spot(stem, c)}" + (f"\n  - {short(mine[0]['claim'], 170)} ({mine[0]['id']}, line {loc[mine[0]['id']][1]})" if mine else ""))
-    f += ["", "## Examples", ""] + [f"- {r['id']} ({r['kind']}; {r['title']}) {short(r['situation'], 170)} Lesson: {short(r['lesson'], 170)}" for r in E[:14]]
-    f += ["", "## Principles", ""] + [f"- {r['id']} ({r['title']}) {r['claim']}" for r in P[:30]]
+    f += ["", "## Short examples", ""] + [f"- {r['id']} ({r['kind']}; {r['title']}) {short(r['situation'], 170)} Lesson: {short(r['lesson'], 170)}" for r in E[:14]]
+    if not K:
+        f += ["", "## Principles", ""] + [f"- {r['id']} ({r['title']}) {r['claim']}" for r in P[:30]]
     f += ["", "## Lines"]
     for lang, label in (("en", "English"), ("ru", "Russian"), ("pl", "Polish")):
         X = sorted((r for r in L if r["lang"] == lang and not r["line"].startswith("[long")), key=lambda r: (r["avoid"], -cited[r["id"]], r["line_src"] != "v", len(r["line"])))
@@ -131,6 +145,10 @@ for stem, b in books.items():
     "Made by `build/contents.py`. Two ways in: by **situation** (what you're writing) or by **book**. Every situation page lists the rules, the exact",
     "book chapters with line numbers, examples and ready lines. Search (`scripts/search.py`) finds things by meaning; this map shows what there is.", "",
     "Line numbers point into `data/books/`, the private book layer. Without it the pages still show rules, principles, examples and lines.", "",
+    "## By topic: the canon", "", "| Topic | Entries | Core | File | Cases |", "|---|---|---|---|---|",
+    *[f"| {p.stem[:3]} {p.read_text(encoding='utf-8').splitlines()[0][6:]} | {sum(e['topic'] == p.stem[:3] for e in CANON)} | {sum(e['topic'] == p.stem[:3] and e['tier'] == 'core' for e in CANON)} "
+      f"| `data/canon/{p.name}` | " + (f"`data/cases/{p.stem[:3]}.md` |" if (ROOT / f"data/cases/{p.stem[:3]}.md").exists() else "- |") for p in sorted((ROOT / "data/canon").glob("T??-*.md"))], "",
+    "Contradictions between the authors and how to choose: `data/canon/RECONCILIATION.md`.", "",
     "## By situation", "", "| Label | What it is | Chapters | Best book chapters |", "|---|---|---|---|", *sit_rows, "",
     "## By book", "", "| Text | Author | Chapters | Entries | Good for |", "|---|---|---|---|---|", *book_rows]) + "\n", encoding="utf-8")
 placed = sum(len(c["p"]) + len(c["l"]) + len(c["e"]) for b in books.values() for c in b["ch"])

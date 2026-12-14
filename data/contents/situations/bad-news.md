@@ -14,6 +14,48 @@
 - **10.1** Give the verdict in one plain sentence, in the subject or right beside the first kind word. Praise on its own is taken as the verdict and the changes as optional: a ... - `chapters/10-feedback.md` lines 10-14
 - **01.7** If the moment is awkward, say so in one line. A weekend, their holiday, a long silence: name it, say whether it can wait, go on. Only what is true, and only once. ... - `chapters/01-opening.md` lines 38-40
 
+## Canon (167 entries touch this situation; the most important)
+
+- **T10.037** Say the hard fact once, in its plain word (core): Say the unpleasant fact once, in its ordinary word: closure, delay, layoffs, 'it smells of sewage'. No hints, no euphemism, no official formula. Put the kindness into the sentences around ...
+- **T05.136** Name your weak point first, then answer that fear (core): State the drawback, the higher price or the gap yourself, early, with the real figure. Follow it at once with a strength that answers exactly the worry it raises.
+- **T10.039** Say their hardest reproach before they do (core): When the reader has reason to be angry or against it, name the one or two truest things they may be thinking yourself, in plain words without 'but'. Then give the news or the direct answer.
+- **T10.038** Don't wrap bad news or a hard ask in cheer (core): If the news or the ask is unwelcome, say so in a calm, neutral tone, in the first lines and in the subject. Never present it as great news, a chance or a service improvement, and never use ...
+- **T10.015** After every 'sorry', the help and its date (core): Regret alone is not enough. Right after 'sorry' or 'unfortunately' say what is already arranged, who does it and by when. The past gets one sentence, the plan gets the rest.
+- **T10.036** Bad news in the first lines, in one sentence (core): Put the bad news in the first lines, in one clear sentence of its own. Then come the factual reason, what it means for them and one sincere warm line. Heavy news gets its own message.
+- **T10.001** Warn before the day, with a proposal beside it (core): Write as soon as you see that something won't work out, not on the due day: what is late or missing, the new date, what you propose. Early warning is the real care; remorse afterwards is ...
+- **T13.116** Soften the frame, leave the fact exact (core): Be fully kind and fully truthful at once. A message can be respectful and still be hard to read, so don't delete the hard point because it may cause discomfort.
+- **T09.024** Give one true reason, then stop (core): A no needs a reason, and one is enough. Find the intention behind all your reasons, put it in one honest sentence and leave the rest out.
+- **T13.089** Rebuild officialese into who does what, when (core): Don't swap one office phrase for another. Go back to the plain thought and write it with a verb: who does what, by when, and why it helps the reader.
+- **T10.005** Be the first to report your own mistake (core): Write as soon as you know, before others find out: what is wrong, what it means for them and what is already fixed.
+- **T09.025** Give the no in your own name (core): When you decided it, say that you decided it and why, and write it yourself. Don't hide behind 'policy', 'management', 'I have to', colleagues or hints.
+- **T10.031** Offer a ready remedy and let them choose (core): Put a concrete remedy into the first apology or warning and leave the decision to the person affected: one action that needs a single word, or two options you can both deliver.
+- **T11.024** Must change? Put the verdict before the praise (core): When changes are required, say so in the first line and at its real size. Praise comes after it, and only if it is true and relevant; don't wrap the point in compliments.
+- **T09.015** Say 'not now' only if later is real (core): If only the timing is wrong, say so: what fits, what stands in the way now, when you will speak again. If the answer will never be yes, don't write 'maybe later'.
+- **T02.039** When it's serious, issue first, warm line last (core): In a serious matter start directly with the issue and move your sincere warm line to the end.
+- **T06.038** Promise the sure day; 'earlier' is only a hope (core): Give one exact date that you will surely keep, with some margin. If it may be sooner, say so as a hope, not a promise.
+- **T11.044** If it hurt, reassure and resize, don't retract (core): When criticism hits harder than you meant, say what is not in question and give the remark its true size. Keep the fact: a hurt reaction doesn't prove that the message was wrong.
+- **T05.034** Asked something? Answer first, grounds last: When they asked a question, start with the answer: yes, no, a date, a price. What they can do comes next, the clause or the cause last.
+- **T10.042** Beside the bad fact, one true good one: Set one or two true, checkable good things next to the bad news: what already works, what is sound, a solution that is known, what you value about them. They stand beside the bad fact, ...
+- **T03.085** Say the result first, the history after it: When you report an event or a piece of work, the first lines say what came out of it and what it means now, with the numbers. How it came about follows as background, or stays out.
+- **T09.074** Decide, give the reason, let them dislike it: Hearing people out doesn't oblige you to do what they suggest. Credit their input, state the decision as yours with the reason, and don't ask them to agree.
+- **T10.041** No silver lining: ask how they see it: In bad news, don't cheer the reader up or steer their reaction. Give the news, your part and concrete help, show that you care, and ask how they see it.
+- **T10.048** Tell the people it touches before the announcement: Before a decision takes effect or goes out to everybody, list who it touches and write to each of them first: what is coming, when, how big it is and, above all, why.
+
+## Cases
+
+- E0092 Frank, the pressure washer and the closed warehouse (A): In a matter of safety, put the fact and the absolute rule first, for everyone including yourself, and then the safe way to do the job. Put the sincere good word last, ... - `data/cases/T02.md` lines 178-204
+- E0839 The good news at the end of page two (A): Answer the question they asked in the first line, with the date. Next, what they can do about it. Put the clause and the grounds last. - `data/cases/T05.md` lines 302-325
+- E0658 'I'm probably not your director' (A): When you miss a stated condition, say so in the first lines, and in the same sentence say what you can be instead. After that prove only the second thing. - `data/cases/T05.md` lines 1049-1072
+- E1442 Twenty percent dearer, and the wrong consolation (A): After a drawback, give the strength that is counted in the same unit: money against money, time against time. Do the sum for the reader; keep the other advantages for ... - `data/cases/T05.md` lines 1073-1096
+- E0474 Voss offers 500 to people who earn 2,000 (A): When your figure is far below what they can expect, say so before the figure, and place the reason with you, not with their work. Then the number, how long it lasts, and ... - `data/cases/T08.md` lines 271-294
+- E0461 Anna says the accusations before ABC can (A): Before you send bad news about money, list the three worst things they can say about you and put the truest in your opening, as their view. Ask what is missing, then ... - `data/cases/T08.md` lines 1014-1037
+- E0380 The award, the spending freeze and a grudging yes (A): If you grant something, write in this order: their occasion, the yes, the limits as figures, the paperwork last. Don't make them thank you for the exception. - `data/cases/T09.md` lines 563-586
+- E1249 The contractor who offers to part halfway (A): Say the shared difficulty before it becomes a quarrel, confirm their goal, and offer to part together with what makes it painless: the money, a successor, another way. ... - `data/cases/T09.md` lines 1262-1285
+- E0603 Nikita's translation and the 11,000 rouble question (A): Write on the day you begin to doubt, not on the due day. Report the problem with the solution already arranged, and leave the reader one small decision. - `data/cases/T10.md` lines 5-28
+- E1289 The volcano that erupted in the wrong state (A): Report your error yourself, with the finished correction attached. In writing say what is wrong in the first line, and drop the drama. - `data/cases/T10.md` lines 29-52
+- E0054 Clare didn't get the promotion, Andrew explains (A): Split the complaint into what you decided and how you did it. State their view in their strength, confirm the decision in one sentence, and apologise only for the how, ... - `data/cases/T10.md` lines 222-245
+- E1586 Two million views, and a text at night (A): Write the same day, admit the part you did mean, say what you didn't mean and are sorry for, and put a remedy that costs you something into their hands, to be triggered ... - `data/cases/T10.md` lines 270-293
+
 ## Where in the books
 
 - *Business Writing with Heart*, 11 - Share Bad News Without Fostering Bad Feelings: `data/books/business-writing-with-heart.md` lines 2958-3171
@@ -41,7 +83,7 @@
 - *Words That Work*, VII - Corporate Case Studies: `data/books/words-that-work.md` lines 3104-3553
   - Silence in a dispute is read as an admission of guilt. (P3461, line 3136)
 
-## Examples
+## Short examples
 
 - E0177 (story; Crucial Conversations) A product owner invites experts to 'discuss new product features', gets a near consensus, then checks research, finance and tests and emails the group a different final ... Lesson: The decision process was fine; the missing sentence in the invitation caused the anger. Say who decides when you ask for input.
 - E0037 (before-after; Business Writing with Heart) An employee tells professional contacts that he or she is leaving after a disagreement or a change of boss. Lesson: Same news. The sarcastic version makes readers wonder whether the boss was right; the neutral one gives fact, value and reason with no one attacked.
@@ -57,39 +99,6 @@
 - E0683 (before-after; On Writing Well (30th anniversary ed.)) An airline pilot tells passengers about the weather. Lesson: The plain sentence feels too simple to the professional, but it is the one people understand.
 - E0684 (before-after; On Writing Well (30th anniversary ed.)) A flight attendant explains the oxygen mask in case the plane runs out of air. Lesson: Wrapping a risk in vague formality makes people more anxious, not less. Name the event simply. The 'after' is the narrator's plain wording.
 - E0685 (before-after; On Writing Well (30th anniversary ed.)) Companies announce job cuts, a plant shutdown and bankruptcy in official statements. Lesson: A euphemism does not soften bad news, it shows that the sender is hiding it. Use the ordinary name of the thing.
-
-## Principles
-
-- P1586 (Новые правила деловой переписки) When you are going to miss something, replace the apology with an alternative plan.
-- P3665 (Writing for Busy Readers) Do not write vaguely to hide something uncomfortable, because unclear writing can signal exactly that.
-- P0086 (Business Writing with Heart) 'I am sorry' can express care without accepting responsibility.
-- P0087 (Business Writing with Heart) You can apologise for how something was done while standing firmly by the decision itself.
-- P0450 (Difficult Conversations) In bad news, show that you understand their view and say in the same breath that the decision is final.
-- P0512 (Difficult Conversations) Do not try to make the other person say your bad news for you.
-- P1377 (The Next Conversation) Give the reason for a decision the other side will not like, and let them dislike it.
-- P1445 (The Next Conversation) Skip small talk before bad news and say at once what kind of message this is.
-- P1552 (Новые правила деловой переписки) If the news is bad, say so at the very start instead of dressing it as good news.
-- P1587 (Новые правила деловой переписки) Warn about a slipping deadline early, not on the day it is due.
-- P1750 (On Writing Well (30th anniversary ed.)) Do not hide a mistake or bad news behind official euphemism.
-- P2217 (The Power of a Positive No) Deliver bad news with the decision, the factual basis for it, and sincere recognition of the person.
-- P2271 (The Power of a Positive No) Show understanding of their disappointment without taking responsibility for removing it.
-- P4361 (Живой как жизнь) Officialese works as a smoke screen, so a message full of it makes the reader suspect that something is being hidden.
-- P0405 (Crucial Conversations) Soft, well-formed criticism can hurt as much as a crude insult, so do not read a hurt reaction as proof that the message was wrong.
-- P2337 (Pre-Suasion) Never state a worrying consequence without a clear, available step that deals with it.
-- P2812 (Talking from 9 to 5) 'I'm sorry' can mean regret about what happened to the other person without accepting blame, but only if it cannot be read as an admission.
-- P0096 (Business Writing with Heart) If you promise an update on a certain day, send it, even if only to say there is nothing new.
-- P0099 (Business Writing with Heart) Turn someone down with thanks, a short account of the process, the decision, and good wishes, without judging them in either direction.
-- P0286 (Crucial Accountability (3rd ed.)) If you have already decided, say so; do not stage a consultation.
-- P0377 (Crucial Conversations) Do not choose between blunt and silent, and do not sugarcoat: the reader must finish the message knowing your real opinion and still feeling respected.
-- P0437 (Difficult Conversations) When you have to say no, do not let discomfort about your own image make you hint at a reconsideration that will not happen.
-- P0496 (Difficult Conversations) Prepare for the hardest reply before you send.
-- P0637 (Exactly What to Say) The word 'but' cancels what came before it, so avoid it after praise and put the part you want remembered after it.
-- P0994 (HBR Guide to Better Business Writing) Put a refusal between genuine positive elements: good note, reason, what you can do.
-- P0996 (HBR Guide to Better Business Writing) Do not overexplain a no or bad news.
-- P1033 (Деловая переписка (Telegram)) Real care in trouble is an early warning with a proposed solution, not remorse.
-- P1053 (Деловая переписка (Telegram)) Do not cushion remarks with 'we liked everything, but...'; say at once that there are remarks or that the work needs discussing.
-- P1105 (Living Nonviolent Communication) When you cancel or refuse, do not pile up reasons: a long justification is heard as an attack.
-- P1909 (Текст по полочкам; Пиши, сокращай 2025 (pictures)) Do not shrink a problem to sound nice: say plainly that there are remarks, from whom, and by when they matter.
 
 ## Lines
 

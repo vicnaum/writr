@@ -14,6 +14,48 @@
 - **09.10** Justified complaint: verdict, what's done, date, fallback, prevention. They want "you're right" before anything else. (Ilyakhov; *Деловая переписка* channel)  Say ... - `chapters/09-bad-news-own-mistakes.md` lines 35-36
 - **09.3** Put the bad fact in the first two lines, in its ordinary word. Vague or official wording makes people suspect that something is hidden. (Fisher, Ilyakhov, Zinsser, ... - `chapters/09-bad-news-own-mistakes.md` lines 21-22
 
+## Canon (86 entries touch this situation; the most important)
+
+- **T10.017** Cut the 'but', the excuses and every self-defence (core): An apology is one clean sentence. Leave out 'but', 'we were busy', 'it was beyond our control', the other person's share of the blame, and every line whose only job is to make you look ...
+- **T07.020** Name your own part in one exact line (core): Before you complain, look for what you did or failed to do that helped the problem along. If you find a real part, name it in one specific line, then name theirs just as exactly and go on ...
+- **T09.154** Accused? Admit the true part, correct the rest with facts (core): Say 'yes' to exactly the part that is true, in your own neutral words and at its true size. Answer the part that isn't with a fact and a date. Then say what you will do.
+- **T10.002** Your clear mistake, no dispute: own it once (core): When the mistake is yours, the reader trusts you and nothing is in dispute, say so once in the first line, with 'I' or 'we' as the doer and without 'but'. The repair and its date come right ...
+- **T10.005** Be the first to report your own mistake (core): Write as soon as you know, before others find out: what is wrong, what it means for them and what is already fixed.
+- **T10.014** Say sorry once, for the concrete thing (core): Use the actual words of apology, once, in your own plain words, and name what happened to this reader. No formula and no second 'sorry'.
+- **T10.016** Apologise for your act, never for their feelings (core): Make the event or your own act the subject of the apology. 'I'm sorry you feel that way' and 'sorry if you were offended' are not apologies.
+- **T10.031** Offer a ready remedy and let them choose (core): Put a concrete remedy into the first apology or warning and leave the decision to the person affected: one action that needs a single word, or two options you can both deliver.
+- **T10.003** Money, damage or dispute: the repair, not the guilt (core): Where your words can be used against you, put only facts and the repair in writing: no statement of fault and no self-justification. Keep the fuller apology for a call, after the damage is ...
+- **T13.074** Say who does what, above all yourself (core): Make the doer the subject: 'we have decided', not 'it has been decided'. Own your decisions, checks and bad news with 'I' and 'we', also in official letters.
+- **T10.039** Say their hardest reproach before they do (core): When the reader has reason to be angry or against it, name the one or two truest things they may be thinking yourself, in plain words without 'but'. Then give the news or the direct answer.
+- **T10.015** After every 'sorry', the help and its date (core): Regret alone is not enough. Right after 'sorry' or 'unfortunately' say what is already arranged, who does it and by when. The past gets one sentence, the plan gets the rest.
+- **T10.066** Justified complaint: you're right, fix, date, sorry (core): Answer a justified complaint in a fixed order: we checked and you are right, what is already done, when the result arrives, what prevents a repeat, with one short sorry.
+- **T13.120** Keep 'sorry' for real faults and real trouble (core): Delete apologies for asking, following up or being away for long. Put specific thanks in their place, or nothing. Keep 'sorry' for a real fault, a real inconvenience and real sympathy.
+- **T10.001** Warn before the day, with a proposal beside it (core): Write as soon as you see that something won't work out, not on the due day: what is late or missing, the new date, what you propose. Early warning is the real care; remorse afterwards is ...
+- **T10.004** Regret the effect, leave the cause open (core): You can be sorry about what happened to somebody without saying that it was your fault. Tie the regret to their situation, and leave the cause open or name only your own share.
+- **T10.018** Their loss first, your reasons and intentions last: First name what it cost them and what you are doing about it. How it happened and what you meant come afterwards, in one line, if at all. Never stop at 'I didn't mean it'.
+- **T07.004** Never said it clearly? Admit that, then ask: Before you complain, check that you have ever clearly asked. If you only hinted or stayed silent, say so in one clause and make the clear request now.
+- **T10.011** Your oversight, their help: admit it, then ask: When you need help because of your own oversight, say so in the first line and then make the request. Don't hint that the other side was late or had disappeared.
+- **T10.020** Name the harm at its full size: Don't shrink what happened to them with 'small', 'just', 'minor inconvenience', a cute word or a joke. Say what was promised, what happened and what they had to go through.
+- **T04.064** Say 'I don't know yet' and name the day: When you don't know, say so as a plain fact. Add when you will have the answer, or what you have seen in similar cases.
+- **T10.019** A full apology: mistake, cause, effect, repair: For a mistake that cost the reader something, an apology has four parts: the exact mistake, what happened without excuses, regret for the effect, and the repair. Then it asks what else is ...
+- **T10.024** Your message landed badly: send a short second one: If your earlier message was clumsy or derailed the talk, send a short second one. Name the line, say it did not help, say what you meant and return to the goal.
+- **T03.044** Don't write what both know is untrue: Remove every sentence that could turn out false or exaggerated, or that pretends the situation is other than both sides know it to be. State the real position.
+
+## Cases
+
+- E1237 A week late: "Perhaps you didn't get it?" (A): If you're late, say so in the first lines as a fact, with the date. Name the consequence the other side is entitled to, then ask for one small thing they can easily give. - `data/cases/T03.md` lines 393-416
+- E0735 The manager who wanted to explain the conflict (A): After a quarrel apologise in two lines for your tone and for nothing else, then give each person by name one task with a day, and name what you all lose otherwise. Who ... - `data/cases/T07.md` lines 471-494
+- E1339 The teenage photo in the 'Tokin' Male' shirt (A): Admit the true part in your own plain words and at its real size, close it with one sentence, and go on to a concrete thing that your readers deal with today. - `data/cases/T09.md` lines 1020-1044
+- E0180 The foreman who was called a control freak (A): Find the true sentence inside the rude message and answer only that one: what it was like for them, 'you're right', what will change. Pass over the label and the guessed ... - `data/cases/T09.md` lines 1045-1068
+- E0603 Nikita's translation and the 11,000 rouble question (A): Write on the day you begin to doubt, not on the due day. Report the problem with the solution already arranged, and leave the reader one small decision. - `data/cases/T10.md` lines 5-28
+- E1289 The volcano that erupted in the wrong state (A): Report your error yourself, with the finished correction attached. In writing say what is wrong in the first line, and drop the drama. - `data/cases/T10.md` lines 29-52
+- E1584 Ivan forgot, and Olya helps after all (A): If you need a favour because of your own lapse, say the lapse in the first line, ask openly, offer to do a part and allow a no. Then the other side can look for a way ... - `data/cases/T10.md` lines 77-100
+- E0052 Missed the meeting: Samantha's lunch, and an excuse (A): Give the true reason in one sentence, even if it's unflattering, then what you have already caught up on yourself, then what prevents a repeat. Leave out everything the ... - `data/cases/T10.md` lines 101-125
+- E0416 The brother who listened before he explained (A): Keep to the order: what it was like for them, what else there is, your regret for your part, and only then your reason, in two sentences and without 'but'. Close with ... - `data/cases/T10.md` lines 126-149
+- E0241 Jack, Michael and the chart that was 'fine' (A): When someone accuses you of a bad intention, accept the effect first and leave a pause. Then say in one or two sentences what you really thought at the time and what you ... - `data/cases/T10.md` lines 150-173
+- E0050 David calls Sharon an 'accounting Nazi' (A): Name your exact words and where you said them, call them what they were, and go through your draft for every sentence in which the injured person is the subject. If she ... - `data/cases/T10.md` lines 174-197
+- E1586 Two million views, and a text at night (A): Write the same day, admit the part you did mean, say what you didn't mean and are sorry for, and put a remedy that costs you something into their hands, to be triggered ... - `data/cases/T10.md` lines 270-293
+
 ## Where in the books
 
 - *Thank You for Arguing (4th ed.)*, 22. Recover from a Screw-Up: `data/books/thank-you-for-arguing.md` lines 5878-6065
@@ -41,7 +83,7 @@
 - *Smart Brevity*, The Next Right Thing: `data/books/smart-brevity.md` lines 573-640
   - Apologise in one clean sentence without explanations or the other person's share of the blame. (P2756, line 615)
 
-## Examples
+## Short examples
 
 - E0579 (story; Новые правила деловой переписки) The same request in a messenger: Ivan writes to Olya alone, admits he forgot and asks for help. Lesson: No blame, no pressure, an offer of help and a right to refuse made her look for a solution wider than her duty.
 - E0641 (story; Новые правила деловой переписки) The site is down because of a certificate. A manager writes to engineer Seryoga in chat, calls four times, goes to his building, and finally gets help from another ... Lesson: In a real emergency switch channel every few minutes. The best answer to a reproach is a short apology plus a better route for next time.
@@ -57,39 +99,6 @@
 - E0883 (before-after; Polish email and plain-language guides) Apology for lateness in an official situation. Lesson: Same three facts and length, but neutral words. The register changes, not the content.
 - E0888 (before-after; Polish email and plain-language guides) A student explains to a lecturer why he did not come; the university guide lists this among emails that should not be written. Lesson: The excuse takes over: private details and bragging, no apology and no proposed next step. The source gives no better version.
 - E0889 (before-after; Polish email and plain-language guides) A student writes late about missed office hours; the university guide lists this among emails that should not be written. Lesson: It puts the burden on the reader ('terminy mi nie odpowiadają') and asks for nothing concrete. The source gives no better version.
-
-## Principles
-
-- P1586 (Новые правила деловой переписки) When you are going to miss something, replace the apology with an alternative plan.
-- P3706 (Yes! 50 Scientifically Proven Ways to Be Persuasive) Own a mistake as yours and follow it immediately with a plan to put it right.
-- P0333 (Crucial Conversations) When a criticism is partly true, concede exactly that part, say what you do not know and have it checked.
-- P0349 (Crucial Conversations) Tell people yourself when you will miss a deadline or cannot keep a yes.
-- P0573 (Difficult Conversations) Admit the part that is true and keep your position on the rest, joined by 'and' rather than 'but'.
-- P0803 (Getting to Yes) Say you are sorry about what happened even when you do not accept responsibility for it.
-- P1033 (Деловая переписка (Telegram)) Real care in trouble is an early warning with a proposed solution, not remorse.
-- P1112 (Living Nonviolent Communication) When you receive a complaint, do not drown in self-blame: it takes attention from the person who complained.
-- P1413 (The Next Conversation) A real apology names what you did: not the other person's feelings, not an 'if', not your stress, not a joke.
-- P1541 (Новые правила деловой переписки) When the problem is your own oversight, admit it plainly at the start instead of implying the other side failed.
-- P1705 (Новые правила деловой переписки) Apologise once, sincerely and for the concrete thing, and let the solution do the real apologising.
-- P1972 (Пиши, сокращай 2025) When something of yours is late, do not pile up justifications: give the status, the new time, a short apology and an offer of what can be shown first.
-- P2334 (Pre-Suasion) When your side has caused a risk, inform people at once and in full, even if it costs you.
-- P2756 (Smart Brevity) Apologise in one clean sentence without explanations or the other person's share of the blame.
-- P2980 (Канон Галиева по методике Тарасова (skill tarasov)) With your own mistake: first fix it, then apologise if it fits, by voice; never confess fault in writing.
-- P3239 (Thank You for Arguing (4th ed.)) Be the first to report your own mistake.
-- P3240 (Thank You for Arguing (4th ed.)) Bring a plan together with the bad news and switch at once to the future.
-- P3249 (Thank You for Arguing (4th ed.)) Make the promise specific and strong; 'we are doing everything we can' sounds weak.
-- P3251 (Thank You for Arguing (4th ed.)) When something fails, show how you adapt rather than explaining why it failed.
-- P4150 (Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы») If the mistake is yours, admit it in the first line and then ask for help.
-- P3665 (Writing for Busy Readers) Do not write vaguely to hide something uncomfortable, because unclear writing can signal exactly that.
-- P0434 (Difficult Conversations) Ask what contributed to the problem, on both sides, instead of who is to blame.
-- P0729 (Getting Past No) Move the talk from who was wrong to what will be done next.
-- P1043 (Деловая переписка (Telegram)) Answer a complaint in this order: greeting, context, verdict ('you are right'), what is already fixed, what to do, what will prevent it, apology.
-- P1587 (Новые правила деловой переписки) Warn about a slipping deadline early, not on the day it is due.
-- P1588 (Новые правила деловой переписки) When answering a justified complaint, admit the person is right and say what was done and when the result arrives; keep the apology short and human.
-- P1750 (On Writing Well (30th anniversary ed.)) Do not hide a mistake or bad news behind official euphemism.
-- P2621 (Setting the Table) Answer a complaint graciously and within 24 hours, and settle it generously at the first contact.
-- P2817 (Talking from 9 to 5) An apology for the other person's feelings, or one repeated with justifications, makes things worse than none.
-- P2872 (Talking from 9 to 5) A face-saving apology can be quoted against you by someone outside the conversation.
 
 ## Lines
 

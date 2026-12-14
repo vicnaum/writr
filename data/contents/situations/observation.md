@@ -11,6 +11,48 @@
 - **13.12** Turn a hedge into a limit. "It is somewhat delayed" tells nothing; "two of the five windows are missing" is honest and exact. Take each hedge out: if the sentence is ... - `chapters/13-editing.md` lines 60-63
 - **10.5** Give the reason as an effect on the user, the client or the next step, not as a quality grade. "Unprofessional" can be argued with; "the client won't be able to read ... - `chapters/10-feedback.md` lines 27-30
 
+## Canon (135 entries touch this situation; the most important)
+
+- **T03.009** Cut every guess about their motives (core): Never write why they did it as if you knew. You see what they did and what it caused; the intention is your guess, and a bad effect doesn't prove a bad intention.
+- **T03.008** Swap the judgment for what happened (core): Replace every word that judges - bad, rude, unacceptable, neglect, chaos, betrayed, stole - with the event, the number or the date that made you think it. Let the reader reach the judgment.
+- **T11.020** Replace the verdict with its effect (core): Instead of 'bad', 'unprofessional' or 'I don't like it', write what the problem did: what can't happen with the work as it is, or what happened to you when you used it.
+- **T03.010** Replace 'always' and 'lately' with a count (core): 'Always', 'never', 'constantly', 'lately' and 'more often' become a number, a period or dates.
+- **T03.014** Make the thing the subject, not 'you' (core): Never join 'you' with something negative. Let the subject be the thing ('the heating has been off') or yourself with what you see ('I haven't received').
+- **T04.083** Name their concern with 'it seems', and let it stand (core): Put the other side's likely worry or priority into one neutral sentence that starts with 'It seems...' or 'It looks like...', and give them room to confirm or correct it.
+- **T03.024** Quote their exact words, with the date (core): Use the other side's own words instead of your paraphrase or your description of them, and put the plain fact next to the quote.
+- **T02.038** Open with a fact nobody can dispute (core): In a disputed or touchy matter start with the least disputable fact, stripped of every word that already holds a judgment. Then add what was agreed and one easy question.
+- **T03.035** Known facts bare, hedges only on what you don't know (core): State dates, amounts and terms as short plain statements. Keep 'I think' and 'it looks to me' for causes and for what happened on their side.
+- **T03.046** Put the agreed next to the actual (core): Describe a problem as a gap: what was expected, then what happened. Two facts, no adjectives.
+- **T03.025** Name the thing itself, not 'the issue' (core): Write 'water on the kitchen floor', not 'the issue'; 'the key doesn't turn', not 'an access problem'; 'retired', not 'is no longer available'.
+- **T04.001** State what you know, ask what you don't (core): Use a question mark only where you want to learn something. A fact, a worry, a request or a verdict you already hold is stated plainly; then ask about the one part you really don't know.
+- **T03.076** Offer a true circumstance as the way out (core): When somebody slipped or broke a rule, name an outside circumstance that really may explain it: a sign that is hard to see, a schedule that ran into the holidays. Put the plain fact and the ...
+- **T13.028** Leave out what they know or can conclude (core): Give the facts and the ask. Cut background the reader already has, the obvious step in your reasoning, and the sentence that explains what the facts already show.
+- **T01.035** Write to an equal: show, don't lecture (core): Write as if you and the reader were looking at the same thing together. Nobody is slow, negligent or below you, whatever their formal status.
+- **T03.002** Open with the gap, your worry, a question (core): Start a difficult message in three steps: what was expected and what you see, your careful reading of it, one sincere question. Then stop.
+- **T03.026** Tell a dispute in date order, oldest first: When the reader has to follow a dispute or an incident, give two to four dated facts in the order in which they happened, and only those that belong to this matter.
+- **T03.031** Attach the photo and say where to look: If a picture, screenshot, table or before-and-after pair shows the point, attach it instead of describing it. The caption gives the fact the picture can't show.
+- **T13.070** Keep the matter as the subject, sentence after sentence: The grammatical subject draws the eye. Let the thing the paragraph is about stay in that place, even if it takes a passive, and bring in less important people at the end.
+- **T03.015** Report a slip without the culprit, unless it's you: When somebody else slipped and the reader doesn't need to know who, report the event without a name: 'two orders were mixed up on Monday'. When the slip is yours, the same sentence is ...
+- **T03.042** Keep fact and opinion in separate sentences: Write what happened in one sentence and what you think of it in another, marked as yours. Give the opinion, but never mixed into the fact.
+- **T13.072** Keep one voice, one tense, marked time shifts: In an account of events stay with one 'I' or 'we' and one main tense, and mark every move in time with a date or a time word.
+- **T03.027** Show a pattern: dated cases and what joins them: Instead of characterising a pattern ('problems with maintenance', 'you go over my head'), give the clearest cases with their dates, and one line that is true for all of them.
+- **T03.039** Write 'two days after', not 'because of': Don't claim a cause you can't prove. Give the two events with their dates, say what is still unknown, and ask about the link. 'Suggests' is for what is likely, 'shows' for what is proven.
+
+## Cases
+
+- E0154 From "stole my slides" to "and I let him" (A): Replace each verb that judges with the number, the agreement or the act behind it. Then add the fact they would throw at you, in one short sentence of your own. - `data/cases/T03.md` lines 5-28
+- E0210 The chemist asks for a raise and gets a verdict (A): Never answer a request with a verdict on the whole person or year. Name the one or two results that stand in the way, what is in order, and what would change your answer. - `data/cases/T03.md` lines 53-76
+- E0537 "Ed, you have a big mouth" (A): Before you complain, ask yourself what a visitor would see the person do and what it costs in minutes or money. Write that. If you have only hinted so far, count it as ... - `data/cases/T03.md` lines 101-124
+- E0636 One verb tense, three mails, one war (A): Describe a late delivery as one event with its date, in the past tense. Use the space you save for what the delay set in motion, and ask about the next date. No side ... - `data/cases/T03.md` lines 125-148
+- E1280 The neighbour, the small boy and the uniform (A): Leave out every word that judges the person. Give day, place, what was said or done, and how you know it, in the order in which a fair reader would doubt it. Let the ... - `data/cases/T03.md` lines 271-296
+- E1329 Mrs Read's beavers dive when the ATV comes (A): To show harm, take one person the readers know and one small thing that no longer happens because of it. Let the cause be a thing, not a culprit, and put the request ... - `data/cases/T03.md` lines 297-320
+- E0436 Twenty minutes, with and without "uh" (A): Go through your facts one by one. What you know stands bare: number, day, name. What you only estimate gets one 'about', and nothing else in the message does. - `data/cases/T03.md` lines 345-368
+- E0115 Two ways to stop a cinema queue-jumper (A): Offer the innocent explanation in half a sentence, then put one hard, checkable fact behind it. Use it the first time, while you still mean it. - `data/cases/T03.md` lines 585-608
+- E0220 The guessing game about Vancouver (A): If you know the answer, don't ask. Say the concern and the facts in two sentences, then ask about the part you really don't know: how it came about and what should ... - `data/cases/T04.md` lines 5-28
+- E0456 'Are you Chris Watts?' 'No.' (A): State the checked fact and put no 'was it you?' behind it. If the answer doesn't fit, quote their own two statements next to each other and leave the explaining to them. - `data/cases/T04.md` lines 370-393
+- E0334 Four questions instead of 'you broke the law' (A): Lay out the facts with every number as points they may correct, the easy ones first. Use an impersonal form for the painful one, and say plainly what follows if the ... - `data/cases/T04.md` lines 634-657
+- E1488 The donor who said no to every project (A): After the second cool answer stop offering. Put the hesitation into one calm sentence and wait. If you can't solve it today, end with what matters to them, said in their ... - `data/cases/T04.md` lines 682-705
+
 ## Where in the books
 
 - *The Sense of Style*, Chapter 5 - Arcs of Coherence: `data/books/sense-of-style.md` lines 1253-1695
@@ -37,7 +79,7 @@
 - *Пиши, сокращай 2025*, Неопределенное: `data/books/pishi-sokrashchay-2025.md` lines 495-621
   - Replace vague words ('some time', 'many', 'certain') with the number or the name. (P1974, line 497)
 
-## Examples
+## Short examples
 
 - E0115 (before-after; Crucial Accountability (3rd ed.)) Researchers planted line cutters at a cinema queue and had a colleague object either rudely or politely, then watched whether the next person would speak up. Lesson: An assumed-innocent opening plus a fact gets the same result as a bark, and people are willing to use it.
 - E0154 (before-after; Crucial Conversations) Maria describes how a colleague took over their joint presentation. She rewrites the same event four times. Lesson: Each pass removes a judging verb and adds a checkable fact; the last adds her own part. The result is firmer, because nothing in it can be denied.
@@ -53,39 +95,6 @@
 - E0859 (before-after; Пиши, сокращай 2025) The same fact about stray animals told in a lecturing and in a neutral tone. Lesson: Remove the guess about the reader's mistake and the 'do not be surprised' warning; the number makes the point.
 - E0875 (before-after; Пиши, сокращай 2025) A caption under a photo or diagram in a work document. Lesson: Do not name what is visible; add the fact that gives it meaning.
 - E0912 (before-after; The Power of a Positive No) Katherine co-manages a volunteer organization with Tom, who keeps taking decisions without her. Lesson: Acknowledge the work, then give dated facts with no labels.
-
-## Principles
-
-- P0232 (Crucial Accountability (3rd ed.)) Describe a problem as a gap: what you expected next to what actually happened.
-- P0790 (Getting to Yes) Describe the symptoms apart from the person: facts with a count, the need, then a request for advice with options.
-- P2330 (Pre-Suasion) Whoever is most visible in an account gets seen as the cause, so watch who is the subject of your sentences.
-- P2506 (The Sense of Style) Choose the verb that puts the right person in front and the right thing at the end.
-- P0269 (Crucial Accountability (3rd ed.)) Do not rely on hints; say the point in words.
-- P1452 (Nonviolent Communication (3rd ed.)) Replace frequency words such as 'often', 'seldom', 'always' and 'never' with a count or a period.
-- P1802 (On Writing Well (30th anniversary ed.)) Let a strong fact stand without explaining its significance.
-- P2519 (The Sense of Style) When comparing two things, keep the wording and sentence shape identical and change only what differs.
-- P2579 (The Sense of Style) Do not present one incident as a pattern.
-- P2840 (Talking from 9 to 5) A statement of a problem triggers action only where it is already clear who has to act.
-- P0045 (Business Writing with Heart) Never put 'but' after a compliment; put what needs fixing in its own sentence or paragraph.
-- P0216 (Complaint-letter guides) Show that the company did not follow its own rules, contract or the law.
-- P0218 (Complaint-letter guides) Give the case number and only the evidence that directly supports the claim.
-- P0237 (Crucial Accountability (3rd ed.)) Choose the level of the message: content for a first event, pattern for repeats, relationship when trust, competence or respect is at stake.
-- P0319 (Crucial Conversations) Count before you escalate the level: once is an incident, twice may be coincidence, three times is a pattern.
-- P0341 (Crucial Conversations) Hunt for hot words: terms that look descriptive but carry a judgment.
-- P0454 (Difficult Conversations) State the impact, say that you don't know the intention, and ask about it.
-- P0523 (Difficult Conversations) Use questions to learn and statements to convey; a good message contains both.
-- P0693 (Getting Past No) Faced with a surprise demand, recap how you got here before saying yes or no.
-- P0784 (Getting to Yes) Treat your idea of their motive as a guess and ask for their explanation first.
-- P0789 (Getting to Yes) Do not blame, even when the blame is deserved.
-- P0865 (Getting to Yes) Give pointed facts as questions, not statements.
-- P1119 (Living Nonviolent Communication) Mention the past event in about five words and spend the rest of the message on what is true and needed now.
-- P1236 (Never Split the Difference) After a strong fact or question, stop writing; do not step on it with more questions.
-- P1614 (Новые правила деловой переписки) Judge the work or the action, never the person.
-- P1637 (Новые правила деловой переписки) A strong complaint is a list of observed defects, the consequence, and an open question about the solution.
-- P1664 (Новые правила деловой переписки) Do not assert things about a reader you do not know; state only what you observed, admit what you do not know, and suppose or ask.
-- P1855 (On Writing Well (30th anniversary ed.)) Call the same person or thing by the same name throughout; do not vary names to avoid repetition.
-- P2447 (The Sense of Style) When something is uncertain, qualify it: say exactly when, how much or how surely it holds, instead of hedging vaguely.
-- P2517 (The Sense of Style) Introduce a person or thing properly the first time, and use 'it', 'they' or 'the ...' only when the reader can tell at once what it refers to.
 
 ## Lines
 

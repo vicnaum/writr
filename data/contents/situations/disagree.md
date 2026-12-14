@@ -14,6 +14,48 @@
 - **05.8** Never let a half answer close the matter. Thank them for what they did answer, say that part is done, and put the open point alone on its own line with a date. If they ... - `chapters/05-deadlines-followups.md` lines 46-50
 - **06.6** One or two lines of past, the rest future. The past tense assigns blame, the future tense makes choices. After the fact, go to "what happens now, by when". Exception: a ... - `chapters/06-complaints-escalation.md` lines 33-36
 
+## Canon (199 entries touch this situation; the most important)
+
+- **T09.089** Show you understood, then keep your position (core): Before your own view or ask, put their position in one or two lines they would nod at, if possible better than they put it. Then state yours unchanged. Understanding is not agreeing.
+- **T09.090** Grant exactly what is true, then make your point (core): If something in their objection is right, accept it in the first line, and only that part. Then go straight on to what still stands or to your ask.
+- **T09.102** Give your view as yours, not as a verdict (core): Say 'I see it differently', 'I think' or 'I'm convinced', and your reason at once. Leave out 'you're wrong', 'it's obvious' and a 'we all think' the reader hasn't signed.
+- **T09.104** Argue with the result, not with taste or fairness (core): Support your objection with what happens next and to whom: the effect on the client, the cost, the reader of your message. Leave out your hours, your taste, your hurt and 'the right way'.
+- **T09.167** Park the side topic aloud, finish the first (core): When the reply brings in a new issue or a complaint about you, never let the topic change silently. Acknowledge it, say when you will deal with it, and go back to the open question.
+- **T09.128** Correct a false claim once, calmly, with proof (core): When somebody writes something untrue that matters, correct it the same day in one plain line, with the date or document that shows it. Add nothing more.
+- **T10.068** Show you understood, and let the decision stand (core): Being heard is separate from being agreed with. Name their point or what the matter does to them, fairly and in one line, and say in the same breath that the decision stands.
+- **T09.091** Agreed part first, then the open point (core): When you disagree on a part, first say outright what you do agree on, then name the one point where you differ.
+- **T09.103** Criticise the plan, not its author (core): Aim the objection at the proposal, the document or the step, never at the person. Use 'you' for the praise and drop it for the flaw.
+- **T09.115** Contradict in private, not in front of the group (core): Don't contradict someone in front of others, and don't make people name a figure or a fixed position in a group at the start. Do it one to one.
+- **T10.078** Not 'I understand': say what you understood (core): Don't claim that you understand. Prove it: name what happened to them and what it means for them, in one or two lines of your own.
+- **T13.065** Show the link: but, so, because, instead (core): Make sure the reader sees why each sentence follows the one before. If an outsider could ask 'why are you telling me this?', write the short link word, at the start and with one meaning ...
+- **T04.084** Answer the fear behind the demand (core): Treat a demand, a threat or a stubborn refusal as the sign of a worry. Name or ask for that worry, show that you take it seriously, and answer it with one concrete safeguard.
+- **T09.083** Ask what speaks against it, not for approval (core): Before a decision, ask openly what is wrong with your proposal or what you are missing. Word it so that disagreeing is the easy answer.
+- **T05.151** Say their strongest objection yourself, then answer it (core): Read your request from their chair, find the strongest reason for a no, or the worst they may think of you, say it in the first lines and answer it.
+- **T09.105** Open with the gap between two views, not with blame (core): In the first one or two lines describe the problem the way a neutral observer would: as a difference between two views. Then state your own view plainly in its own sentence.
+- **T08.077** If you can't agree on the answer, agree how to decide (core): When neither side will move, stop arguing about the result and propose a fair way to reach it: a test, an independent expert, a person you both trust, or one side proposes and the other ...
+- **T05.163** Grant the old decision, then show what changed (core): When you want somebody to change a decision or a rule, say first that it was right with what was known then. Then the new fact, then the question.
+- **T09.093** Join their view and yours with 'and', not 'but': Let both views stand at full strength: confirm what is true in theirs and add your fact, condition or limit beside it with 'and'.
+- **T03.037** Mark your reading as your reading: Offer an interpretation or a judgment as yours: 'we read clause 5 as...', 'it seems to me that this may be...'. Don't write 'it's clear', 'the fact is' or 'this is wrong'.
+- **T09.144** Describe the difference, not what's wrong with them: Don't explain a disagreement by the other side's motives, ability, inexperience or character, and don't label their position 'absurd' or 'extreme'. Say how far apart you are and what you ...
+- **T03.028** Put the facts beside your conclusion: Never send a bare conclusion. Put the two or three facts, or the one concrete experience, it rests on in front of it or right beside it.
+- **T09.098** Praise the tempting idea, then what decided against it: To oppose an attractive idea, say honestly what is good about it, or that you once favoured it yourself. Then name the one concrete fact that led you to the other conclusion.
+- **T04.094** They dig in? Their point, one fact, one question: When somebody holds on to a position, more evidence doesn't bring more acceptance. Show that you see their point, give the one fact that matters most, and ask how they take it into account ...
+
+## Cases
+
+- E0168 Brian, the boss and "the last guy" (A): Put the count first, then say what it makes you wonder, then ask whether that's right. When the real reason comes out, offer something that covers that reason at a lower ... - `data/cases/T03.md` lines 247-270
+- E0245 The new boss was afraid, not rigid (A): Ask what they fear will happen, say that you'd want to avoid that too, and offer one safeguard that makes it impossible. Don't argue about how likely it is. - `data/cases/T04.md` lines 706-729
+- E1605 Four added sentences and the same argument (A): Leave your argument as firm as it is. Say before it that you want to know how they see it, and end with one real question about their view. - `data/cases/T04.md` lines 922-945
+- E0453 Two paper copies of everything (A): Repeat the order as you understood it, ask what each part is for, then ask the one practical question that carrying it out will raise anyway. Let them change the order. - `data/cases/T04.md` lines 946-969
+- E1326 Agreeing with Bill about property rights (A): Say their principle first, agree with it honestly, and show that it protects both of you. Take your evidence from a document they have already accepted, not from your ... - `data/cases/T05.md` lines 1170-1194
+- E0300 The lawyer who could change without being wrong (A): Say what the old decision was right for, name the fact that has changed since, and ask for the new decision on that ground. The person must be able to say yes without ... - `data/cases/T05.md` lines 1243-1266
+- E0236 Cancel your weekend, says the boss on Friday (A): Answer pressure with their reason in your own words and then with the single step you can't follow, as a question. If you still differ, propose a check whose result will ... - `data/cases/T08.md` lines 608-631
+- E0301 The cabin owner who swore not to bargain (A): When they have publicly nailed themselves to a number, stop discussing it. Propose who decides and how that person is chosen, and bind yourself to the result first. - `data/cases/T08.md` lines 632-655
+- E0309 Elizabeth stops arguing with the empty budget (A): Put their reason for the no into your first sentence, as a fact you accept. Then ask for the next smaller thing that this reason doesn't exclude, and keep your real wish ... - `data/cases/T08.md` lines 656-679
+- E0529 The expert who asked if the lawyer could grasp it (A): When a question hurts, ask what is fair about it and grant exactly that in the first sentence. Then give your reason in words the slowest reader in copy can follow. - `data/cases/T09.md` lines 659-683
+- E0632 Six hours of work are no argument for a slide (A): Take your hours, your pride and your taste out of the objection. Describe the moment in which the shortened version fails: who is sitting there, what they don't ... - `data/cases/T09.md` lines 732-755
+- E0239 Jack starts again: what happened between us (A): Open an old conflict with what happened between you, say what you are worried about now, and ask for both stories. Expect a grumpy first answer and look for the concrete ... - `data/cases/T09.md` lines 756-779
+
 ## Where in the books
 
 - *Business Writing with Heart*, 13 - Disagree With Discretion, Not Destruction: `data/books/business-writing-with-heart.md` lines 3500-3686
@@ -41,7 +83,7 @@
 - *Crucial Conversations*, 8 - STATE MY PATH: `data/books/crucial-conversations.md` lines 2253-2606
   - Do not pile on: share one considered concern, not the whole stock of grievances collected while you stayed silent. (P0383, line 2409)
 
-## Examples
+## Short examples
 
 - E0071 (before-after; Business Writing with Heart) Recruiter Kelly disagrees with one part of her colleague Donald's plan to invite employees on campus trips directly. Lesson: Same objection, but framed as what makes his plan succeed, with the worry as 'I', a concrete helpful idea and no reminder of an old failure.
 - E0073 (before-after; Business Writing with Heart) Kelly must put all four objections in writing. 'Before' is her private first reaction, 'after' is what she sends. Lesson: Each raw reaction becomes credit, fact or evidence, and a specific alternative; the substance stays as firm as the first thought.
@@ -57,39 +99,6 @@
 - E1287 (before-after; Thank You for Arguing (4th ed.)) Annie phones her old college roommate in Ohio to change her vote. The roommate keeps saying that she does not want higher taxes. Lesson: Begin on the concern they keep repeating, agree with what is true in it, and ask for one small favour instead of a change of mind.
 - E1295 (before-after; Thank You for Arguing (4th ed.)) Two siblings quarrel about fancy language while they need to decide about their mother's insurance. Lesson: Drop the label and go to the question that has to be decided.
 - E1303 (before-after; Thank You for Arguing (4th ed.)) A politician raises the rising cost of elderly care; another replies. Lesson: Same value, but the good version names it without an accusation and ends with a proposal about the future.
-
-## Principles
-
-- P4252 (Think Fast, Talk Smart (podcast)) Feeling curious is not enough: state in words that you want to understand their view.
-- P4254 (Think Fast, Talk Smart (podcast)) When you have to voice disagreement, use HEAR: hedge, emphasise agreement, acknowledge, reframe to the positive.
-- P0311 (Crucial Conversations) Compare what is happening with the other person's own stated rules instead of with your opinion.
-- P0403 (Crucial Conversations) When you truly disagree, say that you two differ, not that the other side is wrong, and lay the two versions side by side.
-- P0447 (Difficult Conversations) Put both versions side by side and join them with "and": you can accept that theirs makes sense without giving up yours.
-- P0595 (Difficult Conversations) When you write to a decision maker, say openly that the decision is theirs, then add the facts you want considered.
-- P0710 (Getting Past No) When you question a decision, make clear that you are not questioning the person's authority or competence.
-- P1376 (The Next Conversation) You can acknowledge someone's point fully without agreeing with it.
-- P1617 (Новые правила деловой переписки) The strongest objection is a cause and its consequence: "if we do this, the result will be that".
-- P2972 (Talking from 9 to 5) Once someone has taken a position in front of others, they may defend it even after they see yours is better.
-- P3095 (Thank You for Arguing (4th ed.)) Give away a point that does not seriously hurt your case, then use it to move toward what you want.
-- P3273 (Thank You for Arguing (4th ed.)) When you disagree, move from past and present tense to the future tense.
-- P3322 (Thank You for Arguing (4th ed.)) After conceding, turn with 'But the question is, how...' to a choice about the future.
-- P3465 (Words That Work) Correct a wrong claim promptly; a claim left unanswered is believed.
-- P3517 (Words That Work) Accept openly what is true in the other side's argument before you make your own point.
-- P4189 (Think Fast, Talk Smart (podcast)) Restate their point fairly, with the points you agree on, before giving your own.
-- P4256 (Think Fast, Talk Smart (podcast)) Show what you heard; do not just claim that you heard.
-- P0010 (Business Writing with Heart) When you agree, say explicitly that you agree instead of restating the other person's point.
-- P0087 (Business Writing with Heart) You can apologise for how something was done while standing firmly by the decision itself.
-- P0148 (Business Writing with Heart) Announce the size of your comments before giving them.
-- P0573 (Difficult Conversations) Admit the part that is true and keep your position on the rest, joined by 'and' rather than 'but'.
-- P0748 (Getting Past No) Treat saving the other side's face as a core part of the request, not as politeness added at the end.
-- P0849 (Getting to Yes) Stay open to a better standard than yours; do not wave your own as 'a matter of principle'.
-- P1371 (The Next Conversation) Do not say all is settled just to close the matter; acknowledge their side and then say what is still open.
-- P1400 (The Next Conversation) Comment only when your input matters; people who remark on everything lose weight.
-- P1936 (Деловая переписка (Telegram), pictures) Deal with the complaint you received first; raise your own counter-complaint separately.
-- P2535 (The Sense of Style) Do not speak for the reader with a 'we' that he may not recognise.
-- P2591 (Setting the Table) Let a complaining person feel heard even when they are wrong, and thank them for telling you.
-- P2726 (Слово живое и мертвое) 'I don't like it' in a tone that allows no reply is not feedback.
-- P3199 (Thank You for Arguing (4th ed.)) When the reply changes the subject, notice that the new topic is easier to fight, and stay with the original one.
 
 ## Lines
 

@@ -7,6 +7,48 @@
 - **01.12** Thank with the deed and its effect. "Great job" is a grade; what happened next is believable and can't sound condescending, also when you write upwards. What they did -> ... - `chapters/01-opening.md` lines 63-67
 - **10.12** Send praise between problems, about the deed and its result. Silence is read as dissatisfaction: two employees nearly quit under a boss who was simply satisfied. Ask ... - `chapters/10-feedback.md` lines 59-63
 
+## Canon (81 entries touch this situation; the most important)
+
+- **T02.056** Thank for the deed and what it changed (core): Name exactly what the person did and what it did for you. Leave out labels for the person ('the best boss') and ecstatic adjectives ('amazing').
+- **T01.066** Be in touch and useful before you need anything (core): Build the relationship in small matters, long before the one difficult request: a short thanks, good news, something they once told you, a useful fact or favour, with no request in it.
+- **T11.051** Describe the effect, don't give a grade (core): Praise and thank by saying what happened because of the work or what you did with it, not by marking the person or the quality.
+- **T11.050** Praise with a fact that is true only here (core): Praise with one specific fact about this piece of work, person or company. Cross out formulas and superlatives; at most one strong word may stay. If you have no such fact, praise less.
+- **T02.063** No 'thanks in advance' (core): Don't end a request with 'thanks in advance'. Thank after the help, and say for what.
+- **T11.049** Say it when the work is good (core): Tell people in so many words when their work is good, and do it regularly. They should not hear from you only when something is wrong.
+- **T02.064** Send the thanks now, even late or imperfect: Don't assume people know you are grateful. Write a few plain lines today, whether the favour was yesterday or a year ago: not only after you have results, and not only once you find the ...
+- **T02.073** Birthdays and holidays: few words, one concrete thanks: Congratulate in a few words and leave out the ready-made wishes. To people who matter to you, add thanks for one real thing they did; to distant contacts the few words are enough, or ...
+- **T02.057** Never a bare 'Thanks': add what for: If you end or confirm with thanks, write the whole word and add one specific: the speed, the flexibility, the information. After a settled arrangement such a short line works as a courteous ...
+- **T02.065** Let thanks stand alone, without an ask: Send real thanks as a message of its own. No request, no pitch, no list of your achievements in it.
+- **T02.066** Don't send a mail that only says 'Thanks!': Don't send a separate mail with only 'Thanks!' and don't confirm a confirmation. Stop when the matter is closed, or let the thanks carry something.
+- **T02.072** Write when something real happens in their life: Show goodwill with a short personal note when something really happens to the person: an award, an opening, a loss. Not when the calendar says so.
+- **T08.119** When you get what you wanted, be generous: Once they agree, stop pressing and score no last point. Thank them, name what they get out of it, and stay in touch.
+- **T11.053** Say what they did: 'you wrote', not 'you're a talent': Make the person the subject of the praise and give them a verb: 'you wrote the proposal that won'. Not the object alone ('the proposal was good') and not a fixed trait ('you're a natural').
+- **T11.057** Let praise travel to their boss: When someone did well, tell their superior too, with the concrete result. Or tell the person that their boss noticed.
+- **T11.058** Give them the credit for the solution: In the recap or the thanks name whose idea or choice it was, above all when their boss will read it. Share the credit generously, or give all of it away.
+- **T02.058** Thank for the step beyond duty: Find what the person did beyond the necessary and thank for exactly that, with a word on what it cost them.
+- **T02.068** Accept thanks without waving them away: Accept thanks plainly: say you are glad it helped, and with what. If both sides did their part, thank back for something specific.
+- **T02.080** Close a settled dispute with thanks and a future: End a difficult matter with three plain things: it wasn't easy, thank you for something specific, and what we look forward to.
+- **T13.143** One exclamation mark at most, only for joy: Keep exclamation marks for thanks, a welcome or good news, one at a time. Never put one after a demand or to flag a joke.
+- **T02.059** Several people to thank? Make each note different: When you thank several people for the same event, tie each message to the conversation you had with that person.
+- **T02.060** Thank a team for one shared deed: When you write to a group, thank the group by name for one concrete thing it did together.
+- **T02.069** Name an old favour at its full value: When you write to somebody who once helped you, thank them for that help at its full weight. Do not expect others to remember yours.
+- **T02.074** Say goodbye one by one, with thanks and an offer: When you leave a place or end a working relation, write a short goodbye to each person: what they did for you, and that you are there if they need something.
+
+## Cases
+
+- E0010 The thank-you letter with a collector behind it (A): Thank in a separate letter: name the gift, report the result in a number, answer the doubt they wouldn't voice, stop. Ask again another time, in another letter. - `data/cases/T02.md` lines 384-409
+- E1159 You're welcome, says the publicity assistant (A): When a client or partner thanks you, check who really did whom the favour. If they did their part well, thank them back for exactly that, instead of accepting their ... - `data/cases/T02.md` lines 410-434
+- E0961 Good news, Bob, and one little favour (A): If a request comes straight after a favour, split the answer: thank now, decide tomorrow, and name the hour. If you are the one who asks, do it on another day, or say ... - `data/cases/T02.md` lines 435-460
+- E0008 'Sounds good to me' to an either-or (A): Before you send a quick reply, find the question mark in their mail and answer exactly that. Add one line about their work, and if you leave the choice to them, say so. - `data/cases/T04.md` lines 562-585
+- E0044 Three hundred mails she almost didn't send (A): Tell the people who have helped you where things stand, even if there is no success yet: thanks for what they did, what you are still looking for in one line, and one ... - `data/cases/T06.md` lines 467-490
+- E0664 The cleaner who walked out halfway (A): Confirm the facts, say sorry once, and report the refund as done, with a date and what to do if it fails. No staffing problems, no 'don't worry', no request to ... - `data/cases/T10.md` lines 706-730
+- E0021 Oh, but you were doing so well! (A): If somebody hears from you mostly when something is wrong, write today what is right, with one example and with no correction attached. Don't assume that they know. - `data/cases/T11.md` lines 381-404
+- E1636 The washing poem that taught honesty (A): Before you send praise, ask whether the sentence would also fit someone else's work. If so, replace it with one thing from this work and what it did in your house or ... - `data/cases/T11.md` lines 405-429
+- E0827 Beautiful, striking, original! And above all fast! (A): Tell them what happened after the work left their hands: who saw it, what they did, what they asked for. Leave out the marks. - `data/cases/T11.md` lines 430-453
+- E0451 You must be smart at these problems (A): Praise what the person did and could do again: the second check, the extra hour, the question they asked. Leave out 'you're a natural', above all before something harder. - `data/cases/T11.md` lines 481-504
+- E0828 The teacher who was looking forward to the end (A): For a goodbye or a thank-you, take one scene only the two of you know, one honest admission and one good thing you have said about them to others. Leave out every ... - `data/cases/T01.md` lines 161-187
+- E1643 The fan letter written in the enemy's language (A): When you write to someone about their work, don't describe it to them and don't give it a mark. Tell them what you did, saw or understood after it: one concrete thing ... - `data/cases/T12.md` lines 102-125
+
 ## Where in the books
 
 - *Business Writing with Heart*, 3 - Write Mighty Thank-Yous: `data/books/business-writing-with-heart.md` lines 606-985
@@ -34,7 +76,7 @@
 - *Nonviolent Communication (3rd ed.)*, 14 - Expressing Appreciation in Nonviolent Communication - The Intention Behind the Appreciation: `data/books/nonviolent-communication.md` lines 3997-4020
   - Praise that labels the person ("brilliant", "good job") is still a judgment and tells the reader little. (P1533, line 4009)
 
-## Examples
+## Short examples
 
 - E0010 (before-after; Business Writing with Heart) A nonprofit writes to a business that donated to its auction. Lesson: Real thanks names the gift, reports the result and asks for nothing. Only the greeting and first paragraph need to be personal.
 - E0022 (before-after; Business Writing with Heart) A printing firm congratulates a former client on an award. Lesson: One purpose per message. The shared project shows knowledge of him and sells nothing.
@@ -50,39 +92,6 @@
 - E1541 (before-after; Максим Ильяхов (YouTube): Деловая переписка) A New Year message to a project manager the writer worked with all year. Lesson: The good version is from one person to one person and thanks for actions and their consequences. The bad one is about the sender having observed politeness.
 - E1630 (before-after; Живой как жизнь) An institution's head announces awards for women before 8 March. A philologist compares a chatty order with an official one. Lesson: A formal order needs its formal frame; casual talk there looks odd. Chukovsky accepts this only for official documents ('Возможно, что филолог и прав').
 - E0011 (message; Business Writing with Heart) A coworker thanks a colleague the same day for running a web conference. Lesson: Thanks, three observed details, the effect, thanks again: about six lines.
-
-## Principles
-
-- P2929 (Talking from 9 to 5) Praise flows easily downward; praise sent upward can sound as if you are grading the person.
-- P1534 (Nonviolent Communication (3rd ed.)) Give thanks in three parts: what they did, how you feel, and what need of yours it met.
-- P1989 (Пиши, сокращай 2025) Warm words must be written for this one person; words that fit anyone sound insincere.
-- P3076 (Текст по полочкам) Thank for the specific effort beyond duty, and mention what it cost the person.
-- P3077 (Текст по полочкам) In thanks, describe what happened because of the person's work instead of grading the work.
-- P3213 (Thank You for Arguing (4th ed.)) Praise that implies a past failing is an insult the reader cannot even answer.
-- P4022 (Максим Ильяхов (YouTube): Деловая переписка) When thanking, describe the effect of the person's work instead of grading its quality.
-- P0042 (Business Writing with Heart) Tell people regularly, in so many words, that their work is good, because they will not guess it from the absence of complaints.
-- P1210 (Magic Words) Praise what the person did in this instance, not a fixed trait they have.
-- P0037 (Business Writing with Heart) When you decline after someone invested time in you, thank them anyway, give one factual reason and say what would make it a yes.
-- P0039 (Business Writing with Heart) Keep playful decoration out of a message by which a stranger will judge your professionalism.
-- P0044 (Business Writing with Heart) To find specifics worth praising, compare what the person did with what a bad performance would have looked like.
-- P2857 (Talking from 9 to 5) Silence about good work is read by many as criticism.
-- P2960 (Talking from 9 to 5) Do not rely on your impression of who contributed what; check the notes before you assign credit.
-- P3084 (Текст по полочкам) Do not thank in advance when the person has not agreed and is not obliged to help.
-- P4229 (Think Fast, Talk Smart (podcast)) Use AI as a thinking partner for getting started, but supply the personal substance yourself.
-- P0835 (Getting to Yes) Leave the other side satisfied enough to want to keep the agreement.
-- P0541 (Difficult Conversations) Say both the appreciation and the concern, joined by "and".
-- P1197 (Magic Words) For practical matters use positive but unemotional words; keep emotional praise for things people enjoy for pleasure.
-- P1628 (Новые правила деловой переписки) Do not write 'thanks in advance'; thank people after they have helped, and say for what.
-- P2417 (Pre-Suasion) Sharing credit does not reduce yours: involved managers credit both themselves and the employee.
-- P3673 (Yes! 50 Scientifically Proven Ways to Be Persuasive) When you send comparison figures, explicitly thank those who are already doing better than average.
-- P3683 (Yes! 50 Scientifically Proven Ways to Be Persuasive) A small gesture counts most when it is significant to the receiver, unexpected and personal.
-- P3685 (Yes! 50 Scientifically Proven Ways to Be Persuasive) Expect a favour to fade in the receiver's memory and grow in the giver's; thank fully for old favours and do not resent others for forgetting yours.
-- P4206 (Think Fast, Talk Smart (podcast)) Tell people when you notice something good, not only when harm has been done.
-- P0008 (Business Writing with Heart) Expand fragments and very short sentences in delicate messages, including a bare 'Thanks'.
-- P0016 (Business Writing with Heart) Use an exclamation point sparingly, for positive emotion only, never on a command.
-- P0024 (Business Writing with Heart) Match the length of a reply to the effort the other person put in, and answer the question actually asked.
-- P0032 (Business Writing with Heart) Thank promptly, for named details, and mention the effect of what the person did.
-- P0033 (Business Writing with Heart) Write thanks in the active voice with names, I/we and you.
 
 ## Lines
 

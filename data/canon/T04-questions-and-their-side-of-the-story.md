@@ -37,7 +37,9 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** So, how did the client call go on Monday?
 
-**Where the sources differ.** Other sources (Ilyakhov, Business Writing with Heart) use leading questions so that the author finds a fault alone. What decides: are you still open to being wrong? Then a question is honest. If the verdict is fixed, say it.
+**Where the sources differ.** Difficult Conversations and Crucial Accountability warn against leading questions when you already know the problem. Максим Ильяхов's talk «Деловая переписка» uses them so that the person finds the mismatch alone, and says the facts directly if that fails; Business Writing with Heart asks how an idea will work instead of judging it, also because you may be the one who is wrong. Our reading: if you are still open to being wrong, a question is honest. If the verdict is fixed, say it.
+
+See also T04.103, T04.075. Contradictions: R03 in RECONCILIATION.md. Cases: E0220, E0221, E0128, E0772, E0005, E1183.
 
 **Sources.** Difficult Conversations (3); Crucial Accountability (3rd ed.) (2); Think Fast, Talk Smart (podcast); The Black Swan Group (YouTube); Magic Words. Evidence: assertion 5, first-hand 2, research 1. Also called: Entrapment, easing in, Statements Disguised as Questions, Read My Mind, tag questions.
 
@@ -52,7 +54,7 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **How.** Cross out every question you can settle yourself. Then three short steps: what I found, what is missing, one concrete question. Keep all such questions in one message and leave out general lines of insecurity.
 
-**Limits.** Not asking can be dangerous or wasteful. When the stakes are high, ask anyway.
+**Limits.** Not asking can be dangerous or wasteful. When the stakes are high, ask anyway, even though some people who judge you take a question as proof that you know less.
 
 **When.**
 - I'm new in the job and have to ask my boss something, and I don't want to look unprepared.
@@ -69,7 +71,7 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** Sorry, I'm totally lost, could you explain again how it all works?
 
-**Where the sources differ.** Tannen warns that questions can cost standing with people who judge you by the gaps you show; Zinsser warns that pretending to understand costs more. Both are met when the question comes after the proof of work.
+Cases: E1202, E1579, E1160, E0042, E1192, E0041.
 
 **Sources.** Talking from 9 to 5 (3); On Writing Well (30th anniversary ed.); Business Writing with Heart; Dr. Grace Lee (YouTube); Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы». Evidence: assertion 3, anecdote 2, research 1, first-hand 1. Also called: one-down position, gatekeeping, disrespect for attention.
 
@@ -100,6 +102,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 - PL: W poniedziałek projekt był zaakceptowany, a dziś wracamy do początku, więc pewnie pojawiło się u Państwa coś nowego. Co się zmieniło od poniedziałku?
 
 **Instead of.** First you praise it, then you reject it. Are you playing games with me?
+
+Cases: E0121, E0314, E0313.
 
 **Sources.** Crucial Accountability (3rd ed.) (2); Crucial Conversations (2); Think Fast, Talk Smart (podcast); Getting to Yes; The Next Conversation; Thank You for Arguing (4th ed.). Evidence: research 3, assertion 2, anecdote 2, first-hand 1. Also called: humanizing question, fundamental attribution error, double standard, agreeability.
 
@@ -150,6 +154,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** Marek told me you're furious with my report and I must redo everything. Is that true?
 
+See also T07.002. Cases: E0213, E0106.
+
 **Sources.** Деловая переписка (Telegram). Evidence: anecdote 1. Also called: Не верьте пересказам.
 
 > пойти к источнику информации и разобраться, что на самом деле имеется в виду.
@@ -182,6 +188,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** Is the new schedule OK for you?
 
+Cases: E0261, E0222, E1614, E0641.
+
 **Sources.** Never Split the Difference; Difficult Conversations; Think Fast, Talk Smart (podcast). Evidence: first-hand 2, assertion 1. Also called: Open-ended questions, calibrated question.
 
 > “Who,” “when,” and “where” will often just get your counterpart to share a fact without thinking.
@@ -195,7 +203,7 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **How.** Ask 'What problems has it had?' or 'What could delay it?' and name the risk: past faults, complaints, extra charges. One such question on its own line is enough. Don't apologise for it, and keep the lines around it warm.
 
-**Limits.** Some people lie or evade anyway. To a partner who has given no cause, it can sound distrustful, so the tone around it matters.
+**Limits.** Some people lie or evade anyway. To a partner who has given no cause, it can sound distrustful, so the tone around it matters. Don't use the courteous given (T03.045) here: it assumes the good outcome, which suits stating an expectation, not finding out what went wrong.
 
 **When.**
 - I'm buying a used car, the seller praises it, and I want to know what's broken.
@@ -210,7 +218,7 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** And there's nothing wrong with it, right?
 
-**Where the sources differ.** Our courteous given assumes the good outcome. It suits stating an expectation; it doesn't suit finding out what went wrong.
+Cases: E0442, E1479, E0444, E0443.
 
 **Sources.** Magic Words (4). Evidence: research 3, assertion 1. Also called: negative assumption questions, assertive questions.
 
@@ -241,7 +249,9 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** Are you moving out?
 
-**Where the sources differ.** Difficult Conversations wants more explanation in writing than feels necessary; Nonviolent Communication finds it superfluous when the context shows it. A tense thread or a touchy reader decides for it. Exactly What to Say offers 'just out of curiosity' as the reason, Ilyakhov wants a work reason instead: name the true one, because 'just curious' before a question that matters to you is a small lie.
+**Where the sources differ.** Difficult Conversations wants more explanation in writing than feels necessary; Nonviolent Communication finds it superfluous when the context shows it. Both ask for the reason where it is tense: one with a touchy reader, the other in a tense exchange. Exactly What to Say offers 'just out of curiosity' as the reason, Ilyakhov wants one in terms of the work. Our decision: name the true one, because 'just curious' before a question that matters to you is a small lie.
+
+Cases: E0247, E0264, E0253, E0631.
 
 **Sources.** Difficult Conversations (2); Nonviolent Communication (3rd ed.); Новые правила деловой переписки; Exactly What to Say. Evidence: first-hand 2, assertion 2, anecdote 1. Also called: negative attribution bias, Just Out of Curiosity, заботливое объяснение.
 
@@ -265,9 +275,11 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 **Say.**
 - EN: You have used the new booking form for two weeks now. Which step takes your guests the longest?
 - RU: Вы уже две недели работаете с новой формой бронирования. На каком шаге гости задерживаются дольше всего?
-- PL: Od dwóch tygodni korzystają Państwo z nowego formularza rezerwacji. Na którym kroku goście spędzają najwięcej czasu?
+- PL: Od dwóch tygodni korzystają Państwo z nowego formularza rezerwacji. Który krok zajmuje gościom najwięcej czasu?
 
 **Instead of.** Is everything OK with the new form?
+
+See also T04.021, T04.013. Cases: E1515, E1523, E1054.
 
 **Sources.** Setting the Table (2); Exactly What to Say (YouTube). Evidence: first-hand 2, assertion 1.
 
@@ -294,11 +306,13 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 **Say.**
 - EN: Our prices go up by 8% in January. How do you see this affecting our cooperation next year?
 - RU: С января наши цены вырастут на 8%. Как это, на ваш взгляд, скажется на нашем сотрудничестве в следующем году?
-- PL: Od stycznia nasze ceny rosną o 8%. Jak, Pani zdaniem, wpłynie to na naszą współpracę w przyszłym roku?
+- PL: Od stycznia nasze ceny rosną o 8%. Jak Pani zdaniem wpłynie to na naszą współpracę w przyszłym roku?
 
 **Instead of.** All clear, no questions? And it'll be done by Friday, right?
 
-**Where the sources differ.** Our style uses a given ('I assumed the technician would come on Monday') to state an expectation. Magic Words warns against presuming when you need information. Both hold: a given states what you expect, and the open question behind it finds out what is true.
+**Where the sources differ.** Our style uses a given ('I assumed the technician would come on Monday') to state an expectation. Difficult Conversations and Think Fast, Talk Smart warn against questions that leave room for only one answer when you need to learn something. Our reading: both have their place - a given states what you expect, and the open question behind it finds out what is true.
+
+See also T04.014. Cases: E0443, E0970.
 
 **Sources.** Difficult Conversations; Pre-Suasion; Magic Words; Think Fast, Talk Smart (podcast). Evidence: anecdote 1, research 1, assertion 1, first-hand 1. Also called: avoid (positive) assumptions, open question.
 
@@ -327,6 +341,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** I hope this makes sense and that you agree.
 
+See also T09.083. Cases: E0261, E0601, E0265, E1196, E0135.
+
 **Sources.** Difficult Conversations; The Next Conversation; Exactly What to Say; Talking from 9 to 5. Evidence: assertion 2, first-hand 1, research 1. Also called: Ask How They See It Differently, Simple Swaps.
 
 > If you ask explicitly for how they see it differently, which parts they disagree with, or what questions or doubts they have, you are more likely to discover their true reaction.
@@ -351,7 +367,7 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Say.**
 - EN: You know this project far better than I do. What should I know before Friday that I haven't asked about?
-- RU: Вы знаете этот проект гораздо лучше меня. О чём мне стоит узнать до пятницы, хотя я об этом не спрашиваю?
+- RU: Вы знаете этот проект гораздо лучше меня. О чём я не спрашиваю, хотя мне стоило бы знать это до пятницы?
 - PL: Zna Pani ten projekt znacznie lepiej niż ja. O czym warto mi powiedzieć przed piątkiem, choć o to nie pytam?
 
 **Instead of.** If you have any questions, do not hesitate to contact me.
@@ -384,7 +400,9 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** What are the ten most important things we should improve?
 
-**Where the sources differ.** Yes! 50 Scientifically Proven Ways to Be Persuasive also accepts 'the main reason'; Exactly What to Say avoid any ranking because people fear the wrong answer. Where they are cautious, ask for 'one' or 'some', not for 'the main'.
+**Where the sources differ.** Yes! 50 Scientifically Proven Ways to Be Persuasive also accepts 'the main reason'. The talks of Exactly What to Say avoid any ranking: one because a superlative makes the reader rank everything, another because people fear giving the wrong 'number one'. Our reading: with a cautious reader ask for 'one' or 'some', not for 'the main'.
+
+See also T04.009. Cases: E1523, E1452, E1453, E1363.
 
 **Sources.** Exactly What to Say (YouTube) (2); Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: assertion 2, research 1. Also called: fluency.
 
@@ -412,7 +430,9 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** Are you happy with the new supplier?
 
-**Where the sources differ.** When you suspect a hidden fault and the other side has a reason to stay silent, a two-sided question may be too gentle: Magic Words (T04.007) then asks directly 'What problems does it have?'
+**Where the sources differ.** Pre-Suasion warns that a one-sided question pulls out one-sided evidence. Magic Words (T04.007) asks one on purpose to get bad news out of somebody: 'What problems does it have?' Our reading: name both sides when you want a fair picture, and ask about the problems directly when you suspect a hidden fault and the other side has a reason to stay silent.
+
+See also T04.010. Cases: E0964, E0963.
 
 **Sources.** Pre-Suasion (2). Evidence: research 2. Also called: two-sided question, positive test strategy, single-chute question.
 
@@ -468,6 +488,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** Some people here are asking whether you're honest with us.
 
+Cases: E0334.
+
 **Sources.** Getting to Yes. Evidence: anecdote 1.
 
 > He reduces the heat still further by attributing a particularly pointed question to his absent roommate.
@@ -496,10 +518,12 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Say.**
 - EN: The deposit of 2,400 was due back on 1 March. / On which day will you transfer it?
-- RU: Залог 2400 нужно было вернуть 1 марта. / В какой день вы его переведёте?
+- RU: Залог, 2400 злотых, нужно было вернуть 1 марта. / В какой день вы его переведёте?
 - PL: Kaucja 2400 zł miała wrócić do 1 marca. / Którego dnia zrobią Państwo przelew?
 
 **Instead of.** When will you return the deposit? I guess you're very busy, so no rush. By the way, where should I leave the bike?
+
+See also T05.032, T05.025. Cases: E0456, E0458.
 
 **Sources.** Exactly What to Say; Getting Past No; Getting to Yes; Never Split the Difference; The Black Swan Group (YouTube); Author talks: Berger, Rogers, Ury. Evidence: first-hand 4, assertion 1, research 1. Also called: the power of silence, effective pause, ask questions and pause.
 
@@ -532,6 +556,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Where the sources differ.** Smart Brevity and Words That Work number any set of points; Ilyakhov numbers only what the reader must refer to and leaves thoughts as paragraphs. Questions that need an answer pass both tests.
 
+See also T04.024, T04.019. Cases: E1572, E1556, E0601, E0593, E0592.
+
 **Sources.** Максим Ильяхов (YouTube): Деловая переписка (3); Новые правила деловой переписки (2); Words That Work; Smart Brevity; Пиши, сокращай 2025. Evidence: assertion 5, first-hand 3. Also called: контракт с читателем, Enumeration, Удобно ли ответить на вопрос?, Number your items, Словесная нумерация.
 
 > да это неудобное письмо В нем четыре задачи но пожалуйста ответь на 4 вопроса это уменьшает шанс что человек ответит на один и пойдет дальше
@@ -555,11 +581,13 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 **Say.**
 - EN: Two things decide whether we can go ahead: is the flat free of any mortgage, and from which day could we move in? The rest can wait until the viewing.
 - RU: Наше решение зависит от двух вещей: нет ли на квартире ипотеки и с какого числа можно въехать? Остальное обсудим на просмотре.
-- PL: Nasza decyzja zależy od dwóch rzeczy: czy mieszkanie jest wolne od hipoteki i od kiedy można się wprowadzić? Resztę omówimy przy oglądaniu.
+- PL: Nasza decyzja zależy od dwóch rzeczy: czy mieszkanie nie jest obciążone hipoteką i od kiedy można się wprowadzić? Resztę omówimy podczas oglądania mieszkania.
 
 **Instead of.** Below please find my 14 questions.
 
-**Where the sources differ.** Words That Work wants one idea per message, Business Writing with Heart allows two or three in a numbered list. One works best in chat or with an unwilling reader; two or three fit a mail if they share one topic.
+**Where the sources differ.** Words That Work wants one question and one idea per message; Business Writing with Heart allows two or three in a numbered list, and Think Fast, Talk Smart wants only the few you must have answered. Our reading: one works best in chat or with an unwilling reader; two or three fit a mail if they share one topic.
+
+See also T04.018, T05.015. Contradictions: R06 in RECONCILIATION.md. Cases: E0814.
 
 **Sources.** Think Fast, Talk Smart (podcast); Business Writing with Heart; Words That Work. Evidence: first-hand 2, anecdote 1. Also called: Unique selling proposition / sound bite.
 
@@ -611,11 +639,13 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 **Say.**
 - EN: Do you expect the team to be ready for the switch on 1 June? If not, what would hold it up?
 - RU: Успеет ли, по вашей оценке, команда подготовиться к переходу 1 июня? Если нет, что этому помешает?
-- PL: Czy Pana zdaniem zespół będzie gotowy na zmianę 1 czerwca? Jeśli nie, co może to zatrzymać?
+- PL: Czy Pana zdaniem zespół będzie gotowy na zmianę 1 czerwca? Jeśli nie, co może stanąć na przeszkodzie?
 
 **Instead of.** Plan attached. What do you think?
 
-**Where the sources differ.** Exactly What to Say (Exactly What to Say) offers a choice between two directions, while Difficult Conversations (T04.006) (Difficult Conversations) warns against a menu of your guesses. The purpose decides: offer a choice when you need a decision, ask open when you need to learn what happened.
+**Where the sources differ.** Exactly What to Say offers a choice between two directions, while Difficult Conversations (T04.006) warns against a menu of your guesses, because open questions bring more and don't bias the answer. Our reading: the purpose decides. Offer a choice when you need a decision, ask open when you need to learn what happened.
+
+See also T11.074, T04.009. Cases: E0548, E1525.
 
 **Sources.** Nonviolent Communication (3rd ed.); Exactly What to Say (YouTube). Evidence: assertion 2. Also called: requesting honesty, slow the process down, speed the outcome up.
 
@@ -640,11 +670,13 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 - The school has to tell me the pick-up time, and I also have a long question about support lessons.
 
 **Say.**
-- EN: A one-minute question for today: is the total 18,400? I'll send the request for the 2022 receipts separately, that one has time until the 20th.
-- RU: Вопрос на минуту, на сегодня: итог - 18 400? О чеках за 2022 год напишу отдельно, там есть время до 20-го числа.
-- PL: Pytanie na minutę, na dziś: czy suma to 18 400? O paragony z 2022 roku poproszę w osobnym mailu, tam jest czas do 20.
+- EN: A one-minute question for today: is the total 18,400? I'll send the request for the 2022 receipts separately; that one can wait until the 20th.
+- RU: Вопрос на минуту, на сегодня: итог - 18 400? О чеках за 2022 год напишу отдельно, это может подождать до 20-го числа.
+- PL: Pytanie na dziś, zajmie minutę: czy suma to 18 400? O paragony z 2022 roku poproszę w osobnym mailu, to może poczekać do dwudziestego.
 
 **Instead of.** Is tomorrow at 10 okay? Also, please read the attached strategy and tell me what you think of each chapter.
+
+Cases: E1556, E1428, E0586.
 
 **Sources.** Максим Ильяхов (YouTube): Деловая переписка; Writing for Busy Readers. Evidence: assertion 2.
 
@@ -670,9 +702,11 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 **Say.**
 - EN: I'm writing about the noise from the lift, and I'd like to agree a date for the repair.
 - RU: Пишу по поводу шума от лифта: хочу договориться о дате ремонта.
-- PL: Piszę w sprawie hałasu windy: chodzi mi o ustalenie terminu naprawy.
+- PL: Piszę w sprawie hałasującej windy: chcę ustalić termin naprawy.
 
 **Instead of.** A few words about the lift.
+
+Cases: E0730, E0422.
 
 **Sources.** The Sense of Style. Evidence: assertion 1. Also called: point (issue + point).
 
@@ -703,7 +737,9 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** Not only is the pipe leaking again, but the bill, which also concerns the repair, is both late and too high.
 
-**Where the sources differ.** Pinker in general counts announcements as a cost to the reader ('say it, don't announce it'); Writing for Busy Readers recommends them for several points. The number of matters decides.
+**Where the sources differ.** The Sense of Style wants previews cut ('I am writing to raise three points, the first of which is...'), because they cost the reader effort before any content arrives; Writing for Busy Readers wants a numbered preview when a message has several points. Our reading: a first line that names the matters is already content and may stay; an announcement without content goes.
+
+See also T04.018, T12.046. Cases: E1042, E1561, E1145.
 
 **Sources.** Writing for Busy Readers; The Sense of Style; Текст по полочкам; Пиши, сокращай 2025 (pictures). Evidence: assertion 3. Also called: Signposting, linear layout (линейное изложение), consistent thematic strings.
 
@@ -725,6 +761,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 - I'm describing the leak to the insurer and I've retold the whole weekend hour by hour.
 
 **Instead of.** So that is my request. As I said, I would really appreciate it, because, to explain it once more...
+
+Cases: E1106.
 
 **Sources.** On Writing Well (30th anniversary ed.) (2); Smart Brevity. Evidence: assertion 2, first-hand 1. Also called: nearest exit, look for the door, Then stop.
 
@@ -752,6 +790,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** Please answer the following 10 questions.
 
+See also T05.028. Cases: E0698.
+
 **Sources.** On Writing Well (30th anniversary ed.). Evidence: first-hand 1.
 
 > Take a while just to chat, gauging what sort of person you’re dealing with, getting him or her to trust you.
@@ -765,7 +805,7 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **How.** Delete the last sentence if it only says you are waiting. Let the message end with the one visible action or with a conditional offer.
 
-**Limits.** This is for unsolicited messages. With clients, partners and colleagues the relationship itself makes people read and respond.
+**Limits.** The rule that they owe you no reply is for unsolicited messages. With clients, partners and colleagues the relationship itself makes people read and respond. But a closing like 'I look forward to your feedback' is superfluous in any message that already asks a clear question.
 
 **When.**
 - I've offered my photos to a gallery for the second time, and I'm tempted to mention their silence.
@@ -779,6 +819,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 - PL: Jeśli zdjęcia pasują do Państwa jesiennego programu, mogę przywieźć odbitki do galerii w dowolne popołudnie.
 
 **Instead of.** I have already written once without an answer and I am counting on your prompt reply.
+
+Cases: E0648, E0678, E1571.
 
 **Sources.** Новые правила деловой переписки (2); Максим Ильяхов (YouTube): Деловая переписка. Evidence: assertion 3. Also called: Читатель нам ничего не должен.
 
@@ -808,6 +850,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** Here are my corrections as 30 voice messages.
 
+Cases: E1551, E0761.
+
 **Sources.** Максим Ильяхов (YouTube): Деловая переписка. Evidence: first-hand 1. Also called: поинтересоваться форматом.
 
 > если человек не знает В каком формате предложите на выбор
@@ -825,7 +869,7 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **How.** Write 'Please tell me by Wednesday whether...' and add that a no is fine. Say what you'll do with the answer, for example release the room. Ask for one word.
 
-**Limits.** The 'whether / if' distinction alone is too fine for many readers; 'either way' or 'a no helps too' does the work.
+**Limits.** The 'whether / if' distinction alone is too fine for many readers; 'either way' or 'a no helps too' does the work. Our style offers a refusal only for favours and open choices: what is owed (a payment, an agreed repair) gets a day, not a 'yes or no'.
 
 **When.**
 - I'm holding a room for the client, and if he doesn't want it I must release it today.
@@ -838,11 +882,11 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 **Say.**
 - EN: Could you tell me by 4 pm today whether you need the room on Tuesday? A no helps too, because then I'll release it.
 - RU: Сможете сегодня до 16:00 написать, нужна ли вам комната во вторник? Ответ «нет» тоже важен: тогда её займут другие.
-- PL: Czy może Pan dziś do 16:00 napisać, czy we wtorek potrzebuje Pan sali? Odpowiedź 'nie' też mi pomoże, bo wtedy ją zwolnię.
+- PL: Czy może Pan dziś do 16:00 napisać, czy we wtorek potrzebuje Pan sali? Odpowiedź „nie” też mi pomoże, bo wtedy ją zwolnię.
 
 **Instead of.** Just checking if you've had a chance to think about it.
 
-**Where the sources differ.** Our style offers a refusal only for favours and open choices. What is owed (a payment, an agreed repair) gets a day, not a 'yes or no'.
+See also T04.030. Cases: E1368, E0721.
 
 **Sources.** HBR Guide to Better Business Writing; Exactly What to Say (YouTube). Evidence: assertion 2. Also called: Maybe is the enemy.
 
@@ -870,9 +914,11 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 **Say.**
 - EN: Would it be a problem if we handed over the flat on Saturday 14 June at 10 am instead of Friday?
 - RU: Вы не против, если мы передадим квартиру в субботу, 14 июня, в 10 утра, а не в пятницу?
-- PL: Czy byłby to dla Państwa kłopot, gdybyśmy przekazali mieszkanie w sobotę 14 czerwca o 10:00 zamiast w piątek?
+- PL: Czy byłoby dla Państwa kłopotem, gdybyśmy przekazali mieszkanie w sobotę 14 czerwca o 10:00 zamiast w piątek?
 
 **Instead of.** What do you think about the date? I'd love to hear all your thoughts.
+
+See also T04.029. Cases: E1479, E0465, E0467, E1506, E1496, E1511.
 
 **Sources.** The Black Swan Group (YouTube) (4); Never Split the Difference. Evidence: first-hand 3, anecdote 2. Also called: no-oriented question, decision fatigue.
 
@@ -896,10 +942,12 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Say.**
 - EN: We need the stock list for the auditor. How does it fit into your week, and on which day can you send it?
-- RU: Для аудитора нужен список остатков. Как это вписывается в вашу неделю и в какой день вы сможете его прислать?
-- PL: Dla audytora potrzebujemy listy stanów magazynowych. Jak mieści się to w Pani tygodniu i którego dnia może Pani ją przesłać?
+- RU: Для аудитора нужен список остатков. Как у вас с загрузкой на этой неделе и в какой день вы сможете его прислать?
+- PL: Dla audytora potrzebujemy listy stanów magazynowych. Jak wygląda Pani tydzień i którego dnia może Pani ją przesłać?
 
 **Instead of.** Can you do it? Would you maybe have some time at some point?
+
+Contradictions: R05 in RECONCILIATION.md. Cases: E0532.
 
 **Sources.** Business Writing with Heart; Exactly What to Say. Evidence: first-hand 1, assertion 1. Also called: When Would Be a Good Time?.
 
@@ -927,6 +975,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** Are you even authorised to decide this?
 
+See also T08.003. Cases: E0177, E0490.
+
 **Sources.** Crucial Conversations; Never Split the Difference. Evidence: assertion 1, first-hand 1. Also called: Jointly decide how to decide, behind the table, Level II players.
 
 > If you don’t openly talk about who decides and why, and your opinions vary widely, you’re likely to end up in a heated battle that can only be resolved in court.
@@ -949,11 +999,13 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 - We'd like to use a farmer's field for a festival and don't know what he'd want for it.
 
 **Say.**
-- EN: On what terms would this be interesting for you? We can adapt on the date and on the format, online or in Kraków.
+- EN: On what terms would this be interesting for you? We're flexible on the date and the format, online or in Kraków.
 - RU: На каких условиях вам было бы это интересно? Дату и формат, онлайн или в Кракове, можем подстроить под вас.
 - PL: Na jakich warunkach byłoby to dla Pani interesujące? Możemy dopasować termin i formę: online albo w Krakowie.
 
 **Instead of.** We can only offer 500, I hope that's not too little.
+
+See also T08.030. Cases: E0675, E0674, E0673, E1608.
 
 **Sources.** Новые правила деловой переписки; Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы». Evidence: assertion 1, first-hand 1.
 
@@ -980,6 +1032,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 - PL: Rozumiem, że zapisy zamknięto 30 kwietnia. Kto w szkole może zdecydować o wyjątku dla rodziny, która przeprowadziła się 2 maja?
 
 **Instead of.** Can't you make an exception?
+
+**The main entry for this idea is T05.196.**
 
 **Sources.** Getting Past No. Evidence: first-hand 1. Also called: open-ended questions.
 
@@ -1012,6 +1066,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Where the sources differ.** The versions in Thank You for Arguing are confrontational. We keep the turn and use a neutral tone.
 
+See also T05.196, T03.049, T08.017. Cases: E0194.
+
 **Sources.** Thank You for Arguing (4th ed.) (2); Setting the Table. Evidence: assertion 2, first-hand 1. Also called: Who ever wrote the rule...?, framing, the advantageous as chief topic.
 
 > I then ask myself a series of questions that force me to examine and challenge the status quo—and then change it. Each question begins with these five words: “Who ever wrote the rule…?”
@@ -1034,9 +1090,11 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 **Say.**
 - EN: Would you like to allow short rentals in our building from January? Yes means they're allowed, no means it stays as it is.
 - RU: Вы за то, чтобы с января разрешить в нашем доме краткосрочную аренду? «Да» - разрешаем, «нет» - всё остаётся как есть.
-- PL: Czy są Państwo za tym, żeby od stycznia dopuścić w naszym budynku najem krótkoterminowy? 'Tak' oznacza zgodę, 'nie' - zostaje tak, jak jest.
+- PL: Czy są Państwo za tym, żeby od stycznia dopuścić w naszym budynku najem krótkoterminowy? „Tak” oznacza zgodę, „nie” - zostaje tak, jak jest.
 
 **Instead of.** Do you not object to the lifting of the ban on short rentals?
+
+Cases: E1408, E1407.
 
 **Sources.** Деловая переписка (Telegram); Writing for Busy Readers. Evidence: assertion 1, research 1. Also called: Не подталкивать к отказу.
 
@@ -1064,6 +1122,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** I assumed it was obvious that you would pay for it.
 
+Cases: E0509.
+
 **Sources.** The Jefferson Fisher Podcast. Evidence: first-hand 1.
 
 > voicing it rather than just >> assuming that, >> well, you're just doing your role and I'm doing my role and this is what happens. >> That's going to breed resentment.
@@ -1089,6 +1149,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 - PL: Rozważamy Pani kandydaturę na kierowniczkę zespołu od września. Czy chciałaby Pani objąć tę funkcję?
 
 **Instead of.** I heard you're not interested in the lead role, so we'll look for somebody else.
+
+Cases: E1200, E1464.
 
 **Sources.** Talking from 9 to 5. Evidence: anecdote 1.
 
@@ -1144,6 +1206,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** Would it be possible to have your phone number?
 
+Cases: E0262.
+
 **Sources.** Exactly What to Say. Evidence: assertion 1. Also called: Simple Swaps.
 
 > When you ask somebody, “Can I have your...?” it creates a permission-based resistance in the other person, which makes it harder to get what you hoped for
@@ -1178,6 +1242,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** You stood me up on Tuesday, and that is no way to treat people.
 
+Cases: E1349.
+
 **Sources.** Words That Work (2); Crucial Accountability (3rd ed.); Crucial Conversations; Dr. Grace Lee (YouTube). Evidence: assertion 4, first-hand 1. Also called: End with a Question, turn villains into humans, reflex vs reflection, responsive chord theory.
 
 > The measure of a good question is the degree to which it invites difference.
@@ -1207,6 +1273,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** Why on earth did you put in grey tiles?
 
+Cases: E1471, E0532.
+
 **Sources.** The Next Conversation (2); Living Nonviolent Communication; Never Split the Difference; The Black Swan Group (YouTube); Difficult Conversations. Evidence: assertion 4, first-hand 2. Also called: calibrated question, From certainty to curiosity, Autonomy trigger, what vs why questions.
 
 > Regardless of what language the word “why” is translated into, it’s accusatory.
@@ -1231,9 +1299,11 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 **Say.**
 - EN: Four of the ten texts are here, and the site goes live on Monday the 12th. How do we get the remaining six ready by Friday?
 - RU: Готовы четыре текста из десяти, а сайт запускается в понедельник, 12-го. Как нам успеть с остальными шестью до пятницы?
-- PL: Mamy cztery teksty z dziesięciu, a strona rusza w poniedziałek 12 maja. Jak sprawimy, żeby pozostałe sześć było gotowe do piątku?
+- PL: Mamy cztery teksty z dziesięciu, a strona rusza w poniedziałek 12 maja. Co możemy zrobić, żeby pozostałe sześć było gotowych do piątku?
 
 **Instead of.** You are late again and this is unacceptable.
+
+Cases: E0120.
 
 **Sources.** Never Split the Difference; The Black Swan Group (YouTube); Crucial Accountability (3rd ed.). Evidence: first-hand 3. Also called: calibrated question, determined curiosity vs disgusted certainty.
 
@@ -1265,6 +1335,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** Why haven't you signed the contract?
 
+See also T13.140, T04.085. Cases: E1471, E1468, E0338, E0779.
+
 **Sources.** The Black Swan Group (YouTube) (4); Difficult Conversations (2); Think Fast, Talk Smart (podcast) (2); Getting to Yes; Новые правила деловой переписки. Evidence: first-hand 5, assertion 4, anecdote 1. Also called: what's the principle behind your action?, asking label, ОН НЕ КОЗЕЛ, ОН ПРОСТО НЕ ЗНАЕТ, КАК ПРАВИЛЬНО, humility, go-to label.
 
 > It carries an entirely different tone
@@ -1290,6 +1362,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 - PL: Zamówienie ma status dostarczonego 6 maja, ale w naszym magazynie go nie ma. Czy pomogą mi Państwo ustalić, co się z nim stało po drodze?
 
 **Instead of.** Did you even send the order?
+
+Cases: E0433, E0434, E1447, E1291.
 
 **Sources.** Magic Words; Новые правила деловой переписки; Exactly What to Say (YouTube). Evidence: assertion 3. Also called: без наезда, command order.
 
@@ -1318,6 +1392,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 - PL: Od 3 maja mieszkanie jest na Airbnb, ze zdjęciami naszej kuchni i balkonu. Co może mi Pan o tym powiedzieć?
 
 **Instead of.** Are you secretly renting out the flat?
+
+See also T07.021. Cases: E0456, E0458.
 
 **Sources.** Never Split the Difference (2). Evidence: first-hand 2.
 
@@ -1349,6 +1425,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** This has nothing to do with what I asked for.
 
+Cases: E1553, E1256, E0190, E0823, E1552.
+
 **Sources.** Максим Ильяхов (YouTube): Деловая переписка (2); Текст по полочкам. Evidence: assertion 2, first-hand 1. Also called: понимание вводных, Напомни, выяснение обстоятельств.
 
 > любую обратную связь в частности критику делать начинать с вопроса расскажи из чего ты исходил
@@ -1375,6 +1453,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** Surely it was obvious that the captions had to be translated.
 
+Cases: E0120.
+
 **Sources.** Crucial Accountability (3rd ed.). Evidence: assertion 1.
 
 > If the other person is living up to the expectations as they understood them (because your expectations were not stated clearly), don’t blame them—blame yourself.
@@ -1398,8 +1478,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Say.**
 - EN: You write that things came up before the launch. Was something blocking the work, or did other projects come first? The launch itself still stands, so I'd like to solve the right problem.
-- RU: Вы пишете, что перед запуском кое-что возникло. Что-то мешало работе или другие проекты оказались важнее? Запуск остаётся в силе, поэтому хочется решить именно ту проблему, которая есть.
-- PL: Piszą Państwo, że przed startem coś wypadło. Czy coś blokowało pracę, czy pierwszeństwo miały inne projekty? Start nadal obowiązuje, więc chcę rozwiązać właściwy problem.
+- RU: Вы пишете, что перед запуском возникли непредвиденные обстоятельства. Что-то мешало работе или другие проекты оказались важнее? Запуск остаётся в силе, поэтому хочется решить именно ту проблему, которая есть.
+- PL: Piszą Państwo, że przed startem coś wypadło. Czy coś blokowało pracę, czy pierwszeństwo miały inne projekty? Start jest nadal aktualny, więc chcę się zająć właściwym problemem.
 
 **Instead of.** Was it the server again, or did you just forget?
 
@@ -1444,7 +1524,7 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **How.** 'Did you see that [fact]?' with a link or a screenshot. Or ask about the fact itself: 'Is the warehouse open that day, or is it the public holiday?' No comment on attitude.
 
-**Limits.** Works when they have the knowledge or can see the thing at once. Keep it for small slips with the fact visible in the question; where money or a date in writing is at stake, state the fact, because a question whose answer you know can feel like a trap.
+**Limits.** Works when they have the knowledge or can see the thing at once. Our style keeps it for small slips, with the fact visible in the question; where money or a date in writing is at stake, state the fact, because a question whose answer you know can feel like a trap.
 
 **When.**
 - Our web agency has left the wrong phone number on the home page for a week.
@@ -1460,7 +1540,7 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** Does nobody over there care what the home page looks like?
 
-**Where the sources differ.** Our style warns that a question whose answer you know can feel like a trap. Keep this for small slips, with the fact visible in the question; where money or a date in writing is at stake, state the fact.
+Contradictions: R03 in RECONCILIATION.md. Cases: E0984, E0144, E0508.
 
 **Sources.** Crucial Accountability (3rd ed.); Pre-Suasion. Evidence: anecdote 1, research 1. Also called: mere reminder.
 
@@ -1492,6 +1572,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** Did you manage to look at my email?
 
+See also T06.072, T04.053, T06.062. Cases: E0457, E0158, E0136, E0133, E0223.
+
 **Sources.** Деловая переписка (Telegram); Living Nonviolent Communication; Never Split the Difference; Crucial Accountability (3rd ed.); Think Fast, Talk Smart (podcast). Evidence: first-hand 4, assertion 1. Also called: Не спрашивать «Удалось?», motivation and ability (Six Sources of Influence), clear, present request.
 
 > “What’s stopping you from doing it right now?” I asked.
@@ -1515,10 +1597,12 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Say.**
 - EN: I'm worried about Friday's signing: without the annex the seller won't come. Is anything holding it up, and what could I take over from you?
-- RU: Меня беспокоит пятничное подписание: без приложения продавец не приедет. Что-то мешает? Что из этого могу взять на себя?
+- RU: Меня беспокоит пятничное подписание: без приложения продавец не приедет. Что-то мешает его подготовить? Что я могу взять на себя?
 - PL: Martwi mnie piątkowe podpisanie umowy: bez załącznika sprzedający nie przyjedzie. Czy coś stoi na przeszkodzie i co mogę od Pani przejąć?
 
 **Instead of.** Hi, how are things?
+
+See also T04.052, T06.053.
 
 **Sources.** Новые правила деловой переписки; Деловая переписка (Telegram), pictures. Evidence: assertion 2. Also called: не пинать, Как дела?.
 
@@ -1541,7 +1625,7 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Say.**
 - EN: The new contract is twenty pages, which is a lot at once. Shall we begin with the delivery terms on page 3, and could you tell me by Wednesday what is missing there for you?
-- RU: Новый договор - это двадцать страниц, многовато за один раз. Давайте начнем с условий поставки на третьей странице: сможете до среды написать, чего вам там не хватает?
+- RU: Новый договор - это двадцать страниц, многовато за один раз. Давайте начнём с условий поставки на третьей странице: сможете до среды написать, чего вам там не хватает?
 - PL: Nowa umowa ma dwadzieścia stron, to dużo naraz. Może zaczniemy od warunków dostawy na stronie 3: czy da mi Pan znać do środy, czego tam Panu brakuje?
 
 **Instead of.** It's clear that you simply don't want to deal with this.
@@ -1575,6 +1659,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** Why do I have to remind you every single week?
 
+Cases: E0424.
+
 **Sources.** Difficult Conversations; Nonviolent Communication (3rd ed.); Пиши, сокращай 2025; Living Nonviolent Communication. Evidence: assertion 2, first-hand 2. Also called: the limits of telling, От обратного.
 
 > The one thing we know that won’t help is simply continuing to press the gas pedal.
@@ -1598,9 +1684,11 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 **Say.**
 - EN: The tiles arrive a week later than the crew. You know the site best: what do you think needs to be done so that we still finish by the 20th?
 - RU: Плитка придёт на неделю позже бригады. Вы лучше всех знаете объект: что, по-вашему, нужно сделать, чтобы всё равно закончить к 20-му?
-- PL: Płytki dotrą tydzień później niż ekipa. Pan najlepiej zna tę budowę: co Pana zdaniem trzeba zrobić, żebyśmy mimo to skończyli do 20.?
+- PL: Płytki dotrą tydzień później niż ekipa. Pan najlepiej zna tę budowę: co Pana zdaniem trzeba zrobić, żebyśmy mimo to skończyli do dwudziestego?
 
 **Instead of.** OK, leave it, I'll sort it out.
+
+See also T05.116, T10.096. Cases: E1513.
 
 **Sources.** Crucial Accountability (3rd ed.) (2); Exactly What to Say (YouTube); Business Writing with Heart. Evidence: first-hand 2, assertion 1, anecdote 1. Also called: unconscious transfer of responsibility, advice monster, Effectiveness = accuracy x commitment.
 
@@ -1626,7 +1714,7 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 **Say.**
 - EN: The kitchen comes on the 20th, and the tenants move in on the 15th. What could we do so that they can cook from the first day?
 - RU: Кухню привезут 20-го, а жильцы въезжают 15-го. Что мы могли бы сделать, чтобы они могли готовить с первого дня?
-- PL: Kuchnia przyjedzie 20., a najemcy wprowadzają się 15. Co moglibyśmy zrobić, żeby od pierwszego dnia mieli gdzie gotować?
+- PL: Kuchnia przyjedzie dwudziestego, a najemcy wprowadzają się piętnastego. Co moglibyśmy zrobić, żeby od pierwszego dnia mieli gdzie gotować?
 
 **Instead of.** Can anything be done at all? What should we do?
 
@@ -1656,6 +1744,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** You're being unreasonable. I told you clearly on Monday.
 
+Cases: E1553, E0497, E0499.
+
 **Sources.** Getting to Yes; Talking from 9 to 5; Never Split the Difference. Evidence: assertion 1, anecdote 1, first-hand 1. Also called: It's not crazy, it's a clue.
 
 > When they sat down to talk about it, they traced what she saw as his recalcitrance to a difference in conversational styles.
@@ -1684,6 +1774,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** As your manager I'm telling you: do it by tonight or there will be consequences.
 
+Cases: E0352, E0259, E0105, E0278.
+
 **Sources.** Crucial Accountability (3rd ed.); Getting to Yes; Words That Work; Difficult Conversations. Evidence: assertion 3, research 1. Also called: three costs of power.
 
 > Threats are pressure. Pressure often accomplishes just the opposite of what it is intended to do; it builds up pressure the other way. Instead of making a decision easier for the other side, it often makes it more difficult.
@@ -1710,6 +1802,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** The numbers are down again. I expect an improvement.
 
+Cases: E1602.
+
 **Sources.** Think Fast, Talk Smart (podcast). Evidence: first-hand 1. Also called: six-part feedback framework.
 
 > first you start with the expectations then measurement how you're measuring it the feedback itself you ask about any obstacles you offer your support and you make sure there's alignment
@@ -1727,7 +1821,7 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **How.** Near the top: 'Let me check I have this right:', then their facts, their reason and their worry, also the worry about you. Keep their numbers and key words exactly and shorten the rest. End with 'Is that it, or have I missed something?'. In an old conflict add one line for your own need. Leave out insults, judgement and 'you are clearly upset'.
 
-**Limits.** Only where it counts: if the message was simple and clear, just answer. Mechanical paraphrase feels like a technique, and it fails if you slip in your own view. With formal readers or in cultures where naming feelings is unusual, restate the issue, not the feeling.
+**Limits.** Only where it counts: if the message was simple and clear, just answer. Mechanical paraphrase feels like a technique, and it fails if you slip in your own view. With formal readers restate the issue, not the feeling. In cultures where naming people's feelings to them is unusual, keep what you understood of the feeling to yourself and let it shape the reply.
 
 **When.**
 - The client sent two angry pages, and I'm not sure what she actually wants.
@@ -1739,12 +1833,14 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Say.**
 - EN: Let me check I have this right: the second delivery was also incomplete, and you're worried about your own opening on the 15th. Is that it, or have I missed something?
-- RU: Проверю, верно ли понимаю: вторая поставка тоже пришла неполной, и вы беспокоитесь за своё открытие 15-го. Всё так, или что-то упущено?
-- PL: Chcę się upewnić, że dobrze rozumiem: druga dostawa też była niepełna i obawiają się Państwo o swoje otwarcie 15. Czy tak jest, czy coś pomijam?
+- RU: Хочу проверить, верно ли я понимаю: вторая поставка тоже пришла неполной, и вы беспокоитесь за своё открытие 15-го. Всё так, или что-то упущено?
+- PL: Chcę się upewnić, że dobrze rozumiem: druga dostawa też była niepełna i obawiają się Państwo o swoje otwarcie piętnastego. Czy tak jest, czy coś pomijam?
 
 **Instead of.** What I'm hearing is that you feel very upset.
 
-**Where the sources differ.** Yes! finds that a paraphrase leaves people wondering and wants their exact words; Getting to Yes and Getting Past No want your own shorter words, not a verbatim copy. The content decides: figures, orders and conditions go back exactly; a long emotional text is shortened, with their key word kept.
+**Where the sources differ.** Yes! finds that a paraphrase leaves people wondering and wants their exact words; Crucial Conversations wants your own shorter words and warns against parroting, and Getting Past No also sums up in your own words. Our reading: the content decides. Figures, orders and conditions go back exactly; a long emotional text is shortened, with their key word kept.
+
+See also T10.074, T04.086, T08.020. Cases: E0338, E0283, E0416, E0553, E0339, E0567.
 
 **Sources.** Getting to Yes (2); Nonviolent Communication (3rd ed.) (2); Crucial Conversations; Difficult Conversations; Getting Past No; The Power of a Positive No; Yes! 50 Scientifically Proven Ways to Be Persuasive; Living Nonviolent Communication. Evidence: assertion 4, first-hand 4, anecdote 1, research 1. Also called: Paraphrase, Active listening, mirroring / matching verbalizations, Let me see if I understand what you're saying.
 
@@ -1769,10 +1865,12 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Say.**
 - EN: To your three points: the lift will be repaired on Monday, the light on the stairs works again, and the bin key is waiting for you at the porter's desk. I have one question of my own as well, about the May rent.
-- RU: По вашим трём вопросам: лифт починят в понедельник, свет на лестнице снова горит, ключ от мусорной ждёт вас у консьержа. И один вопрос от меня, об оплате за май.
-- PL: Odpowiadam na Pani trzy sprawy: winda będzie naprawiona w poniedziałek, światło na schodach już działa, a klucz do śmietnika czeka na portierni. Mam też jedno pytanie od siebie, o czynsz za maj.
+- RU: По вашим трём вопросам: лифт починят в понедельник, свет на лестнице снова горит, ключ от мусорной площадки ждёт вас у консьержа. И один вопрос от меня, об оплате за май.
+- PL: Odpowiadam na trzy Pani pytania: winda będzie naprawiona w poniedziałek, światło na schodach już działa, a klucz do śmietnika czeka na portierni. Mam też jedno pytanie od siebie, o czynsz za maj.
 
 **Instead of.** Thanks for your mail. By the way, have you paid the rent?
+
+Cases: E0966, E0658.
 
 **Sources.** Новые правила деловой переписки (2); Pre-Suasion; Smart Brevity. Evidence: first-hand 3, anecdote 1. Also called: ответить по пунктам (answer point by point).
 
@@ -1802,7 +1900,9 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** I understand that you waited, but there was heavy snow.
 
-**Where the sources differ.** The Black Swan Group bans 'and' here as well, while the 'yes, and' advice (Getting Past No (T09.093), The Power of a Positive No (T09.093), Think Fast, Talk Smart (T09.093)) recommends it. Emotion decides: with an upset reader use a full stop, in a calm disagreement 'and' works.
+**Where the sources differ.** The Black Swan Group bans 'and' here as well, while Getting Past No, The Power of a Positive No and Think Fast, Talk Smart (T09.093) recommend 'yes, and' in place of 'but'. Our reading: emotion decides. With an upset reader use a full stop, in a calm disagreement 'and' works.
+
+See also T09.093, T03.074. Cases: E1509, E0557, E0556.
 
 **Sources.** Nonviolent Communication (3rd ed.); The Black Swan Group (YouTube). Evidence: anecdote 1, first-hand 1. Also called: don't refute the audit, never put your 'but' in the face of an angry person.
 
@@ -1832,6 +1932,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** It should be fine, it's probably just a fuse.
 
+See also T06.037, T11.070.
+
 **Sources.** Crucial Accountability (3rd ed.); The Next Conversation; Talking from 9 to 5. Evidence: assertion 2, anecdote 1. Also called: Don't feel you need to have all the answers, Fall back on experience.
 
 > Clearly this was an instance in which it would have been preferable to say, “We don’t know.”
@@ -1857,6 +1959,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 - PL: Wspomniała Pani o przeprowadzce magazynu w maju. Co zmieni się w tym miesiącu w dostawach?
 
 **Instead of.** Great to hear from you! How are you? We moved last year too, what a story that was.
+
+See also T12.050, T10.092. Cases: E1515.
 
 **Sources.** Magic Words; Exactly What to Say (YouTube); Think Fast, Talk Smart (podcast). Evidence: research 2, first-hand 1. Also called: follow-up questions, active listening.
 
@@ -1910,6 +2014,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** As a rule, it's always better to sell.
 
+See also T04.068. Cases: E1311.
+
 **Sources.** Thank You for Arguing (4th ed.). Evidence: assertion 1. Also called: that depends (practical wisdom, phronesis).
 
 > The practically wise person sizes up the problem before answering it. Your adviser should question you about the circumstances first.
@@ -1938,6 +2044,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** It was great, really!
 
+See also T04.067, T05.121. Cases: E0442, E0441, E0758, E0155.
+
 **Sources.** Magic Words. Evidence: assertion 1. Also called: deflection.
 
 > avoids unnecessarily negative feedback and allows us to sort out whether it’s worth telling them nicely or just leaving well enough alone.
@@ -1959,10 +2067,12 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Say.**
 - EN: Hotel B, please. Your table with the walking times made the choice easy.
-- RU: Давайте отель B. Ваша таблица с временем пешком очень упростила выбор.
+- RU: Давайте отель B. Ваша таблица, где указано, сколько идти пешком, очень упростила выбор.
 - PL: Wybieram hotel B. Pani tabela z czasem dojścia bardzo ułatwiła decyzję.
 
 **Instead of.** Looks good, thanks.
+
+Cases: E0008, E0007.
 
 **Sources.** Business Writing with Heart. Evidence: anecdote 1.
 
@@ -1992,6 +2102,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** You should really think before launching on a Friday.
 
+Cases: E0263, E0430.
+
 **Sources.** Exactly What to Say; Magic Words; Talking from 9 to 5. Evidence: research 2, first-hand 1. Also called: Most People.
 
 > Second, sometimes people need to be told what to do, but without their permission it can sound rude.
@@ -2010,6 +2122,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 - I'm offering my brother a deal about the house and fear he'll hear only one sentence of it.
 - Our price letter goes to all clients on Monday, and I think it's clear. I did last time too.
 - The note for the babysitter about the allergy must be understood, and I won't be there to explain.
+
+**The main entry for this idea is T13.162.**
 
 **Sources.** Think Fast, Talk Smart (podcast). Evidence: research 1.
 
@@ -2041,11 +2155,11 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 **Say.**
 - EN: In your mail of 4 May the agency fee was included in the price; in today's contract it is listed separately. Could you explain how the two fit together?
 - RU: В письме от 4 мая комиссия агентства входила в цену, а в сегодняшнем договоре она указана отдельно. Можете объяснить, как одно соотносится с другим?
-- PL: W mailu z 4 maja prowizja była wliczona w cenę, a w dzisiejszej umowie jest osobną pozycją. Czy mogą Państwo wyjaśnić, jak to się ma do siebie?
+- PL: W mailu z 4 maja prowizja agencji była wliczona w cenę, a w dzisiejszej umowie jest osobną pozycją. Czy mogą Państwo wyjaśnić, jak jedno ma się do drugiego?
 
 **Instead of.** How do you explain the fact that the cables are still hanging out?
 
-**Where the sources differ.** Getting to Yes also wants all reasons before the proposal, which clashes with our habit of leading with the ask; see the entry on reasons first.
+See also T03.046. Cases: E0221, E0456, E0295.
 
 **Sources.** Getting Past No; Difficult Conversations; Getting to Yes. Evidence: first-hand 1, assertion 1, anecdote 1. Also called: play dumb like a fox, Cross-examination format.
 
@@ -2072,11 +2186,13 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 **Say.**
 - EN: I can follow the reading and the price per unit. What I can't fit together is the double use in July, when the flat was empty. What could explain it?
 - RU: Показания и цена за кубометр понятны. Не сходится одно: двойной расход в июле, когда квартира стояла пустая. Чем это можно объяснить?
-- PL: Odczyt i cena za metr są dla mnie jasne. Nie zgadza mi się jedno: podwójne zużycie w lipcu, kiedy mieszkanie stało puste. Z czego może to wynikać?
+- PL: Odczyt i cena jednostkowa są dla mnie jasne. Nie zgadza mi się jedno: podwójne zużycie w lipcu, kiedy mieszkanie stało puste. Z czego może to wynikać?
 
 **Instead of.** That doesn't answer my question at all.
 
-**Where the sources differ.** Talking from 9 to 5 (T04.118) warns that a pose of ignorance can be taken for real incompetence, and our style avoids 'I don't understand this invoice'. Name the exact mismatch with its numbers, not a general lack of understanding.
+**Where the sources differ.** Thank You for Arguing recommends admitting openly that you don't understand something, because the reader then reasons for you. Talking from 9 to 5 (T04.118) warns that playing ignorant can be taken for real incompetence when not everybody knows it is a play. Our style avoids a general 'I don't understand this invoice' and names the exact mismatch with its numbers.
+
+See also T09.091. Cases: E0881, E1448.
 
 **Sources.** Difficult Conversations (2); On Writing Well (30th anniversary ed.); Thank You for Arguing (4th ed.); The Next Conversation. Evidence: assertion 4, first-hand 1. Also called: Say What Is Still Missing, Unravel, aporia.
 
@@ -2100,11 +2216,13 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 **Say.**
 - EN: As I read the tariff, the maximum rent for this flat is 932 euros, and we've been paying 1,100. Please correct me if I'm wrong: have we paid more than we should?
 - RU: По тарифу максимальная аренда за эту квартиру - 932 евро, а мы платим 1100. Поправьте, если это не так: получается, мы переплачивали?
-- PL: Według stawek maksymalny czynsz za to mieszkanie to 932 euro, a my płacimy 1100. Proszę mnie poprawić, jeśli się mylę: czy płaciliśmy za dużo?
+- PL: Według tabeli stawek maksymalny czynsz za to mieszkanie to 932 euro, a my płacimy 1100. Proszę mnie poprawić, jeśli się mylę: czy płaciliśmy za dużo?
 
 **Instead of.** You broke the law and overcharged us.
 
-**Where the sources differ.** Getting to Yes gives the fact only as a question. Our style keeps the strongest fact flat: if they claim something untrue, state the fact with its evidence and let the question follow it, not replace it.
+**Where the sources differ.** Getting to Yes gives two ways: state the fact and invite a correction, or put a pointed fact as a question instead of a statement. Our style keeps the strongest fact flat: if they claim something untrue, state the fact with its evidence and let the question follow it, not replace it.
+
+Cases: E0334, E0347.
 
 **Sources.** Getting to Yes (3). Evidence: anecdote 2, assertion 1. Also called: correct me if I'm wrong, ask questions.
 
@@ -2131,11 +2249,13 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 **Say.**
 - EN: I'm not an engineer, so a basic question: what does 'limited load capacity' mean for us in practice? May we keep using the terrace this summer?
 - RU: Я не инженер, поэтому спрошу о простом: что на практике означает «ограниченная несущая способность»? Можно ли этим летом пользоваться террасой?
-- PL: Nie znam się na konstrukcjach, więc zapytam o podstawy: co w praktyce oznacza 'ograniczona nośność'? Czy tego lata możemy korzystać z tarasu?
+- PL: Nie znam się na konstrukcjach, więc zapytam o podstawy: co w praktyce oznacza „ograniczona nośność”? Czy tego lata możemy korzystać z tarasu?
 
 **Instead of.** Thank you, everything is clear. (It isn't.)
 
-**Where the sources differ.** Tannen warns that status-conscious readers take questions as proof that you know less. With somebody who evaluates you, show first what you have checked.
+**Where the sources differ.** The sources here ask openly, even if it makes you look slow. Tannen (Talking from 9 to 5) warns that status-conscious readers can take questions as proof that you know less. Her advice: with somebody who evaluates you, show first what you have checked; when the stakes are high, ask anyway.
+
+See also T04.001.
 
 **Sources.** On Writing Well (30th anniversary ed.) (2); Letters to His Son (letters on suaviter in modo); Getting Past No. Evidence: first-hand 3, assertion 1.
 
@@ -2148,7 +2268,7 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Why.** Unclear writing usually comes from not seeing what the reader lacks, so the kind reading is also the more accurate one. Naming their words shows respect and interest. If you pass an unclear statement on, its hole in the logic helps neither the next reader nor the person who said it.
 
-**How.** Take the unclear words and ask what they mean here, or put the two possible readings into the question: 'You mention two copies - one for us and one for the client?'. Say that you want to get it right. If you are going to quote them, ask them to rephrase first.
+**How.** Ask what the unclear words mean here ('Could you tell me what X means here?'), or repeat them with your reading: 'You mention two copies - one for us and one for the client?'. Say that you want to understand it. If you are going to quote them, say that you want to check a few of their points and ask them to rephrase.
 
 **Limits.** An echo with a bare question mark ('Not possible?') can sound like doubt about their judgement. Say that you want to understand it and ask for the detail.
 
@@ -2165,7 +2285,9 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** What do you mean by that?
 
-**Where the sources differ.** Never Split the Difference (Voss) advises against a direct 'What do you mean?' and for repeating their words; The Sense of Style (Pinker) asks directly what X means here; The Black Swan Group (Black Swan Group) warns that the echo itself can sound like doubt. Naming the words and adding why you ask avoids both problems.
+**Where the sources differ.** Never Split the Difference advises against a direct 'What do you mean by that?' and for repeating their words; The Sense of Style asks directly what X means here; The Black Swan Group warns that the echo itself can sound like doubt. Our way through: name the exact words and say that you want to understand them.
+
+Cases: E0453, E0502.
 
 **Sources.** The Sense of Style; Never Split the Difference; The Black Swan Group (YouTube); On Writing Well (30th anniversary ed.). Evidence: assertion 2, first-hand 2. Also called: mirroring, Hanlon's Razor.
 
@@ -2191,9 +2313,11 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 **Say.**
 - EN: So that we mean the same thing: what counts as 'normal wear' for you? Could you give me two examples, one that does and one that doesn't?
 - RU: Чтобы мы говорили об одном и том же: что вы считаете «нормальным износом»? Приведите, пожалуйста, два примера: что к нему относится, а что уже нет.
-- PL: Żebyśmy mówili o tym samym: co rozumieją Państwo przez 'normalne zużycie'? Czy mogę prosić o dwa przykłady: co się w nim mieści, a co już nie?
+- PL: Żebyśmy mówili o tym samym: co rozumieją Państwo przez „normalne zużycie”? Czy mogę prosić o dwa przykłady: co się w nim mieści, a co już nie?
 
 **Instead of.** That is completely normal wear, everybody knows that.
+
+Cases: E0415, E1363, E1309.
 
 **Sources.** Thank You for Arguing (4th ed.); Living Nonviolent Communication. Evidence: assertion 1, first-hand 1. Also called: Socratic questioning.
 
@@ -2223,6 +2347,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** That's not true, our service is excellent.
 
+See also T11.073. Cases: E0677, E0220, E0222.
+
 **Sources.** Difficult Conversations; Новые правила деловой переписки. Evidence: anecdote 1, assertion 1. Also called: Ask for More Concrete Information, первый шаг навстречу.
 
 > To understand where the other person’s conclusions come from and enrich your understanding of what they envision going forward, it helps to ask them to be more explicit about their reasoning and their vision.
@@ -2247,7 +2373,7 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 **Say.**
 - EN: You write that the engine was overhauled. When was that, which workshop did it, and which parts were replaced?
 - RU: Вы пишете, что двигатель перебирали. Когда это было, в какой мастерской и какие детали заменили?
-- PL: Pisze Pan, że silnik był po remoncie. Kiedy to było, w którym warsztacie i jakie części wymieniono?
+- PL: Pisze Pan, że silnik jest po remoncie. Kiedy to było, w którym warsztacie i jakie części wymieniono?
 
 **Instead of.** Are you sure the engine is all right?
 
@@ -2279,7 +2405,9 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** That's a lie. We have proof.
 
-**Where the sources differ.** Talking from 9 to 5 advises saving your evidence while you ask. Our style says: if you already hold a concern or know the answer, say it first, because a question whose answer you know feels like a trap. So ask openly once, then put the fact beside the repeated question.
+**Where the sources differ.** Talking from 9 to 5 advises saving your evidence while you ask. The Next Conversation repeats the question and leaves room to amend the answer. Our style says: if you already hold a concern or know the answer, say it first, because a question whose answer you know feels like a trap. Our decision between the two: ask openly once, then put the fact beside the repeated question.
+
+Contradictions: R11 in RECONCILIATION.md. Cases: E0511.
 
 **Sources.** Talking from 9 to 5; The Next Conversation. Evidence: first-hand 2. Also called: Come back to the truth or walk off the plank.
 
@@ -2303,9 +2431,11 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 **Say.**
 - EN: Thank you for coming so quickly. What did the inspection cover, and which causes for the cold mornings haven't been ruled out yet?
 - RU: Спасибо, что приехали так быстро. Что именно вошло в проверку и какие причины холода по утрам пока не исключены?
-- PL: Dziękuję za tak szybki przyjazd. Co dokładnie obejmował przegląd i których przyczyn zimna o poranku jeszcze nie wykluczono?
+- PL: Dziękuję za tak szybki przyjazd. Co dokładnie obejmował przegląd i które przyczyny porannego chłodu nie zostały jeszcze wykluczone?
 
 **Instead of.** You obviously didn't look properly.
+
+Cases: E1298.
 
 **Sources.** Thank You for Arguing (4th ed.). Evidence: assertion 1. Also called: fallacy of ignorance.
 
@@ -2348,7 +2478,7 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Why.** Putting a fear into words makes it less intense and shows that the person has been understood. A neutral remark carries neither the pressure of a question nor an accusation. 'What I'm hearing is...' moves the attention to you.
 
-**How.** One short sentence about a concern, priority or constraint, based on something they actually wrote. Add that it makes sense in their position. Give the line its own place: no side question and no second observation right behind it. In a mail, 'Is that right?' is enough.
+**How.** One short sentence about a concern, priority or constraint, based on something they actually wrote. Add that it makes sense in their position. Give the line its own place, at the end of a paragraph or of a chat message: no side question and no second observation right behind it. If they disagree, step back: it was only an impression. Our rule for a mail that has no other ask: add one open question, such as 'How do you see it?'
 
 **Limits.** Not for describing the person: 'you seem guarded' reads as an accusation. In a mail, a message with no question at all can stay unanswered. Your own worry stays an 'I' sentence.
 
@@ -2366,7 +2496,9 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** What I'm hearing from your email is that you don't trust us.
 
-**Where the sources differ.** Never Split the Difference recommends naming feelings; Ilyakhov warns against guessing feelings in replies to complaints, because it sounds patronising. Name the matter they worry about, not the emotion.
+**Where the sources differ.** Never Split the Difference recommends naming the other side's feeling or worry; Новые правила деловой переписки warns against naming feelings the writer has not stated, because in writing a guessed emotion sounds patronising. Our reading: name the matter they worry about, not the emotion.
+
+Contradictions: R18 in RECONCILIATION.md. Cases: E1488, E1491.
 
 **Sources.** The Black Swan Group (YouTube) (4); Never Split the Difference (3). Evidence: first-hand 3, assertion 2, research 1, anecdote 1. Also called: labeling, silence after a label, don't step on your label, label without I.
 
@@ -2398,6 +2530,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** I've explained three times that solar panels pay off after eight years.
 
+See also T10.082. Cases: E0245, E0558, E0555, E1498, E0463, E1331.
+
 **Sources.** Difficult Conversations (2); Never Split the Difference; The Black Swan Group (YouTube); Thank You for Arguing (4th ed.); Nonviolent Communication (3rd ed.). Evidence: anecdote 4, first-hand 2. Also called: clarify and validate the concern, arguing from their beliefs.
 
 > don't get hung up on the fact that they've issued a threat where they issued a demand you take it you process it and then you start to attack what's propping that up
@@ -2428,7 +2562,9 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** Just admit that you have dropped us for another client.
 
-**Where the sources differ.** Voss and the Black Swan Group also praise a deliberately wrong guess that makes people talk. Our style forbids it. If somebody does it to you, just correct the record.
+**Where the sources differ.** Never Split the Difference also describes a deliberately wrong guess that forces people to correct you, and keeps it for those who are just not listening. The Black Swan Group's talks differ: in one the guess doesn't have to be accurate, in another a wrong guess is fine only as long as you are trying to get it right. Our style allows only the honest guess. If somebody tries the other kind on you, just correct the record.
+
+See also T04.044, T12.016. Cases: E1491, E0171, E0170, E0168, E1469, E1468.
 
 **Sources.** The Black Swan Group (YouTube) (4); Never Split the Difference (2); Crucial Conversations; Difficult Conversations. Evidence: assertion 3, first-hand 3, anecdote 2. Also called: label, mislabeling, proof of life, tell your story, mislabel.
 
@@ -2459,7 +2595,9 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** We publish everything on the website, you only have to read it.
 
-**Where the sources differ.** Our style likes open 'how / what' questions; Rosenberg finds bare ones less safe in tense moments. The tension in the thread decides: calm - open question; tense - a guess first.
+**Where the sources differ.** Our style likes open 'how / what' questions; Rosenberg finds a bare 'what did I do?' less safe, because it feels like an examination, and accepts a direct question when the reasons are clear from the context. Our reading: the tension in the thread decides. Calm - open question; tense - a guess first.
+
+See also T04.061, T09.155. Cases: E0418, E0543, E0409.
 
 **Sources.** Living Nonviolent Communication (2); Nonviolent Communication (3rd ed.) (2); Thank You for Arguing (4th ed.). Evidence: first-hand 4, assertion 1. Also called: receiving empathically, sussing out the real issue, paraphrasing.
 
@@ -2486,9 +2624,11 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 **Say.**
 - EN: You write that the first month went 'more or less' well. What was the 'less'? I'd like to fix it now, while it's small.
 - RU: Вы пишете, что первый месяц прошёл «более-менее». А что было «менее»? Хочется исправить это сейчас, пока это мелочь.
-- PL: Pisze Pan, że pierwszy miesiąc poszedł 'w miarę' dobrze. Co kryje się za tym 'w miarę'? Chętnie poprawię to teraz, póki to drobiazg.
+- PL: Pisze Pan, że pierwszy miesiąc poszedł „w miarę” dobrze. Co kryje się za tym „w miarę”? Chętnie poprawię to teraz, póki to drobiazg.
 
 **Instead of.** Great to hear that everything went well!
+
+Cases: E0453, E0172.
 
 **Sources.** Crucial Conversations; The Black Swan Group (YouTube); Never Split the Difference. Evidence: anecdote 1, assertion 1, first-hand 1. Also called: mirroring, Be sincere, mirror.
 
@@ -2513,8 +2653,10 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Say.**
 - EN: You wrote that the new date is fine, but it didn't sound entirely fine to me. Is there something about it that makes trouble for you?
-- RU: Вы написали, что новая дата подходит, но мне показалось, что не совсем. Есть что-то, что вам в ней мешает?
+- RU: Вы написали, что новая дата подходит, но мне показалось, что не совсем. Вас в ней что-то смущает?
 - PL: Napisała Pani, że nowy termin jest w porządku, ale mam wrażenie, że nie do końca. Czy coś w nim Pani przeszkadza?
+
+Cases: E0789.
 
 **Sources.** Crucial Conversations. Evidence: assertion 1. Also called: Mirror.
 
@@ -2539,10 +2681,12 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Say.**
 - EN: Could it be that the cancelled bonuses look as if the management saved at your expense? If I'm reading it wrong, please correct me.
-- RU: Возможно, отмена премий выглядит так, будто руководство сэкономило на вас? Если это не так, поправьте меня, пожалуйста.
-- PL: Czy odwołanie premii wygląda tak, jakby zarząd oszczędził Państwa kosztem? Jeśli źle to odczytuję, proszę mnie poprawić.
+- RU: Может быть, отмена премий выглядит так, будто руководство сэкономило на вас? Если это не так, поправьте меня, пожалуйста.
+- PL: Czy odwołanie premii wygląda tak, jakby zarząd szukał oszczędności Państwa kosztem? Jeśli źle to odczytuję, proszę mnie poprawić.
 
 **Instead of.** I hear that some people are unhappy. My door is always open.
+
+Cases: E0173.
 
 **Sources.** Crucial Conversations. Evidence: first-hand 1. Also called: Prime.
 
@@ -2578,6 +2722,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** But you'd save so much money, please think again!
 
+See also T09.082, T08.080, T09.084. Cases: E0558, E0473, E0158, E0557, E1386, E0556.
+
 **Sources.** Nonviolent Communication (3rd ed.) (2); Never Split the Difference (2); Crucial Conversations. Evidence: first-hand 3, anecdote 2. Also called: Translating 'no', 'No' starts the negotiation.
 
 > When they say “no,” they’re saying they have a need that keeps them from saying “yes” to what we are asking.
@@ -2607,6 +2753,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** Great idea, we'll look at it later.
 
+See also T08.017, T09.042. Cases: E0899, E1463, E0928, E0748, E0736, E0360.
+
 **Sources.** The Power of a Positive No (3); Author talks: Berger, Rogers, Ury. Evidence: assertion 2, anecdote 1, first-hand 1. Also called: Clarifying questions, Third option, Ask the magic question: why, Listen attentively.
 
 > One way to show respect is to give the other the benefit of the doubt—until you check out the facts yourself by asking clarifying questions.
@@ -2634,6 +2782,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 - PL: Omówiliśmy trzy warianty i żaden nie pasuje, więc chyba umyka mi coś, co jest dla Państwa ważne. Co sprawia, że ta decyzja jest trudna?
 
 **Instead of.** What if we go down another 5%?
+
+See also T04.093. Cases: E0299, E0953, E0245, E1488, E0258, E1474.
 
 **Sources.** Difficult Conversations; Getting Past No; Never Split the Difference; The Black Swan Group (YouTube); Getting to Yes; The Power of a Positive No. Evidence: assertion 3, anecdote 2, first-hand 1. Also called: Satisfy unmet interests, invite criticism and advice, self-deprecating label.
 
@@ -2663,6 +2813,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** You haven't understood the advantages of the system.
 
+See also T09.083, T04.092. Cases: E1266.
+
 **Sources.** Thank You for Arguing (4th ed.). Evidence: assertion 1. Also called: concession.
 
 > Answer someone who expresses doubt about your idea with “Okay, let’s tweak it.” Now focus the argument on revising your idea as if the group had already accepted it.
@@ -2687,10 +2839,12 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Say.**
 - EN: You'd go for the cheaper van because it leaves us money for the shelving. How do you factor in the fuel, which comes to about 200 more a month?
-- RU: Вы за фургон подешевле, потому что тогда останутся деньги на стеллажи. А как вы учитываете топливо: это примерно на 200 в месяц больше?
-- PL: Skłania się Pan ku tańszemu busowi, bo zostaną pieniądze na regały. Jak uwzględnia Pan paliwo, czyli około 200 zł miesięcznie więcej?
+- RU: Вы за фургон подешевле, потому что тогда останутся деньги на стеллажи. А как быть с топливом, на которое будет уходить примерно на 200 злотых в месяц больше?
+- PL: Skłania się Pan ku tańszemu busowi, bo zostaną pieniądze na regały. A co z paliwem, na które wydamy około 200 zł miesięcznie więcej?
 
 **Instead of.** I'm attaching ten more studies that confirm what I said.
+
+Cases: E0529, E0531.
 
 **Sources.** The Next Conversation; Magic Words; Think Fast, Talk Smart (podcast); Difficult Conversations. Evidence: assertion 3, research 1. Also called: Anti-persuasion radar, Cognitive dissonance, Barriers to change.
 
@@ -2722,6 +2876,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Where the sources differ.** Never Split the Difference and The Black Swan Group call it a way to give the boss the 'illusion of control'. We keep the question, and mean it.
 
+Cases: E1509, E0484, E0483, E0544.
+
 **Sources.** Never Split the Difference; The Black Swan Group (YouTube). Evidence: first-hand 2. Also called: illusion of control.
 
 > That question, calibrated to acknowledge his power and nudge him toward explaining himself, gave him the illusion of control.
@@ -2747,6 +2903,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 - PL: Z dostawą na dziesiątego będzie trudno, potrzebowalibyśmy niestandardowego rozwiązania. Czy widzą Państwo jakieś po swojej stronie?
 
 **Instead of.** No, that won't work.
+
+Cases: E1478, E1477, E0924, E1075.
 
 **Sources.** The Black Swan Group (YouTube) (2). Evidence: first-hand 2. Also called: lowering the expectation, phase of no.
 
@@ -2775,6 +2933,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 - PL: Cierpliwie przejrzeli Państwo cztery wersje. Wygląda na to, że żadna nasza propozycja nie będzie dla Państwa odpowiednia.
 
 **Instead of.** OK, what if we take off another 10 percent?
+
+Cases: E1469.
 
 **Sources.** The Black Swan Group (YouTube) (2). Evidence: anecdote 2. Also called: impasse label, late label.
 
@@ -2809,6 +2969,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** If you do that, it will be a disaster, and you'll be responsible.
 
+Cases: E0143, E0948, E0344, E0938.
+
 **Sources.** The Power of a Positive No; Think Fast, Talk Smart (podcast); Getting to Yes; Getting Past No. Evidence: first-hand 2, anecdote 2. Also called: Reality-testing questions.
 
 > It is generally better to ask than to tell. People usually learn better and resist less if they learn for themselves.
@@ -2822,7 +2984,7 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **How.** Choose facts that can be checked and put them openly beside the question. Replace 'this is wrong because...' with one question about the result or the use: 'What happens to the paint if...?', 'How will guests read it in the evening?'. Be ready for a different answer.
 
-**Limits.** It doesn't always work; then say the facts directly. If the answer is owed or urgent, ask plainly. Think through what else the question implies, because readers also answer what you didn't mean to ask.
+**Limits.** It doesn't always work; then say the facts directly. If the answer is owed or urgent, ask plainly. Think through what else the question implies: it can also tell readers something you didn't mean to say.
 
 **When.**
 - The builder wants to paint before the plaster is dry.
@@ -2839,7 +3001,9 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** You can't paint on Thursday, it will all come off.
 
-**Where the sources differ.** Getting Past No and Words That Work like a question with one obvious answer; Crucial Accountability warns against making people guess a fault you already see. Use it while you're ready to be shown wrong, with the fact visible beside it. If the verdict is fixed, say it.
+**Where the sources differ.** Words That Work likes a question with one obvious answer, and Getting Past No a question that leads them to your conclusion; Crucial Accountability (T04.001) warns against making people guess a fault you already see. Our reading: use it while you're ready to be shown wrong, with the fact visible beside it. If the verdict is fixed, say it.
+
+Contradictions: R03 in RECONCILIATION.md. Cases: E1355, E1554, E0291, E1351, E0091, E0288.
 
 **Sources.** Getting Past No (2); Words That Work; Thank You for Arguing (4th ed.); Never Split the Difference; Канон Галиева по методике Тарасова (skill tarasov); Business Writing with Heart; Максим Ильяхов (YouTube): Деловая переписка. Evidence: first-hand 4, assertion 4. Also called: Let the problem be their teacher, наводящие вопросы, persuade in their world, Indirect action, Rule Nine: ask a question.
 
@@ -2871,7 +3035,9 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** That's not true, customers are happy.
 
-**Where the sources differ.** One passage in Exactly What to Say uses the question as a soft threat to the other person's knowledge, and Thank You for Arguing uses it to wear them out. We keep only the sincere version.
+**Where the sources differ.** Exactly What to Say describes one of its questions as a soft threat to the other person's knowledge. Thank You for Arguing presents the questions partly as feigned interest that 'out-annoys' the other person, but also says that without sincere curiosity they read as mockery. We keep only the sincere version.
+
+See also T09.131, T04.102. Cases: E1614, E1309.
 
 **Sources.** Exactly What to Say (2); Thank You for Arguing (4th ed.) (2); The Next Conversation; Words That Work; Think Fast, Talk Smart (podcast). Evidence: assertion 3, first-hand 2, research 2. Also called: What makes you say that?, Aggressive interest, Listening vs hearing.
 
@@ -2898,9 +3064,11 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 **Say.**
 - EN: You want to raise prices now because costs went up by 8 percent. I see a risk in March, when our four oldest contracts renew. How do you read that?
 - RU: Вы хотите поднять цены сейчас, потому что расходы выросли на 8 процентов. Я вижу риск в марте, когда продлеваются четыре самых давних договора. Как вы на это смотрите?
-- PL: Chce Pan podnieść ceny teraz, bo koszty wzrosły o 8 procent. Ja widzę ryzyko w marcu, kiedy odnawiają się cztery najstarsze umowy. Jak Pan to ocenia?
+- PL: Chce Pan podnieść ceny teraz, bo koszty wzrosły o 8 procent. Ja widzę ryzyko w marcu, kiedy będziemy przedłużać cztery najstarsze umowy. Jak Pan to ocenia?
 
 **Instead of.** I understand your point, but raising prices now makes no sense at all.
+
+**The main entry for this idea is T09.089.**
 
 **Sources.** Difficult Conversations; Thank You for Arguing (4th ed.). Evidence: assertion 2. Also called: agreeability.
 
@@ -2925,10 +3093,12 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Say.**
 - EN: A second hire isn't a simple question, and I'd like to understand how you see it. My worry is the cost this year: what speaks for it most, in your view?
-- RU: Вопрос о втором сотруднике непростой, и мне важно понять ваш взгляд. Меня беспокоят расходы в этом году: что, по-вашему, сильнее всего говорит за?
+- RU: Вопрос о втором сотруднике непростой, и мне важно понять ваш взгляд. Меня беспокоят расходы в этом году: какой, по-вашему, самый сильный довод за?
 - PL: Drugi etat to nie jest prosta sprawa i zależy mi, żeby zrozumieć Pani punkt widzenia. Martwią mnie tegoroczne koszty: co Pani zdaniem najmocniej za nim przemawia?
 
 **Instead of.** Let me explain to you once more why I'm right.
+
+See also T04.100. Contradictions: R11 in RECONCILIATION.md. Cases: E1605, E0505, E1621, E0725, E1640.
 
 **Sources.** Think Fast, Talk Smart (podcast) (2); The Next Conversation. Evidence: research 2, assertion 1. Also called: Conversational receptiveness, Act curious, Have something to learn, not something to prove.
 
@@ -2953,10 +3123,12 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Say.**
 - EN: I lean towards hiring in the autumn. How do you see the workload between now and then?
-- RU: Мне ближе вариант нанимать осенью. Как вы оцениваете нагрузку до этого времени?
+- RU: Мне ближе вариант нанять человека осенью. Как вы оцениваете нагрузку до этого времени?
 - PL: Skłaniam się ku zatrudnieniu kogoś dopiero jesienią. Jak ocenia Pani obciążenie pracą do tego czasu?
 
 **Instead of.** Hiring now is clearly a mistake.
+
+See also T03.058, T04.001. Cases: E0440, E1513.
 
 **Sources.** Exactly What to Say (YouTube); Magic Words. Evidence: assertion 2. Also called: curiosity, empathy, courage.
 
@@ -2984,6 +3156,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** We need to talk about your attitude.
 
+Cases: E0526, E1596, E1612, E1092, E0320, E1405.
+
 **Sources.** Difficult Conversations (2). Evidence: assertion 1, first-hand 1. Also called: Learning stance vs message delivery stance, Describe Your Purposes.
 
 > Letting them know up front that your goal for the discussion is to understand their perspective better, share your own, and talk about how to go forward together makes the conversation less mysterious and threatening.
@@ -3008,9 +3182,11 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 **Say.**
 - EN: Thank you for staying on the call yesterday although it was a hard one; I could have listened better. How does the schedule look from your side, and what did I miss?
 - RU: Спасибо, что вчера довели разговор до конца, хотя он был непростым; с моей стороны можно было слушать внимательнее. Как график выглядит с вашей стороны и что я упускаю?
-- PL: Dziękuję, że mimo trudnej rozmowy dokończyliśmy ją wczoraj; z mojej strony mogło być więcej słuchania. Jak ten harmonogram wygląda od Pani strony i co mi umyka?
+- PL: Dziękuję, że dokończyła Pani wczoraj tę rozmowę, choć była trudna; z mojej strony przydałoby się więcej uważnego słuchania. Jak ten harmonogram wygląda z Pani strony i co mi umyka?
 
 **Instead of.** Let me explain once more why I was right yesterday.
+
+See also T09.095, T09.173. Cases: E0503, E0181, E0159.
 
 **Sources.** Crucial Conversations; The Next Conversation. Evidence: assertion 1, anecdote 1. Also called: Mutual Purpose.
 
@@ -3035,10 +3211,12 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Say.**
 - EN: Can I check one thing with you? The launch is set for Monday, and your rule from March says nothing goes live without the load test, which ends on Wednesday.
-- RU: Можно уточнить один момент? Запуск стоит на понедельник, а по вашему мартовскому правилу ничего не запускаем без нагрузочного теста - он закончится в среду.
-- PL: Czy mogę coś z Panem sprawdzić? Start jest zaplanowany na poniedziałek, a według Pana zasady z marca nic nie rusza bez testu obciążenia, który kończy się w środę.
+- RU: Можно уточнить один момент? Запуск назначен на понедельник, а по вашему мартовскому правилу ничего не запускаем без нагрузочного теста - он закончится в среду.
+- PL: Czy mogę się upewnić co do jednej rzeczy? Start jest zaplanowany na poniedziałek, a według Pana zasady z marca nic nie rusza bez testu obciążenia, który kończy się w środę.
 
 **Instead of.** With all due respect, this is wrong.
+
+See also T04.108, T09.118, T05.201. Cases: E0145, E1504, E1481, E1508, E1372.
 
 **Sources.** Crucial Conversations; The Black Swan Group (YouTube). Evidence: first-hand 2.
 
@@ -3064,9 +3242,11 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 **Say.**
 - EN: Let me check that I have this right: we ship on Friday, and in my professional view customer data could be exposed until the security test is done on Wednesday. Do you confirm Friday with that risk?
 - RU: Хочу убедиться, что всё верно понимаю: выпускаем в пятницу, а данные клиентов, по моей профессиональной оценке, могут быть под угрозой до среды, пока не завершён тест безопасности. Подтверждаете пятницу с учётом этого риска?
-- PL: Chcę się upewnić, że dobrze rozumiem: publikujemy w piątek, a według mojej oceny dane klientów mogą być narażone do środy, czyli do końca testu bezpieczeństwa. Czy potwierdza Pan piątek z tym ryzykiem?
+- PL: Chcę się upewnić, że dobrze rozumiem: publikujemy w piątek, a według mojej oceny dane klientów mogą być narażone do środy, czyli do końca testu bezpieczeństwa. Czy mimo tego ryzyka potwierdza Pan piątek?
 
 **Instead of.** So you're seriously prepared to take the blame when everything blows up?
+
+Cases: E1463.
 
 **Sources.** Author talks: Berger, Rogers, Ury; The Power of a Positive No. Evidence: assertion 2. Also called: reality-testing questions.
 
@@ -3093,6 +3273,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 - PL: Przepraszam, chcę się upewnić, że dobrze rozumiem: dwie papierowe kopie każdej umowy, czyli około 4000 teczek. Gdzie mamy przechowywać drugi komplet?
 
 **Instead of.** That makes no sense, there's a much better way.
+
+See also T04.106. Cases: E0453, E0403.
 
 **Sources.** Never Split the Difference. Evidence: anecdote 1. Also called: confront without confrontation.
 
@@ -3122,6 +3304,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** Could you for once let me finish?
 
+See also T08.083.
+
 **Sources.** Crucial Conversations. Evidence: assertion 1. Also called: set expectations up front.
 
 > Let him know that you want to hear his perspective and ask him if he is willing to hear yours in return.
@@ -3150,10 +3334,12 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Say.**
 - EN: I'll decide about the new office on Friday and will consider every answer before that. Which of the two suits your work better?
-- RU: Решение о новом офисе остаётся за мной, оно будет в пятницу, и до этого будет учтён каждый ответ. Какой из двух лучше подходит для вашей работы?
+- RU: Решение о новом офисе я приму в пятницу, а до этого учту каждый ответ. Какой из двух вариантов лучше подходит для вашей работы?
 - PL: W piątek podejmę decyzję o nowym biurze, a wcześniej wezmę pod uwagę każdą odpowiedź. Które z dwóch lepiej pasuje do Państwa pracy?
 
 **Instead of.** Tell me what you want, and we'll see what can be done!
+
+See also T10.044, T04.114. Cases: E0177, E1192, E1162, E0256, E0257, E0255.
 
 **Sources.** Crucial Conversations; Talking from 9 to 5; Yes! 50 Scientifically Proven Ways to Be Persuasive; Difficult Conversations. Evidence: anecdote 2, research 1, assertion 1. Also called: Decide how to decide, say it out loud, meta-communicate, Decide how to decide; say it out loud.
 
@@ -3185,6 +3371,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** Any thoughts, everyone? If not, I'll take it as a yes.
 
+See also T05.191, T06.019, T04.115. Contradictions: R26 in RECONCILIATION.md. Cases: E1162, E1598, E1211.
+
 **Sources.** Talking from 9 to 5 (4); Smart Brevity. Evidence: research 2, anecdote 2, assertion 1. Also called: Be inclusive, pacing and pausing.
 
 > But no one tried to pin him down. No one asked him for his over-all opinion.
@@ -3208,8 +3396,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Say.**
 - EN: How familiar is this kind of report to you, and what would help: an example, an hour together, or someone else taking it? Any of these is fine, I only need to know by tomorrow.
-- RU: Насколько вам знаком такой отчет и что помогло бы: образец, час совместной работы или передача отчета кому-то другому? Подойдет любой ответ, важно только узнать его до завтра.
-- PL: Na ile zna Pani tego typu raport i co by pomogło: wzór, godzina wspólnej pracy czy przekazanie go komuś innemu? Każda odpowiedź jest w porządku, potrzebuję jej tylko do jutra.
+- RU: Насколько вам знаком такой отчёт и что помогло бы: образец, час совместной работы или передача отчёта кому-то другому? Подойдёт любой ответ, важно только узнать его до завтра.
+- PL: Na ile zna Pani raporty tego typu i co by pomogło: wzór, godzina wspólnej pracy czy przekazanie tego zadania komuś innemu? Każda odpowiedź jest w porządku, ważne tylko, żeby dotarła do mnie najpóźniej jutro.
 
 **Instead of.** You can handle this, right?
 
@@ -3239,6 +3427,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** I think it's the software. What do you think?
 
+See also T04.114, T09.083. Cases: E0133.
+
 **Sources.** Crucial Accountability (3rd ed.); Think Fast, Talk Smart (podcast). Evidence: assertion 1, anecdote 1. Also called: Don't bias the response.
 
 > you may inadvertently be sending the message that your idea is what you really want, and so the other person is unlikely to disagree with you
@@ -3261,9 +3451,11 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 **Say.**
 - EN: I'm happy to explain how I came to this decision. First, though, I'd like to hear from you: what does the change make most difficult for you?
 - RU: Обязательно объясню, почему решение именно такое. Но сначала хочу услышать вас: что из-за этой перемены для вас сложнее всего?
-- PL: Chętnie wyjaśnię, skąd ta decyzja. Najpierw jednak chcę usłyszeć Panią: co w tej zmianie jest dla Pani najtrudniejsze?
+- PL: Chętnie wyjaśnię, skąd ta decyzja. Najpierw jednak chcę poznać Pani zdanie: co w tej zmianie jest dla Pani najtrudniejsze?
 
 **Instead of.** The decision was justified for the following reasons.
+
+See also T04.110, T04.113. Cases: E0206, E0204.
 
 **Sources.** Difficult Conversations. Evidence: assertion 1.
 
@@ -3290,6 +3482,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 - PL: Co przeszkadza Państwu w naszych poniedziałkowych spotkaniach? Najbardziej przyda się odpowiedź bez dyplomacji.
 
 **Instead of.** I hope you all enjoy our meetings as much as I do?
+
+See also T04.111, T07.021. Cases: E0141.
 
 **Sources.** Живой как жизнь. Evidence: first-hand 1.
 
@@ -3375,6 +3569,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** Maybe I'm just slow, but could you explain it again?
 
+Cases: E1186, E1180, E1019, E1182.
+
 **Sources.** Talking from 9 to 5 (2). Evidence: anecdote 2. Also called: ritual appearance of incompetence.
 
 > She figured out that if she asked for an explanation, the other two, hearing the explanation they needed, would start working.
@@ -3400,6 +3596,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 - PL: Wraz z sezonem zaczynają się późne zmiany, więc przypomnę zasady nadgodzin: czas liczy się od pierwszych 15 minut. W razie pytań proszę pisać lub dzwonić do mnie.
 
 **Instead of.** As one of you has complained about the overtime rules...
+
+See also T12.051. Cases: E0004, E1205.
 
 **Sources.** Business Writing with Heart. Evidence: anecdote 1.
 
@@ -3427,6 +3625,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Instead of.** We continue to monitor the situation and will inform you about further steps.
 
+Cases: E1145, E0757.
+
 **Sources.** Smart Brevity. Evidence: assertion 1.
 
 > Everyone will have the option—but not the requirement—to work from home for the rest of 2021.
@@ -3450,10 +3650,12 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 
 **Say.**
 - EN: You have run the Monday meeting since January. Shall we rotate it from next month, with me taking the first two?
-- RU: С января понедельничные встречи ведете вы. Давайте со следующего месяца вести их по очереди, а первые две возьму я?
+- RU: С января понедельничные встречи ведёте вы. Давайте со следующего месяца вести их по очереди, а первые две возьму я?
 - PL: Od stycznia poniedziałkowe spotkania prowadzi Pani. Może od przyszłego miesiąca będziemy robić to na zmianę, a pierwsze dwa wezmę na siebie?
 
 **Instead of.** You always take over the meeting and nobody else gets a word in.
+
+Cases: E1219.
 
 **Sources.** Talking from 9 to 5. Evidence: first-hand 1.
 
@@ -3480,6 +3682,8 @@ A question is the tool of the first rung. If the facts are clear and the thing i
 - PL: Biuro przeprowadziło się w piątek, a w poniedziałek o 9 działał każdy telefon, bo w sobotę sprawdzili Państwo wszystkie linie. Nikt nie stracił ani godziny, dziękuję.
 
 **Instead of.** Thanks for the move, no complaints.
+
+Cases: E0019, E0020.
 
 **Sources.** Business Writing with Heart. Evidence: assertion 1.
 

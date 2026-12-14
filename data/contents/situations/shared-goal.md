@@ -8,6 +8,48 @@
 - **06.6** One or two lines of past, the rest future. The past tense assigns blame, the future tense makes choices. After the fact, go to "what happens now, by when". Exception: a ... - `chapters/06-complaints-escalation.md` lines 33-36
 - **11.8** Unblock a circling thread with "settled / open / how". One line on what is agreed, one on the single thing left, one question about the future. The summary must be one ... - `chapters/11-chat-and-meetings.md` lines 40-42
 
+## Canon (115 entries touch this situation; the most important)
+
+- **T05.124** Make it us against the problem, not me against you (core): Let the issue do the acting in the sentence ("the leak has come back twice") and ask how the two of you solve it. Use "we" and "with you" for the fix.
+- **T05.125** Name the goal you both hold before the dispute (core): Before the disputed point write one line on what you both want. If your aims clash, go up to a larger or later goal you share and tie the ask to it.
+- **T05.038** Give their reason, not yours (core): Next to the ask say in one line what it changes for this reader: cost, time, risk, peace of mind, a goal they are working on. Being right, or needing it badly, is not enough.
+- **T08.019** Put both needs side by side, then serve both (core): Write their need and yours next to each other in neutral words and check that you have theirs right. Then look for something that serves both, instead of defending one side or meeting ...
+- **T08.009** Open with the goal you share, from the subject line on (core): Let the subject line name the shared matter and the first sentence the result both sides want, not the other side's failure and not your claims. Terms, prices and complaints come after it, ...
+- **T09.104** Argue with the result, not with taste or fairness (core): Support your objection with what happens next and to whom: the effect on the client, the cost, the reader of your message. Leave out your hours, your taste, your hurt and 'the right way'.
+- **T05.116** Bring them the problem before your solution (core): When you need experienced people, or people who will live with the result, bring them in before the plan is finished: give the goal, the limit and the problem and ask how they would handle ...
+- **T09.091** Agreed part first, then the open point (core): When you disagree on a part, first say outright what you do agree on, then name the one point where you differ.
+- **T05.174** Say who uses the result, and for what (core): When you give a task, add one or two sentences on what happens to the result: who gets it, what they do with it and why they need it by then.
+- **T05.044** Build the proposal on something they said: Quote what the reader has said, written or published, and present your proposal as the next step from it: "you said X, so I suggest Y".
+- **T05.050** Say what the deed secures, not what may go wrong: Turn the warning into the deed and its good result: "so that we can open on time", not "must not be late again". Mention the risk only as a plain fact, when it is real and needed.
+- **T05.109** Show what's done and the one step left: Before you press for the rest, name what has already been achieved and present what is missing as one step within reach.
+- **T05.126** Open a hard topic with a shared gain: Introduce a difficult subject, also to somebody above you, with the result that gets better for the reader or for both. Then say what you need.
+- **T05.146** Paint one concrete picture of the result: Give the reader one realistic scene of the result in a line, if you like with 'imagine', and let them fill in the rest.
+- **T07.041** Ask how to prevent it, propose one check: Once the single case is clear, or when a problem keeps coming back, ask how the two of you will keep it from happening again. Propose one small habit or check instead of listing their ...
+- **T05.165** Give a rule together with what it's good for: Instead of "you must" or "general rules" write the action with what it makes possible or what trouble it spares the reader: "do X, so that...".
+- **T07.024** Ask what contributed, not who is to blame: Describe a problem as a chain of causes on both sides, and ask what each side can change, instead of looking for the guilty one.
+- **T05.073** "A small favour?" Ask what it is before saying yes: Recognise the opening that collects your yes before the content. It sounds like "could you do me a small favour?" or a friendly shared statement you can only agree with. Answer that it ...
+- **T07.043** Write about how you two discuss it: If a topic, or every message to one person, keeps going badly, first write about the way you communicate, not about the next case.
+- **T08.098** Pressed to give more? Share the goal, then your condition: Under pressure, first say that you want the same result, then name your limit with 'at the same time' and the reason that serves this result.
+- **T02.050** Name one true thing you share: Near the opening or the ask, put one short true line that names what you both belong to or have in common: the building, the team, the town, the school, the same problem.
+- **T05.167** Say what gets better; call a cut a cut: Describe a change by what improves or continues for the reader, not by sacrifice. If something gets smaller, say that just as plainly, from old to new.
+- **T04.057** Ask what we could do, not should do: When you want ideas or a way out, ask what could be done, not what should be done or whether anything can be done.
+- **T05.021** Name the result, not the process around it: Ask for or offer what will be there at the end, a dry ceiling by Friday, a swept yard, not the procedure, the service, the plan or the campaign that should lead to it.
+
+## Cases
+
+- E0199 "You're right, often I'm not listening" (A): Grant the true part of their complaint in one exact sentence, say what you'll change, and ask for one small deed that helps you to do it. End by asking what could get in ... - `data/cases/T05.md` lines 759-782
+- E1192 The operator with fifteen years at the machine (A): Fix the goal and the limit, ask the experienced person how, and say whose idea is tried first and when you'll switch to the other. - `data/cases/T05.md` lines 903-926
+- E0898 The meeting with the president, restarted halfway (A): When the other side starts to defend itself, stop arguing. Say that the start went wrong, name what they have really achieved, and present your request as the next step ... - `data/cases/T05.md` lines 951-976
+- E1351 The keynote speech that never named the enemy (A): When a draft attacks, rewrite it as one concrete scene of how things should be, and then invite the other side into it by name. Put in nothing that they would have to ... - `data/cases/T05.md` lines 1145-1169
+- E1170 Sid describes Sunday, and Rita makes it happen (A): Describe the finished result in use: who holds it, when, and what it spares them. Then close with a real question about the day, so that it is also a request. - `data/cases/T05.md` lines 1316-1339
+- E0190 The file was labelled Final, and it wasn't (A): When something went wrong between you and someone who depends on you, ask first what was different on your side this time. Then turn the answer into one rule for each of ... - `data/cases/T07.md` lines 301-324
+- E0735 The manager who wanted to explain the conflict (A): After a quarrel apologise in two lines for your tone and for nothing else, then give each person by name one task with a day, and name what you all lose otherwise. Who ... - `data/cases/T07.md` lines 471-494
+- E1061 First the park, then the lease (A): If everything depends on one shared aim, ask for a yes to it before you talk about prices, and say in the same breath which part of the work you'll take on. - `data/cases/T08.md` lines 30-53
+- E0632 Six hours of work are no argument for a slide (A): Take your hours, your pride and your taste out of the objection. Describe the moment in which the shortened version fails: who is sitting there, what they don't ... - `data/cases/T09.md` lines 732-755
+- E1457 The hockey fans who first listed their gifts (A): When you must cut an extra, first let people remember it as a gift, and be brief about it. Then say the reason and the cut with a date, and ask them something they can ... - `data/cases/T10.md` lines 634-657
+- E0118 The principal and the mommy-daughter lunch (A): When the dispute is about who decides, ask for a pause with an hour at which you'll be back. List what is mixed up, and pick the one thing you really want. Then name the ... - `data/cases/T12.md` lines 603-628
+- E0273 'The house is a mess': a quarrel in nine lines (A): When you raise a shared problem, name your own part and your own next step in the same breath. If a counter-charge comes, look for the true fact in it, admit that one ... - `data/cases/T03.md` lines 561-584
+
 ## Where in the books
 
 - *Crucial Conversations*, 7 - MAKE IT SAFE: `data/books/crucial-conversations.md` lines 1823-2252
@@ -35,7 +77,7 @@
 - *Nonviolent Communication (3rd ed.)*, The Protective Use of Force in Schools: `data/books/nonviolent-communication.md` lines 3771-3817
   - Open a problem talk with your concern, the goal and a request for help understanding it, not with probing questions or charges. (P1526, line 3777)
 
-## Examples
+## Short examples
 
 - E0307 (story; Getting Past No) A small Texas city wants a big oil company to pay more local tax. The company has refused, but a referendum now lets the city annex the refinery land. Lesson: A model rung 3 message: recognition, the fact behind the concern, the legal option stated once, and a clear preference for a better way out.
 - E0118 (before-after; Crucial Accountability (3rd ed.)) A mother angrily forbids a school principal to discipline her daughter after an insult in the playground; he has to set up a meeting with her. Lesson: A pause and a joint topic turn a showdown into a discussion while the principal keeps his responsibility.
@@ -51,39 +93,6 @@
 - E0329 (story; Getting to Yes) A mayor wants to double the taxes of an oil refinery; the manager wants to keep paying what he pays. Lesson: Once the goal is common and has a number and a date, what they give is a step to the goal and not a concession to you.
 - E1278 (story; Thank You for Arguing (4th ed.)) A magazine editor at a university turned a deficit into profit, but never got more than cost-of-living raises. A dean asked him to print a professor's article in German. Lesson: Before you argue from results, find out which results this reader counts.
 - E1300 (story; Thank You for Arguing (4th ed.)) An aerospace client wanted public support for more spending on space. People liked space but ranked it far below health care and defense. Lesson: The obstacle was priority, not opposition, so the argument served the reader's higher priorities instead of repeating why space is good.
-
-## Principles
-
-- P3684 (Yes! 50 Scientifically Proven Ways to Be Persuasive) Do your part first and say it is done, then ask for theirs; do not make your help conditional on their move.
-- P0824 (Getting to Yes) Say what their interests are, ask whether you have them right, and treat them as part of the problem to solve.
-- P0833 (Getting to Yes) Turn the shared interest into a concrete joint goal for the future.
-- P2535 (The Sense of Style) Do not speak for the reader with a 'we' that he may not recognise.
-- P0036 (Business Writing with Heart) Pair every critical remark with an equally specific positive one, and describe a correction by what it does for the goal.
-- P0061 (Business Writing with Heart) In a first message, name what the two of you have in common and what the reader gets in return.
-- P3090 (Thank You for Arguing (4th ed.)) When a discussion sticks on who did what, move it to the future: what will we do now, and how do we keep it from happening again.
-- P4057 (Максим Ильяхов (YouTube): Деловая переписка) After stating the problem, ask how it can be fixed instead of prescribing the fix.
-- P4308 (Think Fast, Talk Smart (podcast)) Present criticism as a problem to solve together.
-- P4254 (Think Fast, Talk Smart (podcast)) When you have to voice disagreement, use HEAR: hedge, emphasise agreement, acknowledge, reframe to the positive.
-- P4316 (Think Fast, Talk Smart (podcast)) Mention a group you both really belong to.
-- P0359 (Crucial Conversations) Do not frame the topic as the other person's act; frame it as the thing you want to improve together.
-- P0736 (Getting Past No) If mentioning it is not enough, talk about how you work together, separately from the issue, and ask for a specific change.
-- P1675 (Новые правила деловой переписки) Refer to something the reader has said or published, so that your message is an answer to their request, not an intrusion.
-- P2104 (Пиши, сокращай 2025) Ask people which point needs discussion instead of walking them through all of them.
-- P2181 (The Power of a Positive No) Explain a refused exception by the value the standard gives the other side too, not by 'policy'.
-- P2264 (The Power of a Positive No) Close a refusal or a firm message with a picture of good future cooperation.
-- P3100 (Thank You for Arguing (4th ed.)) Wait, acknowledge that everyone has a point, then ask a future question that frames the decision.
-- P3269 (Thank You for Arguing (4th ed.)) In a long discussion, hold back until the others run out of steam, then sum up what was said and attach your proposal to the summary.
-- P3322 (Thank You for Arguing (4th ed.)) After conceding, turn with 'But the question is, how...' to a choice about the future.
-- P4189 (Think Fast, Talk Smart (podcast)) Restate their point fairly, with the points you agree on, before giving your own.
-- P0434 (Difficult Conversations) Ask what contributed to the problem, on both sides, instead of who is to blame.
-- P0729 (Getting Past No) Move the talk from who was wrong to what will be done next.
-- P1251 (Never Split the Difference) Write a payment reminder about the payer and their situation, not about you and your deadline.
-- P1346 (Never Split the Difference) Ask a landlord or supplier for a better price with prepared facts: your good record, comparable offers, and the cost to them of losing you.
-- P3990 (Dr. Grace Lee (YouTube)) Write down all points of agreement first and only then the points of disagreement.
-- P1203 (Magic Words) Match the linguistic style of the people you write to: their terms, sentence length and small style words, not only their topics.
-- P2336 (Pre-Suasion) People attend to what fits the goal they have right now.
-- P2364 (Pre-Suasion) Link the benefit to the reader's group (family, team, company) when that is how they see themselves, and to the individual when it is not.
-- P2369 (Pre-Suasion) Put the idea of 'together' into the line just before you ask for help.
 
 ## Lines
 

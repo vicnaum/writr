@@ -37,6 +37,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** (on Thursday evening) Unfortunately the report will be a bit late.
 
+See also T10.009, T08.127. Cases: E0603, E1248, E1247, E0157, E0768.
+
 **Sources.** Новые правила деловой переписки; Crucial Conversations; Talking from 9 to 5; Деловая переписка (Telegram); Текст по полочкам. Evidence: assertion 3, anecdote 2. Also called: sellout, Извинения - это еще не забота, мыслить наперед.
 
 > если рассказать о сорванных сроках день в день, исправить это будет трудно, риск провалить задачу нужно обсуждать как можно раньше;
@@ -62,12 +64,14 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Say.**
 - EN: I gave the courier your old address; that was my mistake. The parcel has been redirected and will be with you on Thursday.
-- RU: Это моя ошибка: курьеру ушёл ваш старый адрес. Посылка уже перенаправлена и в четверг будет у вас.
+- RU: Это моя ошибка: курьер получил от меня ваш старый адрес. Посылка уже перенаправлена и в четверг будет у вас.
 - PL: To mój błąd: kurier dostał ode mnie Państwa stary adres. Paczka jest już przekierowana i dotrze w czwartek.
 
 **Instead of.** Unfortunately, the contract was not forwarded in time and certain errors were made.
 
-**Where the sources differ.** Never Split the Difference, HBR Guide to Better Business Writing and Difficult Conversations want the admission in the first line; Канон Галиева по методике Тарасова (T10.003) and Канон Галиева по методике Тарасова (T10.003) warn that a written one can be used against you. What the sentence can be used for decides: own it once to a partner who trusts you, leave fault out where money or liability is disputed. The sources admit more freely than we do.
+**Where the sources differ.** Never Split the Difference puts the admission in the first line; HBR Guide to Better Business Writing and Difficult Conversations want it plain and without excuses. Канон Галиева по методике Тарасова (T10.003) says never to confess fault in writing, because the other side can use it. Our decision: own it once to a partner who trusts you, leave fault out where money or liability is disputed.
+
+Contradictions: R14 in RECONCILIATION.md. Cases: E0515, E1033, E0462, E1443, E0382, E0209.
 
 **Sources.** Difficult Conversations; HBR Guide to Better Business Writing; Never Split the Difference; Yes! 50 Scientifically Proven Ways to Be Persuasive; The Sense of Style. Evidence: assertion 3, first-hand 1, research 1.
 
@@ -97,7 +101,9 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** It was entirely our fault, we were badly organised that week and nobody checked the pipe.
 
-**Where the sources differ.** Канон Галиева по методике Тарасова says never to confess fault in writing; Never Split the Difference (T10.002), HBR Guide to Better Business Writing (T10.002) and Difficult Conversations (T10.002) want the admission in the first line. Канон Галиева по методике Тарасова draws the line: conflict and power on one side, an everyday slip on the other.
+**Where the sources differ.** Канон Галиева по методике Тарасова says never to confess fault in writing. Never Split the Difference (T10.002) puts the admission in the first line; HBR Guide to Better Business Writing (T10.002) and Difficult Conversations (T10.002) want it plain and without excuses. Канон Галиева по методике Тарасова limits its warning against early apologies to conflicts and power relations, not a small everyday slip. Our decision: draw the same line for written admissions.
+
+Contradictions: R14 in RECONCILIATION.md. Cases: E0384, E0290.
 
 **Sources.** Канон Галиева по методике Тарасова (skill tarasov) (2). Evidence: first-hand 2. Also called: trap of justification and early apology.
 
@@ -127,7 +133,9 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** We accept no liability for the situation you describe.
 
-**Where the sources differ.** Getting to Yes sees the phrase as cheap and useful in any conflict; Talking from 9 to 5 warns that literal readers hear guilt, and Business Writing with Heart warns about liability. What decides is whether the sentence can be read as an admission: attach it to their situation, not to your act.
+**Where the sources differ.** Getting to Yes says regret costs little and calms emotions, even when you don't accept responsibility. Talking from 9 to 5 warns that a literal reader hears guilt, and therefore ties the regret to their situation, not to your act. Business Writing with Heart warns that a mishandled apology can add to liability.
+
+See also T10.016. Contradictions: R14 in RECONCILIATION.md. Cases: E0054, E1156, E0765, E1242, E1055, E0522.
 
 **Sources.** Business Writing with Heart; Getting Past No; Getting to Yes; Talking from 9 to 5. Evidence: first-hand 1, anecdote 1, assertion 1, research 1. Also called: ritual apology, symbolic gesture.
 
@@ -157,7 +165,9 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** Hopefully nobody will notice; I'll correct it in the next report.
 
-**Where the sources differ.** Thank You for Arguing advise showing more guilt than the other person would, so that they comfort you. That is staged remorse, strangers may take it at face value, and it is not our way; we keep only their order: the mistake, its seriousness in one line, the repair.
+**Where the sources differ.** Thank You for Arguing advises being harder on yourself than the other person would be, so that they comfort you; it warns that strangers may take this at face value. Our decision: no staged remorse. We keep only the order: the mistake, its seriousness in one line, the repair.
+
+See also T10.007. Cases: E1289, E1313, E1370, E0993, E0807.
 
 **Sources.** Thank You for Arguing (4th ed.) (3); Pre-Suasion; Words That Work. Evidence: first-hand 3, assertion 1, anecdote 1. Also called: be first with the news.
 
@@ -187,6 +197,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** We are currently looking into certain reports and will inform you once the analysis is complete.
 
+Cases: E0971, E1462.
+
 **Sources.** Pre-Suasion. Evidence: anecdote 1.
 
 > The recommended approach urges companies to act without hesitation to fully inform and protect the public, even at substantial expense to its own immediate economic interests.
@@ -215,6 +227,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** If there were any problems, the customer would have written.
 
+See also T10.005. Contradictions: R31 in RECONCILIATION.md.
+
 **Sources.** Setting the Table. Evidence: first-hand 1.
 
 > This approach also gives the guest a stress-free opportunity to be right (in the event that the wine turns out to be “off”) and removes the onus on them to challenge us.
@@ -236,10 +250,12 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Say.**
 - EN: The report is not ready yet; you will have it by Thursday at 12:00, and I'm sorry for not warning you yesterday. Which part do you need first? I'll try to send it today.
-- RU: Отчёт пока не готов, он будет у вас в четверг к 12:00; простите, что не было предупреждения ещё вчера. Какая часть нужна вам в первую очередь? Постараюсь прислать её сегодня.
-- PL: Raport nie jest jeszcze gotowy, będzie u Pani w czwartek do 12:00; przepraszam za brak informacji już wczoraj. Której części potrzebuje Pani najpierw? Postaram się przesłać ją dzisiaj.
+- RU: Отчёт пока не готов, он будет у вас в четверг к 12:00; простите, что вы не узнали об этом ещё вчера. Какая часть нужна вам в первую очередь? Постараюсь прислать её сегодня.
+- PL: Raport nie jest jeszcze gotowy, będzie u Pani w czwartek do 12:00; przepraszam, że nie dowiedziała się Pani o tym już wczoraj. Której części potrzebuje Pani najpierw? Postaram się przesłać ją dzisiaj.
 
 **Instead of.** Due to an unusually heavy workload, two sick colleagues and problems with the system, I unfortunately haven't managed to...
+
+See also T10.009, T03.087. Cases: E1237, E0822, E0821, E0540, E0136, E0768.
 
 **Sources.** Пиши, сокращай 2025. Evidence: assertion 1.
 
@@ -266,12 +282,14 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Say.**
 - EN: The wardrobe will be with you on 21 May instead of 14 May: the glass arrived cracked and a new pane is being cut. Does the morning or the afternoon suit you better?
-- RU: Шкаф приедет к вам 21 мая вместо 14: стекло пришло с трещиной, сейчас режут новое. Вам удобнее утром или днём?
+- RU: Шкаф приедет к вам 21 мая, а не 14-го: стекло пришло с трещиной, сейчас режут новое. Вам удобнее утром или днём?
 - PL: Szafa będzie u Państwa 21 maja zamiast 14: szyba dotarła pęknięta i przycinana jest nowa. Lepiej rano czy po południu?
 
 **Instead of.** You won't believe the week I'm having: first the car, then my mother...
 
-**Where the sources differ.** Difficult Conversations wants one true reason, because an unexplained change is read as indifference; Деловая переписка and Exactly What to Say (T03.087) leave the reasons out. The circumstance decides: if silence would look like indifference, one clause helps; if the reader only needs to know what to do next, leave it out.
+**Where the sources differ.** Difficult Conversations wants one true reason, because an unexplained change is read as indifference. Деловая переписка leaves the reasons out; Exactly What to Say (T03.087) keeps them for later or for when the reader asks. Our reading: if silence would look like indifference, one clause helps; if the reader only needs to know what to do next, leave it out.
+
+See also T10.008, T10.001. Contradictions: R15 in RECONCILIATION.md.
 
 **Sources.** Difficult Conversations; Деловая переписка (Telegram). Evidence: assertion 2. Also called: no justifications.
 
@@ -329,7 +347,9 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** We haven't heard from you about the guest list, and the event is in two days.
 
-**Where the sources differ.** Новые правила деловой переписки puts the bad news and the ask before the admission; Новые правила деловой переписки, Максим Ильяхов and Words That Work put the admission first. Words That Work also recommends begging for pity, which is not our way: admit plainly and ask with dignity.
+**Where the sources differ.** Новые правила деловой переписки gives two orders: in one place the admission comes at the start, in another the bad news and the ask come before it. Максим Ильяхов's webinar and Words That Work put the admission first. Words That Work also recommends begging for pity, which is not our way: admit plainly and ask with dignity.
+
+See also T10.012. Cases: E1584, E0579, E0578, E1396, E0619, E0745.
 
 **Sources.** Новые правила деловой переписки (2); Words That Work; Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы». Evidence: anecdote 2, assertion 1, first-hand 1. Also called: admitting the situation.
 
@@ -357,6 +377,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** Hi! Could you send me the contract template by tomorrow?
 
+See also T10.011. Cases: E1238.
+
 **Sources.** Текст по полочкам. Evidence: assertion 1. Also called: Пропущенное сообщение.
 
 > Важно, чтобы ситуация с предыдущим делом разрешилась — то есть другой человек сказал «ничего страшного» или «без проблем».
@@ -383,7 +405,9 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 - RU: Мой пароль снова победил меня, счёт 3:0. Сможете сбросить его до полудня?
 - PL: Moje hasło znowu ze mną wygrało, jest 3:0. Czy może Pan je zresetować przed południem?
 
-**Where the sources differ.** Words That Work and Smart Brevity recommend self-mockery; Talking from 9 to 5 (T12.036) (in the entry on teasing) warns that people who do not joke this way take it for a true admission. Deciding circumstance: a small slip, never your competence, and better with readers who know you.
+**Where the sources differ.** Words That Work recommends a joke at your own expense for small favours, Smart Brevity for people in a position of power. Talking from 9 to 5 (T12.036) warns that people who do not joke this way take it for a true admission; it would leave such jokes out unless the reader already jokes that way, and never make them about your competence.
+
+Cases: E1398.
 
 **Sources.** Smart Brevity; Words That Work. Evidence: first-hand 1, assertion 1. Also called: Be humble.
 
@@ -419,7 +443,9 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** We sincerely apologise for any inconvenience this may have caused.
 
-**Where the sources differ.** Thank You for Arguing would rather leave the apology out, because it shrinks the writer and can delay the repair; Business Writing with Heart wants the actual words in the first line. Thank You for Arguing itself admits that people get angrier without one, so one short sentence followed by the fix serves both.
+**Where the sources differ.** Thank You for Arguing would rather leave the apology out, because it shrinks the writer and can delay the repair, but admits that people get angrier without one; Business Writing with Heart wants the actual words in the first line. Our decision: one short sentence, followed by the fix.
+
+See also T13.120, T10.016, T10.020. Contradictions: R16 in RECONCILIATION.md. Cases: E0664, E0604, E0052, E1637, E0053, E0050.
 
 **Sources.** Новые правила деловой переписки (2); Business Writing with Heart; Thank You for Arguing (4th ed.); Живой как жизнь. Evidence: assertion 3, anecdote 1, first-hand 1. Also called: штамп, словесный шаблон.
 
@@ -449,7 +475,9 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** We are terribly sorry about the situation and we fully understand your disappointment.
 
-**Where the sources differ.** Новые правила деловой переписки would replace the apology with the plan; Thank You for Arguing keeps the apology but never without the remedy. Before the miss, the plan can stand alone; once the harm is done, keep one short sorry next to it.
+**Where the sources differ.** Новые правила деловой переписки replaces the apology with a plan when you are going to miss something; Thank You for Arguing keeps the apology but never without the remedy. Our reading: before the miss the plan can stand alone; once the harm is done, keep one short sorry next to it.
+
+See also T10.032. Contradictions: R16 in RECONCILIATION.md. Cases: E0603, E0604, E1317.
 
 **Sources.** Thank You for Arguing (4th ed.) (3); Новые правила деловой переписки; Business Writing with Heart; Деловая переписка (Telegram), pictures. Evidence: first-hand 4, assertion 2. Also called: switch to the future, adaptability (phronesis), Сожаление без сожаления.
 
@@ -477,9 +505,11 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 **Say.**
 - EN: I'm sorry that I named you in front of the whole team; it put you on the spot. I'll write to everyone today that the date was agreed with me.
 - RU: Мне не следовало называть ваше имя в письме на всю команду: это поставило вас в неловкое положение. Прошу прощения; сегодня же напишу всем, что дата была согласована со мной.
-- PL: Przepraszam, że w mailu do całego zespołu padło ode mnie Pani nazwisko; postawiło to Panią w niezręcznej sytuacji. Jeszcze dziś napiszę wszystkim, że termin był uzgodniony ze mną.
+- PL: Przepraszam, że w moim mailu do całego zespołu padło Pani nazwisko; postawiło to Panią w niezręcznej sytuacji. Jeszcze dziś napiszę wszystkim, że termin był uzgodniony ze mną.
 
 **Instead of.** I'm sorry you feel that way, but our technicians followed the procedure.
+
+See also T10.004, T10.014. Cases: E1586, E0050, E1595, E0520, E1314, E1157.
 
 **Sources.** Business Writing with Heart; The Next Conversation; Think Fast, Talk Smart (podcast); Thank You for Arguing (4th ed.); Talking from 9 to 5. Evidence: assertion 3, research 1, anecdote 1. Also called: nonapologetic apology, sincere apology, bad apologies.
 
@@ -511,7 +541,9 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** Sorry for the delay, but we had a lot of sick leave and your files also came late.
 
-**Where the sources differ.** Smart Brevity and Текст по полочкам want no reason at all, On Writing Well and Новые правила деловой переписки drop the explanation; Setting the Table allows one if the reader asked or needs it to decide, The Black Swan Group once and later, and Yes! 50 Scientifically Proven Ways to Be Persuasive names the outside factor together with what you should have done about it. What decides is whether the reason helps the reader or only the writer. Thank You for Arguing sells the mistake as a side effect of dedication and admits it may annoy colleagues; The Jefferson Fisher Podcast and Thank You for Arguing cut such lines, and so do we.
+**Where the sources differ.** Smart Brevity and Текст по полочкам want no reason at all; On Writing Well and Новые правила деловой переписки drop the explanation. Setting the Table allows one if the reader asked or needs it to decide, The Black Swan Group once and later, and Yes! 50 Scientifically Proven Ways to Be Persuasive names an outside factor together with what you should have done about it. Our decision: a reason stays if it helps the reader, not if it only protects the writer. Thank You for Arguing also teaches presenting the mistake as a side effect of dedication, though it may annoy colleagues; we cut such lines.
+
+See also T10.021. Contradictions: R15 in RECONCILIATION.md. Cases: E0052, E1134, E1135, E0665, E1443, E1142.
 
 **Sources.** Thank You for Arguing (4th ed.) (2); Business Writing with Heart; Setting the Table; Smart Brevity; Текст по полочкам; The Black Swan Group (YouTube); The Jefferson Fisher Podcast; Новые правила деловой переписки; On Writing Well (30th anniversary ed.); Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: assertion 6, first-hand 4, research 1. Also called: sorry but, tactical flaw.
 
@@ -538,12 +570,14 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Say.**
 - EN: Your team stayed until ten on Friday to get this ready, and then the visit did not happen. I'm sorry about that evening; the board moved the date at six, and from now on you'll hear such news from me the same hour.
-- RU: Ваша команда в пятницу до десяти вечера готовила зал, а визит не состоялся. Мне очень жаль, что вечер пропал: правление перенесло дату в шесть, и впредь о таких вещах я буду сообщать в тот же час.
-- PL: W piątek Państwa zespół do dziesiątej wieczorem przygotowywał salę, a wizyta się nie odbyła. Przykro mi z powodu tego wieczoru; zarząd zmienił termin o osiemnastej i odtąd o takich zmianach będę pisać w ciągu godziny.
+- RU: Ваша команда в пятницу до десяти вечера готовила зал, а визит не состоялся. Мне очень жаль, что вечер пропал: в шесть часов правление перенесло дату, и впредь о таких вещах я буду сообщать в тот же час.
+- PL: W piątek Państwa zespół do dziesiątej wieczorem przygotowywał salę, a wizyta się nie odbyła. Przykro mi z powodu tego wieczoru; o osiemnastej zarząd przełożył wizytę i odtąd o takich zmianach będę pisać w ciągu godziny.
 
 **Instead of.** I only meant well, so I don't see why you are upset.
 
-**Where the sources differ.** Living Nonviolent Communication reject the apology itself and want only understanding and regret; Living Nonviolent Communication keeps regret as the second step; Crucial Conversations says 'I apologise' plainly. Living Nonviolent Communication admits that people usually like to get an apology, so in business mail one short 'I am sorry' stays, after the effect.
+**Where the sources differ.** Living Nonviolent Communication rejects the apology that declares you guilty and wants understanding first, then regret, and the reasons last; Crucial Conversations says 'I apologize' plainly. Living Nonviolent Communication admits that people usually like to get an apology. Our decision: in business mail one short 'I am sorry' stays, after the effect.
+
+Contradictions: R16 in RECONCILIATION.md. Cases: E0416, E0241, E0160, E1068, E1072.
 
 **Sources.** Living Nonviolent Communication (3); Difficult Conversations (3); Crucial Conversations; The Jefferson Fisher Podcast. Evidence: anecdote 3, assertion 3, first-hand 2. Also called: good intentions don't erase bad impact, four stages of healing, mourning (instead of apology).
 
@@ -569,11 +603,13 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 **Say.**
 - EN: I'm sorry: I sent you the March price list instead of the April one, and you prepared your order on old prices. The right list is attached, and I'll correct your order form myself today; is there anything else you need from me?
 - RU: Прошу прощения: вместо апрельского прайса к вам ушёл мартовский, и заказ вы составили по старым ценам. Верный прайс во вложении, бланк заказа исправлю сегодня же; что ещё нужно с моей стороны?
-- PL: Przepraszam: zamiast cennika kwietniowego trafił do Państwa marcowy i zamówienie powstało na starych cenach. Właściwy cennik jest w załączniku, a formularz poprawię jeszcze dziś; czy potrzebują Państwo ode mnie czegoś więcej?
+- PL: Przepraszam: zamiast cennika kwietniowego trafił do Państwa marcowy i zamówienie zostało przygotowane według starych cen. Właściwy cennik jest w załączniku, a formularz poprawię jeszcze dziś; czy potrzebują Państwo ode mnie czegoś więcej?
 
 **Instead of.** Sorry for the mix-up, these things happen when everything comes at once.
 
-**Where the sources differ.** Business Writing with Heart and Magic Words want an explanation of what happened; Текст по полочкам wants no excuses. They meet if the explanation is one factual sentence about what you did, not a defence.
+**Where the sources differ.** Business Writing with Heart and Magic Words want an explanation of what happened; Текст по полочкам wants no excuses. Our reading: they meet if the explanation is one factual sentence about what you did, not a defence.
+
+Contradictions: R15 in RECONCILIATION.md. Cases: E0050, E0052, E0051, E0049, E0419, E0048.
 
 **Sources.** Business Writing with Heart; Текст по полочкам; Magic Words. Evidence: assertion 2, research 1. Also called: The parts of an apology (Aaron Lazare).
 
@@ -605,6 +641,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** We apologise for the slight delay and any minor inconvenience it may have caused.
 
+See also T10.014. Cases: E1117, E1316, E1120.
+
 **Sources.** Слово живое и мертвое (2); Деловая переписка (Telegram); Thank You for Arguing (4th ed.). Evidence: assertion 2, first-hand 2. Also called: belittlement, Небольшая проблема, небольшая задержка, душевная глухота.
 
 > Короче: если что-то неприятное, не надо делать вид, что оно приятное. Наоборот: признать честно, прямо и с заботой.
@@ -626,10 +664,12 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Say.**
 - EN: You had planned the whole Saturday around this delivery, and it didn't come. I regret that; next time you'll get a confirmation from me the evening before.
-- RU: Вы построили вокруг этой доставки всю субботу, а она не состоялась. Мне очень жаль; в следующий раз подтверждение от меня придёт вам накануне вечером.
+- RU: Вы распланировали всю субботу под эту доставку, а она не состоялась. Мне очень жаль; в следующий раз подтверждение от меня придёт вам накануне вечером.
 - PL: Cała sobota była u Państwa zaplanowana pod tę dostawę, a ona nie dotarła. Bardzo mi przykro; następnym razem potwierdzenie przyjdzie ode mnie dzień wcześniej wieczorem.
 
 **Instead of.** I feel so terrible and guilty, I can't believe how stupid I was.
+
+See also T10.017.
 
 **Sources.** Living Nonviolent Communication; Nonviolent Communication (3rd ed.). Evidence: first-hand 1, assertion 1. Also called: NVC mourning.
 
@@ -654,10 +694,12 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Say.**
 - EN: We answer within a day, and you waited nine: that is not the standard we work to. Your replacement card left today, and I'll check on Thursday that it has reached you.
-- RU: Мы отвечаем в течение дня, а вы ждали девять: это не тот уровень, по которому мы работаем. Новая карта отправлена сегодня, и в четверг я проверю, дошла ли она до вас.
-- PL: Odpowiadamy w ciągu jednego dnia, a Pan czekał dziewięć: to nie jest poziom, według którego pracujemy. Nowa karta wyszła dzisiaj, a w czwartek sprawdzę, czy do Pana dotarła.
+- RU: Мы отвечаем в течение дня, а вы ждали девять: это ниже нашего стандарта. Новая карта отправлена сегодня, и в четверг я проверю, дошла ли она до вас.
+- PL: Odpowiadamy w ciągu jednego dnia, a Pan czekał dziewięć: to poniżej naszego standardu. Nowa karta wyszła dzisiaj, a w czwartek sprawdzę, czy do Pana dotarła.
 
 **Instead of.** This is really not like us, as you know.
+
+Cases: E1315, E1314.
 
 **Sources.** Thank You for Arguing (4th ed.). Evidence: first-hand 1.
 
@@ -691,6 +733,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** We're sorry about the new shifts, but there was really nothing we could do.
 
+See also T10.068. Cases: E0054.
+
 **Sources.** Business Writing with Heart. Evidence: assertion 1.
 
 > If your company’s process was faulty even though the outcome was justified, apologize for the process.
@@ -717,6 +761,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** I think you misunderstood my last message. I was only stating the facts.
 
+See also T06.067, T09.132. Cases: E0528, E0503.
+
 **Sources.** The Next Conversation (2); Think Fast, Talk Smart (podcast). Evidence: assertion 3. Also called: The next conversation.
 
 > giving yourself the chance to admit imperfection so you can do better
@@ -739,9 +785,11 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 **Say.**
 - EN: I was sharp with you this morning, and I'm sorry. It came from a difficult call with the bank, not from anything you did.
 - RU: Мой утренний ответ вам прозвучал резко, простите меня за это. Причина в тяжёлом разговоре с банком, а вовсе не в вас.
-- PL: Moja poranna odpowiedź była ostra i przepraszam za to. Wzięło się to z trudnej rozmowy z bankiem, nie z Pani powodu.
+- PL: Moja poranna odpowiedź była ostra i przepraszam za to. Powodem była trudna rozmowa z bankiem, a nie Pani.
 
 **Instead of.** Sorry about this morning, but you did catch me at the worst possible moment.
+
+Cases: E0429, E0427.
 
 **Sources.** Living Nonviolent Communication. Evidence: first-hand 1.
 
@@ -771,7 +819,9 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** We are terribly sorry, but unfortunately we are unable to photograph babies.
 
-**Where the sources differ.** The Black Swan members (The Black Swan Group (T09.019), The Black Swan Group (T09.019), The Black Swan Group (T09.019)) put 'I'm sorry' before any hard line. This source calls it hypocrisy when the hard line is your own rule. A true cushion about their effort fits both.
+**Where the sources differ.** The Black Swan Group (T09.019) puts 'I'm sorry', 'I'm afraid' or another true cushion before a firm line. Новые правила деловой переписки says readers sense hypocrisy when the firm line is your own rule. Our reading: a true line about their effort fits both.
+
+Contradictions: R21 in RECONCILIATION.md.
 
 **Sources.** Новые правила деловой переписки. Evidence: assertion 1. Also called: Не нянчиться.
 
@@ -801,6 +851,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** Sorry about Tuesday, by the way. Attached you'll also find our new price list and two questions about the invoice.
 
+Cases: E0051, E0053.
+
 **Sources.** Business Writing with Heart. Evidence: assertion 1.
 
 > Avoid bringing up other topics. They will dilute the apology and may make it seem like an afterthought.
@@ -827,7 +879,9 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** Please let me know today whether you accept my apology.
 
-**Where the sources differ.** Канон Галиева по методике Тарасова (T10.003) (entry T10.003) wants apologies made by voice, because a written confession can be used against you. Put it in writing when the relationship is at stake, not when money or liability is in dispute.
+**Where the sources differ.** Канон Галиева по методике Тарасова (T10.003) wants apologies made by voice, because a written confession can be used against you. Our decision: put it in writing when the relationship is at stake, not when money or liability is in dispute.
+
+See also T10.090. Contradictions: R22 in RECONCILIATION.md. Cases: E1253, E1524.
 
 **Sources.** Exactly What to Say (YouTube); Think Fast, Talk Smart (podcast). Evidence: anecdote 1, first-hand 1.
 
@@ -853,9 +907,11 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 **Say.**
 - EN: I wanted to tell you myself, and at the same time I was afraid the news would spread before the contract was signed, so I said nothing. I wish I had simply asked you to keep it between us.
 - RU: Мне хотелось сказать вам об этом лично, и в то же время было страшно, что новость разойдётся до подписания договора, поэтому вы ничего от меня не услышали. Надо было просто попросить вас никому не говорить.
-- PL: Zależało mi, żeby usłyszała to Pani ode mnie, a jednocześnie obawa, że wiadomość rozejdzie się przed podpisaniem umowy, kazała mi milczeć. Szkoda, że zabrakło z mojej strony zwykłej prośby o dyskrecję.
+- PL: Zależało mi, żeby usłyszała to Pani ode mnie, a jednocześnie obawa, że wiadomość rozejdzie się przed podpisaniem umowy, kazała mi milczeć. Trzeba było po prostu poprosić Panią o dyskrecję.
 
 **Instead of.** I couldn't tell you, and besides, you don't tell me everything either.
+
+Cases: E0193.
 
 **Sources.** Living Nonviolent Communication. Evidence: first-hand 1. Also called: acknowledgment of past needs.
 
@@ -879,7 +935,9 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 **Say.**
 - EN: I've read your letter twice, and it matters to me. I need a few days to answer it honestly; I'll write to you on Sunday.
 - RU: Ваше письмо для меня важно, и отвечать второпях не хочется. Мне нужно несколько дней, чтобы ответить честно; напишу вам в воскресенье.
-- PL: Pani list jest dla mnie ważny i nie chcę odpowiadać w pośpiechu. Potrzebuję kilku dni, żeby odpisać uczciwie; odezwę się w niedzielę.
+- PL: Pani list jest dla mnie ważny i nie chcę odpowiadać w pośpiechu. Potrzebuję kilku dni, żeby odpisać szczerze; odezwę się w niedzielę.
+
+Cases: E0520, E1242, E1524, E0880.
 
 **Sources.** The Next Conversation. Evidence: assertion 1.
 
@@ -910,12 +968,12 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Say.**
 - EN: The machine has failed twice in a month, and you shouldn't have to wait for a third repair. Would you like a new one on Tuesday or your money back this week?
-- RU: Машина сломалась дважды за месяц, и третьего ремонта вам ждать не нужно. Что вам удобнее: новая во вторник или возврат денег на этой неделе?
+- RU: Стиральная машина сломалась дважды за месяц, и третьего ремонта вам ждать не нужно. Что вам удобнее: новая во вторник или возврат денег на этой неделе?
 - PL: Pralka zepsuła się dwa razy w ciągu miesiąca i nie musi Pani czekać na trzecią naprawę. Co Pani woli: nową we wtorek czy zwrot pieniędzy jeszcze w tym tygodniu?
 
 **Instead of.** Please let us know how we can make it up to you.
 
-**Where the sources differ.** Words That Work presents the gesture partly as a way to end the argument. Without real regret that is manipulation; we keep only the honest gesture.
+See also T10.052, T10.096. Cases: E1586, E1288, E1394, E1587, E1588, E1074.
 
 **Sources.** Setting the Table; Words That Work; The Jefferson Fisher Podcast; Thank You for Arguing (4th ed.). Evidence: anecdote 2, first-hand 1, research 1. Also called: empowerment.
 
@@ -943,6 +1001,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** Sorry about that, it won't happen again.
 
+See also T10.015, T07.041, T06.042. Cases: E0641, E1595.
+
 **Sources.** The Jefferson Fisher Podcast; Think Fast, Talk Smart (podcast). Evidence: assertion 1, first-hand 1. Also called: turn and go the other way.
 
 > It's also the next time I'm gonna do X, Y, and Z.
@@ -968,10 +1028,12 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Say.**
 - EN: The full 240 went back to your card today. We'd also like to give you a free inspection: would Tuesday or Thursday suit you?
-- RU: Сегодня мы вернули на вашу карту всю сумму, 240. И хотим бесплатно провести для вас техосмотр: вам удобнее во вторник или в четверг?
+- RU: Сегодня мы вернули на вашу карту всю сумму, 240. И хотим предложить вам бесплатную диагностику: вам удобнее во вторник или в четверг?
 - PL: Całe 240 zł wróciło dziś na Pani kartę. Chcemy też zaprosić Panią na bezpłatny przegląd: pasuje Pani wtorek czy czwartek?
 
 **Instead of.** The money has been refunded, so we consider the matter closed.
+
+Cases: E1317, E1316, E0778, E0997.
 
 **Sources.** Новые правила деловой переписки; Setting the Table; Thank You for Arguing (4th ed.). Evidence: first-hand 2, assertion 1. Also called: восстановить чувство справедливости, writing a great last chapter.
 
@@ -996,10 +1058,12 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Say.**
 - EN: From this month on you get the timesheet every Friday by 3 p.m., with names and tasks. The first one is attached.
-- RU: С этого месяца каждую пятницу до 15:00 вы получаете отчет по часам с именами и задачами. Первый - во вложении.
+- RU: С этого месяца каждую пятницу до 15:00 вы получаете отчёт по часам с именами и задачами. Первый - во вложении.
 - PL: Od tego miesiąca w każdy piątek do 15:00 dostają Państwo zestawienie godzin z nazwiskami i zadaniami. Pierwsze jest w załączniku.
 
 **Instead of.** Please trust us, this will never happen again.
+
+See also T06.042.
 
 **Sources.** Pre-Suasion. Evidence: research 1. Also called: reputational damage.
 
@@ -1031,6 +1095,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Where the sources differ.** Exactly What to Say also allows the apology itself to come as the closing line; our style puts owning the slip and the repair first and leaves only the commitment or the open door for the end.
 
+Cases: E1072.
+
 **Sources.** Exactly What to Say (YouTube). Evidence: assertion 1. Also called: Columbo moment.
 
 > I'm going to create a little Columbo moment with a just one more statement where I can remind them of how important this work is to them.
@@ -1060,12 +1126,14 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Say.**
 - EN: I have bad news about the position: we have chosen another candidate. The decision was based on experience with hospital projects; your test task was the clearest of all we received.
-- RU: К сожалению, новость плохая: на эту должность мы выбрали другого кандидата. Решающим был опыт проектов в больницах, а ваше тестовое задание было самым ясным из всех.
+- RU: К сожалению, новость плохая: на эту должность мы выбрали другого кандидата. Решающим был опыт работы над проектами для больниц, а ваше тестовое задание было самым ясным из всех.
 - PL: Mam złą wiadomość w sprawie stanowiska: wybraliśmy inną osobę. Zdecydowało doświadczenie w projektach dla szpitali, a Pani zadanie próbne było najbardziej przejrzyste ze wszystkich.
 
 **Instead of.** I hope you are having a lovely week! I've been thinking a lot about how to put this.
 
-**Where the sources differ.** The Next Conversation allows no warm opening at all, Difficult Conversations one line that acknowledges what matters to the reader; The Next Conversation and The Power of a Positive No put the warm line after the decision. Words That Work (T05.164) starts with the reason: that fits a change you must explain, not a decision about one person. Our style: the news in the first two lines, the warm line after it.
+**Where the sources differ.** The Next Conversation allows at most a thank-you before bad news and, like The Power of a Positive No, puts the warm line after the decision; Difficult Conversations opens with one line that acknowledges what matters to the reader. Words That Work (T05.164) gives the reason before an unwelcome change. Our decision: the news in the first two lines, the warm line after it; the reason goes first only for a change you must explain, not for a decision about one person.
+
+Contradictions: R17 in RECONCILIATION.md. Cases: E0915, E0217, E0534, E0524, E0535, E0911.
 
 **Sources.** The Next Conversation (2); Difficult Conversations; The Power of a Positive No; Talking from 9 to 5; Thank You for Arguing (4th ed.). Evidence: assertion 3, first-hand 1, anecdote 1, research 1. Also called: clarity is kind, drop the pleasantries, metastasis.
 
@@ -1097,6 +1165,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** A decision has been taken to optimise our retail network.
 
+See also T10.038. Cases: E0686, E0915, E1629, E0684, E1104, E1365.
+
 **Sources.** Words That Work (2); On Writing Well (30th anniversary ed.); The Sense of Style; Пиши, сокращай 2025; Слово живое и мертвое; Живой как жизнь; The Power of a Positive No; Setting the Table; Never Split the Difference. Evidence: assertion 5, first-hand 3, anecdote 2. Also called: straight talk, tough love, verbal camouflage, weasel words, Канцелярский язык.
 
 > Clutter is the official language used by corporations to hide their mistakes.
@@ -1126,6 +1196,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 - PL: Musimy zrobić inwentaryzację w dwie soboty, 6 i 13 grudnia, i wiem, że przed świętami to niemiła wiadomość. Udział jest dobrowolny i płatny; czy do piątku da mi Pani znać, czy jedna z tych sobót wchodzi w grę?
 
 **Instead of.** Great news! In December we'll get two extra Saturdays to spend together as a team!
+
+See also T10.043, T10.037, T05.070. Contradictions: R17 in RECONCILIATION.md. Cases: E1577, E0679, E0615, E1356, E0060, E0652.
 
 **Sources.** Новые правила деловой переписки (4); Business Writing with Heart; Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы»; Деловая переписка (Telegram). Evidence: assertion 6, anecdote 1. Also called: sugarcoat, лицемерие, неуважение к чужому интеллекту, Избегать покровительственного тона.
 
@@ -1157,7 +1229,9 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** I don't want you to think that we are unreliable, but the date has to change again.
 
-**Where the sources differ.** The Black Swan Group put the reproaches before the news, The Black Swan Group wants an exhaustive, raw list, and Never Split the Difference also exaggerates them to lower expectations. Our style puts bad news in the first two lines: so one or two real, proportionate concerns, short enough that the news still stands at the top.
+**Where the sources differ.** The Black Swan Group and Never Split the Difference put the reproaches before the news, but differ on how many: one Black Swan video wants the list raw and complete, another at most one or two in an email. Never Split the Difference opens with one or two, but also exaggerates them to lower expectations. Our decision: one or two real, proportionate concerns, short enough that the bad news still stands in the first two lines.
+
+See also T05.151. Contradictions: R17 in RECONCILIATION.md. Cases: E1502, E0338, E1236, E1234, E0470.
 
 **Sources.** The Black Swan Group (YouTube) (5); Never Split the Difference (2); Текст по полочкам; Words That Work. Evidence: first-hand 6, assertion 3. Also called: accusation audit, Tough Questions: Real Answers.
 
@@ -1185,9 +1259,11 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 **Say.**
 - EN: The renovation will cost 6,000 more than we planned, because the old wiring has to be replaced. We don't know yet whether the bathroom is affected too; I'll tell you on Thursday.
 - RU: Ремонт обойдётся на 6000 дороже, чем мы планировали: нужно менять старую проводку. Затронет ли это ванную, пока не знаем; скажу вам в четверг.
-- PL: Remont będzie o 6000 droższy, niż planowaliśmy, bo trzeba wymienić starą instalację. Nie wiemy jeszcze, czy dotyczy to też łazienki; dam Państwu znać w czwartek.
+- PL: Remont będzie o 6000 zł droższy, niż planowaliśmy, bo trzeba wymienić starą instalację. Nie wiemy jeszcze, czy dotyczy to też łazienki; dam Państwu znać w czwartek.
 
 **Instead of.** In view of certain circumstances identified in the course of the works, an adjustment of the cost framework may prove necessary.
+
+See also T13.128. Cases: E1112, E1142, E1097, E0378, E1101, E1100.
 
 **Sources.** Smart Brevity (3); HBR Guide to Better Business Writing (2); Слово живое и мертвое (2); Writing for Busy Readers; Живой как жизнь. Evidence: first-hand 5, assertion 3, research 1. Also called: Just say it, Truth test, дымовая завеса, write like a human, for humans, Don't be a fraud.
 
@@ -1200,7 +1276,7 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Why.** 'It's really an opportunity' is heard as 'you're not allowed to be upset'. Aiming for a calm reaction also makes you blur the message. People who can't react make up their own explanation, for example that you dislike them; people who are heard can take in the reasons.
 
-**How.** One or two lines for each of the four: the news, your responsibility but no more than that you see it is hard, the help you offer. Then offer a time to talk and ask how they see it. Leave the silver lining for them to find.
+**How.** One or two lines for each of the four: the news; your responsibility for your part, but not more; that you see it is hard; the help you offer. Then offer a time to talk and ask how they see it. Leave the silver lining for them to find.
 
 **Limits.** You may say honestly that you believe things will be all right, if you leave room for their reaction. Inviting the reaction won't remove the disappointment.
 
@@ -1212,10 +1288,12 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Say.**
 - EN: The team lead post goes to Marta; that was my decision, and I know you had hoped for it. I'd like to hear how you see it: do you have half an hour tomorrow at 2?
-- RU: Руководителем группы станет Марта; это моё решение, и я знаю, что вы рассчитывали на эту должность. Мне важно услышать, как это видите вы: найдётся у вас полчаса завтра в 14:00?
+- RU: Руководителем группы станет Марта; это моё решение, и я знаю, что вы рассчитывали на эту должность. Мне важно услышать, что вы об этом думаете: найдётся у вас полчаса завтра в 14:00?
 - PL: Kierowniczką zespołu zostanie Marta; to moja decyzja i wiem, że liczyła Pani na to stanowisko. Chcę usłyszeć, jak Pani to widzi: czy znajdzie Pani jutro o 14 pół godziny?
 
 **Instead of.** I'm sure you'll soon see this as a great opportunity!
+
+Cases: E0256, E0257, E1531, E0255.
 
 **Sources.** Difficult Conversations (3). Evidence: assertion 3. Also called: letting go of their reaction.
 
@@ -1247,7 +1325,9 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** Good news: you get another chance to show what you can do in September!
 
-**Where the sources differ.** Business Writing with Heart opens with the positive line and puts the bad news second; Новые правила деловой переписки (T10.038) and Thank You for Arguing (T10.036) want the bad fact in the first lines. In writing we state the fact first and place the warmth after it, unless one short true line leads straight to it.
+**Where the sources differ.** Business Writing with Heart opens with a positive line and puts the bad news second; Новые правила деловой переписки (T10.038) wants the bad fact in the first lines, Thank You for Arguing (T10.036) near the top and before the good part. Our decision: state the fact first and place the warmth after it, unless one short true line leads straight to it.
+
+Cases: E0002, E0868.
 
 **Sources.** Business Writing with Heart; Smart Brevity; Writing for Busy Readers; HBR Guide; Crucial Accountability; Business Writing with Heart (pictures); Exactly What to Say; Words That Work. Evidence: assertion 3, anecdote 1. Also called: sandwich method, labeling / The Good News, Relationship-building words.
 
@@ -1275,6 +1355,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** You're really not going to like this, so please sit down first.
 
+See also T10.038. Cases: E1478, E0059.
+
 **Sources.** Thank You for Arguing (4th ed.) (2). Evidence: anecdote 1, assertion 1. Also called: unannounced emotion.
 
 > For that reason, never announce the mood you foster.
@@ -1298,10 +1380,12 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Say.**
 - EN: The Saturday shift ends on 1 September; this is decided. What is open is how we split the hours over the week, and that's where I need your input: which days suit you?
-- RU: С 1 сентября субботней смены не будет, это решено. Открыт вопрос, как распределить часы по неделе, и здесь нужно ваше мнение: какие дни вам удобны?
-- PL: Od 1 września nie będzie sobotniej zmiany, to już postanowione. Otwarte jest, jak rozłożymy godziny w tygodniu, i tu liczę na Państwa głos: które dni Państwu pasują?
+- RU: С 1 сентября субботней смены не будет, это решено. Осталось решить, как распределить часы по неделе, и здесь нужно ваше мнение: какие дни вам удобны?
+- PL: Od 1 września nie będzie sobotniej zmiany, to już postanowione. Do ustalenia zostaje, jak rozłożymy godziny w tygodniu, i tu liczę na Państwa głos: które dni Państwu pasują?
 
 **Instead of.** What do you all think about our Saturdays? Do they still make sense?
+
+See also T04.110, T09.074. Cases: E0217.
 
 **Sources.** Crucial Accountability (3rd ed.); Difficult Conversations. Evidence: assertion 2. Also called: Don't pretend to involve others.
 
@@ -1328,6 +1412,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 - PL: 4 i 5 czerwca zamykamy główne wejście, żeby mieli Państwo znowu działającą windę. Przez te dwa dni zapraszamy wejściem od podwórza.
 
 **Instead of.** The closure is necessary due to mandatory maintenance works.
+
+Cases: E1228.
 
 **Sources.** Thank You for Arguing (4th ed.). Evidence: assertion 1.
 
@@ -1391,6 +1477,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** Great news, everything will be working by noon!
 
+See also T10.049.
+
 **Sources.** Business Writing with Heart; Never Split the Difference. Evidence: assertion 1, first-hand 1.
 
 > Recognize that there is no perfect time for bad news. Share it as soon as you can share it clearly and completely.
@@ -1414,10 +1502,12 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Say.**
 - EN: Before this goes to everybody tomorrow, I want you to hear it from me: the lift will be replaced from 2 to 30 June, because the old one no longer passes inspection. What would help you most during those weeks?
-- RU: Завтра об этом объявят всем, но вам важно узнать раньше: со 2 по 30 июня в доме меняют лифт, старый больше не проходит проверку. Что помогло бы вам в эти недели больше всего?
+- RU: Завтра об этом объявят всем, но мне важно, чтобы вы узнали это от меня: со 2 по 30 июня в доме меняют лифт, старый больше не проходит проверку. Что помогло бы вам в эти недели больше всего?
 - PL: Jutro dowiedzą się o tym wszyscy, ale chcę, żeby Pani usłyszała to ode mnie: od 2 do 30 czerwca wymieniamy windę, bo stara nie przechodzi już przeglądu. Co najbardziej pomogłoby Pani w tych tygodniach?
 
 **Instead of.** As you may have seen in today's announcement, the lift will be out of service from Monday.
+
+Cases: E0060, E0195.
 
 **Sources.** Business Writing with Heart (2); Setting the Table. Evidence: assertion 2, first-hand 1. Also called: lily pad theory, communication review step.
 
@@ -1447,7 +1537,9 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** (silence, because there is nothing new to say)
 
-**Where the sources differ.** Words That Work's author says there is no such thing as too much information; The Black Swan Group is content with one or two lines. Detail over time, not in one mail, settles it.
+**Where the sources differ.** Words That Work says there is no such thing as too much information; The Black Swan Group is content with one or two lines. Our decision: spread the detail over several updates, not into one mail.
+
+See also T10.047, T06.037. Cases: E1487, E0061, E1378.
 
 **Sources.** Business Writing with Heart; Words That Work; The Black Swan Group (YouTube). Evidence: first-hand 2, assertion 1. Also called: The key word is more.
 
@@ -1475,6 +1567,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** I'm afraid there might be a bit of an issue with Nordbau, perhaps we could talk sometime.
 
+Cases: E1131, E1185, E1181, E1146, E1021.
+
 **Sources.** Smart Brevity; Talking from 9 to 5. Evidence: assertion 1, research 1.
 
 > Janet’s leading two of our three most important strategic projects. I will step in to handle things while we quickly find her replacement.
@@ -1501,6 +1595,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** We kindly inform you that temporary interruptions in supply may occur in the coming days.
 
+Cases: E0818, E1073.
+
 **Sources.** Пиши, сокращай 2025. Evidence: assertion 1.
 
 > Первый вариант текста потребует дополнительных разъяснений; диспетчеру придется отвечать на звонки и комментировать отключение. Второй вариант снимает большую часть вопросов.
@@ -1522,10 +1618,12 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Say.**
 - EN: On 5 and 6 May your room is being painted, which is inconvenient. I've put you in room 12, near the printer you use most; please look at the plan and tell me if anything should be different, and I'll arrange it.
-- RU: 5 и 6 мая в вашем кабинете красят стены, это неудобно. На эти дни за вами комната 12, рядом с вашим принтером; посмотрите план и скажите, если что-то нужно поменять, я всё устрою.
+- RU: 5 и 6 мая в вашем кабинете красят стены, понимаю, что это неудобно. На эти дни за вами кабинет 12, рядом с вашим принтером; посмотрите план и скажите, если что-то нужно поменять, я всё устрою.
 - PL: 5 i 6 maja malujemy Państwa pokój i będzie to niewygodne. Na te dni przygotowaliśmy pokój 12, blisko drukarki, z której Państwo korzystają; proszę spojrzeć na plan i dać mi znać, co zmienić, a ja to załatwię.
 
 **Instead of.** We apologise for the inconvenience and kindly ask for your understanding.
+
+See also T10.031. Cases: E0612, E0613, E1182.
 
 **Sources.** Новые правила деловой переписки. Evidence: assertion 1.
 
@@ -1555,6 +1653,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** Background of the optimisation of our office space. Strategic advantages of the new location.
 
+Cases: E0851, E0727.
+
 **Sources.** Пиши, сокращай 2025. Evidence: assertion 1. Also called: reader's questions.
 
 > Если вы понимаете, с какими вопросами люди могли бы прийти в статью, выпишите эти вопросы как подзаголовки и последовательно ответьте на них.
@@ -1579,7 +1679,9 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 - RU: Прежде чем вы подтвердите заказ, важно знать две вещи: доставка занимает 12 недель, а после раскроя ткани отменить заказ уже нельзя. Вам это подходит?
 - PL: Zanim Pani potwierdzi zamówienie, dwie ważne rzeczy: dostawa trwa 12 tygodni, a po skrojeniu tkaniny nie można już zrezygnować. Czy to Pani odpowiada?
 
-**Where the sources differ.** Exactly What to Say names the catch right after the yes, Новые правила деловой переписки before the job starts. Terms that would change the decision must stand before the yes; only the reminder may come after it.
+**Where the sources differ.** Exactly What to Say names the catch right after the yes, Новые правила деловой переписки up front. Our decision: terms that would change the decision must stand before the yes; only the reminder may come after it.
+
+Contradictions: R31 in RECONCILIATION.md. Cases: E1519, E0671, E0893.
 
 **Sources.** Новые правила деловой переписки; Exactly What to Say (YouTube). Evidence: assertion 1, first-hand 1. Also called: waterproofing.
 
@@ -1607,7 +1709,9 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 - RU: С 1 мая парковка будет стоить 40 в месяц, деньги пойдут на новое освещение; ниже ответы на вопросы, которых мы ждём. Что мы не учли?
 - PL: Od 1 maja parking będzie kosztował 40 zł miesięcznie, co pokryje nowe oświetlenie; poniżej są odpowiedzi na pytania, których się spodziewamy. Czego nie uwzględniliśmy?
 
-**Where the sources differ.** Going first with your own account goes against 'their version first' (The Next Conversation (T04.102), Crucial Conversations (T09.083)). It fits when rumours or a one-sided story would otherwise spread; the question at the end keeps their version welcome.
+**Where the sources differ.** Words That Work sends its own account first, because people tend to keep the first argument they hear; The Next Conversation (T04.102) asks for their view first and holds its conclusion back. Crucial Conversations (T09.083) puts your facts down, then asks what they know before anything is decided. Our decision: go first when rumours or a one-sided story would otherwise spread, and end with the question how they see it.
+
+Contradictions: R11 in RECONCILIATION.md. Cases: E1430.
 
 **Sources.** Words That Work. Evidence: first-hand 1.
 
@@ -1661,9 +1765,11 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 **Say.**
 - EN: I'm not sure whether anyone has told you this yet: without a permit by 1 June the building work has to stop. Has anybody from our team discussed it with you?
 - RU: Не знаю, говорил ли вам кто-нибудь об этом: если до 1 июня не будет разрешения, стройку придётся остановить. Кто-то из наших уже обсуждал это с вами?
-- PL: Nie wiem, czy ktoś już Państwu o tym mówił: bez pozwolenia do 1 czerwca budowa musi stanąć. Czy ktoś z naszego zespołu omawiał to z Państwem?
+- PL: Nie wiem, czy ktoś już Państwu o tym mówił: jeśli do 1 czerwca nie będzie pozwolenia, budowę trzeba będzie wstrzymać. Czy ktoś z naszego zespołu omawiał to z Państwem?
 
 **Instead of.** As you surely already know from my colleagues, there are certain risks.
+
+Cases: E1185.
 
 **Sources.** Talking from 9 to 5. Evidence: research 1.
 
@@ -1692,6 +1798,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 - PL: Zarząd zapewne zapyta, dlaczego jesteśmy o 10 procent drożsi od drugiej oferty. Różnica to dwuletni serwis, strona 4; czy możemy porozmawiać w czwartek po posiedzeniu?
 
 **Instead of.** Others will try to talk you out of it, don't listen to them.
+
+See also T08.066, T05.155. Cases: E1520, E1519, E0439.
 
 **Sources.** Exactly What to Say (YouTube). Evidence: anecdote 1. Also called: call out the elephant.
 
@@ -1725,6 +1833,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** You were an outstanding candidate, but you lacked experience.
 
+Cases: E0055, E0016, E0774, E0616, E0056.
+
 **Sources.** Business Writing with Heart. Evidence: first-hand 1. Also called: Five components of a rejection message.
 
 > Notice in the above list the absence of judgment on the applicant’s credentials or fit for the position.
@@ -1748,10 +1858,14 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Say.**
 - EN: In January we agreed on two campaigns a quarter; since then one has gone out, in April, and all invoices up to May are paid. Is anything here not right from your side, and could we talk on Wednesday at 11 about what comes next?
-- RU: В январе мы договорились о двух кампаниях в квартал; с тех пор вышла одна, в апреле, все счета по май оплачены. Всё ли здесь верно с вашей стороны, и можем ли мы в среду в 11:00 обсудить, как быть дальше?
-- PL: W styczniu ustaliliśmy dwie kampanie na kwartał; od tego czasu wyszła jedna, w kwietniu, a wszystkie faktury do maja są opłacone. Czy coś się tu z Państwa strony nie zgadza i czy możemy w środę o 11:00 porozmawiać o tym, co dalej?
+- RU: В январе мы договорились о двух кампаниях в квартал; с тех пор вышла одна, в апреле, все счета по май оплачены. Всё ли здесь, на ваш взгляд, верно, и можем ли мы в среду в 11:00 обсудить, как быть дальше?
+- PL: W styczniu ustaliliśmy dwie kampanie na kwartał; od tego czasu wyszła jedna, w kwietniu, a wszystkie faktury do maja są opłacone. Czy Państwa zdaniem coś się tu nie zgadza i czy możemy w środę o 11:00 porozmawiać o tym, co dalej?
 
 **Instead of.** We have decided to terminate our cooperation with immediate effect.
+
+**Where the sources differ.** Our decision: go through the facts together only while the decision is open. If it is made, the decision comes first (T10.036, T10.044); a review that can't change anything feels like a trial.
+
+Cases: E1521, E1522.
 
 **Sources.** Exactly What to Say (YouTube). Evidence: assertion 1. Also called: past, present, future.
 
@@ -1777,9 +1891,11 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 **Say.**
 - EN: Anna Kern, who looked after your account for six years, no longer works with us. From today your contact is Paul Meyer, who has handled accounts like yours since 2015: [number].
 - RU: Анна Керн, которая шесть лет вела ваши дела, у нас больше не работает. С сегодняшнего дня с вами работает Павел Майер, он ведёт таких клиентов с 2015 года: [номер].
-- PL: Anna Kern, która przez sześć lat prowadziła Państwa sprawy, już u nas nie pracuje. Od dziś kontaktem jest Paweł Meyer, który obsługuje podobnych klientów od 2015 roku: [numer].
+- PL: Anna Kern, która przez sześć lat prowadziła Państwa sprawy, już u nas nie pracuje. Od dziś Państwa opiekunem jest Paweł Meyer, który obsługuje podobnych klientów od 2015 roku: [numer].
 
 **Instead of.** For reasons we'd rather not go into, we had to part ways with Ms Kern.
+
+Cases: E0057, E0055, E0058.
 
 **Sources.** Business Writing with Heart. Evidence: first-hand 1.
 
@@ -1806,6 +1922,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 - PL: Pani wizyty nadal prowadzę ja, w czwartki, tak jak dotąd. Nowością jest drugi gabinet przy ulicy [nazwa], który otwieramy w marcu.
 
 **Instead of.** We are growing! Discover our exciting new locations and extended team.
+
+Cases: E1356.
 
 **Sources.** Setting the Table. Evidence: first-hand 1.
 
@@ -1835,6 +1953,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** As of 1 April the lunch benefit is discontinued.
 
+Cases: E1457.
+
 **Sources.** Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: first-hand 1. Also called: reciprocity.
 
 > They viewed the giveaways almost as an expectation rather than a gift.
@@ -1856,10 +1976,12 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Say.**
 - EN: The café closes on 30 June, because the new rent is more than it can earn. Thank you for nine years of mornings with you; until then we're open every day from 7:00.
-- RU: 30 июня кафе закрывается: с новой арендой оно себя не окупает. Спасибо вам за девять лет общих утр; до этого дня мы открыты ежедневно с 7:00.
+- RU: 30 июня кафе закрывается: с новой арендой оно себя не окупает. Спасибо вам за девять лет утренних встреч; до этого дня мы открыты ежедневно с 7:00.
 - PL: 30 czerwca zamykamy kawiarnię, bo nie zarobi na nowy czynsz. Dziękuję za dziewięć lat wspólnych poranków; do tego dnia zapraszamy codziennie od 7:00.
 
 **Instead of.** Thanks to our greedy landlord, we are being forced to close.
+
+Cases: E0036, E0037.
 
 **Sources.** Business Writing with Heart. Evidence: first-hand 1. Also called: Absence of negativity.
 
@@ -1887,7 +2009,9 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** Please stay calm and refrain from emotional comments.
 
-**Where the sources differ.** Thank You for Arguing (T10.043) warns against announcing an emotion before the news. Here the feeling is named after the fact, as understandable, not as a warning.
+**Where the sources differ.** Words That Work names the likely anger as understandable; Thank You for Arguing (T10.043) warns against announcing an emotion before the reader feels it. Our reading: both fit if the feeling is named after the fact, as understandable, not before it as a warning.
+
+Cases: E1402, E1393.
 
 **Sources.** Words That Work. Evidence: anecdote 1.
 
@@ -1923,7 +2047,9 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** We are very, very sorry! Your satisfaction is our top priority and we have forwarded your case.
 
-**Where the sources differ.** Деловая переписка, Максим Ильяхов and Новые правила деловой переписки put the apology after the fix, because the reader needs the solution first; Setting the Table, Новые правила деловой переписки and Текст по полочкам put it before, because the injured person first wants to be seen. The sources don't settle it. All agree on the confirmation first and one short apology, and that the fix must not be buried under it.
+**Where the sources differ.** Деловая переписка and Максим Ильяхов put the apology after the fix, because the reader needs the main thing first; Setting the Table and Текст по полочкам put it before, Setting the Table because the injured person first wants to be seen. Новые правила деловой переписки gives both orders in different places. The sources don't settle it. Our decision: confirm first, apologise once and briefly, and don't bury the fix under it.
+
+Contradictions: R16 in RECONCILIATION.md. Cases: E0604, E1563, E1562, E0605, E1565, E1364.
 
 **Sources.** Новые правила деловой переписки (2); Деловая переписка (Telegram); Setting the Table; Максим Ильяхов (YouTube): Деловая переписка; Текст по полочкам. Evidence: assertion 4, first-hand 2. Also called: the Five A's.
 
@@ -1950,10 +2076,12 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Say.**
 - EN: I've read your message about the faults in the bathroom, and I'm going through the documents now. You'll have our full answer tomorrow by 16:00.
-- RU: Ваше письмо о недостатках в ванной у меня, сейчас разбираю документы. Полный ответ пришлю завтра до 16:00.
-- PL: Znam już Pani wiadomość o usterkach w łazience i sprawdzam teraz dokumenty. Pełną odpowiedź prześlę jutro do 16:00.
+- RU: Спасибо за письмо о недостатках в ванной, сейчас я изучаю документы. Полный ответ пришлю завтра до 16:00.
+- PL: Dziękuję za wiadomość o usterkach w łazience, sprawdzam teraz dokumenty. Pełną odpowiedź prześlę jutro do 16:00.
 
 **Instead of.** Your message has been received and will be processed in the order of arrival.
+
+See also T10.074, T06.037. Contradictions: R23 in RECONCILIATION.md. Cases: E1063, E1207.
 
 **Sources.** Setting the Table (2); Words That Work; Talking from 9 to 5. Evidence: first-hand 3, assertion 1. Also called: Exceed expectations.
 
@@ -1981,9 +2109,11 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 **Say.**
 - EN: Thank you for writing to me about this: you expected free cancellation, and the 80 came as a surprise. Your booking of 2 May gives free cancellation until seven days before arrival, so the charge stands.
 - RU: Спасибо, что написали: вы рассчитывали на бесплатную отмену, и списание 80 стало неожиданностью. По условиям брони от 2 мая отмена бесплатна не позднее чем за семь дней до заезда, поэтому списание остаётся в силе.
-- PL: Dziękuję, że pisze Pani w tej sprawie: spodziewała się Pani bezpłatnej rezygnacji i opłata 80 zł była zaskoczeniem. Rezerwacja z 2 maja przewiduje bezpłatną rezygnację do siedmiu dni przed przyjazdem, dlatego opłata pozostaje.
+- PL: Dziękuję, że pisze Pani w tej sprawie: spodziewała się Pani bezpłatnej rezygnacji, a opłata 80 zł była zaskoczeniem. Zgodnie z warunkami rezerwacji z 2 maja bezpłatnie można zrezygnować najpóźniej siedem dni przed przyjazdem, dlatego opłata pozostaje w mocy.
 
 **Instead of.** I'm so sorry, I know this is awful, maybe we'll still find something, we'll see.
+
+See also T09.089, T09.074, T10.023. Contradictions: R20 in RECONCILIATION.md. Cases: E0227, E0192, E1596, E0436, E0903.
 
 **Sources.** Setting the Table (2); Difficult Conversations (2); Talking from 9 to 5. Evidence: assertion 2, first-hand 2, anecdote 1. Also called: acknowledging is not agreeing.
 
@@ -2011,11 +2141,13 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 **Say.**
 - EN: The heating will be working again by Friday evening: the new pump is here, and two technicians are fitting it tomorrow.
 - RU: Отопление заработает к вечеру пятницы: новый насос уже у нас, завтра его ставят два техника.
-- PL: Ogrzewanie zacznie działać do piątku wieczorem: nowa pompa już jest, jutro montuje ją dwóch techników.
+- PL: Ogrzewanie będzie znowu działać najpóźniej w piątek wieczorem: nowa pompa już jest, jutro zamontuje ją dwóch techników.
 
 **Instead of.** We are doing everything in our power to resolve the situation as soon as possible.
 
 **Where the sources differ.** Words That Work ranks keeping commitments above 'common ground' in the wording; our style keeps the shared goal as well: the goal in one line, the commitment in the next.
+
+See also T10.082. Cases: E1315, E0688, E0701, E1374, E0704, E1383.
 
 **Sources.** Words That Work (3); Живой как жизнь; Слово живое и мертвое; Thank You for Arguing (4th ed.); On Writing Well (30th anniversary ed.); Пиши, сокращай 2025. Evidence: first-hand 4, anecdote 2, research 1, assertion 1. Also called: impact, лучше никак, чем так, better nothing than this (лучше никак, чем так).
 
@@ -2044,6 +2176,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 - PL: Dziękuję za sygnał, że formularz gubi dane po cofnięciu się o krok. Znamy już przyczynę i poprawimy to do czwartku.
 
 **Instead of.** Nobody else has reported such a problem. Are you sure you filled it in correctly?
+
+See also T10.077. Cases: E0664, E0153, E0536, E0468.
 
 **Sources.** Новые правила деловой переписки; The Next Conversation; Crucial Conversations. Evidence: anecdote 2, assertion 1. Also called: Safe space.
 
@@ -2075,7 +2209,9 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** This is not our fault, please contact the courier.
 
-**Where the sources differ.** Деловая переписка wants the message to start with ways to solve the problem; Difficult Conversations says a fix offered first reads as closing the file. Both can stand: Деловая переписка forbids the defence at the start, not the one line of acknowledgment.
+**Where the sources differ.** Деловая переписка wants the message to start with ways to solve the problem; Difficult Conversations says a fix offered too early reads as closing the file. Our reading: both can stand, because Деловая переписка argues against a defence at the start, not against one line of acknowledgment.
+
+See also T09.157. Cases: E0398, E1377, E0665, E0228, E1163, E0132.
 
 **Sources.** Новые правила деловой переписки; Words That Work; Dr. Grace Lee (YouTube); Деловая переписка (Telegram); Difficult Conversations. Evidence: first-hand 3, assertion 2. Also called: extreme ownership, Мы не виноваты, Acknowledge Before Problem-Solving.
 
@@ -2107,6 +2243,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** Yes, we are always late, we know it's a disaster.
 
+**The main entry for this idea is T09.154.**
+
 **Sources.** Difficult Conversations; Thank You for Arguing (4th ed.). Evidence: anecdote 1, assertion 1. Also called: concession that redefines.
 
 > The emotion is part of the discussion, but the parties are acknowledging that the mere presence of strong emotion shouldn’t drive the decision.
@@ -2130,10 +2268,12 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Say.**
 - EN: We close the kitchen at ten because one cook makes both breakfast and lunch, and a second one would raise your room price. If you sleep longer, tell us the evening before, and a cold breakfast will wait for you until noon.
-- RU: Кухня закрывается в десять, потому что завтрак и обед готовит один повар, а со вторым номера стали бы дороже. Если хотите поспать подольше, скажите нам накануне вечером, и холодный завтрак подождёт вас до полудня.
-- PL: Kuchnię zamykamy o dziesiątej, bo śniadania i obiady przygotowuje jeden kucharz, a drugi oznaczałby wyższą cenę pokoju. Jeśli chcą Państwo pospać dłużej, proszę dać nam znać wieczorem, a zimne śniadanie poczeka do południa.
+- RU: Кухня закрывается в десять, потому что завтрак и обед готовит один повар, а если взять второго, номера подорожают. Если хотите поспать подольше, скажите нам накануне вечером, и холодный завтрак подождёт вас до полудня.
+- PL: Kuchnię zamykamy o dziesiątej, bo śniadania i obiady przygotowuje jeden kucharz, a zatrudnienie drugiego oznaczałoby wyższą cenę pokoju. Jeśli chcą Państwo pospać dłużej, proszę dać nam znać poprzedniego wieczoru, a zimne śniadanie poczeka do południa.
 
 **Instead of.** Breakfast hours are set by the hotel regulations. No other guests have reported a problem with them.
+
+Cases: E0597, E1552, E0599, E0596.
 
 **Sources.** Максим Ильяхов (YouTube): Деловая переписка (2); Новые правила деловой переписки. Evidence: anecdote 2, assertion 1. Also called: формальная отписка, потребность клиента.
 
@@ -2165,7 +2305,9 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** The window will be fixed tomorrow, so there is nothing to worry about.
 
-**Where the sources differ.** Nonviolent Communication wants several exchanges before a solution; Setting the Table (T10.067) wants the matter settled at the first contact. Nonviolent Communication limits its advice to serious complaints where more seems to be behind it.
+**Where the sources differ.** Nonviolent Communication wants several exchanges before a solution, because the first complaint is often only the tip of the real one; Setting the Table (T10.067) wants the matter settled at the first contact. Our reading: ask first when a serious complaint seems to have more behind it, and settle a clear single defect at once.
+
+See also T10.067, T04.061, T01.050. Contradictions: R16 in RECONCILIATION.md. Cases: E0553, E1589, E0561, E1065, E0390, E0289.
 
 **Sources.** Nonviolent Communication (3rd ed.); The Jefferson Fisher Podcast; Getting Past No. Evidence: first-hand 3. Also called: sustaining empathy, give the other side a hearing.
 
@@ -2221,6 +2363,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** How nice, have a lovely time with your guests!
 
+Cases: E1183.
+
 **Sources.** Talking from 9 to 5. Evidence: anecdote 1.
 
 > the client simply told him that she would be going on vacation that week and hung up, without giving him any comprehensible reason for her call.
@@ -2251,11 +2395,13 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 **Say.**
 - EN: Three weeks without an oven, with two small children, is a long time. The new one arrives on Friday; here is what happened in between.
 - RU: Три недели без духовки, да ещё с двумя маленькими детьми, - это долго. Новую привезут в пятницу; ниже коротко о том, что происходило всё это время.
-- PL: Trzy tygodnie bez piekarnika, z dwójką małych dzieci, to długo. Nowy przyjedzie w piątek, a poniżej krótko, co się przez ten czas działo.
+- PL: Trzy tygodnie bez piekarnika, z dwójką małych dzieci, to długo. Nowy przyjedzie w piątek, a poniżej krótko opisuję, co się przez ten czas działo.
 
 **Instead of.** We did not ignore you, the part simply had to be ordered from abroad.
 
-**Where the sources differ.** Thank You for Arguing says to acknowledge the feeling first; Деловая переписка (T09.146) says that guessing at feelings enters their territory and angers them more. Новые правила деловой переписки recommends a plain 'I understand you', which we find too cheap. Name what happened to them, not the emotion you suppose.
+**Where the sources differ.** Thank You for Arguing, Difficult Conversations and Getting Past No acknowledge the feeling first; Деловая переписка (T09.146) says that guessing at feelings enters their territory and angers them more. Новые правила деловой переписки shows what upset them and adds 'I understand you', a phrase we find too cheap. Our decision: name what happened to them, not the emotion you suppose.
+
+See also T10.070, T10.078. Contradictions: R16 in RECONCILIATION.md. Cases: E0282, E0227, E0283, E0252, E0287, E0563.
 
 **Sources.** Difficult Conversations (4); Nonviolent Communication (3rd ed.) (3); Getting Past No (2); Thank You for Arguing (4th ed.) (2); Новые правила деловой переписки; Exactly What to Say (YouTube); Words That Work; The Black Swan Group (YouTube). Evidence: assertion 8, first-hand 4, anecdote 3. Also called: acknowledgment, invisible questions, disarm the person, Offering empathy first, context before content.
 
@@ -2282,10 +2428,12 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Say.**
 - EN: You worked from a café for a week because the line was dead, and paid for a full month. The technician comes tomorrow between 8 and 10, and I'm deducting the week from the bill.
-- RU: Вы неделю работали из кафе, потому что линия молчала, а заплатили за весь месяц. Мастер приедет завтра с 8 до 10, а неделю мы вычтем из счёта.
+- RU: Вы неделю работали из кафе, потому что интернет не работал, а заплатили за весь месяц. Мастер приедет завтра с 8 до 10, а неделю мы вычтем из счёта.
 - PL: Przez tydzień pracował Pan z kawiarni, bo łącze nie działało, a zapłacił Pan za cały miesiąc. Technik przyjedzie jutro między 8 a 10, a ten tydzień odliczymy od rachunku.
 
 **Instead of.** We fully understand your frustration, but unfortunately...
+
+See also T09.089, T10.077, T12.050. Cases: E1473, E0446, E1475, E1476, E0506, E0470.
 
 **Sources.** Magic Words (2); The Black Swan Group (YouTube) (2); Канон Галиева по методике Тарасова (skill tarasov); Thank You for Arguing (4th ed.); Think Fast, Talk Smart (podcast); The Next Conversation; Words That Work; Never Split the Difference. Evidence: assertion 5, first-hand 4, research 1. Also called: ловушка дешевой эмпатии, Tactical empathy, sympathy vs empathy, summary = paraphrase + label, Acknowledgement.
 
@@ -2310,10 +2458,12 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Say.**
 - EN: You found 600 euros on the invoice that you had not planned for. For me this is about that sum: let me show you line by line where it comes from, today if you like.
-- RU: В счёте оказались 600 евро, на которые вы не рассчитывали. Для меня главное сейчас - эта сумма: готовы сегодня же показать вам по строкам, из чего она состоит.
-- PL: Na fakturze pojawiło się 600 euro, których Pan nie planował. Dla mnie najważniejsza jest teraz ta kwota: jeszcze dziś możemy pokazać Panu pozycja po pozycji, skąd się wzięła.
+- RU: В счёте оказались 600 евро, на которые вы не рассчитывали. Для меня сейчас главное - разобраться с этой суммой: могу сегодня же показать вам по строкам, из чего она складывается.
+- PL: Na fakturze pojawiło się 600 euro, których Pan nie planował. Najważniejsze jest dla mnie teraz wyjaśnienie tej kwoty: jeszcze dziś mogę pokazać Panu pozycja po pozycji, skąd się wzięła.
 
 **Instead of.** We have never hidden anything from anyone, and I reject this accusation.
+
+See also T09.151, T10.081. Cases: E0283, E1290, E0377.
 
 **Sources.** Difficult Conversations; Thank You for Arguing (4th ed.). Evidence: assertion 2. Also called: listen past the accusation, reframing.
 
@@ -2369,6 +2519,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** Pursuant to § 7(2) of the lease, it is obvious that the tenant shall bear...
 
+See also T10.079. Cases: E1288, E0087, E0086.
+
 **Sources.** Business Writing with Heart; Thank You for Arguing (4th ed.). Evidence: assertion 1, research 1. Also called: cognitive ease.
 
 > the less you write, the less the other person will be able to misinterpret or try to refute
@@ -2393,13 +2545,15 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 - An elderly customer got a strange letter about her contract and is frightened.
 
 **Say.**
-- EN: Ten years of records are a real thing to worry about. A full copy stays on the old server until 31 August, and you get the access before we start.
-- RU: Архив за десять лет - серьёзный повод для беспокойства. Полная копия останется на старом сервере по 31 августа, доступ к ней вы получите до начала переноса.
-- PL: Dane z dziesięciu lat to poważny powód do obaw. Pełna kopia zostaje na starym serwerze do 31 sierpnia włącznie, a dostęp do niej dostaną Państwo przed rozpoczęciem przenosin.
+- EN: Ten years of records are a real thing to worry about. A full copy stays on the old server until 31 August, and you'll get access to it before we start.
+- RU: Речь об архиве за десять лет, и ваше беспокойство обоснованно. Полная копия останется на старом сервере до 31 августа включительно, а доступ к ней вы получите ещё до начала переноса.
+- PL: Chodzi o dane z dziesięciu lat, więc obawy są uzasadnione. Pełna kopia zostanie na starym serwerze do 31 sierpnia włącznie, a dostęp do niej otrzymają Państwo jeszcze przed rozpoczęciem przenosin.
 
 **Instead of.** There's really no need to worry, that never happens.
 
-**Where the sources differ.** Exactly What to Say recommends opening with a short 'Don't worry'; Talking from 9 to 5 hears calming words as dismissive. What decides is what stands behind them: with a ready solution in the same sentence the phrase can work, on its own or to somebody already harmed it waves the worry away.
+**Where the sources differ.** Exactly What to Say opens with a short 'Don't worry', followed at once by what you will do. Talking from 9 to 5 wants the worry acknowledged as real first, because calling it unlikely sounds dismissive. Our reading: with a ready solution in the same sentence the phrase can work; on its own, or to somebody already harmed, it waves the worry away.
+
+See also T03.088, T04.084, T10.069. Cases: E1213, E1376.
 
 **Sources.** Talking from 9 to 5; Exactly What to Say. Evidence: assertion 2. Also called: Don't Worry.
 
@@ -2427,6 +2581,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** That's unfair, I always let everybody finish.
 
+**The main entry for this idea is T11.073.**
+
 **Sources.** Crucial Conversations. Evidence: first-hand 1. Also called: CURE: understand.
 
 > Simply act like a good reporter trying to understand the story.
@@ -2452,6 +2608,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 - PL: Faktura 41 została opłacona 3 maja, dwa dni przed terminem, potwierdzenie z banku jest w załączniku.
 
 **Instead of.** It's not true that we are unreliable and never pay on time.
+
+Cases: E1380, E1375.
 
 **Sources.** Words That Work. Evidence: anecdote 1. Also called: never repeat the criticism.
 
@@ -2479,6 +2637,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** That's simply not true, you are the one who didn't open the door.
 
+Cases: E0215.
+
 **Sources.** Difficult Conversations. Evidence: anecdote 1. Also called: Step to the Third Story.
 
 > You take whatever the other person says and use it as their half of a description from the Third Story. Since the Third Story includes their story, starting the conversation with their view doesn’t mean you’re off track.
@@ -2502,10 +2662,12 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Say.**
 - EN: I've read your whole letter: three nights without sleep, on the trip you'd saved for, is a lot. Is there anything else I should know before I answer each point?
-- RU: Ваше письмо прочитано до последней строки: три ночи без сна в поездке, на которую вы копили, - это очень много. Есть ли ещё что-то, о чём мне важно знать, прежде чем отвечать по пунктам?
-- PL: Pani list jest przeczytany do ostatniego zdania: trzy nieprzespane noce na wyjeździe, na który Pani oszczędzała, to bardzo dużo. Czy jest coś jeszcze, o czym powinniśmy wiedzieć, zanim odpowiem na każdy punkt?
+- RU: Спасибо, что так подробно всё описали: три ночи без сна в поездке, на которую вы копили, - это очень много. Хотите ли вы что-то добавить, прежде чем я отвечу по пунктам?
+- PL: Dziękuję za tak szczegółowy list: trzy nieprzespane noce na wyjeździe, na który Pani oszczędzała, to bardzo dużo. Czy chce Pani coś jeszcze dodać, zanim odpowiem na każdy punkt?
 
 **Instead of.** Thank you for your feedback. Unfortunately your message contains no specific request.
+
+See also T12.057. Cases: E0469, E0677, E0676, E0462, E0386.
 
 **Sources.** Getting to Yes; Новые правила деловой переписки; Never Split the Difference. Evidence: assertion 3. Also called: письмо-пар (venting letter), let off steam.
 
@@ -2530,12 +2692,14 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Say.**
 - EN: You write that you are angry about the second cancelled visit. Which day this week would suit you, so that we come first thing?
-- RU: Вы пишете, что злитесь из-за второго отменённого визита. В какой день на этой неделе вам удобно, чтобы мастер приехал к вам первым?
+- RU: Вы пишете, что злитесь, потому что визит отменили уже во второй раз. В какой день на этой неделе вам удобно, чтобы мастер приехал к вам первым?
 - PL: Pisze Pani, że jest zła z powodu drugiej odwołanej wizyty. Który dzień w tym tygodniu będzie dla Pani dobry, żebyśmy przyjechali do Pani w pierwszej kolejności?
 
 **Instead of.** I can see you are a little upset, but please don't worry.
 
-**Where the sources differ.** Новые правила деловой переписки forbids naming unstated feelings in writing; Never Split the Difference (T04.083) and The Black Swan Group (T04.083) recommend inferring them with 'it seems'. Новые правила деловой переписки speaks of written replies to complaints, where you can't hear the person; The Black Swan Group (T04.083) rests the remark on something they actually wrote.
+**Where the sources differ.** Новые правила деловой переписки says not to name unstated feelings in writing, because you cannot hear the person, though the same book names the upset in a reply to an openly angry letter. Never Split the Difference (T04.083) names a feeling or worry you can reasonably infer from their situation, The Black Swan Group (T04.083) a concern based on something they actually wrote. Our decision: a concern may be inferred from their words, a feeling is named only if they named it.
+
+Contradictions: R18 in RECONCILIATION.md. Cases: E1449, E0664, E0716.
 
 **Sources.** Новые правила деловой переписки; Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: assertion 1, first-hand 1.
 
@@ -2565,7 +2729,9 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** Oh no, we are absolutely heartbroken about your terrible experience with the blind!
 
-**Where the sources differ.** Thank You for Arguing describes the exaggeration as a way to make someone drop a complaint; Thank You for Arguing lists it as a tool too, but is best read as a warning. We use it only to recognise the move.
+**Where the sources differ.** Thank You for Arguing lists exaggerated sympathy as a tool: it makes people ashamed of the feeling or drop the complaint. Our decision: use this only to recognise the move.
+
+Cases: E1271.
 
 **Sources.** Thank You for Arguing (4th ed.) (2). Evidence: assertion 1, anecdote 1. Also called: oversympathizing.
 
@@ -2589,7 +2755,7 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 **Say.**
 - EN: What went wrong for you in these three months, and where do things stand today, as you see it? And what should happen next?
 - RU: Что за эти три месяца пошло для вас не так и как вы видите ситуацию сегодня? И что должно произойти дальше?
-- PL: Co przez te trzy miesiące poszło z Pani perspektywy nie tak i jak sprawa wygląda dziś? I co powinno się wydarzyć dalej?
+- PL: Co w ciągu tych trzech miesięcy poszło Pani zdaniem nie tak i jak sprawa wygląda dziś? I co powinno się wydarzyć dalej?
 
 **Instead of.** Let's not dwell on the past. What do you want?
 
@@ -2620,10 +2786,12 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Say.**
 - EN: I'm very sorry about your father. Please don't think about work; Tomek has your clients until the end of the month, and I'll call you on Friday, if that's all right.
-- RU: Примите мои соболезнования, мне очень жаль вашего отца. О работе не думайте: ваших клиентов до конца месяца ведёт Томек, а в пятницу я вам позвоню, если вы не против.
+- RU: Примите мои соболезнования в связи со смертью вашего отца. О работе не думайте: ваших клиентов до конца месяца ведёт Томек, а в пятницу я вам позвоню, если вы не против.
 - PL: Bardzo mi przykro z powodu śmierci Pana taty. Proszę nie myśleć o pracy: Pana klientami do końca miesiąca zajmuje się Tomek, a w piątek zadzwonię, jeśli to w porządku.
 
 **Instead of.** Words cannot express how deeply we feel your pain in these darkest of hours.
+
+See also T10.028, T10.093. Cases: E1324.
 
 **Sources.** Thank You for Arguing (4th ed.). Evidence: anecdote 1.
 
@@ -2646,10 +2814,12 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Say.**
 - EN: I'm very sorry about your mother; these must be hard days. The brochure goes to print on Friday, so I hope it's all right if Anna finishes the last two pages and you don't have to think about them.
-- RU: Очень сочувствую вам, представляю, какие это тяжёлые дни. Брошюра уходит в печать в пятницу, поэтому надеюсь, вы не против, если последние две страницы закончит Анна, а вы сможете о них не думать.
-- PL: Bardzo Pani współczuję, to muszą być ciężkie dni. Broszura idzie do druku w piątek, więc mam nadzieję, że ostatnie dwie strony może dokończyć Anna, a Pani nie będzie musiała o nich myśleć.
+- RU: Мне очень жаль, что ваша мама заболела, представляю, какие это тяжёлые дни. Брошюра уходит в печать в пятницу, поэтому, если вы не против, последние две страницы закончит Анна, а вы сможете о них не думать.
+- PL: Bardzo mi przykro z powodu choroby Pani mamy, to muszą być ciężkie dni. Broszura idzie do druku w piątek, więc jeśli się Pani zgodzi, ostatnie dwie strony dokończy Anna i nie będzie Pani musiała o nich myśleć.
 
 **Instead of.** Sorry to hear that. Will you still manage to deliver by Friday?
+
+Cases: E0024, E0025, E0027, E0028.
 
 **Sources.** Business Writing with Heart (2). Evidence: anecdote 1, assertion 1.
 
@@ -2675,11 +2845,13 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 **Say.**
 - EN: Two hospital visits a day on top of work is a lot. What's taking most of your energy right now: the hospital, or the work that's waiting?
 - RU: Дважды в день в больницу, да ещё и работа - это очень много. Что сейчас отнимает больше всего сил: больница или работа, которая ждёт?
-- PL: Dwie wizyty w szpitalu dziennie, a do tego praca, to bardzo dużo. Co teraz zabiera Pani najwięcej sił: szpital czy czekająca praca?
+- PL: Dwie wizyty w szpitalu dziennie, a do tego praca, to bardzo dużo. Co teraz zabiera Pani najwięcej sił: szpital czy praca, która czeka?
 
 **Instead of.** I know exactly how you feel, the same thing happened to me last year. You should...
 
-**Where the sources differ.** The Next Conversation warns against your own similar story; Words That Work recommends one real experience as the honest form of empathy. What decides: The Next Conversation speaks about answering a person who has just told you their trouble, Words That Work about a message you address to readers yourself, and it also asks for little.
+**Where the sources differ.** The Next Conversation warns against answering someone's trouble with your own similar story; Words That Work recommends one real experience as the way to show empathy, without overdoing it. Our reading: the first is about answering a person who has just told you their trouble, the second about a message in which you open the topic yourself.
+
+See also T04.065. Cases: E0536.
 
 **Sources.** The Next Conversation; Words That Work. Evidence: assertion 1, first-hand 1. Also called: the context of empathy.
 
@@ -2708,6 +2880,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 - PL: Przejmę w tym tygodniu Pana czwartkowe i piątkowe spotkania. Wystarczy, że prześle mi Pan listę.
 
 **Instead of.** You poor thing, I can't even imagine how terrible you must be feeling.
+
+See also T03.091, T10.090. Cases: E1126.
 
 **Sources.** Слово живое и мертвое. Evidence: anecdote 1. Also called: эстетика сдержанности.
 
@@ -2741,6 +2915,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** You obviously have no intention of paying on time.
 
+See also T07.039, T03.076. Contradictions: R24 in RECONCILIATION.md. Cases: E1063, E1064.
+
 **Sources.** Setting the Table (2). Evidence: first-hand 2. Also called: charitable assumption.
 
 > The first time someone on our staff is late, we’ll make a charitable assumption that maybe there was a foul-up on the subway. The second time we might start to wonder.
@@ -2764,10 +2940,12 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Say.**
 - EN: We expected your team at 8 today, and nobody was on site by noon. What happened, and when can they start?
-- RU: Мы ждали вашу бригаду сегодня к 8:00, до полудня на объекте никого не было. Что случилось и когда они смогут начать?
-- PL: Dziś o 8 czekaliśmy na Pana ekipę, do południa nikogo nie było na budowie. Co się wydarzyło i kiedy mogą zacząć?
+- RU: Мы ждали вашу бригаду сегодня к 8:00, но до полудня на объекте никого не было. Что случилось и когда они смогут начать?
+- PL: Dziś o 8 czekaliśmy na Pana ekipę, ale do południa nikogo nie było na budowie. Co się wydarzyło i kiedy ekipa może zacząć?
 
 **Instead of.** It's clear that our job is simply not a priority for you.
+
+See also T01.050, T07.039. Cases: E0120.
 
 **Sources.** Crucial Conversations; Crucial Accountability (3rd ed.). Evidence: assertion 1, first-hand 1. Also called: stories.
 
@@ -2797,7 +2975,9 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** You will take them back, cut them and bring them again tomorrow.
 
-**Where the sources differ.** Максим Ильяхов stops at the question and leaves the solution to them; Thank You for Arguing adds your own proposal if they do not bring one. Begin with the question; add your version when no proposal comes.
+**Where the sources differ.** Максим Ильяхов stops at the question and leaves the solution to them; Thank You for Arguing adds your own proposal if they do not bring one. Our decision: follow Thank You for Arguing, with the question first.
+
+See also T04.056, T08.021, T10.031. Contradictions: R12 in RECONCILIATION.md. Cases: E1554, E1318, E0555, E1368.
 
 **Sources.** Thank You for Arguing (4th ed.); Максим Ильяхов (YouTube): Деловая переписка. Evidence: anecdote 1, assertion 1.
 
@@ -2820,8 +3000,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Say.**
 - EN: Under §4 of the lease, the deposit of 3,000 is due 30 days after I moved out, that is, on 31 May. On what day will you transfer it?
-- RU: По п. 4 договора залог 3000 возвращается через 30 дней после выезда, то есть 31 мая. В какой день вы сделаете перевод?
-- PL: Zgodnie z §4 umowy kaucja 3000 zł wraca do mnie 30 dni po wyprowadzce, czyli 31 maja. Którego dnia zrobią Państwo przelew?
+- RU: По п. 4 договора залог в размере 3000 возвращается в течение 30 дней после выезда, то есть до 31 мая. Какого числа вы сделаете перевод?
+- PL: Zgodnie z § 4 umowy kaucja w wysokości 3000 zł podlega zwrotowi w ciągu 30 dni od wyprowadzki, czyli do 31 maja. Którego dnia zrobią Państwo przelew?
 
 **Instead of.** I'm so sorry to ask, but if at all possible, might you perhaps consider returning my deposit?
 
@@ -2838,7 +3018,7 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **How.** Answer with one line of honest shared cause ('my note was easy to miss, too') or reassurance, then the next step. Leave out 'apology accepted' and 'make sure it doesn't happen again'.
 
-**Limits.** A literal reader may take your share as a real admission. Don't make up a fault for politeness.
+**Limits.** A literal reader may take your share as a real admission. Some people even make up a fault for this ritual; don't. If you have no true share, reassurance is enough.
 
 **When.**
 - My assistant apologised for missing the meeting I had buried at the end of a mail.
@@ -2853,7 +3033,7 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Instead of.** Apology accepted. Please make sure it doesn't happen again.
 
-**Where the sources differ.** Talking from 9 to 5 notes that people even invent a fault for this ritual; a truthful message can't do that. If there is no true share of yours, use the reassurance from Talking from 9 to 5.
+Cases: E1156, E1157, E1158.
 
 **Sources.** Talking from 9 to 5 (2). Evidence: first-hand 2. Also called: ritual sharing of blame.
 
@@ -2879,9 +3059,11 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 **Say.**
 - EN: I value how openly we work together, and this isn't a question of trust. When can we put the price and the dates on paper?
 - RU: Я ценю, как открыто мы работаем, и дело здесь не в доверии. Когда мы сможем зафиксировать цену и сроки письменно?
-- PL: Cenię naszą otwartą współpracę i to nie jest kwestia zaufania. Kiedy możemy spisać cenę i terminy?
+- PL: Cenię otwartość w naszej współpracy i nie chodzi tu o brak zaufania. Kiedy możemy spisać cenę i terminy?
 
 **Instead of.** Of course I trust you, forget about the contract then.
+
+Cases: E0337, E0336, E1354.
 
 **Sources.** Getting to Yes. Evidence: anecdote 1. Also called: trust is a separate issue.
 
@@ -2904,7 +3086,7 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Say.**
 - EN: We value the years we've worked together, and that stays so. The invoice still differs from the offer by 400 euros: could you explain the difference?
-- RU: Мы ценим годы совместной работы, и это не меняется. Счёт расходится с предложением на 400 евро - объясните, пожалуйста, откуда разница?
+- RU: Мы ценим годы совместной работы, и это не меняется. Счёт по-прежнему расходится с предложением на 400 евро: сможете объяснить, откуда разница?
 - PL: Cenimy lata wspólnej pracy i to się nie zmienia. Faktura nadal różni się od oferty o 400 euro: czy mogą Państwo wyjaśnić tę różnicę?
 
 **Sources.** Thank You for Arguing (4th ed.). Evidence: assertion 1.
@@ -2930,8 +3112,8 @@ Smaller disagreements: bad news first or a warm line first (we put the news in t
 
 **Say.**
 - EN: Thank you for the decision of 6 May. I would like to appeal against it: could you tell me where to send the appeal and by what date?
-- RU: Спасибо за решение от 6 мая. Мне бы хотелось его обжаловать: подскажите, пожалуйста, куда и до какого числа направить жалобу?
-- PL: Dziękuję za decyzję z 6 maja. Zamierzam się od niej odwołać: czy mogę prosić o informację, dokąd i do kiedy należy złożyć odwołanie?
+- RU: Спасибо за решение от 6 мая. Я собираюсь его обжаловать. Подскажите, пожалуйста, куда и до какого числа направить жалобу.
+- PL: Dziękuję za decyzję z 6 maja. Zamierzam się od niej odwołać: czy mogę prosić o informację, gdzie i do kiedy należy złożyć odwołanie?
 
 **Instead of.** You obviously don't know your own regulations.
 

@@ -9,9 +9,9 @@
 Give the situation in plain words (English, Russian, Polish, mixed) plus 2-3 other angles: the move you need, the reader's likely
 reaction, the key phrase. All queries are searched by meaning and by words, and the results are joined.
 
-  --only rules|canon|ready|models|lines|examples|principles|books   one group (default: all but principles)
+  --only rules|canon|ready|models|cases|lines|examples|principles|books   one group (default: all but examples and principles)
                        rules, ready lines, model messages: from the chapters; canon: every idea of the sources, merged and ordered;
-                       the rest: raw material
+                       cases: real scenes taken apart;                       the rest: raw material
   --lang en|ru|pl      language of the message you write (the query can be in any language)
   --moment X           only one situation label, see data/contents/situations/
   --k 6                results per group
@@ -63,12 +63,14 @@ def place(r):
 
 ids = [a for a in args if re.fullmatch(r"[PLE]\d{4}|T?\d\d\.\d+", a)]
 if ids:
+    found = False
     for rows in records().values():
         for r in rows:
-            if r["id"] in ids and "say" not in r:
+            if r["id"] in ids and ":" not in r["id"]:
+                found = True
                 print(json.dumps({k: v for k, v in r.items() if v not in (None, "", []) and k not in ("h", "embed", "words", "tags", "unit", "prior")},
                                  ensure_ascii=False, indent=1) + place(r))
-    sys.exit()
+    sys.exit(None if found else f"no entry {' '.join(ids)}")
 if not args:
     sys.exit(__doc__)
 
@@ -83,7 +85,7 @@ if s.X is not None and s.missing:
 
 short = lambda t, n: t if len(t) <= n else t[:n].rsplit(" ", 1)[0] + " ..."
 flat = lambda t: re.sub(r"\s*\n\s*", " / ", t.strip())
-for g in [only] if only else [x for x in GROUPS if x != "principles" or not s.g["canon"]]:
+for g in [only] if only else [x for x in GROUPS if x not in ("principles", "examples") or not s.g["canon"]]:
     if not s.g[g]:
         if only:
             print("No books on this machine (see README, Plugging in the books).")
@@ -91,7 +93,7 @@ for g in [only] if only else [x for x in GROUPS if x != "principles" or not s.g[
     # the archive has almost no Polish lines, so for a Polish message it gives English and Russian ones as raw material
     ok = lambda r: (not moment or "tags" not in r or moment in r["tags"]) and (g != "lines" or lang in (None, "pl") or r["lang"] == lang) \
         and (g != "ready" or not lang or lang in r["say"]) and (g != "models" or not lang or r["lang"] == lang)
-    rows = s.rank(g, args, qv, k=k if only else {"rules": 4, "books": 3, "models": 2, "canon": 7, "examples": 4, "lines": 5}.get(g, k), ok=ok)
+    rows = s.rank(g, args, qv, k=k if only else {"rules": 5, "canon": 10, "ready": 5, "models": 2, "cases": 3, "lines": 3, "books": 2}.get(g, k), ok=ok)
     print(f"\n== {g} ==")
     for r in rows:
         if g == "rules":
@@ -105,6 +107,8 @@ for g in [only] if only else [x for x in GROUPS if x != "principles" or not s.g[
             print(f"- {' | '.join(say)}\n    for: {r['title']} - {r['file']} line {r['l0']}")
         elif g == "models":
             print(f"- {r['title']} - {r['file']} lines {r['l0']}-{r['l1']}\n    " + r["text"].strip().replace("\n", "\n    ") + f"\n    why: {short(r['note'], 200)}")
+        elif g == "cases":
+            print(f"- {r['id']} {r['title']} ({r['grade']}; shows {', '.join(r['entries'])})\n    move: {short(r['move'], 260)}\n    {r['file']} lines {r['l0']}-{r['l1']}")
         elif g == "lines":
             better = f"\n    better: {flat(r['instead'])}" if r.get("instead") else f"\n    adapted: {flat(r['adapted'])}" if r.get("adapted") else ""
             print(f"- {r['id']} ({r['lang']}, {r['moment']}; {r['title']}) {'AVOID: ' if r['avoid'] else ''}{flat(r['line'])}{better}\n    when: {short(r['use_when'], 160)}"

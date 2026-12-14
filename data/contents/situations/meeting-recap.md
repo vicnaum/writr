@@ -13,6 +13,48 @@
 - **05.8** Never let a half answer close the matter. Thank them for what they did answer, say that part is done, and put the open point alone on its own line with a date. If they ... - `chapters/05-deadlines-followups.md` lines 46-50
 - **11.8** Unblock a circling thread with "settled / open / how". One line on what is agreed, one on the single thing left, one question about the future. The summary must be one ... - `chapters/11-chat-and-meetings.md` lines 40-42
 
+## Canon (81 entries touch this situation; the most important)
+
+- **T06.030** Send the recap the same day and invite corrections (core): After every talk or long thread that ends in an agreement, one person sends one short message the same day: what was agreed, who does it, by when. It ends by asking what is wrong or missing.
+- **T06.032** Confirm in full, never just 'ok' (core): When you agree to something, say that you agree and repeat everything you are agreeing to: what, when, where, in what form, who does the next step.
+- **T08.115** Keep two lists: what is agreed, what is open (core): While you are still talking, send a short written list of what is settled and what is not. Say that you expect to solve the rest, and don't act or spend on a point until it is confirmed.
+- **T12.075** Write the follow-up for someone who wasn't there (core): After a meeting send one message that stands alone: the need, the solution, the cost and the next step. It must work when it is forwarded to a person who knows nothing about your talk.
+- **T13.043** Give a long message short, matching labels (core): If a message has to stay longer than four or five paragraphs, split it into blocks with plain labels of one kind, such as Situation, Proposal, Budget, Deadline.
+- **T13.016** Open a long message with its conclusions and asks (core): When a report or mail can't be short, put two to four lines at the top: the conclusion, the key figures and everything you need from the reader. The grounds follow below, under labels.
+- **T13.051** Bullets for short equal items, sentences for a story (core): Put three or more facts, questions or tasks of the same kind into short bullets. What happened, and why, belongs in ordinary sentences.
+- **T03.024** Quote their exact words, with the date (core): Use the other side's own words instead of your paraphrase or your description of them, and put the plain fact next to the quote.
+- **T06.047** Report your finished work to those who decide: Good work that nobody hears about gets no credit. Send a short factual note: what is finished, what it changed, what you did yourself and what you did together.
+- **T06.035** Keep the decisions, leave out the discussion: A recap holds the decisions, the facts and the open points, sorted by subject and told in fresh sentences. It is neither your notes nor pasted quotes.
+- **T02.077** After a good talk, say what is still open: Don't let relief and thanks stand in for the decision after a hard talk, and don't say all is settled just to have peace.
+- **T05.110** Say what happens next, then ask one question: After the information or the rousing goal, describe the next step: who does what and when. Close with one easy question.
+- **T06.024** Ask about the one detail that could block it: Agreement is not the end. Before you close the topic, ask one check question about the side nobody has mentioned: the key, the access, the contact person, or whether they also want to do it.
+- **T06.034** In the recap, list your own tasks first: Give both sides something to do and start with your own commitments. Say in one warm line why you are writing it down.
+- **T06.027** With their yes in hand, tell the others: After a clear yes, confirm it in writing and let the people know who count on it.
+- **T07.060** Quote them fairly, reservations included: When you report the other side's position to someone else, include their reservations and the part that doesn't suit you.
+- **T08.118** Phone deal: write the sum with its conditions: When a price was agreed by phone, send the figures straight after the call together with the conditions they depend on.
+- **T08.121** Price agreed? Add success measures and a review date: Once the pay or price is settled, also agree what counts as success and when the terms are looked at again.
+- **T12.077** Missed the moment? Answer in a follow-up mail: If the right answer comes to you only after the meeting, put it in a short follow-up mail.
+- **T12.078** Overwhelmed counterpart? Send a short factual record: With anxious or emotional counterparts, put every agreement in writing, stick to the facts and stay polite.
+- **T13.146** Quote exactly, but don't embarrass the speaker: Copy a considered statement word for word. From a ragged chat message or a call keep the meaning and drop the stumbles.
+- **T13.052** List only the essentials, and keep the list flat: A list tells the reader what matters most. Put only the key items in it, a few words each, with no list inside the list, and never bullet minor details while your real question sits in a ...
+- **T11.058** Give them the credit for the solution: In the recap or the thanks name whose idea or choice it was, above all when their boss will read it. Share the credit generously, or give all of it away.
+- **T13.025** Choose one natural order and finish each point: Order the material by what interests the reader, in one visible sequence, not by how you came to it. Finish one point before you open the next.
+
+## Cases
+
+- E0547 Peter said okay and heard 'no soccer' (A): When an 'ok' comes too quickly, ask for the content in their words and say that you are checking your own wording. Thank them for the wrong version, put the fault on ... - `data/cases/T05.md` lines 1422-1445
+- E0642 'I like everything' to forty unread pages (A): If a yes must be an informed one, don't send the long document for 'comments'. Say how long it is and why it needs explaining, and ask for a definite hour. Treat a quick ... - `data/cases/T08.md` lines 918-941
+- E0643 'Stop, what do you mean, half a year?' (A): Take the fact in your plan that the client is least likely to have noticed, put it into the mail itself, and tie a question to it that can't be answered without ... - `data/cases/T08.md` lines 942-965
+- E0663 Five product links after a good meeting (A): After a meeting, write the mail that someone who wasn't there could decide on: your problem as we understood it, what we propose, what it costs and what that depends on, ... - `data/cases/T12.md` lines 653-683
+- E1235 The meeting recap the client closes unread (A): When a mail looks like something the reader needn't read, say in the first lines what else is in it, what you need and what it sets in motion. Then put the questions ... - `data/cases/T13.md` lines 79-106
+- E1572 The bonus budget and nothing to delete (A): If nothing may be cut, label each paragraph by its job: question, request, history. Put the questions and the request on top with numbers, the history last, and announce ... - `data/cases/T13.md` lines 107-140
+- E0457 Bobby wants out but doesn't know how (A): If they ask 'how?', stop convincing and give one small step with a place, a time and a person. Then ask what on your own side could still block it. - `data/cases/T04.md` lines 442-465
+- E0350 'A hundred percent certain?' Then add one clause (A): Don't argue about whether you trust them. Let them say how certain they are, take them at their word, and propose the sentence that says what happens if it fails, as ... - `data/cases/T08.md` lines 894-917
+- E1225 The client meeting read only by first lines (A): Cut the text where the issue changes, and begin each paragraph with the issue and its status. Then read only the openings: the biggest problem and the task must both be ... - `data/cases/T13.md` lines 271-302
+- E0504 "We good?" - not yet (B): When somebody asks whether all is settled and it isn't, confirm what you did take from the talk, then say in a separate sentence what is still open. In writing, name the ... - `data/cases/T02.md` lines 562-585
+- E0374 Frank's long road to Jim Martinez (B): Open an update with the reader's own request, then what has been settled, the next steps and their days, and one question with a deadline. Your struggle gets one word at ... - `data/cases/T05.md` lines 807-830
+- E0267 "What is the best address for you?" (B): After agreement describe the next two or three steps with days and say who does what. Close with one tiny question that starts step one, but let the decision itself be ... - `data/cases/T05.md` lines 831-854
+
 ## Where in the books
 
 - *On Writing Well (30th anniversary ed.)*, 12 - Writing About People: `data/books/on-writing-well.md` lines 953-1068
@@ -40,7 +82,7 @@
 - *The Sense of Style*, Chapter 2 - A Window onto the World: `data/books/sense-of-style.md` lines 273-545
   - Use 'we' for writer and reader looking at the matter together. (P2441, line 399)
 
-## Examples
+## Short examples
 
 - E1252 (story; Текст по полочкам) At a meeting a client promises to send technical specifications, after which you are to prepare an offer. Nobody writes this down. Lesson: Send a summary after the meeting with who does what by when, or each side will keep its own version.
 - E1544 (story; Максим Ильяхов (YouTube): Деловая переписка) The author agreed on a first meeting with a big client, but nobody wrote down whether it was in the office or online. Lesson: One full confirmation line would have brought out the mismatch days earlier.
@@ -56,39 +98,6 @@
 - E1225 (before-after; Текст по полочкам) Recap of a client meeting sent to colleagues; the same content is cut into paragraphs in two ways. Lesson: One paragraph per issue, each opening with the issue and its status, and the action for the team last. The reader gets the state of affairs from the openings alone.
 - E0140 (story; Crucial Accountability (3rd ed.)) A product team has just told a research team that it lacks key skills and neglects older products; the researchers agree and stand up to leave. Lesson: Agreement on the problem is not the end; calmly ask for owners, dates and a check even when everyone wants to go.
 - E0404 (story; Деловая переписка (Telegram)) A price was quoted by phone as a range depending on the version, with a possible discount for two items. Lesson: Send the figures and conditions in writing right after the call.
-
-## Principles
-
-- P0301 (Crucial Accountability (3rd ed.)) End every agreement with who does what by when and how you will follow up.
-- P0409 (Crucial Conversations) Agreement in principle is not agreement to a specific action, so confirm the specific one before acting on it.
-- P0418 (Crucial Conversations) Say why you are writing the recap, and list your own commitments first.
-- P0755 (Getting Past No) In a long exchange, sum up what is already agreed and name the one thing still open.
-- P0758 (Getting Past No) When you think you have agreed, write down the terms point by point and ask whether they understand them the same way.
-- P1092 (Деловая переписка (Telegram)) When you confirm, confirm in full: what, by when and who does what, not just 'ok'.
-- P1316 (Never Split the Difference) Summarise what they said about the plan and wait for 'that's right'; treat 'you're right' and 'I'll try' as warnings.
-- P1815 (On Writing Well (30th anniversary ed.)) Link related points even if they came up at different moments.
-- P2959 (Talking from 9 to 5) Credit drifts to the person who expands an idea at length, not the one who raised it briefly, even when nobody means to steal it.
-- P2960 (Talking from 9 to 5) Do not rely on your impression of who contributed what; check the notes before you assign credit.
-- P3060 (Текст по полочкам) Put every oral agreement into a written summary soon after the meeting; whoever called the meeting writes it.
-- P3355 (Thank You for Arguing (4th ed.)) When you miss the moment in a meeting, put your best answer in a follow-up email.
-- P3990 (Dr. Grace Lee (YouTube)) Write down all points of agreement first and only then the points of disagreement.
-- P4032 (Максим Ильяхов (YouTube): Деловая переписка) When you agree to something, repeat in full what you are agreeing to.
-- P4093 (Максим Ильяхов (YouTube): Деловая переписка) After every meeting send a written recap: which meeting, the agreed points, an invitation to correct you, and the materials.
-- P2347 (Pre-Suasion) Open matters stay in mind; closed ones are dropped.
-- P2425 (Pre-Suasion) Have the other person write down the agreed date or task themselves.
-- P0303 (Crucial Accountability (3rd ed.)) Put one person's name on each task; 'we' means nobody.
-- P1600 (Новые правила деловой переписки) In a message to several people, give the shared context first, then a separate named paragraph telling each person what is needed from them.
-- P3269 (Thank You for Arguing (4th ed.)) In a long discussion, hold back until the others run out of steam, then sum up what was said and attach your proposal to the summary.
-- P4033 (Максим Ильяхов (YouTube): Деловая переписка) Before drawing up a formal document, send its main terms in the message and ask the other side to check them.
-- P2372 (Pre-Suasion) Agree on actions as 'when X happens, then I do Y', not as intentions.
-- P0221 (Complaint-letter guides) Put the complaint in writing whenever you may later need proof of the request and the answer.
-- P0676 (Getting Past No) Before any contact, name in one sentence what you want to have achieved by the end of it, and check afterwards whether you got it.
-- P0702 (Getting Past No) Sum up what they said in your own words, from their point of view, and ask whether you got it right.
-- P1273 (Never Split the Difference) A 'yes' is worth little until it is clear how it will be done.
-- P1314 (Never Split the Difference) A 'yes' is worth nothing until the other side has said how it will be carried out.
-- P1371 (The Next Conversation) Do not say all is settled just to close the matter; acknowledge their side and then say what is still open.
-- P2825 (Talking from 9 to 5) Do not treat silence after an announcement as agreement.
-- P3847 (The Black Swan Group (YouTube)) To learn the real objections to a plan, ask whether they disagree rather than whether they agree.
 
 ## Lines
 

@@ -14,6 +14,48 @@
 - **07.9** Keep the open terms in one package. The one topic of the mail is the whole deal: price, scope, date and payment terms, otherwise each is bargained down separately. Say ... - `chapters/07-money-negotiation.md` lines 42-46
 - **07.13** Know your limit and your alternative; bluff about neither. Before drafting get three things from the user: the target, the walk-away point, and what he'll really do ... - `chapters/07-money-negotiation.md` lines 60-63
 
+## Canon (326 entries touch this situation; the most important)
+
+- **T08.019** Put both needs side by side, then serve both (core): Write their need and yours next to each other in neutral words and check that you have theirs right. Then look for something that serves both, instead of defending one side or meeting ...
+- **T08.001** Have a real plan B and measure every offer by it (core): Before you demand, refuse or accept, know what you will do if there is no agreement, and make that alternative real. Never take a deal that is worse than it, or that gives away the one ...
+- **T04.084** Answer the fear behind the demand (core): Treat a demand, a threat or a stubborn refusal as the sign of a worry. Name or ask for that worry, show that you take it seriously, and answer it with one concrete safeguard.
+- **T08.009** Open with the goal you share, from the subject line on (core): Let the subject line name the shared matter and the first sentence the result both sides want, not the other side's failure and not your claims. Terms, prices and complaints come after it, ...
+- **T08.010** Honour the person in one line, keep the money line plain (core): Give the person one separate, true sentence: thanks for a real favour, credit for their work, or their right to decide. Then state the figure or the objection in neutral words, without ...
+- **T08.018** Ask what matters most before you send an offer (core): Start a negotiation with one open question about what matters most to them, or how they want things to look in the end. Hold back your offer and your arguments until you know.
+- **T01.008** Use only reasons you could explain openly (core): Persuade with what is truly there. No invented competitors, shortages, deadlines or constraints, and no device you would mind the reader seeing through.
+- **T04.090** Told no? Ask what stands in the way (core): Treat a refusal, a rejection or an instruction without a reason as information: something they need to protect stands in the way of a yes. Accept the answer and ask about the obstacle, ...
+- **T05.151** Say their strongest objection yourself, then answer it (core): Read your request from their chair, find the strongest reason for a no, or the worst they may think of you, say it in the first lines and answer it.
+- **T08.064** Trade what's cheap for you and valuable to them (core): When the price is stuck, stop pulling at the one number. Offer something that costs you little and helps them a lot, and ask for the reverse.
+- **T08.077** If you can't agree on the answer, agree how to decide (core): When neither side will move, stop arguing about the result and propose a fair way to reach it: a test, an independent expert, a person you both trust, or one side proposes and the other ...
+- **T08.100** Pressed for a quick yes? Get it in writing, answer later (core): Haste, charm and tiredness are used on purpose to get a quick yes. Ask for the offer by mail, name the day of your answer, and don't rush others this way yourself.
+- **T08.116** Make checks and safeguards simple routine (core): Ask for proof, a deposit, a clause or payment on delivery as a normal step. You can be trustworthy without being trusting.
+- **T01.045** Soft on the people, hard on the problem (core): Aim every firm sentence at the fact, the fault or the term, and every sentence about the reader at respect, thanks or trust. Never mix the two in one sentence.
+- **T05.070** Delete what pushes, keep what you can prove (core): Before sending remove every phrase whose job is to press: the compliment right before the ask, guilt, assumed consent, "everyone knows", "the boss thinks", invented scarcity. Put a fact ...
+- **T08.051** Don't split the difference by reflex (core): Half is not automatically fair or useful. Before you offer the middle, check that it gives you the result you need; if not, propose an exchange or another solution.
+- **T08.063** Be firm on the need, flexible on the way (core): Put your firmest sentence on what must be secured, not on one particular solution. If your proposal is rejected, repeat the need and ask for a better way to meet it.
+- **T08.065** Settle the open points as one package (core): Put price, date, scope and terms on the table together, and say that nothing is final until everything is agreed.
+- **T09.082** Respect their no first, then say what you need (core): When somebody refuses or cancels, first show that you see their reason. Only then say what it means for you and look for another way.
+- **T08.017** Ask what the demand is for (core): When they insist on a position or suddenly change course, neither reject it nor accept it. Show that you have understood it, then ask what they need it for.
+- **T05.101** No answer to open questions? Give two or three options (core): When the reader can't decide, doesn't answer, or says only "cheaper", put down two or three clearly different options you can live with and ask which suits better. Leave room for another ...
+- **T05.136** Name your weak point first, then answer that fear (core): State the drawback, the higher price or the gap yourself, early, with the real figure. Follow it at once with a strength that answers exactly the worry it raises.
+- **T08.049** Ask how they arrived at the number (core): When you get a bare figure, an inflated price, a wild opening number or an offer they call 'fair', ask how it was worked out. Name no figure of your own yet and don't call theirs absurd.
+- **T05.099** Propose the answer, so that a yes is enough (core): Instead of an open question send one complete proposal, who, what, when, how much, that can start the moment they say yes.
+
+## Cases
+
+- E0168 Brian, the boss and "the last guy" (A): Put the count first, then say what it makes you wonder, then ask whether that's right. When the real reason comes out, offer something that covers that reason at a lower ... - `data/cases/T03.md` lines 247-270
+- E1237 A week late: "Perhaps you didn't get it?" (A): If you're late, say so in the first lines as a fact, with the date. Name the consequence the other side is entitled to, then ask for one small thing they can easily give. - `data/cases/T03.md` lines 393-416
+- E0245 The new boss was afraid, not rigid (A): Ask what they fear will happen, say that you'd want to avoid that too, and offer one safeguard that makes it impossible. Don't argue about how likely it is. - `data/cases/T04.md` lines 706-729
+- E1491 The wrong guess that opened the broker's mouth (A): Where a question would put them on guard, write down your honest reading of the situation in one respectful sentence, mark it as a guess, and leave room for the ... - `data/cases/T04.md` lines 730-753
+- E0171 The prototypes in the colleague's backpack (A): Facts first, but then say the conclusion yourself, in the same message: 'it looks to me as if..., is that right?'. Don't send a second hint. - `data/cases/T04.md` lines 754-777
+- E0558 The sharp 'No!' to ice cream (A): Accept the no, ask what's behind it with a guess they can easily correct, and answer the true reason with one promise that fits it exactly. - `data/cases/T04.md` lines 778-801
+- E0299 The restaurant owner who kept refusing more money (A): If a better price has been refused twice without a counter-offer, stop raising it. Ask what they would lose by saying yes, and begin your next proposal with that very ... - `data/cases/T04.md` lines 826-849
+- E0143 You can leave. Left or right? (A): Grant the freedom they're fighting for, in the first sentence and honestly. Then ask how it will work in practice, step by step, and as soon as they hesitate, offer a ... - `data/cases/T04.md` lines 874-897
+- E0590 Reviving Omega with three facts and a proposal (A): Bring the state in three facts, mark what you only suppose, name both ways and say which one you'd take. If it matters, ask for a short yes instead of reading the ... - `data/cases/T05.md` lines 639-662
+- E1435 The hotel that had already given the money (A): Do your share first and say in one sentence that it's done. Then ask for theirs, without "if" and without "in return". - `data/cases/T05.md` lines 783-806
+- E1160 Two friends, one survey, and both want the airlines (A): Say what you'd like and why, mark it as a wish, and ask for theirs with its reason in the same message. Say at once how you'll settle it if you both want the same. - `data/cases/T05.md` lines 927-950
+- E0658 'I'm probably not your director' (A): When you miss a stated condition, say so in the first lines, and in the same sentence say what you can be instead. After that prove only the second thing. - `data/cases/T05.md` lines 1049-1072
+
 ## Where in the books
 
 - *Getting to Yes*, Ten Questions People Ask About Getting to YES: `data/books/getting-to-yes.md` lines 1913-2300
@@ -41,7 +83,7 @@
 - *The Power of a Positive No*, PROPOSE A YES: `data/books/power-of-a-positive-no.md` lines 1590-1785
   - Open a different door, never the one you have just closed. (P2246, line 1610)
 
-## Examples
+## Short examples
 
 - E0442 (story; Magic Words) Sellers of a used iPod knew it had frozen twice and lost all its music. Buyers asked about it in three different ways. Lesson: The assumption built into a question decides how honest the answer is: presume there are issues if you need to hear about them.
 - E0281 (before-after; Getting Past No) A budget director demands a ten percent cut from the marketing chief, has already promised it to others, and threatens to involve the president. Lesson: The good version never says no and never answers the threat. It shares the goal, names his difficulty, asks for his advice and offers 'what if' options with a commitment.
@@ -57,39 +99,6 @@
 - E0266 (message; Exactly What to Say) Someone unhappy in their job likes a business offer but cannot decide; the writer sums up their position and lays out the options. Lesson: The structure (situation, three options, preferred one last, one easy question) helps a stuck person decide. The loaded wording of the first two options is a sales trick ...
 - E0268 (story; Exactly What to Say) A friend declines a Friday night out because the car is in for repair and the buses do not run that late. Lesson: Offer to remove the stated obstacle and ask for a specific commitment in the same sentence; it shows whether the obstacle was the real one.
 - E0271 (story; Getting Past No) A customer who has just gone over a finished contract with the seller suddenly asks for the service contract to be thrown in for free and extends his hand. Lesson: A calm timeline of agreed steps plus 'correct me if I'm wrong' is firm on the facts and contains no accusation.
-
-## Principles
-
-- P4273 (Think Fast, Talk Smart (podcast)) Do not rush to split the difference; trade what each side values differently.
-- P4309 (Think Fast, Talk Smart (podcast)) Do not send a proposal until you can say why the other side would say yes to it.
-- P4310 (Think Fast, Talk Smart (podcast)) Fix three numbers before you negotiate: your alternative, your walk-away point and your optimistic target.
-- P4313 (Think Fast, Talk Smart (podcast)) Negotiate the open points as one package, not one by one.
-- P0693 (Getting Past No) Faced with a surprise demand, recap how you got here before saying yes or no.
-- P0746 (Getting Past No) Offer things that cost you little and matter a lot to them, and ask for the reverse.
-- P0756 (Getting Past No) Tell a wary counterpart that nothing is final until the whole package is agreed.
-- P0834 (Getting to Yes) Trade what is cheap for you and valuable for them, and the other way round.
-- P0835 (Getting to Yes) Leave the other side satisfied enough to want to keep the agreement.
-- P0849 (Getting to Yes) Stay open to a better standard than yours; do not wave your own as 'a matter of principle'.
-- P0855 (Getting to Yes) Before writing a firm message, know what you will really do if they say no.
-- P0889 (Getting to Yes) When a settled deal is reopened, treat it calmly as a joint draft that binds neither side.
-- P0891 (Getting to Yes) You may decline to reveal your thinking, as long as you say openly that you are not revealing it.
-- P0926 (Getting to Yes) Make an offer when the discussion is ripe, so that it is no surprise.
-- P0929 (Getting to Yes) Near the end, add something of value to them and say that it is a final gesture.
-- P1221 (Never Split the Difference) Repeating the same few open questions until the other side is worn out gets concessions, but it is a pressure tactic.
-- P1279 (Never Split the Difference) Do not split the difference out of habit; a halfway deal can be worse than either option or than no deal.
-- P1294 (Never Split the Difference) When the price is stuck, bring in things other than money.
-- P2252 (The Power of a Positive No) Turn a No into a conditional yes by stating exactly what must be in place first.
-- P2983 (Канон Галиева по методике Тарасова (skill tarasov)) A concession once given becomes a habit and is hard to take back, so give it with a reason and a limit.
-- P3466 (Words That Work) Lay out the facts of your offer; do not praise it.
-- P3756 (Author talks: Berger, Rogers, Ury) Deal straight in negotiations: a bluff may win one deal, but a reputation for honesty makes people share information and want to work with you again.
-- P4033 (Максим Ильяхов (YouTube): Деловая переписка) Before drawing up a formal document, send its main terms in the message and ask the other side to check them.
-- P0444 (Difficult Conversations) Distrust your own estimate of what is fair when you have a stake: each side honestly values things in its own favour.
-- P1183 (Magic Words) Do not rely on a general "What can you tell me about it?" when you need to know the risks; nobody will volunteer them.
-- P1285 (Never Split the Difference) People will refuse a deal that is good for them if it feels unfair or insulting.
-- P3719 (Yes! 50 Scientifically Proven Ways to Be Persuasive) The bigger the favour, the stronger the reason must be.
-- P0194 (Letters to His Son (letters on suaviter in modo)) Pursue your aim as steadily as the pushiest person would, but with an outward air of modesty.
-- P0583 (Difficult Conversations) Do not hand over what is demanded just to avoid the hassle.
-- P0680 (Getting Past No) Support a price or a demand with an independent standard, not with your own will.
 
 ## Lines
 

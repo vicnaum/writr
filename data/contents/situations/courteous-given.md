@@ -8,6 +8,47 @@
 - **02.2** Put only true things into the given. It skips the argument, so a false one is a trick and gets called out. Name the basis to yourself first: an agreement, their rule, ... - `chapters/02-facts-and-expectations.md` lines 15-16
 - **02.4** Ask about what is open: when, which day, what's needed. "When can we expect the technician?" takes the visit for granted; "will someone come?" reopens it. If the thing ... - `chapters/02-facts-and-expectations.md` lines 24-25
 
+## Canon (51 entries touch this situation; the most important)
+
+- **T03.045** State the expectation as normal, then ask when (core): The courteous given: write what is agreed or rightly expected as the normal course of things, name what it rests on, and ask only about the open detail, usually the day. Never ask whether ...
+- **T05.137** Unsure? Show that people like them did it (core): When the reader hesitates or fears a risk, add one true fact about people like him: most others in the same position already do it, or somebody comparable has done it, with the result. ...
+- **T09.057** Put your limit into words before it's crossed (core): Tell people your limits and your non-negotiables in a plain sentence. A limit that only you know protects nobody.
+- **T03.046** Put the agreed next to the actual (core): Describe a problem as a gap: what was expected, then what happened. Two facts, no adjectives.
+- **T05.043** Build your ask on their own rule: Start from a rule, standard or habit the other side already stands behind, and let your request follow from it.
+- **T06.004** Don't leave an expectation alone: add reason and question: 'I was hoping to have it by now' or 'I'm away from the 14th' must not stand alone. Add in the same breath why you need it, and ask for the date.
+- **T07.034** They did it once? Cite that case: Base a request on something they have already done, said or promised in a similar case, instead of asking for a new decision.
+- **T07.036** Measure them by their own good standard: With someone who cares about their name, remind them of the standard or responsibility they are known for, then give the fact that fell short of it.
+- **T13.104** 'They should know that'? Write it down: If you catch yourself thinking 'they should know that', add the line that tells them.
+- **T03.047** Yes in principle? Ask only for what remains: Build the sentence so that what is agreed stands in the background and only the open point is asked: 'What remains is the date of the repair.'
+- **T05.111** Set the default, with an easy way to change it: Describe the plan as set and give a one-word way to change it, so that the reader only acts if he wants something else.
+- **T06.040** Replace 'might' with the real status: Instead of 'could', 'may' and 'might' write where the thing stands: planned, considered, discussed, feared, hoped, expected.
+- **T06.045** Tell them what happens next, and when: After a deal, an order or an installation, send a short timeline: who contacts them when, what may come up, and how to reach you sooner.
+- **T09.068** Announce the stricter rule before you enforce it: If you want to hold people to a stricter standard than the one everybody is used to, announce it first, with a start date. Write about breaches only after that.
+- **T10.097** Match your firmness to what is agreed: Be as firm as the facts allow: don't bluff from weakness, don't grovel from strength.
+- **T04.070** Advise without 'you should': Give advice as a recommendation, a suggestion with a shared reason, or what most people do in that situation, not as 'you should' or 'I'd like'.
+- **T03.048** No agreement yet? Say your own rule, ask for theirs: State rules about money, time or work openly and early, as your own rule, and ask how the other side sees it.
+- **T04.031** Ask when, not whether they can: For something that has to happen, ask when it suits them or how it fits into their work, not whether they can or have time.
+- **T11.006** When it's finished, talk about next time: Check first whether the result can still be changed. If it can't, don't criticise it: word the point as what to do next time, or keep it until the next occasion.
+- **T03.079** A crossed arrangement? State both understandings: When an arrangement has broken down, say how each of you understood it, state both versions fairly, and ask to settle it anew.
+- **T04.048** Unclear brief? Take that part on yourself: If the other person did what they understood was expected, say that you didn't make the expectation clear. Then state it.
+- **T04.060** Falls short again? Give the whole frame and ask: When somebody keeps falling short, give the whole frame: the expectation, how it is measured, what happened, what gets in the way, what help you can give, and what you agree on now.
+- **T05.183** Announcing your step? Add what they should do: When you announce your own next step, add what you expect the other person to do meanwhile.
+- **T11.034** First draft: present the fix as its next step: With a first draft, acknowledge the start and name the improvement as what naturally comes in the next version.
+
+## Cases
+
+- E1616 The towel card that mentioned this very room (A): Say what most people in exactly the reader's position have already done, and choose the closest group you can truthfully name. Never use the number of those who don't do ... - `data/cases/T05.md` lines 1121-1144
+- E0229 Lost Saturdays and the remark about housework (A): If you notice that you are raising a side issue, ask what you would want if you had a full right to it, and say that. If your annoyance has already shown, explain it in ... - `data/cases/T01.md` lines 135-160
+- E0216 Brian didn't come for Lexi, again (A): Accept the one excuse in half a sentence and go back to the repetition. Say how each of you understood the arrangement, theirs as fairly as your own, and ask to settle ... - `data/cases/T07.md` lines 399-422
+- E1061 First the park, then the lease (A): If everything depends on one shared aim, ask for a yes to it before you talk about prices, and say in the same breath which part of the work you'll take on. - `data/cases/T08.md` lines 30-53
+- E1520 The broker who celebrated the dinner too early (A): After a spoken yes, write the same evening: what was agreed, which two doubts or offers are likely to come up, and the hour of your next call. Mention them because they ... - `data/cases/T10.md` lines 537-560
+- E0263 What most people do at this point (B): Describe the usual course in two or three concrete steps instead of telling them what they should do. Say 'most' only if you could show it, and say who those people are. - `data/cases/T04.md` lines 586-609
+- E0250 'I was hoping to have your memo by now' (B): Never let an expectation stand alone. Put the reason beside it and end with a question that can be answered with a day. - `data/cases/T06.md` lines 77-100
+- E1518 After the viewings, nobody has to chase (B): End a meeting with three short sentences: what you do now, what they do, and when you speak again and about what. Give each side something to bring, and fix the hour ... - `data/cases/T06.md` lines 419-442
+- E1154 Too dry! said the co-author (B): With a first draft, say what already carries, then name the change as the task of the next version, with the place. If the change is a must, use a word that says so. - `data/cases/T11.md` lines 236-259
+- E1360 The campaign videos played in the wrong order (B): When the reader doesn't know you and has reason to doubt you, put one line of background and one line from somebody else before your own claim. - `data/cases/T05.md` lines 29-54
+- E1193 "I added a midterm" or "there is a midterm" (B): Present an undisputed rule as a fact. If it is new, inconvenient or likely to be questioned, say that you decided it and what it does for them. - `data/cases/T09.md` lines 538-562
+
 ## Where in the books
 
 - *Exactly What to Say*, 14 - Most People: `data/books/exactly-what-to-say.md` lines 616-657
@@ -34,7 +75,7 @@
 - *Difficult Conversations*, 8 - Getting Started: - Begin from the Third Story: `data/books/difficult-conversations.md` lines 2247-2486
   - Describe a broken arrangement as two different understandings of the plan, stating each one fairly. (P0510, line 2407)
 
-## Examples
+## Short examples
 
 - E0169 (before-after; Crucial Conversations) A mother finds $40 missing from her wallet and suspects her daughter. Lesson: The expectation is told as her own plan, the facts follow in order of time, the suspicion is one possibility, and the direct question still gets asked. The softness of ...
 - E0204 (before-after; Difficult Conversations) One parent contradicts the other in front of the children. The same build fits two colleagues in front of a client. Lesson: Event, feeling, earlier agreement, shared stake. The agreement makes the point firm, and no motive is alleged.
@@ -50,39 +91,6 @@
 - E0484 (story; Never Split the Difference) The day before an already approved trip, Voss's boss began to question whether it was justified. Lesson: Treating the approval as a given and asking about its purpose let the boss confirm it without losing face.
 - E1170 (story; Talking from 9 to 5) Sid, a manager, needs his secretary to prepare a week's agenda in envelopes for visiting managers by Sunday night. Lesson: A courteous given in pure form: the finished result, the time, the purpose, and a small check at the end.
 - E1207 (story; Talking from 9 to 5) Two men on a loading dock finish stacking pallets; Vic goes to fetch the truck and expects Darrell to wait. Lesson: An unspoken expectation was missed and turned into a grudge. Say what you expect from the other person and why.
-
-## Principles
-
-- P3954 (Exactly What to Say (YouTube)) Word the thing you expect as already given and ask only about the detail.
-- P0232 (Crucial Accountability (3rd ed.)) Describe a problem as a gap: what you expected next to what actually happened.
-- P2505 (The Sense of Style) A sentence can put something in as already settled and ask only about the rest.
-- P2837 (Talking from 9 to 5) Give an instruction by speaking as if the thing is of course going to be ready.
-- P0244 (Crucial Accountability (3rd ed.)) If you plan to hold people to a stricter standard than the one everyone is used to, announce the new expectation before enforcing it.
-- P0614 (Difficult Conversations) A line that states an unmet expectation without context is ambiguous: the reader cannot tell eagerness from a reprimand.
-- P0644 (Exactly What to Say) Ask when something will happen, not whether the reader has time for it.
-- P2880 (Talking from 9 to 5) If you want a date confirmed, do not only mention your own plans; add the question.
-- P3034 (Текст по полочкам) Match the firmness of the message to the real situation; neither bluff from weakness nor grovel from strength.
-- P3318 (Thank You for Arguing (4th ed.)) Presenting something as already given is powerful but risky: use it only for what you can back up.
-- P0311 (Crucial Conversations) Compare what is happening with the other person's own stated rules instead of with your opinion.
-- P1613 (Новые правила деловой переписки) Never state what the reader thinks, feels, wants or how long the task will take him; ask or suppose instead.
-- P3085 (Текст по полочкам) Remind just before the deadline and restate the whole task with its materials.
-- P4317 (Think Fast, Talk Smart (podcast)) Say that most people in the same situation already do what you ask.
-- P0304 (Crucial Accountability (3rd ed.)) Describe the expected result as concrete behaviour and say where its limits are.
-- P0476 (Difficult Conversations) Do not argue about rules of conduct when what you mean is that you were hurt or worried.
-- P1140 (Living Nonviolent Communication) Polite wording does not turn a demand into a request; what happens after a 'no' does.
-- P1635 (Новые правила деловой переписки) Turn a reminder into an offer of help by using an open question about how it would be easier for them.
-- P1721 (Новые правила деловой переписки) Write as if the reader's consent is not yet given; do not presume they already agreed.
-- P3000 (Текст по полочкам) Make any action or approval you expect from the other side stand out; being formally right because it was in the text does not save the project.
-- P2898 (Talking from 9 to 5) Requirements can be stated as existing facts ('there are two papers') so nobody has to be ordered.
-- P3637 (Writing for Busy Readers) State a default that happens if the reader does nothing, and let them opt out.
-- P0443 (Difficult Conversations) When a conflict repeats, put your unspoken rule into words and ask for theirs.
-- P0655 (Exactly What to Say) Instead of telling someone what they should do, say what most people do in that situation.
-- P0657 (Exactly What to Say) After giving the needed information, state what happens next instead of asking what the reader would like to do.
-- P0840 (Getting to Yes) Base your request on something they have already done or said in a similar case.
-- P1310 (Never Split the Difference) When a decision is suddenly reopened, ask what the person had in mind when they approved it.
-- P1351 (Never Split the Difference) Base the ask on the other side's own rules, standards or earlier practice.
-- P2216 (The Power of a Positive No) For a broken promise, put the promise as you understood it next to what you now see, and leave out the verdict.
-- P2547 (The Sense of Style) Use the open conditional (if you do, X will) for a real possibility, and the remote one (if you did, X would) for something you consider unlikely.
 
 ## Lines
 

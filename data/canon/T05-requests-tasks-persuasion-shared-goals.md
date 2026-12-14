@@ -29,8 +29,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 - I told the neighbours why the stairs are dangerous, and they all agreed, and that was it.
 
 **Say.**
-- EN: Could you book one of the two training days, 12 or 19 May, for your team by Friday? It's done when your names are in the list.
-- RU: Сможете до пятницы записать свою группу на один из двух дней обучения, 12 или 19 мая? Готово - это когда ваши фамилии есть в списке.
+- EN: Could you book one of the two training days, 12 or 19 May, for your team by Friday? It's done when your names are on the list.
+- RU: Сможете до пятницы записать свою группу на один из двух дней обучения, 12 или 19 мая? Дело сделано, когда ваши фамилии есть в списке.
 - PL: Czy do piątku może Pani zapisać swój zespół na jeden z dwóch dni szkolenia, 12 albo 19 maja? Sprawa jest załatwiona, gdy nazwiska są na liście.
 
 **Instead of.** I think we all agree that safety is very important.
@@ -65,6 +65,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** I just wanted to mention that there has been rather a lot of extra work lately.
 
+See also T01.037. Cases: E0416, E1647.
+
 **Sources.** The Next Conversation (2); Living Nonviolent Communication; Magic Words; Never Split the Difference. Evidence: assertion 3, first-hand 1, anecdote 1. Also called: I need.
 
 > We can be very loud and clear about what we feel, what our needs are, what we want from the other person. However, we’re very assertive without doing two things that turn assertiveness into violence.
@@ -77,6 +79,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Why.** Polite wording doesn't turn a demand into a request; what happens after a no does. Readers judge by how you treated them last time, so nice words over a demand are seen through.
 
 **How.** Ask yourself: what will I do if they refuse? If the honest answer is 'accept it', write a request and leave them free. If not, drop the 'would you perhaps like to' and give the expectation, the reason and the day, kindly.
+
+**Limits.** Gentle wording doesn't make an expectation optional. So write a courteous given ('I assume that...') only where you really hold the expectation.
 
 **When.**
 - I ask my team 'could you maybe stay late', and then I'm annoyed when somebody goes home.
@@ -91,7 +95,7 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Would you maybe feel like letting the inspector in on Tuesday?
 
-**Where the sources differ.** It limits our courteous given: gentle wording doesn't make the expectation optional, so write it only where you really hold it.
+See also T05.080. Contradictions: R05 in RECONCILIATION.md. Cases: E0549, E0425, E0961, E1205, E0587.
 
 **Sources.** Living Nonviolent Communication. Evidence: first-hand 1. Also called: Request vs demand.
 
@@ -118,10 +122,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: The line for 'service' on the May invoice is 60 higher than in April. Could you send me a corrected invoice, or the reason for the difference, by Wednesday?
-- RU: В майском счёте строка «обслуживание» на 60 больше, чем в апреле. Сможете до среды прислать исправленный счёт или объяснить разницу?
+- RU: В майском счёте строка «обслуживание» на 60 злотых больше, чем в апреле. Сможете до среды прислать исправленный счёт или объяснить разницу?
 - PL: Na majowej fakturze pozycja „serwis” jest o 60 zł wyższa niż w kwietniu. Czy do środy mogę dostać korektę albo wyjaśnienie tej różnicy?
 
 **Instead of.** As I said, the invoice still looks odd to me.
+
+Cases: E1172, E0414, E0410, E0867, E0402, E0866.
 
 **Sources.** Деловая переписка (Telegram); Пиши, сокращай 2025; Новые правила деловой переписки; Living Nonviolent Communication; Talking from 9 to 5; The Next Conversation. Evidence: assertion 4, anecdote 2. Also called: Вопрос или призыв.
 
@@ -149,6 +155,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 - PL: Tabela sprzedaży do raportu jest potrzebna na piątek. Wykres to tylko miły dodatek, jeśli starczy czasu.
 
 **Instead of.** Hmm, what if we launched in June?
+
+Cases: E1166, E0424, E0259.
 
 **Sources.** Living Nonviolent Communication; Difficult Conversations; Talking from 9 to 5. Evidence: first-hand 1, anecdote 1, research 1. Also called: Is that a request or a demand?, unilateral power.
 
@@ -180,6 +188,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** It would be great to have the agenda at some point.
 
+Contradictions: R03 in RECONCILIATION.md. Cases: E1174, E1166, E1170, E1175, E1220, E1173.
+
 **Sources.** Talking from 9 to 5 (6). Evidence: research 3, first-hand 2, assertion 1. Also called: defensiveness and rapport, indirect request and offer.
 
 > The rapport benefit of indirectness results from the pleasant experience of getting your way not because you demanded it but because the other person wanted the same thing.
@@ -208,6 +218,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Would it maybe be okay if we perhaps stopped the last-minute changes?
 
+See also T09.102.
+
 **Sources.** Difficult Conversations; Living Nonviolent Communication. Evidence: assertion 2.
 
 > It doesn’t matter which one of us is right about that. Our current way of interacting doesn’t work *for me*.
@@ -229,8 +241,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: Could you send me a photo of your water meter by Friday? With it you pay for your real use instead of the estimate; a reply to this message is enough.
-- RU: Сможете до пятницы прислать фото счетчика воды? Тогда вы заплатите за реальный расход, а не по средней норме; достаточно ответить на это сообщение.
-- PL: Czy do piątku może Pani przesłać zdjęcie wodomierza? Dzięki temu zapłaci Pani za faktyczne zużycie, a nie za szacunek; wystarczy odpowiedzieć na tę wiadomość.
+- RU: Сможете до пятницы прислать фото счётчика воды? Тогда вы заплатите за реальный расход, а не по нормативу; достаточно ответить на это сообщение.
+- PL: Czy do piątku może Pani przesłać zdjęcie wodomierza? Dzięki temu zapłaci Pani za faktyczne zużycie, a nie według prognozy; wystarczy odpowiedzieć na tę wiadomość.
 
 **Instead of.** Reminder: please see my previous message regarding the readings.
 
@@ -257,12 +269,14 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: We all want people to sleep safely in this house, but the fire door on the second floor hasn't closed since March. Will you approve the new one for 1,900 on Thursday, so that the stairs stay free of smoke?
-- RU: Всем нам важно, чтобы в этом доме спали спокойно, но противопожарная дверь на втором этаже не закрывается с марта. Одобрите в четверг новую за 1900, чтобы при пожаре лестница осталась без дыма?
-- PL: Wszystkim nam zależy, żeby w tym domu spało się bezpiecznie, ale drzwi przeciwpożarowe na drugim piętrze nie domykają się od marca. Czy zatwierdzą Państwo w czwartek nowe za 1900, żeby w razie pożaru na schodach nie było dymu?
+- RU: Всем нам важно, чтобы в этом доме спали спокойно, но противопожарная дверь на втором этаже не закрывается с марта. Согласуете в четверг покупку новой за 1900, чтобы при пожаре на лестнице не было дыма?
+- PL: Wszystkim nam zależy, żeby w tym domu spało się bezpiecznie, ale drzwi przeciwpożarowe na drugim piętrze nie domykają się od marca. Czy w czwartek zatwierdzą Państwo zakup nowych za 1900 zł, żeby w razie pożaru na schodach nie było dymu?
 
 **Instead of.** According to § 14 the installation is mandatory, see also § 15 and § 16.
 
 **Where the sources differ.** Exactly What to Say wants the feeling first and the logic after it, because decisions are made for emotional reasons and justified later. Thank You for Arguing puts goodwill first, reasons second and emotion last, because feeling works best once the case is made. Both agree that logic alone, or logic first, is not enough.
+
+Cases: E1360.
 
 **Sources.** Thank You for Arguing (4th ed.) (2); Exactly What to Say. Evidence: assertion 3. Also called: ethos, logos, pathos, arrangement.
 
@@ -290,6 +304,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Lock the door or there will be consequences.
 
+Cases: E0284.
+
 **Sources.** Nonviolent Communication (3rd ed.). Evidence: assertion 1. Also called: two questions.
 
 > I believe it is critical to be aware of the importance of people’s reasons for behaving as we request.
@@ -314,9 +330,11 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: I'm not asking you to agree or to take the blame; I'd like you to know that I learned about the sale from the buyer. What did you understand from my message?
 - RU: Я не прошу соглашаться или брать на себя вину, мне важно, чтобы вы знали: о продаже мне стало известно от покупателя. Скажите, пожалуйста, как вы меня поняли?
-- PL: Nie chodzi mi o przyznanie racji ani o winę, zależy mi tylko, żeby Pani wiedziała, że o sprzedaży wiem od kupującego. Jak Pani rozumie to, co piszę?
+- PL: Nie proszę o przyznanie mi racji ani o wzięcie winy na siebie, zależy mi tylko, żeby Pani wiedziała, że o sprzedaży wiem od kupującego. Jak Pani rozumie to, co piszę?
 
 **Instead of.** You owe me an apology.
+
+Cases: E0322, E0421.
 
 **Sources.** Living Nonviolent Communication. Evidence: first-hand 1.
 
@@ -340,9 +358,11 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: When something is needed for the project, I either keep quiet or it comes across as an order, and neither helps us. How should I bring such things to you?
 - RU: Когда по проекту что-то нужно, я либо молчу, либо это звучит как приказ, и нам не помогает ни то ни другое. В какой форме вам удобнее получать такие просьбы?
-- PL: Gdy w projekcie czegoś potrzeba, albo milczę, albo brzmi to jak polecenie, a jedno i drugie nam nie pomaga. W jakiej formie mam zgłaszać Panu takie sprawy?
+- PL: Gdy w projekcie czegoś potrzeba, albo milczę, albo brzmi to jak polecenie, a ani jedno, ani drugie nam nie pomaga. W jakiej formie mam zgłaszać Panu takie sprawy?
 
 **Instead of.** You always take everything the wrong way.
+
+Cases: E0418, E0414, E0771.
 
 **Sources.** Living Nonviolent Communication. Evidence: first-hand 1.
 
@@ -373,12 +393,14 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: Marta checks the contract by Wednesday, and Piotr sends it to the client on Thursday. Does that work for both of you?
-- RU: Марта проверяет договор до среды, Петр в четверг отправляет его клиенту. Вам обоим так удобно?
-- PL: Marta sprawdza umowę do środy, Piotr w czwartek wysyła ją klientowi. Czy to Państwu odpowiada?
+- RU: До среды Марта проверит договор, в четверг Пётр отправит его клиенту. Вам обоим так удобно?
+- PL: Do środy Marta sprawdzi umowę, a w czwartek Piotr wyśle ją klientowi. Czy to Państwu odpowiada?
 
 **Instead of.** We should really get the price list done by Friday.
 
-**Where the sources differ.** Zinsser (On Writing Well) sees the passive as vagueness, Pinker (The Sense of Style (T03.015), The Sense of Style (T13.070)) defends it. What decides: a task needs its owner in the sentence, a past fault often needs only the fact.
+**Where the sources differ.** Zinsser (On Writing Well) wants a named actor and allows the passive only where there is no comfortable way around it. Pinker (The Sense of Style; T03.015, T13.070) defends it where the doer doesn't matter or would distract, but not to hide who is responsible. Our reading: a task needs its owner in the sentence, a past fault often needs only the fact.
+
+Contradictions: R08 in RECONCILIATION.md. Cases: E0681, E1357.
 
 **Sources.** On Writing Well (30th anniversary ed.) (2); Smart Brevity (2); Words That Work; Crucial Accountability (3rd ed.); Деловая переписка (Telegram); Текст по полочкам; Пиши, сокращай 2025 (pictures). Evidence: assertion 7, anecdote 1. Also called: Who - doing - what, Who, assign responsibility, письмо из холодной ванны.
 
@@ -407,6 +429,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 - PL: Czy w każdy piątek mogę dostać od Pana trzy zdania: co jest gotowe, co dalej i co blokuje pracę?
 
 **Instead of.** Please take this more seriously and communicate better.
+
+Cases: E0568, E0545, E0982, E0732.
 
 **Sources.** Nonviolent Communication (3rd ed.) (2); The Power of a Positive No; Pre-Suasion. Evidence: first-hand 2, assertion 1, research 1. Also called: action language, concrete action language, behavioral request, social norm.
 
@@ -438,7 +462,9 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** And while I have you, two quick questions...
 
-**Where the sources differ.** Деловая переписка and Exactly What to Say want a single question per email; Новые правила деловой переписки (T12.046) and Максим Ильяхов (T12.046) accept several if they concern one matter and can be answered in one sitting. Our style: one leading ask, at most two more on the same topic.
+**Where the sources differ.** Ilyakhov himself differs: his Telegram channel Деловая переписка wants a single question per email, as Exactly What to Say wants a single ask; his book Новые правила деловой переписки and his webinar (T12.046) accept several if they concern one matter and can be answered without switching. Our style: one leading ask, at most two more on the same topic.
+
+See also T04.019. Contradictions: R06 in RECONCILIATION.md. Cases: E1525, E1416, E0985.
 
 **Sources.** Exactly What to Say (YouTube) (2); Деловая переписка (Telegram); Writing for Busy Readers. Evidence: assertion 2, research 1, first-hand 1. Also called: make fewer requests, Gateway question.
 
@@ -464,9 +490,11 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: Is there one person you know who runs a dental practice and is about to move? One name would be plenty.
 - RU: Нет ли среди ваших знакомых владельца стоматологии, который собирается переезжать? Одного имени вполне достаточно.
-- PL: Czy zna Pani jedną osobę, która prowadzi gabinet dentystyczny i planuje przeprowadzkę? Jedno nazwisko w zupełności wystarczy.
+- PL: Czy zna Pani choć jedną osobę, która prowadzi gabinet dentystyczny i planuje przeprowadzkę? Jedno nazwisko w zupełności wystarczy.
 
 **Instead of.** It would be great to connect and exchange ideas some time.
+
+Cases: E0269, E0412, E0032, E0040, E0800.
 
 **Sources.** Business Writing with Heart (2); Exactly What to Say; Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы»; Smart Brevity; Living Nonviolent Communication. Evidence: assertion 4, first-hand 2. Also called: just one, Always be closing.
 
@@ -490,9 +518,11 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: Could you answer every order question within 30 minutes between 9 and 17? Customers who wait longer usually order elsewhere.
 - RU: Сможете отвечать на вопросы по заказам в течение 30 минут, с 9 до 17? Кто ждёт дольше, обычно заказывает в другом месте.
-- PL: Czy możemy odpowiadać na pytania o zamówienia w ciągu 30 minut, między 9 a 17? Kto czeka dłużej, zwykle zamawia gdzie indziej.
+- PL: Czy mogą Państwo w godzinach 9-17 odpowiadać na pytania o zamówienia w ciągu 30 minut? Kto czeka dłużej, zwykle zamawia gdzie indziej.
 
 **Instead of.** This is extremely important, please do it thoroughly and as fast as possible!
+
+See also T06.011. Cases: E0826.
 
 **Sources.** The Power of a Positive No; Пиши, сокращай 2025. Evidence: assertion 2. Also called: Оценки в деловом общении.
 
@@ -515,10 +545,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: Could you collect the week's changes in one email and send it by Thursday noon? Then they'll all be on the site on Friday.
-- RU: Сможете собирать правки за неделю в одно письмо и присылать его до полудня четверга? Тогда в пятницу все они будут на сайте.
-- PL: Czy mogą Państwo zbierać poprawki z całego tygodnia w jednym mailu i wysyłać go do czwartku do południa? Wtedy w piątek wszystkie będą na stronie.
+- RU: Сможете собирать правки за неделю в одно письмо и присылать его в четверг до полудня? Тогда в пятницу все они будут на сайте.
+- PL: Czy mogą Państwo zbierać poprawki z całego tygodnia w jednym mailu i wysyłać go najpóźniej w czwartek do południa? Wtedy w piątek wszystkie będą na stronie.
 
 **Instead of.** Please stop sending me changes in five different places.
+
+Cases: E0425, E0568, E0545, E0935, E0982, E0933.
 
 **Sources.** Nonviolent Communication (3rd ed.) (2); The Power of a Positive No. Evidence: assertion 2, first-hand 1. Also called: positive action language, frame your request positively.
 
@@ -546,9 +578,11 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: Could you replace the cracked tile by 15 May? Once that's done, the work is accepted and the last instalment goes out the same day.
 - RU: Сможете заменить треснувшую плитку до 15 мая? После этого работа принята, и последний платёж уходит в тот же день.
-- PL: Czy uda się wymienić pękniętą płytkę do 15 maja? Wtedy prace są odebrane, a ostatnia rata wychodzi tego samego dnia.
+- PL: Czy uda się wymienić pękniętą płytkę do 15 maja? Wtedy prace uznajemy za odebrane, a ostatnią ratę przelewamy tego samego dnia.
 
 **Instead of.** I expect you to come up with something.
+
+Cases: E0358, E0356.
 
 **Sources.** Getting to Yes (2); Exactly What to Say. Evidence: anecdote 2, assertion 1. Also called: slippery slope.
 
@@ -575,12 +609,14 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: Something like two electric heaters by tomorrow evening would solve it for us until the repair. If another way suits you better, I'm open to it.
-- RU: Нас бы устроили, например, два электрообогревателя к завтрашнему вечеру, до конца ремонта. Если вам удобнее решить это иначе, предлагайте.
-- PL: Do czasu naprawy rozwiązaniem byłyby dla nas na przykład dwa grzejniki elektryczne do jutra wieczorem. Jeśli wygodniejszy jest dla Państwa inny sposób, czekam na propozycję.
+- RU: До ремонта нас бы выручили, например, два электрообогревателя к завтрашнему вечеру. Если вам удобнее решить это иначе, предлагайте.
+- PL: Do czasu naprawy wystarczyłyby nam na przykład dwa grzejniki elektryczne, dostarczone do jutra wieczorem. Jeśli wygodniejszy jest dla Państwa inny sposób, czekam na propozycję.
 
 **Instead of.** We expect an appropriate solution.
 
-**Where the sources differ.** Getting to Yes calls the proposal "one fair solution"; Never Split the Difference (T08.042), Never Split the Difference (T08.042) and Words That Work (T08.042) warn against calling your own offer fair, so leave that word out. The open line must not become a softer alternative behind the ask: name only your own solution and let them propose the other one.
+**Where the sources differ.** Getting to Yes calls the proposal "one fair solution"; Never Split the Difference and Words That Work (T08.042) warn against calling your own offer fair. Our decision: leave that word out. Getting to Yes also adds that another way is welcome. Our style keeps this line open but names no softer alternative behind the ask: name only your own solution and let them propose the other one.
+
+Contradictions: R12 in RECONCILIATION.md. Cases: E0331.
 
 **Sources.** Getting to Yes (2); Talking from 9 to 5. Evidence: anecdote 2, assertion 1. Also called: illustrative specificity, one fair solution might be....
 
@@ -612,6 +648,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Please initiate the repair procedure.
 
+Cases: E0425, E1361, E1638, E1400, E1639, E1390.
+
 **Sources.** Words That Work (3); Живой как жизнь. Evidence: research 2, assertion 1, anecdote 1. Also called: Focus on results, not process.
 
 > Law enforcement is the process, and therefore less popular, while reducing crime is the desirable result. The language lesson: Focus on results, not process.
@@ -640,7 +678,9 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** What can you tell me about the migration?
 
-**Where the sources differ.** Writing for Busy Readers prefers narrow questions because they get answered; Crucial Accountability (T04.049) and Business Writing with Heart (T04.056) start broad so that the other side can give their own version. The purpose decides: narrow for a fact or a decision, open when you are looking for a cause.
+**Where the sources differ.** Writing for Busy Readers prefers narrow questions, because a broad one makes the reader work and may get no answer. Crucial Accountability (T04.049) starts broad so as not to push its own theory, and Business Writing with Heart (T04.056) asks open questions because you don't know the other side's situation. Our reading: the purpose decides. Narrow for a fact or a decision, open when you are looking for a cause.
+
+Cases: E1537, E1536, E1535.
 
 **Sources.** Writing for Busy Readers; Dr. Grace Lee (YouTube). Evidence: assertion 1, first-hand 1. Also called: Broad vs narrow, litmus test for questions.
 
@@ -655,7 +695,7 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **How.** Write one line with the dates: 'we spoke about it on 3, 10 and 17 May'. Then one question about the next step. No 'for the third time', no 'as you can see'.
 
-**Limits.** If the reader doesn't see why the facts matter, you must state the conclusion.
+**Limits.** If the reader doesn't see why the facts matter, or has already answered the bare dates innocently, state the conclusion openly, as a possible one, and ask if it is right (T04.085).
 
 **When.**
 - I've now talked to the same foreman about the cracked tile on three Mondays and nothing has moved.
@@ -670,7 +710,7 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** This is the third time I have to remind you about the same thing.
 
-**Where the sources differ.** Crucial Conversations (T04.085) takes over when the dates alone have been answered innocently: then the conclusion is said openly.
+Cases: E0169.
 
 **Sources.** Crucial Conversations. Evidence: assertion 1.
 
@@ -715,7 +755,7 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **How.** Lift the request out of the text: deed, day and purpose in one or two sentences, with an empty line around them. Weaker support goes in the middle or out. In a long letter put the block of asks at the start and repeat it as the last paragraph.
 
-**Limits.** Works only if used sparingly: if every line is short and separate, nothing stands out. The repetition is for long letters only.
+**Limits.** A break or a short line works only if used sparingly; constant shifts confuse. Repeating the whole block of asks word for word is advice for long letters.
 
 **When.**
 - I asked for the data in the middle of a paragraph and he replied to everything else.
@@ -727,12 +767,14 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: The meter in flat 4 has shown zero since Monday. / Could you send a technician by Thursday 3 November, so that the bill is right this month?
-- RU: Счетчик в квартире 4 с понедельника показывает ноль. / Сможете прислать мастера до четверга, 3 ноября, чтобы счет за этот месяц был верным?
+- RU: Счётчик в квартире 4 с понедельника показывает ноль. / Сможете прислать мастера до четверга, 3 ноября, чтобы счёт за этот месяц был верным?
 - PL: Licznik w mieszkaniu 4 od poniedziałku pokazuje zero. / Czy do czwartku 3 listopada może zajrzeć technik, żeby rachunek za ten miesiąc się zgadzał?
 
 **Instead of.** ...and in this connection, as we also discussed in April, it would be good to have the supplier confirmed, which...
 
-**Where the sources differ.** Within one school Максим Ильяхов usually makes the ask the first paragraph and Максим Ильяхов the last, because at the start the reader lacks the context. The reader's knowledge decides: a fresh topic, ask first; a topic gone cold, context first and then the ask.
+**Where the sources differ.** Максим Ильяхов says both: in one talk the ask is usually the first paragraph, because the eye catches it there, in another it usually goes last, because at the start the reader lacks the context. The reader's knowledge decides: if they know the matter, ask first; if the topic has gone cold, restore the context first and then ask, still in a paragraph of its own.
+
+See also T04.017, T13.044. Cases: E1569, E0704.
 
 **Sources.** Новые правила деловой переписки (2); Пиши, сокращай 2025 (2); Words That Work (2); Максим Ильяхов (YouTube): Деловая переписка; Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы»; On Writing Well (30th anniversary ed.); Pre-Suasion; Thank You for Arguing (4th ed.). Evidence: assertion 7, first-hand 4. Also called: просьба всегда в отдельном абзаце, cuts, Что делать сейчас.
 
@@ -755,10 +797,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: Could you choose between the blue and the green cover by Tuesday noon? The printer starts that afternoon.
-- RU: Сможете до полудня вторника выбрать обложку: синюю или зеленую? После обеда типография начинает печать.
-- PL: Czy do wtorku w południe może Pani wybrać okładkę: niebieską albo zieloną? Po południu drukarnia zaczyna druk.
+- RU: Сможете во вторник до полудня выбрать обложку: синюю или зелёную? После обеда типография начинает печать.
+- PL: Czy do wtorku do południa może Pani wybrać okładkę: niebieską albo zieloną? Po południu drukarnia zaczyna druk.
 
 **Instead of.** As you may remember, in January we began to think about the cover, and after several meetings...
+
+See also T05.027, T05.034. Cases: E0535, E0524, E1051, E0656.
 
 **Sources.** The Next Conversation; Words That Work; Пиши, сокращай 2025. Evidence: assertion 2, first-hand 1. Also called: Begin with your end.
 
@@ -790,7 +834,9 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** I'm raising the rent to 2,700. Let me explain why.
 
-**Where the sources differ.** Our messages normally lead with the point. Getting to Yes and Thank You for Arguing reverse this for proposals that will meet resistance; for everyone else the ask goes first.
+**Where the sources differ.** Getting to Yes puts the reasons before the proposal in general, because once it is out the reader starts preparing objections. Thank You for Arguing does so with a reader who is likely to reject the conclusion or may not share your premise. Our messages normally lead with the point. Our decision: reasons first only where you expect resistance; otherwise the ask goes first.
+
+See also T02.026, T05.026. Contradictions: R01 in RECONCILIATION.md. Cases: E0323, E0339, E0548, E1331.
 
 **Sources.** Getting to Yes (2); Thank You for Arguing (4th ed.) (2); Nonviolent Communication (3rd ed.). Evidence: assertion 4, first-hand 1. Also called: put the problem before your answer, Inductive reasoning, Reasons first, induction.
 
@@ -815,12 +861,14 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: On Monday we are handing the client a cost summary for the Gdynia site, and the transport figures are with your team. Could you send me the total for April by Friday noon?
-- RU: В понедельник мы передаём клиенту сводку расходов по объекту в Гдыне, а данные по транспорту есть у вашего отдела. Сможете прислать сумму за апрель до полудня пятницы?
-- PL: W poniedziałek przekazujemy klientowi zestawienie kosztów budowy w Gdyni, a dane o transporcie są w Państwa dziale. Czy mogę prosić o sumę za kwiecień do piątku do południa?
+- RU: В понедельник мы передаём клиенту сводку расходов по объекту в Гдыне, а данные по транспорту есть у вашего отдела. Сможете в пятницу до полудня прислать сумму за апрель?
+- PL: W poniedziałek przekazujemy klientowi zestawienie kosztów budowy w Gdyni, a dane o kosztach transportu są w Państwa dziale. Czy do piątku do południa mogę prosić o sumę za kwiecień?
 
 **Instead of.** Please send me the April transport total by Friday noon.
 
-**Where the sources differ.** Words That Work put the reason before every ask, while the members on leading with the point put the ask first. Текст по полочкам and Пиши, сокращай 2025 give the rule that decides: ask first for a reader in the loop and for a simple matter, context first for a newcomer and for a difficult point.
+**Where the sources differ.** Words That Work puts the reason before the ask, Smart Brevity puts the news or the ask into the first sentence of every email. Two sources name what decides. Текст по полочкам: ask first for a reader in the loop, context first for a newcomer. Пиши, сокращай 2025: a simple point first, a difficult one after some preparation.
+
+See also T02.026, T02.029, T04.026. Contradictions: R01 in RECONCILIATION.md. Cases: E1230, E0878, E1115, E1358.
 
 **Sources.** Words That Work (2); Текст по полочкам; Пиши, сокращай 2025. Evidence: assertion 4.
 
@@ -848,11 +896,13 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: The estimate is attached; in short: (1) full repair, 8,400, ten days, (2) only the north side, 3,900, four days. Which one do you choose, 1 or 2?
 - RU: Смета во вложении, а коротко так: (1) полный ремонт - 8400, десять дней, (2) только северная сторона - 3900, четыре дня. Что выбираете, 1 или 2?
-- PL: Kosztorys jest w załączniku, a w skrócie: (1) pełny remont - 8400, dziesięć dni, (2) tylko strona północna - 3900, cztery dni. Którą wersję Państwo wybierają, 1 czy 2?
+- PL: Kosztorys jest w załączniku, a w skrócie: (1) pełny remont - 8400 zł, dziesięć dni, (2) tylko strona północna - 3900 zł, cztery dni. Którą wersję Państwo wybierają, 1 czy 2?
 
 **Instead of.** Please approve. Estimate attached, see also the correspondence below.
 
-**Where the sources differ.** Пиши, сокращай 2025 wants a briefing rearranged rather than shortened, our style wants 8-12 short lines. Both fit if the decision is a short mail and the details stand below or in an attachment.
+**Where the sources differ.** Пиши, сокращай 2025 wants a briefing on a complex subject rearranged rather than shortened, our style wants 8-12 short lines. Our reading: both fit if the decision is a short mail and the details stand below or in an attachment.
+
+Contradictions: R07 in RECONCILIATION.md. Cases: E1580, E0591, E1545, E1246, E0592, E0594.
 
 **Sources.** Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы» (3); Новые правила деловой переписки (2); Пиши, сокращай 2025 (2); Polish email and plain-language guides; Текст по полочкам; Максим Ильяхов (YouTube): Деловая переписка; Деловая переписка (Telegram), pictures; Smart Brevity; Exactly What to Say (YouTube). Evidence: assertion 8, first-hand 3, anecdote 1, research 1. Also called: a summary of the document (резюме документа), См. аттач / См. письмо от... / См. переписку, Go deeper, cognitive ease, useful action of a document.
 
@@ -884,7 +934,7 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** What a beautiful autumn we're having! I'm writing about the payment.
 
-**Where the sources differ.** Pre-Suasion says to spend more effort on what comes just before the request than on its merits; HBR Guide to Better Business Writing wants the request in the first two or three sentences. Together: one strong line, not a paragraph.
+See also T02.050. Cases: E0376, E0099.
 
 **Sources.** Pre-Suasion (4); HBR Guide to Better Business Writing; Setting the Table; Think Fast, Talk Smart (podcast); Words That Work. Evidence: research 4, assertion 2, first-hand 2. Also called: business as a hug, pre-suasion, opener.
 
@@ -911,9 +961,11 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: In four years the rent has reached you by the 5th every month. Could I pay June on the 15th this once?
 - RU: Четыре года оплата приходит к вам до 5-го числа. Можно ли в этот раз заплатить за июнь 15-го?
-- PL: Od czterech lat czynsz jest u Państwa do 5. dnia miesiąca. Czy tym razem za czerwiec mogę zapłacić 15?
+- PL: Od czterech lat czynsz jest u Państwa do 5. dnia miesiąca. Czy tym razem mogę zapłacić za czerwiec 15 czerwca?
 
 **Instead of.** Can I pay later? You can trust me, I promise.
+
+Cases: E0449.
 
 **Sources.** Pre-Suasion; Exactly What to Say (YouTube). Evidence: first-hand 1, anecdote 1.
 
@@ -944,7 +996,9 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** I look forward to hearing from you.
 
-**Where the sources differ.** Science of People places the one action at the end; Science of People (T02.026) (same source) and Smart Brevity (T02.026) want the key question at the very top. Think Fast, Talk Smart (T02.026) settles it: nothing essential only in the last paragraph. In a mail longer than a few lines the ask stands on top and the last line calls for it once more.
+**Where the sources differ.** Science of People, in one and the same talk, puts the main question at the very top and the one action into the last line. Smart Brevity (T02.026) wants the ask in the first sentence, and Think Fast, Talk Smart (T02.026) wants nothing essential only in the last paragraph. Our decision: in a mail longer than a few lines the ask stands on top and the last line calls for it once more.
+
+See also T04.017. Cases: E0267, E0627.
 
 **Sources.** Science of People (YouTube); The Sense of Style; Exactly What to Say; Новые правила деловой переписки; Exactly What to Say (YouTube). Evidence: assertion 4, first-hand 1. Also called: call to action, call to action (CTA).
 
@@ -972,11 +1026,13 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: Our caterer dropped out for Saturday. / Could you cook for 40 people at 1 pm, and tell me by tomorrow noon? / The limits: 2,400 zł, eight vegetarians, no gas in the hall.
 - RU: У нас на субботу отказался кейтеринг. / Сможете приготовить обед на 40 человек к 13:00 и ответить мне завтра до полудня? / Ограничения: 2400 злотых, восемь вегетарианцев, в зале нет газа.
-- PL: Na sobotę wypadł nam catering. / Czy mogą Państwo przygotować obiad dla 40 osób na 13:00 i dać mi znać jutro do południa? / Ograniczenia: 2400 zł, osiem osób wegetariańskich, w sali nie ma gazu.
+- PL: Na sobotę wypadł nam catering. / Czy mogą Państwo przygotować obiad dla 40 osób na 13:00 i dać mi znać jutro do południa? / Ograniczenia: 2400 zł, osiem osób nie je mięsa, w sali nie ma gazu.
 
 **Instead of.** Hi, are you there? I have a huge problem, you won't believe what happened this morning...
 
-**Where the sources differ.** Writing for Busy Readers would also cut courtesy and empathy before the ask, Author talks keeps one warm personal line, The Black Swan Group allows about five lines. To a stranger or a large group: the shortest version, with one warm line. In an ongoing matter with facts to state: up to our 8-12 short lines.
+**Where the sources differ.** Writing for Busy Readers would also cut the praise and the context before the ask. Its co-author Todd Rogers, in a talk, keeps one warm personal line in his four sentences. The Black Swan Group allows about five lines, more only for a summary. Our decision: to a stranger or a large group the shortest version, with one warm line; in an ongoing matter with facts to state up to our 8-12 short lines.
+
+Contradictions: R07 in RECONCILIATION.md. Cases: E1406, E1399.
 
 **Sources.** Writing for Busy Readers; Author talks: Berger, Rogers, Ury; The Black Swan Group (YouTube); Words That Work; Максим Ильяхов (YouTube): Деловая переписка. Evidence: first-hand 2, assertion 2, research 1. Also called: no email longer than four sentences, less is more.
 
@@ -1008,6 +1064,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** The process is currently being coordinated with all parties involved.
 
+See also T05.026. Cases: E0839, E1562, E0401, E0840, E1347, E1563.
+
 **Sources.** Текст по полочкам; Пиши, сокращай 2025 (pictures); Пиши, сокращай 2025; Максим Ильяхов (YouTube): Деловая переписка; Words That Work; Деловая переписка (Telegram). Evidence: assertion 2, first-hand 2, anecdote 1. Also called: Сначала суть, потом причина, суть вперед.
 
 > даже если вы отказываете всё равно это звучит дружелюбнее чем когда вы сначала обосновываете
@@ -1035,6 +1093,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 - PL: Czy do piątku mogę prosić o potwierdzenie, że zostajemy w mieszkaniu do 30 czerwca włącznie? W maju urodzi się nam córka i bardzo nam zależy, żeby wróciła ze szpitala właśnie tutaj.
 
 **Instead of.** We are desperate, we can't sleep, and I don't even know how to begin this letter...
+
+Cases: E1282.
 
 **Sources.** Thank You for Arguing (4th ed.). Evidence: assertion 1. Also called: pathetic ending.
 
@@ -1064,6 +1124,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** FYI, see below.
 
+**The main entry for this idea is T07.056.**
+
 **Sources.** Новые правила деловой переписки. Evidence: assertion 1. Also called: История переписки.
 
 > каждый раз думаем, что из письма понадобится человеку, а что будет лишним. Лишнее удаляем, важное оставляем.
@@ -1088,7 +1150,9 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: Let's agree for the whole team, me included: the first line says what you need and by when, the background comes after it.
 - RU: Давайте договоримся для всей команды, и для меня тоже: в первой строке - что нужно и к какому дню, предыстория ниже.
-- PL: Umówmy się w całym zespole, ja też: w pierwszej linijce piszemy, czego potrzebujemy i na kiedy, a tło niżej.
+- PL: Umówmy się w całym zespole, mnie też to dotyczy: w pierwszej linijce piszemy, czego potrzebujemy i na kiedy, a szczegóły i kontekst niżej.
+
+Cases: E1599, E0150, E1465.
 
 **Sources.** Author talks: Berger, Rogers, Ury; Think Fast, Talk Smart (podcast). Evidence: assertion 1, anecdote 1. Also called: BLUF (bottom line up front).
 
@@ -1120,11 +1184,13 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: If the intercom is repaired this week, the daily calls to your office about visitors and parcels will stop. Could the technician come by Friday?
 - RU: Если домофон починят на этой неделе, прекратятся ежедневные звонки в ваш офис о гостях и посылках. Сможет ли мастер прийти до пятницы?
-- PL: Naprawa domofonu w tym tygodniu zakończy codzienne telefony do Państwa biura w sprawie gości i paczek. Czy do piątku może przyjść technik?
+- PL: Jeśli domofon zostanie naprawiony w tym tygodniu, skończą się codzienne telefony do Państwa biura w sprawie gości i paczek. Czy do piątku może przyjść technik?
 
 **Instead of.** I really need this because it's very important to me.
 
-**Where the sources differ.** One author says it is enough to appear to share their values, another lists fear and guilt among the motives. We do neither: the reason must be true and good for the reader.
+**Where the sources differ.** Thank You for Arguing says it is enough to appear to share the reader's values; HBR Guide to Better Business Writing lists relief from fear and guilt among the motives. Our style does neither: the reason must be true and good for the reader.
+
+Cases: E1529, E1300, E0383, E1334, E1387, E1516.
 
 **Sources.** Thank You for Arguing (4th ed.) (4); Words That Work (3); Dr. Grace Lee (YouTube) (2); HBR Guide to Better Business Writing; Yes! 50 Scientifically Proven Ways to Be Persuasive; Pre-Suasion; Exactly What to Say (YouTube); Living Nonviolent Communication. Evidence: assertion 9, first-hand 3, research 2. Also called: the hook, the advantageous, virtue / cause, relevance, getting inside their heads.
 
@@ -1153,7 +1219,9 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Could you deliver on Sunday, because we need it on Sunday?
 
-**Where the sources differ.** Magic Words reports that a meaningless reason worked as well as a real one; Never Split the Difference and Yes! 50 Scientifically Proven Ways to Be Persuasive limit that to small favours. With anything that costs the reader something, only a real reason counts, and a filler used on purpose is spin.
+**Where the sources differ.** Magic Words reports that a meaningless reason worked as well as a real one; Never Split the Difference and Yes! 50 Scientifically Proven Ways to Be Persuasive limit that to small favours, and in Yes! a hollow reason did nothing for a larger one. Our decision: give a real reason even for a small favour, because a filler used on purpose is spin.
+
+Cases: E0430, E1452, E0499, E0362.
 
 **Sources.** Yes! 50 Scientifically Proven Ways to Be Persuasive (2); Magic Words; Never Split the Difference. Evidence: research 4. Also called: because.
 
@@ -1178,10 +1246,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: Could you send the signed timesheet by 2 pm today? With it, all twelve people on your site get their pay on Friday; without it the transfer moves to next week.
-- RU: Сможете прислать подписанный табель сегодня до 14:00? С ним все двенадцать человек на вашем объекте получат зарплату в пятницу, без него перевод уйдет на следующей неделе.
+- RU: Сможете прислать подписанный табель сегодня до 14:00? С ним все двенадцать человек на вашем объекте получат зарплату в пятницу, без него перевод уйдёт на следующей неделе.
 - PL: Czy mogę prosić o podpisaną listę godzin dziś do 14:00? Dzięki niej dwanaście osób z Pana budowy dostanie wypłatę w piątek, bez niej przelew przejdzie na przyszły tydzień.
 
 **Instead of.** Убедительная просьба, задача приоритетная!
+
+**The main entry for this idea is T06.011.**
 
 **Sources.** Business Writing with Heart; Деловая переписка (Telegram), pictures; Pre-Suasion. Evidence: first-hand 1, assertion 1, research 1. Also called: helping norm.
 
@@ -1212,6 +1282,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Kindly reply by 15 January so that we can complete the programme.
 
+See also T12.009. Cases: E1581, E1332, E1251, E0004.
+
 **Sources.** Пиши, сокращай 2025 (2); Business Writing with Heart; HBR Guide to Better Business Writing; Smart Brevity; Writing for Busy Readers; Exactly What to Say (YouTube); Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы». Evidence: assertion 4, first-hand 2, anecdote 1, research 1. Also called: what's in it for them, So what?, Полезное действие, audience first, their because.
 
 > Try to picture the recipient of your message and consider what would make that person care about what you are saying.
@@ -1237,10 +1309,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: The damp patch has grown from 20 to 60 cm since March, and it's reaching the beam that carries your roof. Could a roofer look at it this week?
-- RU: С марта пятно сырости выросло с 20 до 60 см и подходит к балке, на которой держится ваша крыша. Сможет ли кровельщик посмотреть на этой неделе?
-- PL: Od marca plama wilgoci urosła z 20 do 60 cm i dochodzi do belki, która niesie Państwa dach. Czy dekarz może ją obejrzeć jeszcze w tym tygodniu?
+- RU: С марта пятно сырости выросло с 20 до 60 см и подходит к балке, на которой держится ваша крыша. Сможет ли кровельщик осмотреть его на этой неделе?
+- PL: Od marca plama wilgoci urosła z 20 do 60 cm i dochodzi do belki, na której opiera się Państwa dach. Czy dekarz może ją obejrzeć jeszcze w tym tygodniu?
 
 **Instead of.** This is unprofessional, and for me it is a matter of principle.
+
+Cases: E0124, E1451.
 
 **Sources.** Crucial Accountability (3rd ed.) (2); Thank You for Arguing (4th ed.) (2); Pre-Suasion. Evidence: assertion 4, first-hand 1. Also called: demonstrative vs deliberative argument.
 
@@ -1265,10 +1339,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: Your terms say that refunds are paid within 14 days of the return, and you received the parcel on 3 May. On what day will the 420 be sent?
-- RU: В ваших условиях указано, что деньги возвращаются в течение 14 дней, а посылка пришла к вам 3 мая. В какой день вы отправите 420?
-- PL: W Państwa regulaminie zwrot pieniędzy następuje w ciągu 14 dni, a paczka dotarła do Państwa 3 maja. Którego dnia wyślą Państwo 420 zł?
+- RU: В ваших условиях указано, что деньги возвращаются в течение 14 дней после возврата товара, а посылка пришла к вам 3 мая. В какой день вы отправите 420 злотых?
+- PL: Zgodnie z Państwa regulaminem zwrot pieniędzy następuje w ciągu 14 dni od zwrotu towaru, a paczka dotarła do Państwa 3 maja. Którego dnia wyślą Państwo 420 zł?
 
 **Instead of.** You don't even follow your own rules!
+
+See also T05.045, T07.032. Cases: E0355.
 
 **Sources.** Never Split the Difference; Getting to Yes. Evidence: first-hand 1, anecdote 1. Also called: normative leverage.
 
@@ -1300,6 +1376,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** I saw your post. That's exactly what we do! When can we meet?
 
+See also T05.045, T12.011. Cases: E0650, E0653.
+
 **Sources.** Getting Past No; Pre-Suasion; Thank You for Arguing (4th ed.); Exactly What to Say (YouTube); Новые правила деловой переписки; Текст по полочкам. Evidence: assertion 5, anecdote 1. Also called: build on their ideas, commonplace, because of the fact that you said, понимание задачи.
 
 > Show the other side how your proposal stems from or relates to one of *their* ideas.
@@ -1330,6 +1408,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** I need a second team, so please send one.
 
+See also T05.043, T05.044. Cases: E1326, E0925.
+
 **Sources.** Thank You for Arguing (4th ed.) (3); The Sense of Style. Evidence: assertion 3, first-hand 1. Also called: argument packet (enthymeme), concession as jujitsu, enthymeme.
 
 > Try to use an opponent’s point to prove your own conclusion.
@@ -1359,6 +1439,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Our premium solution offers the highest quality standards.
 
+Cases: E1088, E0498.
+
 **Sources.** Thank You for Arguing (4th ed.) (2); Never Split the Difference. Evidence: first-hand 2, assertion 1. Also called: commonplace words, idiom echo, Know their religion.
 
 > A good salesperson will listen for idioms and speak them back to you.
@@ -1383,10 +1465,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: Our contract renews on 1 March, so this is the month to settle the price. Could you send me your offer for the next two years by 10 February?
-- RU: 1 марта договор продлевается, поэтому цену стоит согласовать сейчас. Сможете прислать предложение на следующие два года до 10 февраля?
-- PL: 1 marca odnawia się nasza umowa, więc to dobry moment, żeby ustalić cenę. Czy mogę prosić o ofertę na kolejne dwa lata do 10 lutego?
+- RU: 1 марта договор продлевается, поэтому цену стоит согласовать сейчас. Сможете до 10 февраля прислать предложение на следующие два года?
+- PL: 1 marca odnawia się nasza umowa, więc to dobry moment, żeby ustalić cenę. Czy do 10 lutego mogę prosić o ofertę na kolejne dwa lata?
 
 **Instead of.** At some point we should really talk about the price.
+
+Cases: E1263, E1423, E0329.
 
 **Sources.** Thank You for Arguing (4th ed.) (2); Writing for Busy Readers. Evidence: assertion 3. Also called: persuadable moment, kairos.
 
@@ -1413,6 +1497,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 - PL: Wiem, że to jedno z wielu zgłoszeń, ale dotyczy Państwa audytu 10 czerwca: bez listy dostępów już pierwsza próbka nie przejdzie. Czy da się je wziąć w tym tygodniu?
 
 **Instead of.** I don't understand why you are against this.
+
+Cases: E1063, E1300.
 
 **Sources.** Thank You for Arguing (4th ed.). Evidence: first-hand 1. Also called: priority-raising.
 
@@ -1442,6 +1528,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Please come by Friday. These are the rules.
 
+Cases: E1369, E1002.
+
 **Sources.** Pre-Suasion; Words That Work. Evidence: research 1, first-hand 1.
 
 > The sign that reminded the doctors to protect themselves had no effect on soap and gel use. But the one reminding them to protect their patients increased usage by 45 percent.
@@ -1466,10 +1554,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: If the approval arrives by Tuesday, the leaflets will be in your shop on Friday, before the fair. Could you send it by then?
-- RU: Если согласование придет до вторника, листовки будут у вас в магазине в пятницу, до начала ярмарки. Сможете прислать его к этому сроку?
+- RU: Если согласование придёт до вторника, листовки будут у вас в магазине в пятницу, до начала ярмарки. Сможете прислать его к этому сроку?
 - PL: Jeśli akceptacja dotrze do wtorku, ulotki będą u Pani w sklepie w piątek, jeszcze przed targami. Czy uda się ją przesłać w tym terminie?
 
 **Instead of.** Failure to approve in time might result in delays and unfulfilled orders.
+
+See also T06.002, T09.114. Cases: E0977, E1393, E1591, E1402, E1382.
 
 **Sources.** Pre-Suasion; Science of People (YouTube); Business Writing with Heart; Words That Work. Evidence: research 2, first-hand 1, assertion 1. Also called: cues.
 
@@ -1494,10 +1584,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: I'd like to pair up with Anna on the next project, because we both plan several weeks ahead. Could you take this into account when you set up the teams on Monday?
-- RU: В следующем проекте мне хотелось бы работать в паре с Анной: мы с ней планируем работу на несколько недель вперед. Сможете учесть это, когда в понедельник будете собирать команды?
+- RU: В следующем проекте мне хотелось бы работать в паре с Анной: мы с ней планируем работу на несколько недель вперёд. Сможете учесть это, когда в понедельник будете собирать команды?
 - PL: Przy kolejnym projekcie zależy mi na pracy w parze z Anną, bo pracujemy podobnie: planujemy z kilkutygodniowym wyprzedzeniem. Czy może Pan to uwzględnić przy poniedziałkowym podziale zespołów?
 
 **Instead of.** Мы же команда, а ты профессионал, для портфолио полезно.
+
+See also T01.037. Cases: E0619, E1206.
 
 **Sources.** Новые правила деловой переписки; Talking from 9 to 5. Evidence: assertion 1, anecdote 1. Also called: партнер, а не оппонент.
 
@@ -1527,6 +1619,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** The lift is broken and this is a serious building, we expect a discount.
 
+Cases: E1302, E1381.
+
 **Sources.** The Sense of Style; Thank You for Arguing (4th ed.). Evidence: assertion 2. Also called: proof spotter.
 
 > If you have trouble finding the reason in this argument, restate it with “because” in the middle. If the sentence makes no sense with “because” in it, then someone may be pitching you a fallacy.
@@ -1554,6 +1648,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 - PL: W kwietniu pisali Państwo, że panele mają stanąć przed latem, a nabór na dotację kończy się 30 czerwca i sam wniosek zajmuje dwa tygodnie. Czy zaczynamy w poniedziałek?
 
 **Instead of.** Just checking whether you've had time to think about it.
+
+See also T05.055.
 
 **Sources.** Pre-Suasion. Evidence: assertion 1. Also called: core motives model of social influence (Gregory Neidert).
 
@@ -1609,6 +1705,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** I just have such a good feeling about the second office!
 
+See also T05.053. Cases: E0437.
+
 **Sources.** Pre-Suasion. Evidence: research 1. Also called: System 1 and System 2.
 
 > persuaders would be wise to match the System 1 versus 2 orientation of any appeal to the corresponding orientation of the recipient.
@@ -1638,6 +1736,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** This would be a great step for your career.
 
+Cases: E1456, E1190.
+
 **Sources.** Yes! 50 Scientifically Proven Ways to Be Persuasive (2); Pre-Suasion; Talking from 9 to 5. Evidence: research 3, anecdote 1. Also called: individualism-collectivism, social proof vs personal consistency.
 
 > in individualistic cultures, it’s more about me, whereas in collectivistic cultures, it’s more about we
@@ -1663,6 +1763,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 - PL: Wycofaliśmy się z przetargu, bo termin dostawy jest dla nas za krótki.
 
 **Instead of.** Причиной нашего отказа явилось отсутствие возможности осуществления поставки в срок.
+
+Cases: E1108, E1109.
 
 **Sources.** Слово живое и мертвое. Evidence: first-hand 1.
 
@@ -1694,6 +1796,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Maybe you could send at least a part of it at some point, if that's not too much trouble?
 
+Cases: E1171.
+
 **Sources.** Letters to His Son (letters on suaviter in modo). Evidence: assertion 1. Also called: suaviter in modo, fortiter in re.
 
 > The manner makes the whole difference. What would be impudence in one manner, is only a proper and decent assurance in another.
@@ -1719,12 +1823,14 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: Could you send the offer to Mr Berg before noon? I'd like him to have it before his board meets at two.
-- RU: Сможете отправить предложение господину Бергу до полудня? Важно, чтобы оно было у него до совета в два часа.
+- RU: Сможете отправить предложение господину Бергу до полудня? Важно, чтобы оно было у него до заседания правления в два часа.
 - PL: Czy może Pani wysłać ofertę panu Bergowi przed południem? Zależy mi, żeby miał ją przed posiedzeniem zarządu o 14.
 
 **Instead of.** Send the offer to Berg. Now.
 
-**Where the sources differ.** Polish email and plain-language guides notes that the question form leaves the reader a choice and offers "proszę, aby..." where the expectation must be clear; Business Writing with Heart and The Power of a Positive No trust the polite form even when the content is an order. For something owed, take the firmer courteous form with a date.
+**Where the sources differ.** Polish email and plain-language guides notes that the question form leaves the reader a choice and offers "proszę, aby..." where the expectation must be clear; Business Writing with Heart and The Power of a Positive No want the form of a request even when the content is an order. Our reading: for something owed, take the firmer courteous form with a date.
+
+Cases: E1171, E1170, E1172, E1169, E0009, E1168.
 
 **Sources.** Talking from 9 to 5 (4); Business Writing with Heart; Polish email and plain-language guides; The Power of a Positive No; Letters to His Son (letters on suaviter in modo). Evidence: research 3, assertion 3, first-hand 2. Also called: Respectful request, propositional and relational level.
 
@@ -1750,11 +1856,13 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 - I worked three days on the concept and wrote "here are some rough thoughts".
 
 **Say.**
-- EN: The fire inspector has six remarks on the kitchen; they are attached. Could you tell me by Wednesday when they can be fixed, because he comes back on the 20th?
+- EN: The fire inspector has six remarks on the kitchen; they are attached. Could you tell me by Wednesday when they can be fixed? He comes back on the 20th.
 - RU: У пожарного инспектора шесть замечаний по кухне, они во вложении. Сможете до среды написать, когда их получится устранить? Он придёт снова 20-го.
 - PL: Inspektor przeciwpożarowy ma sześć uwag do kuchni, są w załączniku. Czy do środy dostanę od Państwa termin ich usunięcia? Inspektor wraca 20 maja.
 
 **Instead of.** Hi, just checking in, I was just wondering if maybe there's any news about the door?
+
+See also T02.035. Cases: E0512, E0513, E1196.
 
 **Sources.** The Next Conversation; Exactly What to Say (YouTube); Деловая переписка (Telegram), pictures; Текст по полочкам; Пиши, сокращай 2025 (pictures); Talking from 9 to 5; Максим Ильяхов (YouTube): Деловая переписка. Evidence: assertion 4, first-hand 1, research 1. Also called: self-sabotaging language, every word matters, Прямолинейное указание на проблемы, Самоуничижение в деловой переписке, mitigation.
 
@@ -1781,9 +1889,11 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: The brochure goes to print on the 20th, and I want to be sure we make it. How far are you with the text?
 - RU: Брошюра уходит в печать 20-го, и мне важно, чтобы мы успели. На каком этапе сейчас текст?
-- PL: Broszura idzie do druku 20-go i chcę mieć pewność, że zdążymy. Na jakim etapie jest teraz tekst?
+- PL: Broszura idzie do druku 20 maja i chcę mieć pewność, że zdążymy. Na jakim etapie jest teraz tekst?
 
 **Instead of.** Hi! How are you? Any nice weekend plans? Thank you in advance for sending the figures so quickly!
+
+See also T06.061, T06.068. Cases: E0392, E0667, E0668.
 
 **Sources.** Новые правила деловой переписки (2); Деловая переписка (Telegram); Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы». Evidence: assertion 2, first-hand 1, anecdote 1. Also called: Благодарность ради манипуляции, натянутая вежливость, честный открытый вопрос (honest open question).
 
@@ -1810,10 +1920,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: We place Monday's order from the stocktaking, so I'm counting on the list by Friday noon. What do you need to get it done?
-- RU: По итогам инвентаризации мы в понедельник делаем заказ, поэтому я рассчитываю получить список до полудня пятницы. Что вам для этого нужно?
-- PL: Na podstawie inwentaryzacji składamy w poniedziałek zamówienie, dlatego liczę na listę do piątku w południe. Czego Pan do tego potrzebuje?
+- RU: По итогам инвентаризации мы в понедельник делаем заказ, поэтому я рассчитываю получить список в пятницу до полудня. Что вам для этого нужно?
+- PL: Na podstawie inwentaryzacji składamy w poniedziałek zamówienie, dlatego liczę na listę do piątku do południa. Czego Pan do tego potrzebuje?
 
 **Instead of.** We expect you to comply with this instruction without further delay.
+
+Cases: E0773, E0589, E0098, E1188.
 
 **Sources.** Letters to His Son (letters on suaviter in modo); Деловая переписка (Telegram); Talking from 9 to 5; Новые правила деловой переписки; Business Writing with Heart. Evidence: assertion 4, first-hand 1. Also called: галерное мышление.
 
@@ -1842,6 +1954,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** I don't want to be pushy, and I know I'm a nuisance, but...
 
+**The main entry for this idea is T02.035.**
+
 **Sources.** Пиши, сокращай 2025; Talking from 9 to 5. Evidence: assertion 1, first-hand 1. Also called: Прямота, а не агрессия.
 
 > В конце текста можно, и это не агрессия, а прямота. Агрессия — это когда слишком напирают «Успейте прямо сейчас!»
@@ -1866,7 +1980,7 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: I'd like to move the instalment date from the 5th to the 15th, because my salary now arrives on the 10th. Could you confirm by Friday whether that is possible?
 - RU: Мне хотелось бы перенести дату платежа с 5-го на 15-е число: зарплата теперь приходит 10-го. Сможете до пятницы подтвердить, возможно ли это?
-- PL: Zależy mi na przesunięciu terminu raty z 5. na 15. dzień miesiąca, bo wynagrodzenie wpływa teraz dopiero dziesiątego. Czy mogę prosić o odpowiedź do piątku, czy to możliwe?
+- PL: Zależy mi na przesunięciu terminu raty z 5. na 15. dzień miesiąca, bo wynagrodzenie wpływa teraz dopiero dziesiątego. Czy do piątku mogą Państwo potwierdzić, że to możliwe?
 
 **Instead of.** Please, please help me, you are my last hope and I really don't know what I will do otherwise.
 
@@ -1896,7 +2010,9 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** You should know that invoices are supposed to go to the accounting department.
 
-**Where the sources differ.** Nonviolent Communication treats even the thoughts 'supposed to' and 'right' as harmful. Our style does lean calmly on a real agreement or a usual practice. The line: a true basis may be stated as a fact with its date; a verdict on how the reader ought to behave goes out.
+**Where the sources differ.** Nonviolent Communication treats even the thoughts 'supposed to' and 'right' as harmful. Our style does lean calmly on a real agreement or a usual practice. Our decision: a true basis may be stated as a fact with its date; a verdict on how the reader ought to behave goes out.
+
+See also T11.020. Cases: E0916, E0743, E0744, E0746.
 
 **Sources.** The Power of a Positive No; Nonviolent Communication (3rd ed.). Evidence: assertion 1, first-hand 1. Also called: shoulding on the other.
 
@@ -1919,8 +2035,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: I need your hours for May by Thursday noon, because the overtime is calculated that afternoon. Could you send them by then?
-- RU: Мне нужны ваши часы за май до полудня четверга: в тот же день после обеда рассчитывают сверхурочные. Сможете прислать к этому времени?
-- PL: Potrzebuję Pani godzin za maj do czwartku w południe, bo tego dnia liczymy nadgodziny. Czy zdąży je Pani przesłać?
+- RU: Ваши часы за май нужны мне в четверг до полудня: в тот же день после обеда рассчитывают сверхурочные. Сможете прислать к этому времени?
+- PL: Do czwartku do południa potrzebuję zestawienia Pani godzin za maj, bo tego samego dnia liczymy nadgodziny. Czy zdąży je Pani przesłać?
 
 **Instead of.** If it were up to me I wouldn't bother you, but you know what the boss is like.
 
@@ -1947,7 +2063,7 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: From 1 June we are closed on Mondays. Piotr, would you redo the rota by Thursday, so that everyone can plan the month?
-- RU: С 1 июня по понедельникам мы закрыты. Петр, сможете до четверга переделать график, чтобы все могли спланировать месяц?
+- RU: С 1 июня по понедельникам мы закрыты. Пётр, сможете до четверга переделать график, чтобы все могли спланировать месяц?
 - PL: Od 1 czerwca w poniedziałki mamy zamknięte. Panie Piotrze, czy do czwartku może Pan zmienić grafik, żeby wszyscy mogli zaplanować miesiąc?
 
 **Instead of.** We were sort of thinking that maybe Mondays could perhaps be closed?
@@ -1980,6 +2096,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** I demand that you hand in both forms.
 
+Cases: E1193.
+
 **Sources.** Talking from 9 to 5. Evidence: research 1. Also called: impersonal statements.
 
 > the women professors used impersonal statements like, “There is going to be a midterm and a final,” and “There are two papers,” to avoid stating directly that they had devised and imposed the requirements
@@ -2008,6 +2126,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Сумеете ли вы прийти в пятницу?
 
+Cases: E1620.
+
 **Sources.** Живой как жизнь. Evidence: anecdote 1.
 
 > Думаю, что этот ответ остался непонятен врачу, который был простодушно уверен, что его вопрос означает: «Будет ли у вас возможность принять еще несколько ванн?»
@@ -2025,7 +2145,7 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **How.** Ask of each sentence: does it inform, or does it press? At every deadline, expert or "others already do it" ask: could I show this on request? Also take out the exaggerated version of their idea. Keep the facts, the reason and the ask.
 
-**Limits.** The authors concede that such tricks may work in personal contact.
+**Limits.** The authors of Новые правила деловой переписки concede that such tricks may work in personal contact.
 
 **When.**
 - My sales mail starts with three compliments, and nobody answers it.
@@ -2041,6 +2161,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 - PL: Szkoła potrzebuje do 10 maja 12 lamp do sceny, razem około 600 euro. Czy Państwa firma sfinansowałaby część z nich?
 
 **Instead of.** Last places! Everyone is signing up, decide today!
+
+See also T10.038, T01.008. Cases: E1004, E0962.
 
 **Sources.** Новые правила деловой переписки; Crucial Conversations; Pre-Suasion. Evidence: assertion 1, first-hand 1, anecdote 1. Also called: stacking the deck, false scarcity.
 
@@ -2065,12 +2187,14 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: The rent for May is not on the account yet, and the loan instalment for the flat goes out from it on the 15th. Could you make the transfer by Wednesday?
-- RU: Аренда за май на счет пока не поступила, а 15-го с него списывается платеж по кредиту за квартиру. Сможете сделать перевод до среды?
+- RU: Аренда за май на счёт пока не поступила, а 15-го с него списывается платёж по кредиту за квартиру. Сможете сделать перевод до среды?
 - PL: Czynszu za maj nie ma jeszcze na koncie, a 15 maja schodzi z niego rata kredytu za mieszkanie. Czy może Pan zrobić przelew do środy?
 
 **Instead of.** I would hate to have to take this further.
 
-**Where the sources differ.** Nonviolent Communication distrusts every stated consequence as a demand. Nonviolent Communication and Words That Work allow it when it really is the next step, stated as a plain fact. What decides is the stage: not in a first request, and later once and without threat.
+**Where the sources differ.** Nonviolent Communication hears a demand in any hint of blame or punishment for not complying, and warns that work done out of fear costs goodwill. Words That Work only bans the dare and states the next step as a plain fact. Our decision: the stage decides. No consequence in a first request; later the real next step, once and without threat.
+
+Contradictions: R29 in RECONCILIATION.md. Cases: E0571, E0541, E1379.
 
 **Sources.** Nonviolent Communication (3rd ed.) (2); Words That Work. Evidence: first-hand 2, assertion 1. Also called: demand, costs of punishment.
 
@@ -2095,10 +2219,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: I'm going through the contract with our lawyer this afternoon, and you'll have my answer by noon tomorrow. Is there anything that would change if it comes tomorrow and not today?
-- RU: Сегодня после обеда мы с юристом проходим договор, и завтра до полудня вы получите мой ответ. Что изменится, если он придёт завтра, а не сегодня?
-- PL: Dziś po południu przechodzę umowę z prawnikiem i jutro do południa dostaną Państwo moją odpowiedź. Czy coś się zmieni, jeśli przyjdzie jutro, a nie dziś?
+- RU: Сегодня после обеда мы с юристом разбираем договор, и завтра до полудня вы получите мой ответ. Что изменится, если он придёт завтра, а не сегодня?
+- PL: Dziś po południu omawiam umowę z prawnikiem i jutro do południa dostaną Państwo moją odpowiedź. Czy coś się zmieni, jeśli przyjdzie jutro, a nie dziś?
 
 **Instead of.** OK, if it has to be today, then I'll just sign it.
+
+See also T09.050, T08.100.
 
 **Sources.** Getting Past No; Never Split the Difference; Getting to Yes. Evidence: assertion 1, first-hand 1, anecdote 1. Also called: no deal is better than a bad deal, let me get back to you.
 
@@ -2128,6 +2254,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Sure, anything! What is it?
 
+Cases: E0269.
+
 **Sources.** Exactly What to Say (2). Evidence: first-hand 1, assertion 1. Also called: a small favour, I bet you're a bit like me.
 
 > The request of a favor almost always gains a unanimous agreement from the recipient, and the worst response possible is still a conditional yes, like, “Depends what it is.”
@@ -2153,6 +2281,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 - PL: Dziękuję za rekomendację. Żeby dobrze ją ocenić, zapytam wprost: czy otrzymują Państwo prowizję od tego funduszu i czy różni się ona od prowizji za inne?
 
 **Instead of.** You're only recommending this because you get a commission.
+
+Cases: E1310.
 
 **Sources.** Thank You for Arguing (4th ed.). Evidence: assertion 1. Also called: the dodged question, cui bono.
 
@@ -2203,10 +2333,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: The report left me on Tuesday without the March costs, because the last invoice came in on Wednesday. I can send the complete version today by 3 pm; would that still make your closing?
-- RU: Отчёт ушёл во вторник без мартовских расходов: последний счёт поступил в среду. Полную версию могу прислать сегодня до 15:00, вы ещё успеете закрыть месяц?
-- PL: Raport wyszedł we wtorek bez kosztów marcowych, bo ostatnia faktura przyszła w środę. Pełną wersję mogę wysłać dziś do 15:00, czy zdążą Państwo jeszcze z zamknięciem miesiąca?
+- RU: Отчёт ушёл во вторник без мартовских расходов: последний счёт поступил в среду. Полную версию могу прислать сегодня до 15:00. Вы ещё успеете закрыть месяц?
+- PL: Raport wyszedł we wtorek bez kosztów marcowych, bo ostatnia faktura przyszła w środę. Pełną wersję mogę wysłać dziś do 15:00. Czy zdążą Państwo jeszcze z zamknięciem miesiąca?
 
 **Instead of.** Согласно регламенту, п. 4.2, отчёт сдаётся до среды. Мой руководитель в копии.
+
+Cases: E0577, E0735, E0580.
 
 **Sources.** Новые правила деловой переписки. Evidence: anecdote 1. Also called: враждебность.
 
@@ -2259,7 +2391,7 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: If we stay with this supplier, we should plan for about ten days' delay per order. Which would you choose: a penalty clause from July, or a change in September at a cost of 3,000?
-- RU: Если остаёмся с этим поставщиком, закладываем около десяти дней задержки на каждый заказ. Какой вариант вам ближе: штрафной пункт в договоре с июля или переход к другому поставщику в сентябре за 3000?
+- RU: Если остаёмся с этим поставщиком, закладываем около десяти дней задержки на каждый заказ. Какой вариант вам ближе: штраф за просрочку в договоре с июля или переход к другому поставщику в сентябре за 3000?
 - PL: Jeśli zostajemy przy tym dostawcy, trzeba liczyć około dziesięciu dni opóźnienia na zamówienie. Co Pani wybiera: kary umowne od lipca czy zmianę dostawcy we wrześniu za 3000 zł?
 
 **Instead of.** These people have been laughing at us for months, and you're going to let them?
@@ -2291,6 +2423,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 - PL: Czy mogę prosić o rzeczywisty wynik za kwiecień, nawet jeśli jest niski? Klientowi pokażę go razem z planem na maj.
 
 **Instead of.** Could you word the April part so that it doesn't look so bad?
+
+Cases: E1004, E0633, E0799.
 
 **Sources.** Pre-Suasion. Evidence: research 1. Also called: triple-tumor structure of organizational dishonesty.
 
@@ -2326,6 +2460,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** It's a tiny thing for a professional like you, five minutes at most!
 
+See also T05.003, T09.085, T03.092. Contradictions: R05 in RECONCILIATION.md. Cases: E0649, E1138, E0621, E0549, E1258, E1497.
+
 **Sources.** Новые правила деловой переписки (2); Текст по полочкам (2); Деловая переписка (Telegram); The Black Swan Group (YouTube); Nonviolent Communication (3rd ed.); HBR Guide to Better Business Writing. Evidence: assertion 7, first-hand 1. Also called: right to refuse (право на нет, право отказать), right to veto (Jim Camp), манипуляции.
 
 > В письме справа внизу уважение проявляется в том, что автор признает право собеседника отказать. И не делает вид, что ситуация в порядке вещей.
@@ -2351,10 +2487,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: I know this lands on top of the year-end closing. Could you send me the list of open orders by Thursday noon?
-- RU: Знаю, что это приходится как раз на закрытие года. Сможете прислать мне список открытых заказов до полудня четверга?
-- PL: Wiem, że to kolejna rzecz w samym środku zamykania roku. Czy może mi Pani do czwartku w południe przesłać listę otwartych zamówień?
+- RU: Знаю, что это приходится как раз на закрытие года. Сможете в четверг до полудня прислать мне список открытых заказов?
+- PL: Wiem, że to kolejna rzecz w samym środku zamykania roku. Czy może mi Pani do czwartku do południa przesłać listę otwartych zamówień?
 
 **Instead of.** It's just one more little form, it won't take you any time.
+
+Cases: E1475, E1418.
 
 **Sources.** The Black Swan Group (YouTube) (6); Words That Work; Exactly What to Say (YouTube). Evidence: first-hand 6, assertion 2. Also called: accusation audit, law of negotiation gravity, perspective, no-oriented question, thought-shaping calibrated question.
 
@@ -2386,6 +2524,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Как ваш отпуск? Надеюсь, погода чудесная! Кстати, есть маленький вопросик...
 
+See also T02.041, T05.083. Cases: E0623, E0679, E0622, E0680, E0624.
+
 **Sources.** Новые правила деловой переписки (2); Деловая переписка (Telegram), pictures. Evidence: assertion 3. Also called: не делать вид, что всё окей, право на нет.
 
 > Если просьба из ряда вон или не входит в обязанности человека, не нужно делать вид, что это в порядке вещей. Лучше прямо сказать: «Я понимаю, что ситуация дурная». И дальше строить аргументацию, исходя из этого.
@@ -2416,6 +2556,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Where the sources differ.** Business Writing with Heart closes with an open offer, "if there is anything I can do to assist you in return". Новые правила деловой переписки prefers naming the exact part you take over. The named part fits our style better; the open line fits only as a return gesture, not as the main offer.
 
+See also T05.082. Cases: E1584, E0782, E0431.
+
 **Sources.** Новые правила деловой переписки (2); Business Writing with Heart; Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы». Evidence: anecdote 2, first-hand 1, assertion 1. Also called: a step towards the reader (шаг навстречу читателю).
 
 > Я понимаю, что ты это не должен делать, но, если сможешь помочь, очень выручишь.
@@ -2445,7 +2587,9 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Come on, you're a professional! And we're a team, a family!
 
-**Where the sources differ.** Деловая переписка wants this care even when the person is obliged, and would write as if they were free to refuse; Новые правила деловой переписки uses the line to stress that the reader owes nothing. For a real favour both fit. For owed work keep the care, not the freedom to refuse.
+**Where the sources differ.** Both sides here are Ilyakhov. His Telegram channel Деловая переписка wants this care even when the person is obliged, and would write as if they were free to refuse; his book Новые правила деловой переписки uses the line for a favour, to stress that the reader owes nothing. Our reading: for a real favour both fit; for owed work keep the care, not the freedom to refuse.
+
+See also T05.090. Cases: E0383, E1540, E0392, E1542, E0046.
 
 **Sources.** Деловая переписка (Telegram); Новые правила деловой переписки; Максим Ильяхов (YouTube): Деловая переписка; Деловая переписка (Telegram), pictures. Evidence: assertion 4. Also called: showing vulnerability (проявление уязвимости), Ты ведь профессионал! Мы ведь команда, семья!.
 
@@ -2468,10 +2612,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: Could you check the two-page contract attached? I need your view on clause 4 by Thursday, because we sign on Friday. How much time would it take you, and does that fit?
-- RU: Посмотрите, пожалуйста, договор на две страницы во вложении: нужно ваше мнение по пункту 4 до четверга, в пятницу подписываем. Сколько времени это у вас займёт и получится ли взяться?
+- RU: Посмотрите, пожалуйста, договор на две страницы во вложении: до четверга нужно ваше мнение по пункту 4, в пятницу подписываем. Сколько времени это у вас займёт и получится ли взяться?
 - PL: Czy może Pani sprawdzić dwustronicową umowę z załącznika? Do czwartku potrzebuję opinii o punkcie 4, bo w piątek podpisujemy. Ile czasu to Pani zajmie i czy da się to zmieścić?
 
 **Instead of.** Hi! How busy are you this week? It's a five-minute thing.
+
+Cases: E1578, E0780, E0626, E0625.
 
 **Sources.** Деловая переписка (Telegram); Новые правила деловой переписки; Деловая переписка (Telegram), pictures; Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы». Evidence: assertion 3, first-hand 1. Also called: не распоряжаться временем, неуважение к чужому времени, «Посмотри одним глазком, дело на пять минут».
 
@@ -2501,6 +2647,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Hello, attached you will find 60 contracts and a list of instructions.
 
+Cases: E1236, E1545, E1235, E1428, E1417, E0767.
+
 **Sources.** Новые правила деловой переписки; Текст по полочкам; Максим Ильяхов (YouTube): Деловая переписка. Evidence: assertion 3. Also called: agreeing first (контрактоваться), agree on big things by talking (о большом - договориться устно).
 
 > Наша цель — убедиться, что ему это будет удобно.
@@ -2522,10 +2670,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: I've tried the two steps from the manual and restarted the server, and the export still stops at 80 percent. This is beyond what I know: could you look at it with me today for ten minutes?
-- RU: Оба шага из инструкции сделаны, сервер перезапущен, но выгрузка все равно останавливается на 80 процентах. Дальше моих знаний не хватает: сможете сегодня посмотреть вместе со мной минут десять?
-- PL: Oba kroki z instrukcji są zrobione, serwer uruchomiony ponownie, a eksport dalej staje na 80 procentach. Dalej moja wiedza nie sięga: czy może Pan dziś spojrzeć na to ze mną przez dziesięć minut?
+- RU: Оба шага из инструкции сделаны, сервер перезапущен, но выгрузка всё равно останавливается на 80 процентах. Дальше моих знаний не хватает: сможете сегодня посмотреть вместе со мной минут десять?
+- PL: Oba kroki z instrukcji są zrobione, serwer uruchomiony ponownie, a eksport nadal zatrzymuje się na 80 procentach. Tu moja wiedza się kończy: czy może Pan dziś spojrzeć na to ze mną przez dziesięć minut?
 
 **Instead of.** The export doesn't work, please fix it.
+
+Cases: E0623, E0710, E0624, E0369.
 
 **Sources.** On Writing Well (30th anniversary ed.); Новые правила деловой переписки. Evidence: anecdote 1, assertion 1. Also called: vulnerability.
 
@@ -2555,6 +2705,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** I need your detailed comments on all forty pages.
 
+Cases: E0623, E1441.
+
 **Sources.** Новые правила деловой переписки; Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: assertion 1, research 1. Also called: even-a-penny-will-help.
 
 > simply pointing out that even a small offering would be acceptable and worthwhile to you is likely to be an effective strategy.
@@ -2583,6 +2735,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** We have an exciting new challenge for you!
 
+Cases: E0963, E0152, E0040, E0830, E0450, E0753.
+
 **Sources.** Pre-Suasion; Words That Work; Yes! 50 Scientifically Proven Ways to Be Persuasive; Thank You for Arguing (4th ed.). Evidence: research 2, assertion 2. Also called: labeling technique, identity rhetoric.
 
 > this one must be used only earnestly—in other words, only when the trait, attitude, belief, or other label accurately reflects the audience’s natural capabilities, experiences, or personality.
@@ -2607,9 +2761,11 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: Would you be the host for our two new colleagues on Monday? It means meeting them at nine and having lunch together.
 - RU: Сможете в понедельник побыть наставником для двух новых коллег? Нужно встретить их в девять и пообедать вместе.
-- PL: Czy zechce Pani być w poniedziałek przewodniczką dwóch nowych osób w zespole? To powitanie o dziewiątej i wspólny obiad.
+- PL: Czy zechce Pani być w poniedziałek opiekunką dwóch nowych osób w zespole? Chodzi o powitanie o dziewiątej i wspólny obiad.
 
 **Instead of.** Somebody has to look after the new people on Monday.
+
+See also T05.084. Cases: E0431.
 
 **Sources.** Magic Words; Think Fast, Talk Smart (podcast). Evidence: research 2. Also called: turning actions into identities.
 
@@ -2641,6 +2797,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** No need to get defensive, but is something wrong with you lately?
 
+Cases: E0560.
+
 **Sources.** Difficult Conversations; Nonviolent Communication (3rd ed.). Evidence: assertion 1, anecdote 1. Also called: Make It Safe for Them Not to Answer.
 
 > It’s better to make your question an invitation rather than a demand, and to make that clear. The difference is that an invitation can be declined without penalty.
@@ -2668,7 +2826,9 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** We put an enormous amount of work into this report, including two weekends.
 
-**Where the sources differ.** Yes! 50 Scientifically Proven Ways to Be Persuasive wants the extra effort told, Пиши, сокращай 2025 and Pre-Suasion want effort left out. What decides is the job of the line: a warm remark about care may stay, an argument or a claim built on effort goes.
+**Where the sources differ.** Yes! 50 Scientifically Proven Ways to Be Persuasive wants the extra effort told, once and warmly; Пиши, сокращай 2025 wants it left out, because it reads as boasting. Pre-Suasion warns about the reader's own sacrifices: reminded of them, people feel entitled to more. Our reading: a warm remark about care may stay, an argument or a claim built on effort goes.
+
+See also T09.145. Cases: E1002.
 
 **Sources.** Yes! 50 Scientifically Proven Ways to Be Persuasive; Пиши, сокращай 2025; Pre-Suasion. Evidence: assertion 2, research 1.
 
@@ -2698,6 +2858,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** I'm such a perfectionist that I can't help checking up on everyone.
 
+Cases: E1333.
+
 **Sources.** Новые правила деловой переписки; Thank You for Arguing (4th ed.). Evidence: assertion 1, first-hand 1. Also called: «Потравить леску», tactical flaw.
 
 > Зная, что в вопросе может быть что-то неприятное, заранее подготовить к этому читателя — например, извиниться, что дергаешь и пинаешь.
@@ -2724,6 +2886,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Marta said you'd definitely help me.
 
+See also T09.085. Cases: E0649.
+
 **Sources.** Новые правила деловой переписки. Evidence: anecdote 1.
 
 > И еще больше не хочу ставить вас в неловкое положение. Если я вам не подхожу, буду рад совету, чему поучиться.
@@ -2748,7 +2912,9 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: You know the 2019 tender better than anyone here. Could you lend me your folder on it until Friday?
 - RU: Тендер 2019 года здесь никто не знает лучше вас. Не одолжите мне вашу папку по нему до пятницы?
-- PL: Nikt tu nie zna przetargu z 2019 roku tak dobrze jak Pan. Czy do piątku może mi Pan pożyczyć swoją teczkę?
+- PL: Nikt tu nie zna przetargu z 2019 roku tak dobrze jak Pan. Czy może mi Pan pożyczyć swoją teczkę z tej sprawy? Oddam ją w piątek.
+
+See also T09.174. Cases: E1445, E0332, E1441.
 
 **Sources.** The Power of a Positive No; Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: anecdote 1, research 1. Also called: Ben Franklin's advice.
 
@@ -2773,10 +2939,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: I'm personally asking you to hold the flat until Thursday noon. If the papers aren't there by then, it's free for the next person.
-- RU: Обращаюсь к вам с личной просьбой: придержите квартиру до полудня четверга. Если документов к этому времени не будет, она свободна для следующих.
+- RU: Обращаюсь к вам с личной просьбой: придержите квартиру до четверга, до 12:00. Если документов к этому времени не будет, она свободна для следующих.
 - PL: Mam do Pana osobistą prośbę: czy może Pan zarezerwować to mieszkanie do czwartku do 12:00? Jeśli dokumentów wtedy nie będzie, może je Pan wynająć komuś innemu.
 
 **Instead of.** Our company requests an exception to your rules.
+
+Cases: E0359.
 
 **Sources.** Getting to Yes. Evidence: anecdote 1.
 
@@ -2803,6 +2971,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 - PL: Mogę dziś wpaść o szóstej i zająć się tym kluczem, jeśli to Pani pasuje.
 
 **Instead of.** Oh, that? I'd have it done in two minutes, let me do it for you.
+
+See also T03.091. Cases: E1209.
 
 **Sources.** Talking from 9 to 5 (2). Evidence: research 2.
 
@@ -2834,9 +3004,11 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: I've filled in the claim form with the dates, photos and costs. The only thing missing is your policy number on page 2 - could you add it by Thursday?
 - RU: Заявление уже заполнено: даты, фотографии, суммы. Не хватает только номера вашего полиса на второй странице - сможете вписать его до четверга?
-- PL: Formularz szkody jest już wypełniony: daty, zdjęcia, koszty. Brakuje tylko numeru Pana polisy na stronie 2 - czy do czwartku może go Pan wpisać?
+- PL: Formularz zgłoszenia szkody jest już wypełniony: daty, zdjęcia, koszty. Brakuje tylko numeru Pana polisy na stronie 2 - czy do czwartku może go Pan wpisać?
 
 **Instead of.** Attached is our template. Please complete it and return it.
+
+Cases: E0590, E1580, E1545, E1579, E0675, E0594.
 
 **Sources.** Новые правила деловой переписки (3); Деловая переписка (Telegram) (2); Текст по полочкам (2); Pre-Suasion; Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы»; Максим Ильяхов (YouTube): Деловая переписка. Evidence: assertion 8, research 1, first-hand 1. Also called: act of goodwill (акт доброй воли), doing a piece of the work, rule for reciprocation, забота, деятельная забота.
 
@@ -2847,9 +3019,9 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Rule.** Instead of an open question send one complete proposal, who, what, when, how much, that can start the moment they say yes.
 
-**Why.** Decisions stall out of uncertainty. The reader only has to confirm, not to invent or guess, and you are forced to be realistic and complete. In research a preselected option raised enrolment by 10-20 percentage points, because every open choice is a tax on attention.
+**Why.** Decisions stall out of uncertainty. The reader only has to confirm, not to invent or guess, and you are forced to be realistic and complete. Many options look considerate but are a tax on attention, so the decision is put off; in research a preselected option raised enrolment by 10-20 percentage points.
 
-**How.** Picture that they agreed: what exactly happens, and what do you do on your side? Write that down, with the text, the form or the date ready, and choose the simplest version. End with a question that "yes" answers in full. Test: if they wrote only "yes", could you begin today? You may add one alternative in the same pattern.
+**How.** Picture that they agreed: what exactly happens, and what do you do on your side? Write that down, with the text, the form or the date ready, and choose the simplest version. End with a question that "yes" answers in full. Test: if they wrote only "yes", could it go ahead? If they need a choice, give two or three options in the same pattern and say which one you propose.
 
 **Limits.** In a negotiation a firm offer gives up your chance to haggle for better terms.
 
@@ -2864,11 +3036,13 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: Nowak's team could cut the tree on Saturday 14 June for 900 PLN, and we would pay half each. Shall I book them?
 - RU: Бригада Новака может спилить дерево в субботу, 14 июня, за 900 злотых, платим пополам. Заказываем?
-- PL: Ekipa pana Nowaka może ściąć drzewo w sobotę 14 czerwca za 900 zł, po połowie na każdego z nas. Czy mam ich zamówić?
+- PL: Ekipa pana Nowaka może ściąć drzewo w sobotę 14 czerwca za 900 zł, koszt dzielimy po połowie. Czy mam ją zamówić?
 
 **Instead of.** We should really do something about that tree. What do you think?
 
-**Where the sources differ.** Getting to Yes (Getting to Yes) sends a finished answer, while Getting Past No (T08.021) (Getting Past No) and Getting to Yes (T05.116) (Getting to Yes) ask for their ideas first. The obstacle decides: a ready answer where the decision stalls out of uncertainty, a question where people would resist what was made without them.
+**Where the sources differ.** Getting to Yes sends a finished answer, while Getting Past No (T08.021) and Getting to Yes (T05.116) ask for their ideas first. The obstacle decides: a ready answer where the decision stalls out of uncertainty, a question where people would resist what was made without them.
+
+See also T05.116, T05.101, T05.115. Contradictions: R12 in RECONCILIATION.md. Cases: E0590, E1556, E0357, E1427, E0967, E0341.
 
 **Sources.** Getting to Yes (3); Новые правила деловой переписки; Writing for Busy Readers; Максим Ильяхов (YouTube): Деловая переписка; The Power of a Positive No. Evidence: assertion 6, research 1. Also called: attention tax, yesable proposition, clarify what you will do, make their decision easy.
 
@@ -2900,6 +3074,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** A reliable supplier would never let a client wait like this.
 
+Cases: E0424, E0075, E0077, E0076, E1387, E1606.
+
 **Sources.** Thank You for Arguing (4th ed.) (3); Exactly What to Say (YouTube) (2); Getting Past No; Living Nonviolent Communication; Деловая переписка (Telegram), pictures; Words That Work; Business Writing with Heart. Evidence: assertion 4, anecdote 2, first-hand 2, research 2. Also called: autonomy (antidote to reactance), let them choose, either-or option, 'or' presupposition, dialysis.
 
 > whenever people feel that they’re not free to choose what they want to do, they are likely to resist, even if they see the purpose in what we are asking
@@ -2929,6 +3105,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 - PL: Widzę dwa sposoby, żeby zmieścić się w Państwa budżecie: całość w dwóch etapach albo teraz tylko parter. Co bardziej Państwu odpowiada?
 
 **Instead of.** What kind of solution do you have in mind?
+
+See also T05.099. Contradictions: R12 in RECONCILIATION.md. Cases: E0276, E0266, E1398, E0673, E0672.
 
 **Sources.** Getting Past No (2); Yes! 50 Scientifically Proven Ways to Be Persuasive (2); Words That Work (2); Exactly What to Say; Getting to Yes; Think Fast, Talk Smart (podcast); Новые правила деловой переписки. Evidence: assertion 5, first-hand 4, research 1. Also called: offer them a choice, ask for their preferences, options for mutual gain, шаг навстречу.
 
@@ -2960,7 +3138,9 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** All options have their pros and cons, it's entirely up to you.
 
-**Where the sources differ.** Thank You for Arguing and Yes! 50 Scientifically Proven Ways to Be Persuasive describe steering with a list whose author hides the preference, and one author advises looking impartial while loading the list; Exactly What to Say wants the options shown to prove the reader's freedom. Our style lists real ones and names the favourite.
+**Where the sources differ.** Thank You for Arguing puts an extreme option first so that the wanted one looks reasonable, and in Yes! 50 Scientifically Proven Ways to Be Persuasive the manager isn't told which of the three options the writer wants. Phil Jones says both: his book Exactly What to Say advises looking impartial while loading the list, his talk shows all real options so that the proposal looks less biased, and then recommends one. Our style lists real ones and names the favourite.
+
+Cases: E1526, E0266, E0261, E1434, E0262, E0860.
 
 **Sources.** Yes! 50 Scientifically Proven Ways to Be Persuasive (2); Thank You for Arguing (4th ed.); Exactly What to Say (YouTube); Pre-Suasion; Exactly What to Say. Evidence: research 3, assertion 2, anecdote 1. Also called: Goldilocks technique, compromise choice, you have three options, perceptual contrast.
 
@@ -2990,6 +3170,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Please see the thread below and let me know your thoughts.
 
+See also T12.047. Cases: E1538, E0406, E0657.
+
 **Sources.** Writing for Busy Readers; Максим Ильяхов (YouTube): Деловая переписка; Новые правила деловой переписки; Деловая переписка (Telegram). Evidence: assertion 3, first-hand 1. Also called: удобный интерфейс для ответа, make it convenient for the receiver (сделать удобно получателю).
 
 > гораздо грамотнее Когда у вас есть возможность Дать человеку типа удобный интерфейс для ответа
@@ -3016,11 +3198,13 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: We agree that the roof has to be done before winter, and nothing else is decided until we've all seen the sums. So the next step is small: may I get three quotes by 15 May?
 - RU: Мы уже сошлись в том, что крышу надо сделать до зимы, а остальное решим, когда все увидят суммы. Поэтому следующий шаг небольшой: можно мне к 15 мая запросить три сметы?
-- PL: Zgadzamy się, że dach trzeba zrobić przed zimą, a cała reszta pozostaje otwarta, dopóki wszyscy nie zobaczą kwot. Następny krok jest więc mały: czy mogę do 15 maja zebrać trzy oferty?
+- PL: Zgadzamy się, że dach trzeba zrobić przed zimą, a o całej reszcie zdecydujemy, gdy wszyscy zobaczą kwoty. Następny krok jest więc mały: czy mogę do 15 maja zebrać trzy oferty?
 
 **Instead of.** Please approve the full renovation plan for 240,000 as attached.
 
-**Where the sources differ.** Exactly What to Say and Thank You for Arguing go smaller after the refusal; The Power of a Positive No and Yes! 50 Scientifically Proven Ways to Be Persuasive start small. Lead with the small step when the whole is clearly too much for them now. In the Yes! 50 Scientifically Proven Ways to Be Persuasive experiments the bigger request wasn't disclosed; our style discloses it.
+**Where the sources differ.** Exactly What to Say and Thank You for Arguing go smaller after the refusal; The Power of a Positive No starts small when the whole is too much for them now, Yes! 50 Scientifically Proven Ways to Be Persuasive when a big request is likely to be refused. Our reading: lead with the small step only in these two cases, and disclose the bigger request, which the experiments in Yes! did not.
+
+Cases: E0309, E0986, E0861.
 
 **Sources.** Getting Past No; Pre-Suasion; Exactly What to Say (YouTube); The Power of a Positive No; Yes! 50 Scientifically Proven Ways to Be Persuasive; Exactly What to Say; Thank You for Arguing (4th ed.); Пиши, сокращай 2025. Evidence: anecdote 3, assertion 3, research 2. Also called: go slow to go fast, consistency, foot-in-the-door technique, feasible request, эмпатия.
 
@@ -3047,10 +3231,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: To change the contract you need two things: the last bill and your signature. It takes about fifteen minutes; shall we do it on Thursday at five?
-- RU: Чтобы сменить договор, нужны две вещи: последний счет и ваша подпись. Это минут пятнадцать; займемся этим в четверг в пять?
+- RU: Чтобы сменить договор, нужны две вещи: последний счёт и ваша подпись. Это минут пятнадцать; займёмся этим в четверг в пять?
 - PL: Do zmiany umowy potrzebne są dwie rzeczy: ostatni rachunek i Pana podpis. To około piętnastu minut; zrobimy to w czwartek o siedemnastej?
 
 **Instead of.** It is really very important that we finally do something about it.
+
+Cases: E1606, E1360, E0367, E0249, E0992, E0373.
 
 **Sources.** Пиши, сокращай 2025 (2); Pre-Suasion; Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: assertion 2, research 2. Also called: Почему и как, social proof (feasibility).
 
@@ -3075,10 +3261,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: Is this of interest for your autumn range at all? A yes or no is enough, and with a yes I'll send you two samples.
-- RU: Интересно ли вам это для осеннего ассортимента? Достаточно ответить «да» или «нет»; если да, пришлём вам два образца.
-- PL: Czy to w ogóle interesujące dla Państwa jesiennej oferty? Wystarczy „tak” lub „nie”, a przy „tak” prześlemy dwie próbki.
+- RU: Вам это вообще интересно для осеннего ассортимента? Достаточно ответить «да» или «нет»; если да, пришлём вам два образца.
+- PL: Czy w ogóle interesuje to Państwa w kontekście jesiennej oferty? Wystarczy „tak” lub „nie”; jeśli „tak”, prześlemy dwie próbki.
 
 **Instead of.** When could we meet at your office for an hour?
+
+See also T05.152. Cases: E0873, E0797, E0934.
 
 **Sources.** Пиши, сокращай 2025. Evidence: assertion 1. Also called: Простой следующий шаг.
 
@@ -3089,9 +3277,9 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Rule.** Say next to each other what you will do and what you need from them, so that the request is an exchange and not a correction.
 
-**Why.** A request that helps you do your share shows them how they affect the problem. When both sides see the matter as mutual, nobody suspects that they are being used.
+**Why.** A request that helps you do your share shows them how they affect the problem. When both sides see the matter as mutual, they are less likely to feel used. A visible benefit for the reader lowers his reluctance without pressure.
 
-**How.** "I'll do X. What would help me is Y by the 5th. Is there anything that would make that difficult?" Or "I'll start X the day after I have Y." Both X and Y are concrete deeds, not attitudes. In a larger matter write one line per side before the ask.
+**How.** "I'll do X. What would help me is Y by the 5th. Is there anything that would make that difficult?" Or, when X is something they want: "I'll start X as soon as I have Y." Say exactly what you would like them to do. You can also write what each side gets or does, next to each other, before the ask.
 
 **Limits.** Both parties have to feel that it is mutual. One author warns that in large conflicts this may work less smoothly than in theory.
 
@@ -3110,7 +3298,9 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** I can't do anything until you finally send me the texts.
 
-**Where the sources differ.** Yes! 50 Scientifically Proven Ways to Be Persuasive (T05.108) says not to make your part conditional on theirs, because "if you do X, we will do Y" is a trade they can decline; here your step waits for theirs. If you really can't start without their part, say so as a fact; if you can, go first.
+**Where the sources differ.** Business Writing with Heart lets your step wait for theirs ('I will start as soon as I receive...'). Yes! 50 Scientifically Proven Ways to Be Persuasive (T05.108) says not to make your part conditional, because 'if you do X, we will do Y' is only a transaction. Our reading: if you really can't start without their part, say so as a fact; if you can, go first.
+
+See also T05.108. Cases: E0199, E0198, E0075, E0326, E0809, E0810.
 
 **Sources.** Difficult Conversations; Business Writing with Heart; Pre-Suasion. Evidence: assertion 3.
 
@@ -3125,7 +3315,7 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **How.** Order: what we have already done, the common goal, the ask. State it as a fact, without presenting a bill for it.
 
-**Limits.** Giving up front without agreed compensation is a risk: the return may be too small or may not come. Conditional incentives last only as long as they are available and wanted.
+**Limits.** Giving up front without agreed compensation is a risk: the return may be too small or may not come. Our reading: go first only where you can afford to get nothing back. Conditional incentives last only as long as they are available and wanted.
 
 **When.**
 - The neighbour and I share a broken fence, and each waits for the other.
@@ -3140,7 +3330,7 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** If you clean up your half of the list, we'll do ours.
 
-**Where the sources differ.** Yes! 50 Scientifically Proven Ways to Be Persuasive presents going first as the stronger way; Pre-Suasion agrees but warns that returns might not come at an adequate level, or at all. What decides is whether you can afford to get nothing back.
+See also T05.107, T06.060. Cases: E1435, E0987.
 
 **Sources.** Pre-Suasion; Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: research 2.
 
@@ -3167,10 +3357,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: Together we have finished eleven of the twelve chapters. Only yours on safety is open: could you send it by Wednesday, so that we print on Friday?
-- RU: Вместе мы закончили одиннадцать глав из двенадцати. Осталась только ваша, о безопасности: сможете прислать ее до среды, чтобы в пятницу мы отдали все в печать?
+- RU: Вместе мы закончили одиннадцать глав из двенадцати. Осталась только ваша, о безопасности: сможете прислать её до среды, чтобы в пятницу мы отдали всё в печать?
 - PL: Razem mamy gotowych jedenaście z dwunastu rozdziałów. Został tylko Pani rozdział o bezpieczeństwie: czy uda się go przesłać do środy, żebyśmy w piątek oddali całość do druku?
 
 **Instead of.** Your chapter is still missing.
+
+Cases: E0106, E0105, E1455.
 
 **Sources.** Pre-Suasion; Yes! 50 Scientifically Proven Ways to Be Persuasive; Setting the Table; Letters to His Son (letters on suaviter in modo). Evidence: research 2, first-hand 2. Also called: head start, cues of togetherness.
 
@@ -3200,7 +3392,9 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Just let us know how you would like to proceed.
 
-**Where the sources differ.** Exactly What to Say tells the writer to state the sequence instead of asking; our style keeps the question. What decides is whether an agreement already exists.
+**Where the sources differ.** Exactly What to Say tells the writer to state what happens next instead of asking what the reader would like to do, because people often make no decision when nobody leads. Our reading: that holds once there is an agreement. Without one, ask first whether they agree.
+
+Cases: E0374, E0267, E0861, E0263, E1284, E1603.
 
 **Sources.** Exactly What to Say; Thank You for Arguing (4th ed.). Evidence: assertion 1, anecdote 1. Also called: What Happens Next, practical wisdom.
 
@@ -3225,12 +3419,14 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: The meter reading in your flat is set for Tuesday, 11 June, between 9 and 11. If that doesn't suit you, reply with another day and we'll change it.
-- RU: Показания счетчика в вашей квартире снимут во вторник, 11 июня, с 9 до 11. Если неудобно, напишите, какой день подойдет, и мы перенесем.
+- RU: Показания счётчика в вашей квартире снимут во вторник, 11 июня, с 9 до 11. Если неудобно, напишите, какой день подойдёт, и мы перенесём.
 - PL: Odczyt licznika w Państwa mieszkaniu jest zaplanowany na wtorek, 11 czerwca, między 9 a 11. Jeśli to nie pasuje, proszę podać inny dzień, a zmienimy termin.
 
 **Instead of.** Please let us know whether you might want to have your meter read.
 
-**Where the sources differ.** STYLE.md (move 7): silence isn't agreement. A default suits arrangements you are entitled to set; a new standard, a price or a contract needs an active yes.
+**Where the sources differ.** Writing for Busy Readers lets the plan stand if the reader does nothing. In our style silence isn't agreement. Our decision: a default suits arrangements you are entitled to set; a new standard, a price or a contract needs an active yes.
+
+Contradictions: R26 in RECONCILIATION.md. Cases: E1424.
 
 **Sources.** Writing for Busy Readers. Evidence: research 1. Also called: Default action.
 
@@ -3253,10 +3449,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: Would you object if three of us parents ran a reading club on Wednesdays until Easter, as a trial? We'd need only the key to room 12.
-- RU: Не будете ли вы против, если мы, трое родителей, до Пасхи проведём по средам пробный читательский клуб? Понадобится только ключ от кабинета 12.
+- RU: Не будете ли вы против, если мы, трое родителей, до Пасхи будем в пробном порядке вести по средам читательский клуб? Понадобится только ключ от кабинета 12.
 - PL: Czy mają Państwo coś przeciwko temu, żebyśmy w trójkę, jako rodzice, do Wielkanocy prowadzili próbnie klub czytelniczy w środy? Potrzebny będzie tylko klucz do sali 12.
 
 **Instead of.** The school should finally organise a reading club.
+
+Cases: E1279.
 
 **Sources.** Getting to Yes. Evidence: assertion 1.
 
@@ -3342,9 +3540,11 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: I'd like your advice on one point in the plan: would you start with the two small clients or with the big one?
 - RU: Хочу попросить у вас совета по одному пункту плана: с чего бы вы начали - с двух небольших клиентов или сразу с крупного?
-- PL: Chcę prosić o radę w jednym punkcie planu: zaczęliby Państwo od dwóch mniejszych klientów czy od razu od największego?
+- PL: Chcę prosić o radę w sprawie jednego punktu planu: zaczęliby Państwo od dwóch małych klientów czy od razu od dużego?
 
 **Instead of.** What do you think of my plan? Any opinions welcome.
+
+See also T05.099, T11.074. Cases: E0281, E0900, E0440, E0219, E0999.
 
 **Sources.** Magic Words (2); Pre-Suasion (2); Think Fast, Talk Smart (podcast) (2). Evidence: research 4, assertion 2. Also called: asking for advice, advice versus opinion, accomplice effect (Saul Bellow).
 
@@ -3371,12 +3571,14 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: Nothing is decided yet. We have to save eight opening hours a week, and before we plan anything: how would you handle it?
-- RU: Решение ещё не принято. Нам нужно сократить восемь рабочих часов магазина в неделю, и прежде чем составлять план, хочу спросить: как бы вы к этому подошли?
+- RU: Решение ещё не принято. Нам нужно сократить время работы магазина на восемь часов в неделю, и прежде чем составлять план, хочу спросить: как бы вы к этому подошли?
 - PL: Nic nie jest jeszcze ustalone. Musimy skrócić godziny otwarcia o osiem tygodniowo i zanim powstanie plan, chcę zapytać: jak by Państwo to rozwiązali?
 
 **Instead of.** Please find attached the final plan, valid from Monday.
 
-**Where the sources differ.** Tannen's manager (Talking from 9 to 5) consults and gets energy in return, but Tannen adds that other managers get good results with barked orders, and that some readers dislike the indirect way (Talking from 9 to 5). What decides is what this reader is used to.
+**Where the sources differ.** Getting to Yes expects people to resist what was decided without them. Tannen (Talking from 9 to 5) describes a manager who consults and gets energy in return, but adds that others get satisfactory results with barked orders, and that someone who expects to be told directly may resent the indirect way. Our reading: what this reader is used to decides.
+
+See also T05.099, T04.056. Contradictions: R12 in RECONCILIATION.md. Cases: E1192, E1547, E1612, E0570.
 
 **Sources.** Talking from 9 to 5 (2); Nonviolent Communication (3rd ed.); Максим Ильяхов (YouTube): Деловая переписка; Getting to Yes. Evidence: first-hand 2, assertion 2, anecdote 1. Also called: co-authorship (соавторство), give them a stake in the outcome.
 
@@ -3408,6 +3610,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Please confirm that you agree with the attached plan.
 
+See also T09.083, T05.193. Cases: E0345, E1446.
+
 **Sources.** Getting Past No; Getting to Yes; Pre-Suasion; Difficult Conversations. Evidence: assertion 3, research 1. Also called: ask for constructive criticism, offer options and ask for criticism, co-creation / Ikea effect, invite, don't impose.
 
 > Along the way, avoid demands or locking in. Instead, offer options and ask for criticism.
@@ -3436,6 +3640,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** You obviously set the machine wrong, please correct it.
 
+Cases: E0219, E0483, E0215, E1620.
+
 **Sources.** Difficult Conversations; Never Split the Difference. Evidence: first-hand 2. Also called: Make Them Your Partner in Figuring It Out.
 
 > If accepting your invitation requires the other person to acknowledge that they are naive, callous, manipulative, or in any other way unsavory or inadequate, they are substantially less likely to accept.
@@ -3462,9 +3668,11 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: We need the parts by 10 May because the trade fair opens on the 15th. What makes that date hard on your side?
 - RU: Детали нужны нам к 10 мая, потому что 15-го открывается выставка. Что у вас мешает уложиться в этот срок?
-- PL: Części są nam potrzebne do 10 maja, bo 15 maja zaczynają się targi. Co po Państwa stronie utrudnia ten termin?
+- PL: Części są nam potrzebne do 10 maja, bo 15 maja zaczynają się targi. Co po Państwa stronie utrudnia dotrzymanie tego terminu?
 
 **Instead of.** So, what would you like?
+
+Cases: E1160.
 
 **Sources.** Magic Words (2); Getting Past No; Talking from 9 to 5; Pre-Suasion. Evidence: research 3, first-hand 1, anecdote 1. Also called: negotiating from the outside in, self-disclosure, start safe, then build, reciprocal self-disclosure.
 
@@ -3520,6 +3728,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** You should just set clearer boundaries. I always do it like this...
 
+See also T04.068, T12.061. Cases: E0798, E0135.
+
 **Sources.** Nonviolent Communication (3rd ed.); Новые правила деловой переписки. Evidence: first-hand 1, assertion 1. Also called: непрошеные советы.
 
 > It is often frustrating for someone needing empathy to have us assume that they want reassurance or “fix-it” advice.
@@ -3543,10 +3753,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: Nobody can say for sure how long the old boiler will last. What I'd tell my own parents: repair it now for 600 zł and plan a new one for next summer.
-- RU: Сколько еще прослужит старый котел, точно не скажет никто. Своим родителям мой совет был бы такой: сейчас отремонтировать за 600 злотых, а новый запланировать на следующее лето.
+- RU: Сколько ещё прослужит старый котёл, точно не скажет никто. Своим родителям мой совет был бы такой: сейчас отремонтировать за 600 злотых, а новый запланировать на следующее лето.
 - PL: Nikt nie powie na pewno, ile jeszcze wytrzyma stary piec. Moja rada dla własnych rodziców byłaby taka: naprawić go teraz za 600 zł, a nowy zaplanować na przyszłe lato.
 
 **Instead of.** Trust me, you're like family to me!
+
+Cases: E0993.
 
 **Sources.** Pre-Suasion. Evidence: first-hand 1. Also called: kinship frame.
 
@@ -3572,7 +3784,9 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: One question before we start: what does it take for an agency to be successful with you?
 - RU: Один вопрос, прежде чем мы начнём: что нужно, чтобы работа подрядчика у вас считалась успешной?
-- PL: Jedno pytanie na początek współpracy: co trzeba zrobić, żeby odnieść u Państwa sukces jako wykonawca?
+- PL: Jedno pytanie, zanim zaczniemy: co musi zrobić agencja, żeby uznali Państwo współpracę za udaną?
+
+Cases: E0478, E0780, E0368, E1000.
 
 **Sources.** Never Split the Difference. Evidence: anecdote 1. Also called: unofficial mentor.
 
@@ -3608,6 +3822,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** You have now failed to fix the roof twice.
 
+See also T05.125. Cases: E0286, E1502.
+
 **Sources.** Текст по полочкам (2); Think Fast, Talk Smart (podcast) (2); Difficult Conversations; Never Split the Difference; The Black Swan Group (YouTube); Exactly What to Say (YouTube); Getting Past No; Words That Work. Evidence: first-hand 5, assertion 5. Also called: Third Story, you and them versus it, фокус на решении, feedback as problem solving, from 'you' and 'me' to 'we'.
 
 > The person across the table is never the problem. The unsolved issue is. So focus on the issue.
@@ -3638,6 +3854,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Replacing the valve is your duty, not mine.
 
+See also T08.009, T05.124.
+
 **Sources.** Think Fast, Talk Smart (podcast); Thank You for Arguing (4th ed.); Crucial Conversations; Getting to Yes. Evidence: assertion 3, research 1. Also called: framing, emphasising agreement, invent a Mutual Purpose, shared goal.
 
 > there ways of signaling agreement without giving up on the position that you're trying to advocate for
@@ -3666,6 +3884,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** We need to talk about your constant changes.
 
+See also T08.009. Cases: E0898, E0248, E0162, E0163, E1146, E1273.
+
 **Sources.** Crucial Conversations; Difficult Conversations; The Power of a Positive No; Dr. Grace Lee (YouTube). Evidence: assertion 4. Also called: look for the mutuality, provided this is beneficial to both of us.
 
 > find a Mutual Purpose that would be so motivating to the boss that he’d want to hear your concerns
@@ -3687,12 +3907,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: You're right, the first version had the old logo. The new one is attached; can we approve it today, so that printing starts tomorrow?
-- RU: Вы правы, в первой версии был старый логотип. Новая - во вложении; утвердим ее сегодня, чтобы завтра начать печать?
+- RU: Вы правы, в первой версии был старый логотип. Новая - во вложении; утвердим её сегодня, чтобы завтра начать печать?
 - PL: Ma Pan rację, w pierwszej wersji było stare logo. Nowa jest w załączniku; czy możemy ją dziś zatwierdzić, żeby jutro ruszył druk?
 
 **Instead of.** Yes, but the old logo was only there because nobody told us.
 
-**Where the sources differ.** STYLE.md decides by use: a checkable fact may be confirmed; where money, damage or liability is in dispute, no statement of fault in writing.
+**Where the sources differ.** Thank You for Arguing advises admitting that you were wrong when it frees you for the larger goal. Our style is narrower: a checkable fact may be confirmed; where money, damage or liability is in dispute, no statement of fault in writing.
 
 **Sources.** Thank You for Arguing (4th ed.). Evidence: assertion 1.
 
@@ -3741,10 +3961,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: We haven't given the new order form a fair try, I have to admit. If I may, there is one thing that makes it hard: it can't be saved halfway, and our people get called away every ten minutes.
-- RU: Честно говоря, новой форме заказа мы пока уделили мало внимания. Если позволите, назову одну вещь, которая мешает: её нельзя сохранить на полпути, а наших сотрудников отвлекают каждые десять минут.
-- PL: Przyznaję, że nowy formularz zamówień dostał od nas za mało uwagi. Jeśli można, jedna rzecz naprawdę to utrudnia: nie da się go zapisać w połowie, a nasz zespół co dziesięć minut jest odrywany od pracy.
+- RU: Честно говоря, новой форме заказа мы пока уделили мало внимания. Если позволите, назову одно неудобство: недозаполненную форму нельзя сохранить, а наших сотрудников отвлекают каждые десять минут.
+- PL: Przyznaję, że nowy formularz zamówień dostał od nas za mało uwagi. Jeśli można, jedna rzecz naprawdę utrudnia pracę z nim: nie da się go zapisać w trakcie wypełniania, a nasz zespół co dziesięć minut coś odrywa od pracy.
 
 **Instead of.** Nobody uses your form, because it is badly designed.
+
+See also T07.020. Cases: E0153.
 
 **Sources.** Crucial Conversations. Evidence: anecdote 1.
 
@@ -3798,6 +4020,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** You still owe us the documentation, and the client is getting impatient.
 
+Cases: E0164.
+
 **Sources.** Crucial Conversations. Evidence: anecdote 1.
 
 > They were told they could go home, and I’m afraid canceling the discharge could sully an otherwise wonderful clinical outcome.
@@ -3827,6 +4051,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 - PL: We wrześniu chcemy wrócić do Państwa, jak co roku. Jak możemy skorygować rachunek za drugi pokój?
 
 **Instead of.** We will never come back if this isn't fixed.
+
+Cases: E1059, E0987.
 
 **Sources.** Setting the Table (4). Evidence: first-hand 3, assertion 1. Also called: hospitalitarians, being on the guests' side, nice gets nice, regulars as apostles.
 
@@ -3862,6 +4088,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** I'd like to introduce a new calendar tool with many useful functions.
 
+See also T05.138, T05.139. Cases: E0384, E1607.
+
 **Sources.** Think Fast, Talk Smart (podcast) (2); Words That Work; Thank You for Arguing (4th ed.); Exactly What to Say (YouTube). Evidence: assertion 4, first-hand 1. Also called: the wrong ending, status quo, six Ps: perspective, problem, pain, possibilities, pleasure, plan, reverse engineering / 'why should I care'.
 
 > the order in which you present information determines context, and it can be as important as the substance of the information itself
@@ -3886,9 +4114,11 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: One fact decides this for me: the old supplier was late 9 times out of 20, the new one not once. Can we switch from 1 October?
 - RU: Решающий факт здесь один: старый поставщик опоздал 9 раз из 20, новый - ни разу. Можем перейти к новому с 1 октября?
-- PL: Decyduje tu jeden fakt: stary dostawca spóźnił się 9 razy na 20, nowy ani razu. Czy możemy przejść do nowego od 1 października?
+- PL: Decyduje tu jeden fakt: stary dostawca spóźnił się 9 razy na 20, nowy ani razu. Czy od 1 października możemy przejść na nowego?
 
 **Instead of.** There are many reasons for this. Firstly... Ninthly...
+
+See also T07.007, T09.024. Cases: E0985, E1348.
 
 **Sources.** Pre-Suasion (3); Words That Work; On Writing Well (30th anniversary ed.). Evidence: assertion 2, research 2, anecdote 1. Also called: channeled attention.
 
@@ -3920,6 +4150,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** We guarantee top quality and an individual approach.
 
+See also T13.094. Cases: E0658, E0659, E0370, E0862, E0371, E1244.
+
 **Sources.** Thank You for Arguing (4th ed.) (2); HBR Guide to Better Business Writing; Пиши, сокращай 2025; Новые правила деловой переписки; Текст по полочкам. Evidence: assertion 5, anecdote 1. Also called: умею это, вот доказательства, Приводить доказательства, К абстракциям - примеры, the rhetorical example, argument by example.
 
 > Don’t just promise that you’ll make their lives easier. List the time-consuming tasks you’ll take off their hands.
@@ -3950,20 +4182,22 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Although I don't quite meet all requirements, I'm convinced I'm the ideal candidate.
 
-**Where the sources differ.** Words That Work reports that blurring a disliked figure keeps people from objecting; our rule is the opposite, so when an offer turns vague about a fee, ask for that figure. Yes! 50 Scientifically Proven Ways to Be Persuasive wants only minor weaknesses named for the effect; serious ones must be stated anyway.
+**Where the sources differ.** Words That Work advises blurring a detail people will dislike, because they can't object to a figure they don't see. Our rule is the opposite: when an offer turns vague about a fee, ask for that figure. Yes! 50 Scientifically Proven Ways to Be Persuasive says that naming a weakness works only with minor ones; our decision: serious ones must be stated anyway.
+
+Contradictions: R31 in RECONCILIATION.md. Cases: E1442, E0658, E0384, E0659, E0991, E0660.
 
 **Sources.** Pre-Suasion (3); Yes! 50 Scientifically Proven Ways to Be Persuasive (2); Текст по полочкам; Words That Work; Новые правила деловой переписки; Пиши, сокращай 2025. Evidence: research 5, assertion 3, first-hand 1. Also called: two-sided appeal, weakness before strength, transitional word, weakness-before-strength.
 
 > if there’s a small area in which your leverage is weak, your negotiating partner is likely to see you as more trustworthy if you mention it up front rather than having it be discovered later.
 > - Yes! 50 Scientifically Proven Ways to Be Persuasive, What’s the best way to turn a weakness into a strength?
 
-### T05.137 Unsure? Show one true case of people like them (core)
+### T05.137 Unsure? Show that people like them did it (core)
 
-**Rule.** When the reader hesitates or fears a risk, add one true fact: somebody in the same position has already done it, with the result. Choose the case closest to the reader, not the most impressive one.
+**Rule.** When the reader hesitates or fears a risk, add one true fact about people like him: most others in the same position already do it, or somebody comparable has done it, with the result. Choose the group or case closest to the reader, not the most impressive one.
 
-**Why.** People who are uncertain look to what similar people do, even though they deny it; under threat they want the safety of the group. In a hotel study "guests who stayed in this room" worked better than "guests of this hotel". To "everyone" the reader can always reply that he is not the others.
+**Why.** People who are uncertain look to what similar people do, even though they deny it; under threat they want the safety of the group. In a hotel study "guests who stayed in this room" worked better than "guests of this hotel". To a bare "everyone does it" the reader can always reply that he is not the others.
 
-**How.** One sentence near the ask: who did it, what makes the case comparable (same staircase, same boiler, same size of firm), what came of it, with the number if you have it. The neighbouring building comes before any big name. Drop "exclusive" and "be the first". Frame it as joining others.
+**How.** One sentence near the ask. If most have done it, say so: "Most owners on our staircase have already sent theirs." If you have a single case, say who did it or that it was you, what makes it comparable (same building, same fault, same size of firm) and what came of it. The neighbouring building comes before any big name. With a worried reader drop "exclusive" and "be one of the few". Frame it as joining others.
 
 **Limits.** It must be true and really comparable. It fails as pressure to conform, doesn't work on people who want to stand out, and can make bad behaviour look acceptable. Never create the fear yourself so that the line works better.
 
@@ -3978,9 +4212,11 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: The building at no. 14, also 30 flats from the seventies, put the panels on two years ago. Shall I ask their board to show us the bills?
 - RU: В доме № 14, тоже на 30 квартир и тоже семидесятых годов, панели поставили два года назад. Попросить их правление показать нам счета?
-- PL: Blok pod numerem 14, też 30 mieszkań z lat siedemdziesiątych, założył panele dwa lata temu. Czy poprosić ich zarząd, żeby pokazał nam rachunki?
+- PL: W bloku pod numerem 14, też z lat siedemdziesiątych i też z 30 mieszkaniami, panele założono dwa lata temu. Czy poprosić ich zarząd, żeby pokazał nam rachunki?
 
 **Instead of.** The biggest airports in Europe rely on this solution.
+
+Cases: E1616, E1360, E1615, E1433, E1619, E0990.
 
 **Sources.** Pre-Suasion (2); Yes! 50 Scientifically Proven Ways to Be Persuasive (2); Thank You for Arguing (4th ed.) (2); Think Fast, Talk Smart (podcast). Evidence: research 5, assertion 2. Also called: social proof, comparable experience, appeal to popularity.
 
@@ -4012,6 +4248,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** As you may know, our telephone system was installed in 2009...
 
+See also T05.133. Cases: E0851.
+
 **Sources.** Пиши, сокращай 2025; HBR Guide to Better Business Writing; Thank You for Arguing (4th ed.). Evidence: assertion 3. Also called: Пирамидальное доказательство, Issue / Proposed Solution / Reason, enthymeme.
 
 > Получается, что в первом же абзаце автор предложил свое видение целиком. Если читателю интересно, он погрузится в текст. Если нет — общее представление у него уже есть.
@@ -4040,7 +4278,9 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** We are a dynamic company with many years of experience.
 
-**Where the sources differ.** Текст по полочкам puts merits in one line near the end; Setting the Table puts who we are and why we fit first. To a reader with a clear problem, start with the problem; to an institution choosing among candidates, start with who you are.
+**Where the sources differ.** Текст по полочкам starts with the problem and puts merits in one line near the end; Setting the Table, for a busy institution, puts who we are and why we fit first. Our reading: to a reader with a clear problem, start with the problem; to an institution choosing among candidates, start with who you are.
+
+See also T05.133. Cases: E1245, E1274, E0746.
 
 **Sources.** Thank You for Arguing (4th ed.) (2); Текст по полочкам; Setting the Table. Evidence: assertion 3, first-hand 1. Also called: payoff, doability, superiority.
 
@@ -4064,10 +4304,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: The yearly contract pays off from four visits a year. If you only need the autumn check, the single visit is cheaper for you.
-- RU: Годовой договор выгоден, если визитов четыре и больше. Если нужна только осенняя проверка, разовый визит обойдётся вам дешевле.
+- RU: Годовой договор выгоден, если визитов не меньше четырёх в год. Если нужна только осенняя проверка, разовый визит обойдётся вам дешевле.
 - PL: Umowa roczna opłaca się od czterech wizyt w roku. Jeśli potrzebują Państwo tylko jesiennego przeglądu, taniej wyjdzie pojedyncza wizyta.
 
 **Instead of.** Our yearly contract is the best solution for everyone.
+
+Cases: E1255.
 
 **Sources.** Exactly What to Say (YouTube); Текст по полочкам. Evidence: assertion 2.
 
@@ -4095,9 +4337,11 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: According to the chimney sweep's report of 3 March, the flue has a crack and the stove must stay off. When can the repair be done?
 - RU: По заключению трубочиста от 3 марта, в дымоходе трещина, и печью пользоваться нельзя. Когда можно сделать ремонт?
-- PL: Według protokołu kominiarza z 3 marca przewód jest pęknięty i pieca nie wolno używać. Kiedy może odbyć się naprawa?
+- PL: Według protokołu kominiarza z 3 marca przewód kominowy jest pęknięty i pieca nie wolno używać. Kiedy może odbyć się naprawa?
 
 **Instead of.** Our highly qualified team of experts will take care of everything.
+
+Cases: E1197, E1458, E1081.
 
 **Sources.** Pre-Suasion (2); Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: first-hand 1, assertion 1, research 1. Also called: principle of authority, authority, being an authority vs being in authority.
 
@@ -4122,7 +4366,7 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: I'm for opening in Wroclaw in September. Two things have to happen: the lease signed by 15 June (Ewa) and two people trained by the end of August (me).
-- RU: Поддерживаю открытие во Вроцлаве в сентябре. Для этого нужно два условия: договор аренды подписан до 15 июня (Эва), два человека обучены до конца августа (это беру на себя).
+- RU: Поддерживаю открытие во Вроцлаве в сентябре. Для этого нужны две вещи: договор аренды подписан до 15 июня (Эва), два человека обучены до конца августа (это беру на себя).
 - PL: Jestem za otwarciem we Wrocławiu we wrześniu. Potrzebne są do tego dwie rzeczy: umowa najmu podpisana do 15 czerwca (Ewa) i dwie osoby przeszkolone do końca sierpnia (biorę to na siebie).
 
 **Instead of.** I'm not really sure this is going to work, but well, we can try.
@@ -4155,7 +4399,7 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** I guess we should probably be able to make it by June.
 
-**Where the sources differ.** The Next Conversation says it hardly matters what follows "I'm confident"; Magic Words warns that certainty about something known to be uncertain backfires. What decides is whether you can prove the point.
+**Where the sources differ.** The Next Conversation says it hardly matters what follows "I'm confident"; Magic Words warns that certainty about something known to be uncertain backfires. Our decision: what counts is whether you can prove the point.
 
 **Sources.** Magic Words; The Next Conversation. Evidence: research 1, assertion 1. Also called: definites, I'm confident.
 
@@ -4183,6 +4427,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** This tool will completely transform the way we work.
 
+Cases: E1334.
+
 **Sources.** Thank You for Arguing (4th ed.). Evidence: assertion 1. Also called: litotes.
 
 > It makes you sound reasonable by denying an extreme. You could call it the anti-hyperbole.
@@ -4206,10 +4452,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: I propose that we close on Mondays from June. Monday brings 4% of the week's sales and costs a full day of wages; could we decide it on Thursday?
-- RU: Предлагаю с июня не работать по понедельникам. Понедельник даёт 4% недельной выручки, а стоит полного дня зарплат. Сможем решить это в четверг?
-- PL: Proponuję, żebyśmy od czerwca w poniedziałki nie otwierali. Poniedziałek daje 4% tygodniowego obrotu, a kosztuje pełny dzień pensji - czy możemy o tym zdecydować w czwartek?
+- RU: Предлагаю с июня не работать по понедельникам. Понедельник даёт 4% недельной выручки, а зарплату мы платим за полный день. Сможем решить это в четверг?
+- PL: Proponuję, żeby od czerwca w poniedziałki było zamknięte. Poniedziałek daje 4% tygodniowego obrotu, a pensje płacimy za pełny dzień. Czy możemy o tym zdecydować w czwartek?
 
 **Instead of.** Just a thought, probably silly, but maybe we could close on Mondays or something.
+
+Cases: E1217.
 
 **Sources.** Talking from 9 to 5. Evidence: first-hand 1.
 
@@ -4234,10 +4482,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: Imagine Mrs Maj from the second floor coming home with her shopping trolley and rolling it straight to the lift. That is what the ramp would change.
-- RU: Представьте: пани Май со второго этажа возвращается с сумкой на колесиках и закатывает ее прямо к лифту. Вот что изменит пандус.
-- PL: Proszę sobie wyobrazić, że pani Maj z drugiego piętra wraca z wózkiem na zakupy i wjeżdża nim prosto do windy. Tyle zmieni podjazd.
+- RU: Представьте: пани Май со второго этажа возвращается с сумкой на колёсиках и закатывает её прямо к лифту. Вот что изменит пандус.
+- PL: Proszę sobie wyobrazić, że pani Maj z drugiego piętra wraca z wózkiem na zakupy i wprowadza go prosto do windy. Właśnie to zmieni podjazd.
 
 **Instead of.** The ramp will significantly improve the accessibility and functionality of the building.
+
+Cases: E1351.
 
 **Sources.** Words That Work (3); Exactly What to Say. Evidence: first-hand 2, assertion 1, anecdote 1. Also called: Just Imagine, Visualize.
 
@@ -4267,6 +4517,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** We will be improving the yard.
 
+Cases: E0142.
+
 **Sources.** Пиши, сокращай 2025. Evidence: assertion 1. Also called: Проблема схлопывания вариантов.
 
 > Как только появилась интерпретация, мы схлопнули всё это пространство вариантов до чего-то конкретного. И теперь у читателя может появиться много вопросов
@@ -4289,7 +4541,7 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: Could you send me the electrician's signed test report by Friday? Then I can file it with the flat's papers.
 - RU: Сможете до пятницы прислать подписанный электриком протокол проверки? Тогда он останется в документах на квартиру.
-- PL: Czy mogę prosić do piątku o protokół z pomiarów podpisany przez elektryka? Dołączę go do dokumentów mieszkania.
+- PL: Czy do piątku mogę prosić o protokół z pomiarów podpisany przez elektryka? Dołączę go do dokumentów mieszkania.
 
 **Instead of.** We guarantee that everything is absolutely fine.
 
@@ -4317,7 +4569,9 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: This is more than a shed for tools: it's a way for 200 households to stop buying things they use once a year. We'd start with 40 tools and one key.
 - RU: Это не просто сарай для инструментов: так 200 семей смогут не покупать вещи, которые нужны раз в год. Начать можно с 40 инструментов и одного ключа.
-- PL: To coś więcej niż szopa na narzędzia: dzięki niej 200 rodzin nie musi kupować rzeczy używanych raz w roku. Na start wystarczy 40 narzędzi i jeden klucz.
+- PL: To coś więcej niż szopa na narzędzia: dzięki niej 200 rodzin nie będzie musiało kupować rzeczy używanych raz w roku. Na start wystarczy 40 narzędzi i jeden klucz.
+
+Cases: E0448.
 
 **Sources.** Magic Words. Evidence: research 1.
 
@@ -4344,6 +4598,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 - EN: These errors are a recurring leak rather than a fire: we wipe the floor every month. I suggest two days in June to find the pipe, meaning the import script.
 - RU: Эти ошибки - не пожар, а протечка: каждый месяц мы вытираем пол. Предлагаю в июне потратить два дня и найти саму трубу, то есть проверить скрипт импорта.
 - PL: Te błędy to nie pożar, tylko przeciek: co miesiąc wycieramy podłogę. Proponuję w czerwcu dwa dni na znalezienie rury, czyli sprawdzenie skryptu importu.
+
+Cases: E0979.
 
 **Sources.** Pre-Suasion. Evidence: research 1. Also called: metaphoric persuasion.
 
@@ -4379,6 +4635,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** I don't see how anyone could be against this.
 
+See also T10.039, T05.155. Cases: E1326, E0277, E1328, E1327, E1329.
+
 **Sources.** Getting Past No (2); Thank You for Arguing (4th ed.) (2); The Black Swan Group (YouTube). Evidence: first-hand 3, assertion 1, anecdote 1. Also called: accusation audit, Prolepsis, Refutation in advance, Preempt their point.
 
 > if I were them what would I be thinking about me and then what is what are the common pushbacks objections hesitations reluctances
@@ -4409,6 +4667,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** We've been waiting for six weeks now, you really need to decide.
 
+See also T08.067, T05.106. Cases: E1293, E0297.
+
 **Sources.** Getting Past No; Thank You for Arguing (4th ed.). Evidence: anecdote 1, first-hand 1. Also called: build a golden bridge, persuasion gap.
 
 > Instead of pushing the other side toward an agreement, you need to do the opposite. You need to *draw* them in the direction you want them to move.
@@ -4434,6 +4694,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 - PL: Czy możemy spróbować przez miesiąc, dwie osoby i tylko w piątki? Jeśli się nie sprawdzi, od 1 lipca wracamy do obecnego grafiku.
 
 **Instead of.** You need to decide now whether you want this or not.
+
+Cases: E1321, E0935.
 
 **Sources.** Getting Past No; The Power of a Positive No. Evidence: assertion 1, anecdote 1. Also called: experimental agreement.
 
@@ -4485,6 +4747,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 - RU: Если спросит ваша бухгалтерия: отсрочка вам ничего не стоит, потому что мы удваиваем заказ и первую половину оплачиваем вперёд.
 - PL: Gdyby zapytała Państwa księgowość: dłuższy termin nic Państwa nie kosztuje, bo podwajamy zamówienie, a pierwszą połowę płacimy z góry.
 
+See also T05.151, T08.066, T10.058. Cases: E0303.
+
 **Sources.** Getting to Yes. Evidence: assertion 1.
 
 > Write out a sentence or two illustrating what the other side’s most powerful critic might say about the decision you are thinking of asking for.
@@ -4513,6 +4777,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** I don't understand how you can still say no after everything I've sent you.
 
+See also T09.111.
+
 **Sources.** Difficult Conversations. Evidence: assertion 1.
 
 > One thing it may help to ask before giving up is what they would have to learn to persuade them to change or reconsider their view.
@@ -4536,10 +4802,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: It's entirely your decision. I'd only like to explain why I'm asking, and to hear which arrangement with the van would work for you.
-- RU: Решать, конечно, вам. Мне хотелось бы только объяснить, почему я об этом прошу, и услышать, какой вариант с фургоном подошел бы вам.
+- RU: Решать, конечно, вам. Мне хотелось бы только объяснить, почему я об этом прошу, и услышать, какой вариант с фургоном подошёл бы вам.
 - PL: Decyzja należy wyłącznie do Pana. Chcę tylko wyjaśnić, skąd moja prośba, i usłyszeć, jakie rozwiązanie z samochodem byłoby dla Pana dobre.
 
 **Instead of.** You haven't even listened to my reasons, so here they are again.
+
+Cases: E0143, E0781.
 
 **Sources.** Living Nonviolent Communication. Evidence: first-hand 1.
 
@@ -4565,9 +4833,11 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: Thank you for the voucher idea. I'd still like the refund of 240 for the second night. What can you do about that?
 - RU: Спасибо за идею с ваучером. И всё же прошу вернуть 240 за вторую ночь. Что здесь можно сделать?
-- PL: Dziękuję za propozycję vouchera. Nadal zależy mi na zwrocie 240 zł za drugą noc. Co możemy z tym zrobić?
+- PL: Dziękuję za propozycję vouchera. Nadal zależy mi na zwrocie 240 zł za drugą noc. Co mogą Państwo w tej sprawie zrobić?
 
 **Instead of.** You don't understand how important this is to me!
+
+See also T08.087. Cases: E1218, E0478, E1139, E0965.
 
 **Sources.** Never Split the Difference; Talking from 9 to 5. Evidence: anecdote 2. Also called: pleasant persistence.
 
@@ -4623,6 +4893,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Great, so we have a deal! Thursday it is.
 
+See also T09.112. Cases: E0491, E0428, E0471, E0425.
+
 **Sources.** Crucial Conversations (2); Living Nonviolent Communication (2); Never Split the Difference (2). Evidence: first-hand 3, anecdote 2, assertion 1. Also called: you're right, label, mirroring.
 
 > But other people, when they hear a request as a demand, respond quite differently. They’ll say, “OK,” but then they don’t do it.
@@ -4677,6 +4949,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Oh come on, it's only five minutes, do it for me!
 
+Cases: E0781, E0620, E0719, E0934.
+
 **Sources.** Деловая переписка (Telegram). Evidence: assertion 1. Also called: Не уговаривать.
 
 > У коллеги есть право не брать задачу в работу, если он уже загружен чем-то более важным.
@@ -4706,10 +4980,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: The weekly report made sense when we had no shared system; since March the same figures are live in the dashboard. Could we drop the report from June?
-- RU: Еженедельный отчет был нужен, пока не было общей системы, а с марта те же цифры видны в ней в реальном времени. Можем с июня от отчета отказаться?
+- RU: Еженедельный отчёт был нужен, пока не было общей системы, а с марта те же цифры видны в ней в реальном времени. Можем с июня от отчёта отказаться?
 - PL: Raport tygodniowy miał sens, kiedy nie było wspólnego systemu, a od marca te same liczby widać w nim na bieżąco. Czy od czerwca możemy z raportu zrezygnować?
 
 **Instead of.** The weekly report was a bad idea from the start.
+
+See also T09.078, T07.065. Cases: E0300, E0301, E1445.
 
 **Sources.** Yes! 50 Scientifically Proven Ways to Be Persuasive; Getting Past No. Evidence: assertion 2. Also called: pre-suasion, Show how circumstances have changed.
 
@@ -4739,7 +5015,9 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Please note that, with effect from 1 June, the fee will be 45 euros.
 
-**Where the sources differ.** Words That Work and Business Writing with Heart put the reason first; Difficult Conversations (T10.036), The Next Conversation (T10.036) and The Power of a Positive No (T10.036) (entry T10.036) put the news first. A change that asks for cooperation needs the reason in front; a decision about one person needs the news in front. Either way the reason takes only a line or two.
+**Where the sources differ.** Words That Work and Business Writing with Heart put the reason first; Difficult Conversations, The Next Conversation and The Power of a Positive No (T10.036) put the news first. Our reading: a change that asks for cooperation needs the reason in front, a decision about one person needs the news in front. Either way we keep the reason to a line or two.
+
+Contradictions: R17 in RECONCILIATION.md. Cases: E1577, E0061, E0372.
 
 **Sources.** Business Writing with Heart; Words That Work. Evidence: first-hand 2. Also called: ordering, recognize bad news.
 
@@ -4770,6 +5048,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 - PL: Żeby nikt więcej nie czekał dwa miesiące na przelew: wystarczy wpisać na fakturze numer projektu, a trafi ona od razu do płatności.
 
 **Instead of.** Please familiarise yourself with the general rules for submitting invoices.
+
+Cases: E1255, E0849, E0820, E1254, E0848.
 
 **Sources.** Пиши, сокращай 2025 (2); Текст по полочкам. Evidence: assertion 2, anecdote 1. Also called: Мы делаем X, чтобы важные нам люди делали Y.
 
@@ -4827,6 +5107,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** From July we are making our support hours even more focused.
 
+Cases: E1384, E1401.
+
 **Sources.** Words That Work (5). Evidence: research 3, first-hand 1, assertion 1. Also called: efficiency vs conservation.
 
 > tells listeners that things are going to get better, while “sustainability” receives a more mixed reaction because it only suggests maintaining the status quo
@@ -4853,11 +5135,13 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: It's one small step: the shift plan moves from paper to the shared calendar. The shifts themselves and the way we swap them stay as they are.
 - RU: Это один небольшой шаг: график смен переезжает с бумаги в общий календарь. Сами смены и порядок обмена остаются прежними.
-- PL: To jeden mały krok: grafik przechodzi z papieru do wspólnego kalendarza. Same zmiany i sposób zamiany zostają bez zmian.
+- PL: To jeden mały krok: grafik przechodzi z papieru do wspólnego kalendarza. Same dyżury i zasady zamieniania się nimi pozostają takie jak dotąd.
 
 **Instead of.** We are going to revolutionise the way this company works.
 
 **Where the sources differ.** Thank You for Arguing advises to pretend that a change is only a revision. Yes! 50 Scientifically Proven Ways to Be Persuasive ties the change to what the reader truly values. The second is ours; the first only when the plan really stays.
+
+Cases: E1356, E1405.
 
 **Sources.** Thank You for Arguing (4th ed.); Yes! 50 Scientifically Proven Ways to Be Persuasive; Words That Work. Evidence: assertion 1, research 1, anecdote 1. Also called: commitment and consistency.
 
@@ -4887,6 +5171,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** With regard to the deposit, the provisions of §9 apply accordingly.
 
+See also T02.028. Cases: E1607, E1113, E1110, E0869, E0662.
+
 **Sources.** Новые правила деловой переписки; Пиши, сокращай 2025; Think Fast, Talk Smart (podcast); Слово живое и мертвое. Evidence: assertion 2, anecdote 1, first-hand 1. Also called: проверочная фраза «это значит», leader as translator.
 
 > Еще можно использовать проверочную фразу «это значит». Она помогает перевести преимущества предприятия на язык читателей.
@@ -4908,8 +5194,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: In your place I would first want to know whether the rent changes. It does not: your contract and your deposit pass to the new owner as they are.
-- RU: На вашем месте первым был бы вопрос: изменится ли аренда? Не изменится: договор и залог переходят к новому собственнику без изменений.
-- PL: Na Państwa miejscu pierwsze pytanie brzmiałoby: czy zmieni się czynsz? Nie zmieni się: umowa i kaucja przechodzą na nowego właściciela w tym samym kształcie.
+- RU: Наверное, первый вопрос, который здесь возникает: изменится ли аренда? Не изменится: договор и залог переходят к новому собственнику без изменений.
+- PL: Pierwsze pytanie, jakie się tu nasuwa: czy zmieni się czynsz? Nie zmieni się: umowa i kaucja przechodzą na nowego właściciela na tych samych warunkach.
 
 **Instead of.** If you have any questions, please do not hesitate to contact us.
 
@@ -4941,6 +5227,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** August is not possible. The decision is final.
 
+Cases: E1018, E1079.
+
 **Sources.** Think Fast, Talk Smart (podcast). Evidence: first-hand 1.
 
 > I'm a real person who's struggling saying I don't know what the best answer is and this is why I'm doing what I'm doing
@@ -4969,7 +5257,7 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** I would like to introduce a completely new cleaning concept.
 
-**Where the sources differ.** Words That Work advises to hide that an idea comes from the past, because old ideas are dismissed unweighed; Words That Work builds on what is already trusted. Our style takes the fresh wording and stays open about the origin.
+**Where the sources differ.** Words That Work gives two pieces of advice: build openly on what people already trust, and don't say that a reused idea comes from the past, because an old idea is dismissed before it is weighed. Our style takes the fresh wording and stays open about the origin.
 
 **Sources.** Words That Work (2). Evidence: assertion 2. Also called: re words.
 
@@ -5000,10 +5288,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: On 12 May we show the new flat to two investors. For that I need one A4 page with the plan, the price and three photos, as a PDF by 9 May, because it goes to print on the 10th. Photos are attached; for prices ask Ola.
-- RU: 12 мая мы показываем новую квартиру двум инвесторам. Для этого нужна одна страница A4: план, цена и три фото, в PDF до 9 мая, потому что 10-го она идет в печать. Фото во вложении, по ценам можно спросить Олю.
-- PL: 12 maja pokazujemy nowe mieszkanie dwóm inwestorom. Potrzebna jest na to jedna strona A4: plan, cena i trzy zdjęcia, w PDF do 9 maja, bo 10 maja idzie do druku. Zdjęcia są w załączniku, o ceny można pytać Olę.
+- RU: 12 мая мы показываем новую квартиру двум инвесторам. Для этого до 9 мая нужна одна страница A4 в PDF: план, цена и три фото, потому что 10-го она идёт в печать. Фото во вложении, о ценах можно спросить Олю.
+- PL: 12 maja pokazujemy nowe mieszkanie dwóm inwestorom. Do 9 maja potrzebna jest na to jedna strona A4 w PDF: plan, cena i trzy zdjęcia, bo 10 maja idzie do druku. Zdjęcia są w załączniku, o ceny proszę pytać Olę.
 
 **Instead of.** Need something about the flat for Thursday, ASAP.
+
+Cases: E1547, E0607, E0762.
 
 **Sources.** Максим Ильяхов (YouTube): Деловая переписка (2); Деловая переписка (Telegram); Текст по полочкам; Текст по полочкам; Пиши, сокращай 2025 (pictures). Evidence: assertion 4, first-hand 1. Also called: Петля занятых, письмо с задачей, контекст задачи.
 
@@ -5028,10 +5318,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: Marta puts these figures on one slide for the board on Thursday, so she needs totals per region by Wednesday noon. Could you send them straight to her?
-- RU: Эти цифры Марта покажет совету в четверг на одном слайде, поэтому ей нужны итоги по регионам до полудня среды. Сможете отправить их сразу ей?
-- PL: Te liczby Marta pokaże zarządowi w czwartek na jednym slajdzie, więc do środy w południe potrzebuje sum dla regionów. Czy może Pan wysłać je od razu do niej?
+- RU: Эти цифры Марта покажет правлению в четверг на одном слайде, поэтому итоги по регионам нужны ей в среду до полудня. Сможете отправить их сразу ей?
+- PL: Te liczby Marta pokaże zarządowi w czwartek na jednym slajdzie, więc do środy do południa potrzebuje sum dla regionów. Czy może Pan wysłać je od razu do niej?
 
 **Instead of.** Please prepare the sales figures by Wednesday.
+
+See also T06.001. Cases: E1170, E1231, E1547, E1591, E0728, E0752.
 
 **Sources.** Текст по полочкам; Talking from 9 to 5. Evidence: assertion 1, research 1. Also called: введение в задачу.
 
@@ -5058,10 +5350,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: I'd like shorter client mails. By this I mean: up to ten lines, the date on top, one question at the end. What wouldn't work: leaving out the price or the greeting.
-- RU: Хотелось бы, чтобы письма клиентам были короче. То есть: до десяти строк, дата вверху, один вопрос в конце. Что не подойдет: письмо без цены или без приветствия.
+- RU: Хотелось бы, чтобы письма клиентам были короче. То есть: до десяти строк, дата вверху, один вопрос в конце. Что не подойдёт: письмо без цены или без приветствия.
 - PL: Zależy mi na krótszych mailach do klientów. To znaczy: do dziesięciu wierszy, data na górze, jedno pytanie na końcu. Co się nie sprawdzi: mail bez ceny albo bez powitania.
 
 **Instead of.** Please make it more creative.
+
+Cases: E0832, E0178, E0831, E0139.
 
 **Sources.** Максим Ильяхов (YouTube): Деловая переписка (2); Пиши, сокращай 2025 (2); Crucial Accountability (3rd ed.); Crucial Conversations. Evidence: anecdote 2, first-hand 2, assertion 2. Also called: Boundary conditions, Contrasting, результат, формат, Просто приведи пример.
 
@@ -5091,6 +5385,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Now enter the previously prepared activation code.
 
+Cases: E1229, E1427.
+
 **Sources.** Пиши, сокращай 2025; Writing for Busy Readers. Evidence: assertion 1, research 1. Also called: Хронология.
 
 > readers may also be deterred if they don’t understand the steps required—*how to do it*.
@@ -5117,6 +5413,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Information on the annual inspection of gas installations in accordance with the regulations.
 
+Cases: E1414.
+
 **Sources.** Writing for Busy Readers (2); Smart Brevity; Writing for Busy Readers; HBR Guide; Crucial Accountability; Business Writing with Heart (pictures). Evidence: research 2, first-hand 1. Also called: design for navigability.
 
 > Even if they then stop reading, they will have grasped this key information.
@@ -5142,6 +5440,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 - EN: There's a new task for you, and it's an unusual one: an exhibition for 200 guests in October. Could we go through it together for 20 minutes tomorrow at 9?
 - RU: Есть для вас новая и непривычная задача: выставка на 200 гостей в октябре. Сможем завтра в 9:00 разобрать её вместе за 20 минут?
 - PL: Mam dla Pani nowe i nietypowe zadanie: wystawę na 200 gości w październiku. Czy możemy jutro o 9:00 przejść przez nie razem, w 20 minut?
+
+Cases: E0396.
 
 **Sources.** Деловая переписка (Telegram). Evidence: assertion 1. Also called: Постановка задачи.
 
@@ -5171,6 +5471,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Did you understand everything? Please repeat it.
 
+Cases: E0547.
+
 **Sources.** Nonviolent Communication (3rd ed.). Evidence: first-hand 1. Also called: Asking for a reflection.
 
 > We make clear that we’re not testing their listening skills, but checking out whether we’ve expressed ourselves clearly.
@@ -5192,8 +5494,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: The choice of venue is yours, and three things are fixed: up to 3,000, room for 60, reachable by train. Within that, I'll go with whatever you decide.
-- RU: Площадку выбираете вы, а заданы три условия: до 3000, места на 60 человек, рядом железная дорога. В этих рамках любое ваше решение окончательное.
-- PL: Wybór miejsca należy do Pani, a stałe są trzy rzeczy: do 3000, miejsce dla 60 osób, dojazd pociągiem. W tych granicach każda Pani decyzja jest ostateczna.
+- RU: Площадку выбираете вы, а заданы три условия: бюджет до 3000, места на 60 человек, можно доехать на поезде. В этих рамках любое ваше решение окончательное.
+- PL: Wybór miejsca należy do Pani, a z góry ustalone są trzy rzeczy: budżet do 3000 zł, miejsce dla 60 osób, dojazd pociągiem. W tych granicach każda Pani decyzja jest ostateczna.
 
 **Instead of.** Choose whatever you like, and then show me so I can check.
 
@@ -5225,6 +5527,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Last time Mark forgot the customs form, so please pay attention this time.
 
+Cases: E1179, E0792.
+
 **Sources.** Yes! 50 Scientifically Proven Ways to Be Persuasive; Talking from 9 to 5. Evidence: research 2.
 
 > specific individuals don’t have to be singled out by management for their previous poor decision-making; these error-based experiences can be completely anonymous.
@@ -5255,6 +5559,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Where the sources differ.** The Sense of Style uses a safety label in capitals and commands as its model. Our style keeps the concreteness, not the commands.
 
+Cases: E1014, E1017, E1098.
+
 **Sources.** The Sense of Style. Evidence: anecdote 1.
 
 > People can read it and not get the feeling that anything terrible will happen.
@@ -5281,6 +5587,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** I'm going to call the client at 3.
 
+Cases: E1207.
+
 **Sources.** Talking from 9 to 5. Evidence: anecdote 1.
 
 > He expected Darrell to wait there, so when he returned with the truck, they would immediately start to load it.
@@ -5304,10 +5612,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: In the last three months I asked about each report the day before it was due. From June I'm counting on them by the 5th without a reminder, and on a word from you by the 2nd if that's at risk - does that work for you?
-- RU: Последние три месяца я напоминаю о каждом отчёте накануне срока. С июня рассчитываю получать их 5-го числа без напоминаний, а если срок под угрозой, узнавать об этом до 2-го - вам так подойдёт?
-- PL: Przez ostatnie trzy miesiące pytam o każdy raport dzień przed terminem. Od czerwca liczę na nie piątego dnia miesiąca bez przypomnienia, a jeśli termin będzie zagrożony, na wiadomość do drugiego - czy to Pani odpowiada?
+- RU: Последние три месяца я напоминаю о каждом отчёте накануне срока. С июня рассчитываю получать их до 5-го числа без напоминаний, а если срок под угрозой, узнавать об этом до 2-го - вам так подойдёт?
+- PL: Od trzech miesięcy pytam o każdy raport dzień przed terminem. Od czerwca liczę na nie do piątego dnia miesiąca bez przypomnienia, a jeśli termin będzie zagrożony, na wiadomość do drugiego - czy to Pani odpowiada?
 
 **Instead of.** I'm tired of having to chase you every single time.
+
+Cases: E1534.
 
 **Sources.** Crucial Conversations. Evidence: assertion 1. Also called: Talk your expectations out, do not act them out.
 
@@ -5333,9 +5643,11 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: In this building the main valve is behind the mailboxes, not in the cellar. Please close it before any work on the pipes.
 - RU: В этом доме главный вентиль находится за почтовыми ящиками, а не в подвале. Пожалуйста, перекрывайте его перед любыми работами с трубами.
-- PL: W tym budynku główny zawór jest za skrzynkami pocztowymi, a nie w piwnicy. Proszę go zakręcić przed każdą pracą przy rurach.
+- PL: W tym budynku główny zawór jest za skrzynkami pocztowymi, a nie w piwnicy. Proszę go zakręcić przed rozpoczęciem jakichkolwiek prac przy rurach.
 
 **Instead of.** As you surely know, the main valve has to be closed first.
+
+Cases: E1179.
 
 **Sources.** Talking from 9 to 5. Evidence: research 1. Also called: framing.
 
@@ -5360,6 +5672,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 - EN: One moment, please, I want to write this down exactly as you said it.
 - RU: Секунду, пожалуйста: хочу записать это точно вашими словами.
 - PL: Chwileczkę, chcę to zapisać dokładnie tak, jak Pani powiedziała.
+
+Cases: E0697, E0391, E0742, E0804.
 
 **Sources.** On Writing Well (30th anniversary ed.). Evidence: first-hand 1.
 
@@ -5393,6 +5707,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Dear all, could somebody please take care of this?
 
+See also T12.010. Cases: E0679, E0584, E0582, E0680.
+
 **Sources.** Новые правила деловой переписки (3); Business Writing with Heart; Деловая переписка (Telegram), pictures. Evidence: assertion 4, first-hand 1. Also called: diffusion of responsibility (перекладывание ответственности).
 
 > When a request goes to a group, everyone assumes that someone else will respond, volunteer, or contribute.
@@ -5423,6 +5739,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Dear all, what does everybody think?
 
+See also T05.191, T12.051. Cases: E1239.
+
 **Sources.** Деловая переписка (Telegram); Текст по полочкам; Максим Ильяхов (YouTube): Деловая переписка. Evidence: assertion 2, first-hand 1. Also called: an email to five is a meeting (письмо на пятерых - это планёрка), Планерка в почте.
 
 > Если у вас пятеро в получателях — это не письмо, а планёрка по почте.
@@ -5451,6 +5769,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Due to the heavy workload of the travel department, employees are urgently requested to...
 
+Cases: E1423, E0817, E0819.
+
 **Sources.** Пиши, сокращай 2025 (2); Writing for Busy Readers. Evidence: assertion 3. Also called: Why me?, Сценарий поиска информации.
 
 > Если в следующем месяце вы планируете премии или бонусы своим сотрудникам — самозанятым или на ГПХ, сообщите об этом в финансовую службу до пятницы.
@@ -5475,9 +5795,11 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: The flat is handed over on 30 June. Mr Nowak, yours: could you finish the sockets by the 25th? Ms Lis, a question for you: which day can you bring the keys?
 - RU: Квартиру сдаём 30 июня. Павел, ваша часть: сможете закончить розетки до 25-го? Ирина, вопрос к вам: в какой день вы сможете привезти ключи?
-- PL: Mieszkanie oddajemy 30 czerwca. Panie Pawle, do Pana: czy skończy Pan gniazdka do 25.? Pani Ireno, pytanie do Pani: którego dnia może Pani przywieźć klucze?
+- PL: Mieszkanie oddajemy 30 czerwca. Panie Pawle, do Pana: czy skończy Pan gniazdka do 25 czerwca? Pani Ireno, pytanie do Pani: którego dnia może Pani przywieźć klucze?
 
 **Instead of.** Hi all, we need sockets, keys, paint and someone should call the caretaker.
+
+See also T13.114. Cases: E0607, E1412, E0608, E1645, E0015.
 
 **Sources.** Writing for Busy Readers; Новые правила деловой переписки. Evidence: assertion 2. Also called: place related ideas together.
 
@@ -5492,7 +5814,7 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **How.** Write the option, the closing time and what happens next. With two options, run a vote. At a deadlock, state the decision as a fact.
 
-**Limits.** Announcing the decision is for a critical moment and for somebody with the authority to do it.
+**Limits.** Announcing the decision is for a critical moment and for somebody with the authority to do it. Our style doesn't count silence as agreement: 'no objection by noon' fits small matters you may decide yourself; for anything that becomes a standard ask for a vote or an active yes.
 
 **When.**
 - I asked twelve people when we should meet and got twelve answers.
@@ -5507,7 +5829,7 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** What do you all think, when and where should we meet?
 
-**Where the sources differ.** Our style asks for an active yes when something becomes a standard, because silence is not agreement. 'No objection by noon' fits small matters you may decide yourself; otherwise ask for a vote.
+See also T12.053, T05.188, T04.111. Contradictions: R26 in RECONCILIATION.md. Cases: E0638, E0639, E0640.
 
 **Sources.** Новые правила деловой переписки. Evidence: assertion 1. Also called: планёрка в почте.
 
@@ -5535,6 +5857,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Let's just see on Friday who is for and who is against.
 
+See also T12.071. Cases: E0195.
+
 **Sources.** Talking from 9 to 5 (2). Evidence: assertion 1, research 1. Also called: nemawashi.
 
 > It ensures that everyone’s opinion is taken into account, and it saves face for those whose opinions do not carry the day.
@@ -5561,6 +5885,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Let's vote on whose proposal we take.
 
+See also T09.120, T05.117. Cases: E0345.
+
 **Sources.** Getting to Yes. Evidence: anecdote 1. Also called: one-text procedure.
 
 > Simply prepare a draft and ask for criticism. Again, you can change the game simply by starting to play the new one.
@@ -5581,6 +5907,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 - I'm new here, and I need twenty department heads to fill in a survey.
 - Parents don't answer the class treasurer, but they always read what the teacher sends.
 - Our client doesn't know me, and my colleague has worked with them for eight years.
+
+Cases: E1430.
 
 **Sources.** Writing for Busy Readers. Evidence: research 1. Also called: messenger.
 
@@ -5616,6 +5944,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** We have a problem with the printer. What do we do?
 
+See also T07.053, T09.041. Cases: E1580, E0639, E0640, E0638, E1417, E0967.
+
 **Sources.** Текст по полочкам; Пиши, сокращай 2025 (pictures); Текст по полочкам; Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы»; Новые правила деловой переписки. Evidence: assertion 3, first-hand 1. Also called: приходить с решением.
 
 > чтобы ему ответить, достаточно сказать, давай первый вариант, я позвоню к ним обоим. Все.
@@ -5645,6 +5975,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 - PL: Rozumiem, po co potrzebny jest oryginał, ale urząd wydaje go w sześć tygodni, a termin mija 30 czerwca. Jak radzą Państwo to rozwiązać?
 
 **Instead of.** Your rule makes no sense, I need an exception.
+
+See also T04.035, T09.036. Cases: E1355, E0292, E0345, E1349, E1268, E0343.
 
 **Sources.** Getting Past No; Never Split the Difference; Thank You for Arguing (4th ed.); Getting to Yes; Words That Work. Evidence: assertion 3, anecdote 1, first-hand 1. Also called: ask for their advice, ask their advice.
 
@@ -5676,6 +6008,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** Your airline has ruined my trip, so I expect you to fix it immediately.
 
+Cases: E0464, E1397, E1477, E1495, E1560, E0849.
+
 **Sources.** Never Split the Difference; Words That Work; The Black Swan Group (YouTube). Evidence: anecdote 3. Also called: label, tactical empathy, label, request, tactical empathy.
 
 > An angry or insulted bureaucrat will stick strictly to procedure.
@@ -5699,10 +6033,12 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: The March payment was taken twice: 89 zł on the 4th and on the 5th, statement attached. Could you credit one of them to the April bill by Friday? Then no transfer is needed.
-- RU: Мартовский платеж списан дважды: 89 злотых 4-го и 5-го числа, выписка во вложении. Сможете до пятницы зачесть один из них в счет за апрель? Тогда и переводить ничего не придется.
+- RU: Мартовский платёж списан дважды: 89 злотых 4-го и 5-го числа, выписка во вложении. Сможете до пятницы зачесть один из них в счёт за апрель? Тогда и переводить ничего не придётся.
 - PL: Opłata za marzec zeszła dwa razy: po 89 zł 4 i 5 marca, wyciąg w załączniku. Czy do piątku mogą Państwo zaliczyć jedną z nich na poczet kwietnia? Wtedy przelew zwrotny nie będzie potrzebny.
 
 **Instead of.** Please clarify the matter and take the appropriate steps.
+
+Cases: E0748.
 
 **Sources.** The Power of a Positive No; Words That Work; Thank You for Arguing (4th ed.). Evidence: assertion 2, anecdote 1. Also called: hassle-free experience.
 
@@ -5728,11 +6064,13 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: Last year you found a way for the family with the twins within the rules, and I'd like to ask you to look at our case the same way: the form is complete, but it reached you one day late.
 - RU: В прошлом году вы нашли решение для семьи с двойняшками, не нарушив правил. Прошу вас так же посмотреть и на наш случай: анкета заполнена полностью, но пришла на день позже.
-- PL: W zeszłym roku znalazła Pani zgodne z zasadami rozwiązanie dla rodziny z bliźniakami. Czy mogę prosić, żeby tak samo spojrzała Pani na naszą sprawę: formularz jest kompletny, ale dotarł o dzień za późno?
+- PL: W zeszłym roku znalazła Pani zgodne z zasadami rozwiązanie dla rodziny z bliźniakami. Czy mogę prosić, żeby tak samo spojrzała Pani na naszą sprawę? Formularz jest kompletny, ale dotarł o dzień za późno.
 
 **Instead of.** You are such a wonderful and professional person, so I'm sure you can make one tiny exception!
 
 **Where the sources differ.** Thank You for Arguing thinks flattery works even when it is seen through; our style allows only praise that is true.
+
+See also T05.203.
 
 **Sources.** Setting the Table; Thank You for Arguing (4th ed.). Evidence: anecdote 1, assertion 1. Also called: the invisible sign: 'make me feel important'.
 
@@ -5762,6 +6100,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Instead of.** I'm very sorry to take up your time, I just wanted to mention, in case it might perhaps be relevant...
 
+Cases: E0770, E0848, E0825.
+
 **Sources.** Writing for Busy Readers; Think Fast, Talk Smart (podcast). Evidence: research 2. Also called: defensive writing.
 
 > lower status people writing up wrote longer more indirect messages whereas higher status people communicating down were shorter and more direct
@@ -5787,6 +6127,8 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 - PL: Zależy Panu, żeby sklep ruszył przed świętami, mnie również. Żeby to się bezpiecznie udało, proponuję uruchomić płatności 1 grudnia, a program lojalnościowy zostawić na styczeń.
 
 **Instead of.** No, that's the wrong approach.
+
+See also T04.106, T09.116. Cases: E1176.
 
 **Sources.** Dr. Grace Lee (YouTube). Evidence: assertion 1. Also called: thoughtful dissent.
 
@@ -5837,8 +6179,10 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 
 **Say.**
 - EN: As head of the department, you are the person who can set our priorities, and we rely on you here. Could you decide by Thursday which of the two projects comes first?
-- RU: Вы руководите отделом, расставить приоритеты можете именно вы, и здесь мы рассчитываем на вас. Сможете до четверга решить, какой из двух проектов идет первым?
-- PL: Jako szefowa działu to Pani ustala priorytety i w tej sprawie na Pani polegamy. Czy do czwartku może Pani zdecydować, który z dwóch projektów idzie pierwszy?
+- RU: Вы руководите отделом, расставить приоритеты можете именно вы, и здесь мы рассчитываем на вас. Сможете до четверга решить, какой из двух проектов идёт первым?
+- PL: Kieruje Pani działem i to Pani ustala priorytety, dlatego w tej sprawie na Panią liczymy. Czy do czwartku może Pani zdecydować, który z dwóch projektów idzie pierwszy?
+
+See also T05.199.
 
 **Sources.** Talking from 9 to 5. Evidence: research 1. Also called: getting the lower hand.
 
@@ -5862,9 +6206,11 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: Would you agree that children should be able to cross Long Street safely on their way to school? Then would you recommend a crossing by the gate for this year's plan?
 - RU: Согласны ли вы, что дети должны безопасно переходить Длинную улицу по дороге в школу? Если да, порекомендуете ли вы включить переход у ворот в план этого года?
-- PL: Czy zgadza się Pan/Pani, że dzieci powinny bezpiecznie przechodzić przez ulicę Długą w drodze do szkoły? Jeśli tak, czy zarekomenduje Pan/Pani przejście przy bramie do tegorocznego planu?
+- PL: Czy zgadza się Pani, że dzieci powinny bezpiecznie przechodzić przez ulicę Długą w drodze do szkoły? Jeśli tak, czy zarekomenduje Pani przejście przy bramie do tegorocznego planu?
 
 **Instead of.** Your office has ignored the safety of our children for years.
+
+Cases: E0927.
 
 **Sources.** The Power of a Positive No. Evidence: anecdote 1.
 
@@ -5888,7 +6234,7 @@ Part of the persuasion literature teaches steering: decoy options, hollow reason
 **Say.**
 - EN: I'm booking the stand and the van today, and I need your approval for the 1,200. While I'm attending to this, you might want to invite the two big clients yourself, ideally by Friday.
 - RU: Сегодня бронирую стенд и машину, от вас нужно согласование на 1200. А вы тем временем могли бы лично пригласить двух крупных клиентов, лучше всего до пятницы.
-- PL: Dziś rezerwuję stoisko i samochód, potrzebna jest mi Pana zgoda na 1200. W tym czasie mógłby Pan osobiście zaprosić dwóch dużych klientów, najlepiej do piątku.
+- PL: Dziś rezerwuję stoisko i samochód, potrzebuję Pana zgody na 1200 zł. W tym czasie mógłby Pan osobiście zaprosić dwóch dużych klientów, najlepiej do piątku.
 
 **Instead of.** Here is what you need to do before the fair:
 

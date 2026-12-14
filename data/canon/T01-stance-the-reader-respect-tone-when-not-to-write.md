@@ -31,10 +31,12 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Say.**
 - EN: I'm writing to get your decision on one thing: do we order the second pump now or in June? A one-word answer by Thursday is enough.
-- RU: Пишу, чтобы получить ваше решение по одному вопросу: заказываем второй насос сейчас или в июне? Достаточно ответа одним словом до четверга.
-- PL: Piszę w jednej sprawie, w której potrzebuję Pani decyzji: zamawiamy drugą pompę teraz czy w czerwcu? Wystarczy jedno słowo do czwartku.
+- RU: Нужно ваше решение по одному вопросу: заказываем второй насос сейчас или в июне? Достаточно ответить одним словом до четверга.
+- PL: Potrzebuję Pani decyzji w jednej sprawie: zamawiamy drugą pompę teraz czy w czerwcu? Wystarczy odpowiedzieć jednym słowem do czwartku.
 
 **Instead of.** I just wanted to share some thoughts on the pump situation.
+
+See also T13.001. Cases: E1332, E0547, E0280, E0367, E0364.
 
 **Sources.** Think Fast, Talk Smart (podcast) (2); Getting Past No; HBR Guide to Better Business Writing; Nonviolent Communication (3rd ed.); Smart Brevity; Writing for Busy Readers; HBR Guide; Crucial Accountability; Business Writing with Heart (pictures); Пиши, сокращай 2025; Writing for Busy Readers; Thank You for Arguing (4th ed.). Evidence: assertion 6, first-hand 2, anecdote 1. Also called: know your goals, the period (forty-word core), Who, Why, What, When, How, Цель и задачи текста, Form follows function.
 
@@ -59,11 +61,13 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 - My ex and I argue about the holiday dates, and I notice I'm writing to score a point.
 
 **Say.**
-- EN: What matters to me is that the bathroom is finished by 20 May and that we both close this job with a good feeling. What do you need from me to keep that date?
+- EN: What matters to me is that the bathroom is finished by 20 May and that we are both happy with how this job ends. What do you need from me to keep that date?
 - RU: Мне важно, чтобы ванная была готова к 20 мая и чтобы мы оба остались довольны этой работой. Что вам нужно от меня, чтобы успеть к этой дате?
 - PL: Zależy mi na tym, żeby łazienka była gotowa do 20 maja i żebyśmy dobrze zakończyli tę współpracę. Czego Pan ode mnie potrzebuje, żeby dotrzymać tego terminu?
 
 **Instead of.** As anyone can see from my three previous mails, I was right from the very beginning.
+
+See also T01.004, T09.147, T02.076. Cases: E0485, E0001, E0282, E0119.
 
 **Sources.** Business Writing with Heart; Complaint-letter guides; Crucial Accountability (3rd ed.); Difficult Conversations; The Next Conversation; On Writing Well (30th anniversary ed.); Think Fast, Talk Smart (podcast); Crucial Conversations. Evidence: first-hand 4, assertion 3, anecdote 1. Also called: start with heart, What do I really want?, positive intent, Three Purposes That Work, Impartial (one of the three Is).
 
@@ -91,6 +95,8 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Instead of.** No dogs, end of discussion.
 
+Cases: E0276.
+
 **Sources.** Getting Past No; The Power of a Positive No. Evidence: first-hand 2. Also called: Interests vs. positions.
 
 > It is hard to satisfy your real interests if you are not sure what they are.
@@ -115,10 +121,12 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Say.**
 - EN: We may see the cause differently. What I need now is a repaired floor: which day next week can you do it?
-- RU: Причину мы, возможно, видим по-разному. Сейчас мне нужно, чтобы пол был отремонтирован: в какой день на следующей неделе сможете это сделать?
-- PL: Przyczynę możemy widzieć różnie. Teraz potrzebuję naprawionej podłogi: którego dnia w przyszłym tygodniu może się Pan tym zająć?
+- RU: О причине мы, возможно, думаем по-разному. Сейчас главное - отремонтировать пол: в какой день на следующей неделе сможете это сделать?
+- PL: Co do przyczyny możemy mieć różne zdania. Teraz najważniejsza jest naprawa podłogi: którego dnia w przyszłym tygodniu może się Pan tym zająć?
 
 **Instead of.** First I expect you to admit in writing that this was your fault.
+
+See also T07.022, T01.002. Cases: E0244, E0505, E0504, E0246, E0247.
 
 **Sources.** The Next Conversation; Dr. Grace Lee (YouTube); Difficult Conversations. Evidence: assertion 3. Also called: realistic goals, refocus your conditions.
 
@@ -141,6 +149,8 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 - The client calls me after ten in the evening, and I don't want to seem difficult.
 - I know that our supplier rounds up the hours and I keep quiet for the sake of peace.
 
+Cases: E0518.
+
 **Sources.** Crucial Accountability (3rd ed.); Difficult Conversations. Evidence: first-hand 1, assertion 1.
 
 > make sure to consider not only the potential costs of engaging in the conversation, but also the potential costs of *not* engaging.
@@ -162,7 +172,9 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Instead of.** We'd like 12,000, though to be honest we could manage with less.
 
-**Where the sources differ.** Getting to Yes says not to announce your limit in a negotiation without need, while Dr. Grace Lee (T09.057) and Setting the Table (T09.057) say a limit must be spoken or nobody can respect it. The circumstance decides: a limit on conduct is stated, a bargaining limit stays in your notes.
+**Where the sources differ.** Getting to Yes advises against announcing your limit or your flexibility in a negotiation without need. Dr. Grace Lee (T09.057) and Setting the Table (T09.057) say that limits and expectations must be put into words, because others can't follow what only you know. Our reading: these are two kinds of limit. Say the one that concerns conduct; keep a bargaining limit in your notes.
+
+Contradictions: R33 in RECONCILIATION.md. Cases: E0772, E0325.
 
 **Sources.** Getting to Yes; The Next Conversation. Evidence: assertion 2. Also called: speak for a purpose.
 
@@ -186,9 +198,11 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 **Say.**
 - EN: Our bank account changes on 1 June. From that day please pay to the number below; invoices you have already paid need nothing from you.
 - RU: С 1 июня у нас меняется банковский счёт. С этого дня платите по реквизитам ниже; с уже оплаченными счетами ничего делать не нужно.
-- PL: 1 czerwca zmienia się nasz rachunek bankowy. Od tego dnia prosimy o wpłaty na numer poniżej; z już opłaconymi fakturami nie trzeba nic robić.
+- PL: 1 czerwca zmienia się nasz rachunek bankowy. Od tego dnia prosimy o wpłaty na numer podany poniżej; w przypadku faktur już opłaconych nie trzeba nic robić.
 
 **Instead of.** We would like to inform you that our banking details are being updated.
+
+Cases: E0847, E1132.
 
 **Sources.** Пиши, сокращай 2025. Evidence: assertion 1. Also called: информировать - не полезное действие.
 
@@ -223,6 +237,8 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Instead of.** Somebody else is coming to see it tomorrow, so you'd better hurry.
 
+See also T05.070. Cases: E1286.
+
 **Sources.** Yes! 50 Scientifically Proven Ways to Be Persuasive; Think Fast, Talk Smart (podcast); Exactly What to Say (YouTube); Author talks: Berger, Rogers, Ury; Pre-Suasion. Evidence: assertion 3, first-hand 2. Also called: ethical influence, pre-pre-suasive consideration.
 
 > by dishonestly or artificially importing the principles of social influence into situations in which they don’t naturally exist—any short-term gains will almost invariably be followed by long-term losses
@@ -252,7 +268,9 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Instead of.** We are all in the same boat and everybody has to make sacrifices.
 
-**Where the sources differ.** Pre-Suasion reports that emotion can cover weak facts because it crowds out analysis; the same source says it backfires when readers think hard. We don't do it: say that the facts are weak, or ask.
+**Where the sources differ.** Pre-Suasion advises moving readers to emotion when the facts are weak, because emotion makes analysis hard; it adds that this undercuts the message when they are likely to think hard. Words That Work says wording can't rescue a weak case. Our decision: no emotion as a cover. Say that the facts are weak, or ask a question.
+
+Cases: E1323, E0995.
 
 **Sources.** Words That Work (2); Pre-Suasion; Thank You for Arguing (4th ed.); Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: assertion 2, anecdote 2, research 1. Also called: the advantageous.
 
@@ -274,6 +292,8 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 - My note to the team says "let me work freely", and it sounds wrong even to me.
 
 **Instead of.** We count on your flexibility in this matter.
+
+Cases: E0825.
 
 **Sources.** Living Nonviolent Communication. Evidence: anecdote 1.
 
@@ -329,12 +349,14 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Say.**
 - EN: Invoice 118 for 3,400 has been open since 2 April, and without it I can't buy the material for your second floor. Could the payment go out by Wednesday?
-- RU: Счёт 118 на 3400 открыт со 2 апреля, и без этих денег не на что купить материал для вашего второго этажа. Сможете провести оплату до среды?
-- PL: Faktura 118 na 3400 zł jest otwarta od 2 kwietnia, a bez tej wpłaty nie kupię materiału na Państwa drugie piętro. Czy przelew może wyjść do środy?
+- RU: Счёт 118 на 3400 злотых не оплачен со 2 апреля, и без этих денег не на что купить материал для вашего второго этажа. Сможете провести оплату до среды?
+- PL: Faktura 118 na 3400 zł czeka na zapłatę od 2 kwietnia, a bez tej wpłaty nie kupię materiału na Państwa drugie piętro. Czy przelew może wyjść do środy?
 
 **Instead of.** I am absolutely furious and have never been treated like this in my life!
 
-**Where the sources differ.** Business Writing with Heart wants anger left out altogether; The Jefferson Fisher Podcast (T03.065) and The Power of a Positive No (T03.065) allow one calm line about a feeling; Difficult Conversations adds that sharing feelings often helps, and Difficult Conversations (T03.065) warns that an unnamed feeling leaks into the tone. The purpose decides: a worry or a hurt that the reader needs in order to understand the matter is named once, above all to a person you are close to. Anger stays out of a claim.
+**Where the sources differ.** Business Writing with Heart leaves anger and frustration out even when they are justified; The Jefferson Fisher Podcast (T03.065) and The Power of a Positive No (T03.065) allow one calm line about a feeling. For Difficult Conversations the purpose and the likely effect decide: leave a feeling out if sharing it serves nothing, but name it if it is the real issue, or it leaks into the tone (T03.065). Our reading: name once a worry or a hurt that the reader needs in order to understand the matter, and keep anger out of a claim.
+
+See also T03.065, T02.040. Contradictions: R13 in RECONCILIATION.md. Cases: E1280, E0224.
 
 **Sources.** Thank You for Arguing (4th ed.) (2); Business Writing with Heart; Difficult Conversations; The Power of a Positive No; Dr. Grace Lee (YouTube). Evidence: assertion 5, anecdote 1. Also called: self-governance, decorum, pathos.
 
@@ -386,10 +408,12 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Say.**
 - EN: Good that you're checking this before it goes out. The short answer: use the March price list, it's attached.
-- RU: Хорошо, что вы уточняете это до отправки. Короткий ответ: берите мартовский прайс, он во вложении.
+- RU: Хорошо, что вы уточняете это до отправки. Если коротко: берите мартовский прайс, он во вложении.
 - PL: Dobrze, że Pani to sprawdza przed wysyłką. Krótka odpowiedź: obowiązuje cennik z marca, jest w załączniku.
 
 **Instead of.** As I have explained to you several times already...
+
+Cases: E1080, E0101, E0654.
 
 **Sources.** Business Writing with Heart (2); Thank You for Arguing (4th ed.); Living Nonviolent Communication; Деловая переписка (Telegram). Evidence: first-hand 3, assertion 2. Also called: expressed love, Главный секрет деловой переписки.
 
@@ -415,9 +439,11 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 **Say.**
 - EN: I wasn't on the invitation for Tuesday's client meeting, and it bothers me, because I prepared the figures for it. How did the list of people come about?
 - RU: Меня нет в списке приглашённых на встречу с клиентом во вторник, и меня это задело: цифры к ней готовлю я. Как составлялся список участников?
-- PL: Nie ma mnie na liście zaproszonych na wtorkowe spotkanie z klientem i jest mi z tym niezręcznie, bo to ja przygotowuję do niego liczby. Jak powstała ta lista?
+- PL: Nie ma mnie na liście zaproszonych na wtorkowe spotkanie z klientem i nie daje mi to spokoju, bo to ja przygotowuję na nie dane. Jak powstała ta lista?
 
 **Instead of.** You deliberately kept me out of the meeting.
+
+See also T03.009.
 
 **Sources.** Difficult Conversations; Think Fast, Talk Smart (podcast). Evidence: assertion 1, first-hand 1. Also called: Negotiate with your feelings.
 
@@ -459,6 +485,8 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 - My colleague replies to everyone except me, and I want to escalate it.
 - The school secretary snaps at me each time, while other parents praise her.
 
+See also T07.020.
+
 **Sources.** Talking from 9 to 5. Evidence: assertion 1.
 
 > We rarely think that the behavior we don’t like in others may be a reaction to something we ourselves said or did.
@@ -478,6 +506,8 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 - A quarrel with my sister about the inheritance is officially about a cupboard.
 - The other parents and I disagree about the trip, and I want to answer without a war.
 - The contractor gets angry at every remark, and I have to send him a list of defects.
+
+Cases: E1299.
 
 **Sources.** Living Nonviolent Communication; Think Fast, Talk Smart (podcast); Difficult Conversations. Evidence: first-hand 3. Also called: The Three Conversations, four-step conflict preparation.
 
@@ -502,10 +532,12 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Say.**
 - EN: The contract sets the rent at 2,400 until the end of December, so I'm staying with that amount. I'll gladly talk about next year in November.
-- RU: По договору аренда составляет 2400 до конца декабря, поэтому я остаюсь при этой сумме. О следующем годе с удовольствием поговорю в ноябре.
-- PL: Umowa ustala czynsz na 2400 zł do końca grudnia, więc pozostaję przy tej kwocie. O przyszłym roku chętnie porozmawiam w listopadzie.
+- RU: По договору аренда до конца декабря составляет 2400 злотых, поэтому я исхожу из этой суммы. О следующем годе с удовольствием поговорю в ноябре.
+- PL: Zgodnie z umową czynsz do końca grudnia wynosi 2400 zł, więc pozostaję przy tej kwocie. O przyszłym roku chętnie porozmawiam w listopadzie.
 
 **Instead of.** I'm so sorry, I'm probably wrong, but maybe the contract sort of says something else?
+
+Cases: E0902, E0189.
 
 **Sources.** The Power of a Positive No; Pre-Suasion. Evidence: anecdote 2.
 
@@ -534,8 +566,10 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Say.**
 - EN: I know the board is watching every cost this quarter. Repairing the pipe now is about 600; if the ceiling below gets wet, it will be many times that.
-- RU: Понимаю, что правление в этом квартале следит за каждой тратой. Ремонт трубы сейчас - около 600, а если намокнет потолок этажом ниже, выйдет в разы дороже.
+- RU: Понимаю, что правление в этом квартале следит за каждой тратой. Ремонт трубы сейчас обойдётся примерно в 600 злотых, а если намокнет потолок этажом ниже, выйдет в разы дороже.
 - PL: Wiem, że zarząd pilnuje w tym kwartale każdego wydatku. Naprawa rury teraz to około 600 zł, a zalany sufit piętro niżej będzie kosztował wielokrotnie więcej.
+
+See also T01.021. Cases: E0659, E1473, E1360.
 
 **Sources.** Getting Past No; Новые правила деловой переписки; Thank You for Arguing (4th ed.); Words That Work; The Black Swan Group (YouTube). Evidence: assertion 3, first-hand 2. Also called: put yourself in the other side's shoes, It's not what you say, it's what people hear, exigence, do you see what they see.
 
@@ -555,6 +589,8 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 - I am writing to a bank officer I've never met, and it sounds written for nobody.
 - My mail to the school head came out like a court paper, though we talk nicely at the gate.
 - I have to explain our software delay to a baker, with the bug report still open.
+
+See also T01.020. Cases: E0978.
 
 **Sources.** Pre-Suasion (2); The Sense of Style. Evidence: assertion 2, first-hand 1. Also called: cueing up the cues, the make-believe world of the communication.
 
@@ -580,9 +616,11 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 **Say.**
 - EN: I'd like the logo 20% larger on the cover. How long would that take you, and does it fit in this week?
 - RU: Нужно увеличить логотип на обложке на 20%. Сколько это займёт у вас времени и получится ли на этой неделе?
-- PL: Chodzi o powiększenie logo na okładce o 20%. Ile czasu by to Pani zajęło i czy zmieści się to w tym tygodniu?
+- PL: Chodzi o powiększenie logo na okładce o 20%. Ile czasu by to Pani zajęło i czy da się to zrobić w tym tygodniu?
 
 **Instead of.** I'm sure this won't take you more than ten minutes.
+
+Contradictions: R18 in RECONCILIATION.md. Cases: E0615.
 
 **Sources.** Новые правила деловой переписки (2); Деловая переписка (Telegram); Деловая переписка (Telegram), pictures; Текст по полочкам. Evidence: assertion 3, first-hand 2. Also called: Не решайте за читателя, Не лезть в голову, Неадекватность.
 
@@ -605,8 +643,10 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Say.**
 - EN: I'm preparing the report on the renovation for Friday. What should I look at most closely for you: costs, dates or quality?
-- RU: Готовлю к пятнице отчёт о ремонте. На что для вас обратить больше внимания: на расходы, сроки или качество?
-- PL: Przygotowuję na piątek raport z remontu. Na czym najbardziej się dla Pani skupić: na kosztach, terminach czy jakości?
+- RU: Готовлю к пятнице отчёт о ремонте. Что для вас в нём важнее всего: расходы, сроки или качество?
+- PL: Przygotowuję na piątek raport z remontu. Co jest w nim dla Pani najważniejsze: koszty, terminy czy jakość?
+
+See also T12.071.
 
 **Sources.** Пиши, сокращай 2025; Текст по полочкам. Evidence: assertion 2.
 
@@ -637,6 +677,8 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Instead of.** Great news, we've found a fantastic solution! Can you approve it in the next hour?
 
+See also T11.016.
+
 **Sources.** Never Split the Difference (2); Difficult Conversations. Evidence: first-hand 2, assertion 1. Also called: Black Swan rule, the Analyst type.
 
 > Some people prefer to get their arms around the whole problem first, and can’t listen to anything else you say until they do. Others like all the details up front, and in linear progression.
@@ -660,10 +702,12 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Say.**
 - EN: It seems that a quiet house with people you know matters most to you. That's why I'd like to introduce my cousin before we talk about her staying for the summer.
-- RU: Похоже, для вас важнее всего спокойный дом и знакомые жильцы. Поэтому, прежде чем говорить о лете, хочу познакомить вас со своей двоюродной сестрой.
-- PL: Mam wrażenie, że najważniejszy jest dla Pana spokojny dom i znani lokatorzy. Dlatego chcę najpierw przedstawić moją kuzynkę, zanim porozmawiamy o jej pobycie latem.
+- RU: Похоже, для вас важнее всего спокойный дом и знакомые жильцы. Поэтому, прежде чем обсуждать, сможет ли моя двоюродная сестра пожить здесь летом, хочу вас с ней познакомить.
+- PL: Mam wrażenie, że najważniejsze są dla Pana spokój w domu i lokatorzy, których Pan zna. Dlatego zanim porozmawiamy o letnim pobycie mojej kuzynki, chcę ją Panu przedstawić.
 
 **Instead of.** I know you don't like sublets, but...
+
+Cases: E1489.
 
 **Sources.** The Black Swan Group (YouTube); Never Split the Difference. Evidence: first-hand 1, assertion 1. Also called: flip side label.
 
@@ -742,6 +786,8 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Instead of.** Thank you so much for your message! I hope your week is going wonderfully. I have thought about both dates and...
 
+See also T11.016. Cases: E1059, E0354, E1431, E1275.
+
 **Sources.** Thank You for Arguing (4th ed.) (2); Getting Past No; Getting to Yes; Science of People (YouTube); Setting the Table; Magic Words. Evidence: assertion 4, first-hand 2, research 1. Also called: get in step, tune in to their wavelength, decorum, one size fits one, adaptability.
 
 > Much of the message comes across in the form, not the content, of the communication.
@@ -769,7 +815,9 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 - RU: Есть один финансовый вопрос, он подождёт, пока склад снова не заработает. Вам подойдёт неделя с 10 июня?
 - PL: Jest jedna sprawa finansowa, która spokojnie poczeka, aż magazyn znów ruszy. Czy odpowiada Panu tydzień od 10 czerwca?
 
-**Where the sources differ.** Writing for Busy Readers recommends the morning for a time-sensitive question to a colleague, because a full working day follows; Thank You for Arguing warns against the very start and end of the day and points to lunchtime for major mails. What decides: a quick question needs hours to answer, a big proposal needs a quiet reader, and this reader's own day beats both.
+**Where the sources differ.** Writing for Busy Readers suggests the morning for a time-sensitive question to a colleague, because a full working day follows; Thank You for Arguing warns against sending major emails at the very start or end of the day and points to lunchtime. Our reading: a quick question needs hours to answer, a big proposal needs a reader who isn't multitasking. This reader's own day comes before both rules, as Writing for Busy Readers says itself.
+
+Cases: E1322.
 
 **Sources.** Thank You for Arguing (4th ed.) (2); Words That Work; Exactly What to Say (YouTube); Writing for Busy Readers. Evidence: assertion 4, anecdote 1. Also called: kairos.
 
@@ -793,8 +841,10 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Say.**
 - EN: Last week we disagreed about the invoice, and that matter is closed for me. Today I'm writing about something else: could you let the courier in on Thursday at 10?
-- RU: На прошлой неделе мы разошлись во мнениях насчёт счёта, для меня этот вопрос закрыт. Сегодня пишу о другом: сможете впустить курьера в четверг в 10?
+- RU: На прошлой неделе мы разошлись во мнениях по поводу счёта, для меня этот вопрос закрыт. Сегодня пишу о другом: сможете впустить курьера в четверг в 10?
 - PL: W zeszłym tygodniu różniliśmy się w sprawie faktury i dla mnie ten temat jest zamknięty. Dziś piszę o czymś innym: czy może Pan wpuścić kuriera w czwartek o 10?
+
+Cases: E0405.
 
 **Sources.** Текст по полочкам (2). Evidence: assertion 2. Also called: Контекст и отношения, учесть контекст.
 
@@ -820,9 +870,11 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 **Say.**
 - EN: You wrote that the 'showcase' should be live before the fair. The showcase will be ready on 4 September; could you send the photos for it by 28 August?
 - RU: Вы писали, что «витрина» должна заработать до выставки. Витрина будет готова 4 сентября; сможете прислать фотографии для неё до 28 августа?
-- PL: Pisał Pan, że 'witryna' ma ruszyć przed targami. Witryna będzie gotowa 4 września, czy może Pan przysłać do niej zdjęcia do 28 sierpnia?
+- PL: Pisał Pan, że „witryna” ma ruszyć przed targami. Witryna będzie gotowa 4 września. Czy do 28 sierpnia może Pan przysłać do niej zdjęcia?
 
 **Instead of.** The landing page MVP goes to production on 4 September.
+
+Cases: E0152, E1431.
 
 **Sources.** Magic Words; Pre-Suasion. Evidence: research 2. Also called: linguistic similarity, language style matching.
 
@@ -846,9 +898,11 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 **Say.**
 - EN: You'll have hot water again from Thursday evening.
 - RU: Горячая вода у вас снова будет с вечера четверга.
-- PL: Ciepłą wodę będą Państwo mieć znowu od czwartku wieczorem.
+- PL: Od czwartku wieczorem znów będą Państwo mieli ciepłą wodę.
 
 **Instead of.** Phase 2 of the heating infrastructure upgrade will be completed on Thursday.
+
+Cases: E0707, E0706, E0715.
 
 **Sources.** On Writing Well (30th anniversary ed.); Words That Work. Evidence: anecdote 1, first-hand 1. Also called: patient-centered.
 
@@ -871,8 +925,8 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Say.**
 - EN: Dear Mr Hughes, could you send me the meter reading for March? I'm writing in English to make it easier for you, so please excuse any mistakes.
-- RU: Ян Петрович, добрый день, пришлите, пожалуйста, показания счётчика за март. Пишу по-русски, чтобы вам было удобнее, поэтому возможны ошибки.
-- PL: Szanowny Panie Janie, czy może Pan przesłać stan licznika za marzec? Piszę po polsku, żeby było Panu wygodniej, stąd możliwe błędy.
+- RU: Ян Петрович, добрый день! Пришлите, пожалуйста, показания счётчика за март. Пишу по-русски, чтобы вам было удобнее, поэтому возможны ошибки.
+- PL: Dzień dobry, Panie Janie, czy może Pan przesłać stan licznika za marzec? Piszę po polsku, żeby było Panu wygodniej, stąd możliwe błędy.
 
 **Sources.** Pre-Suasion; Letters to His Son (letters on suaviter in modo). Evidence: anecdote 1, first-hand 1.
 
@@ -907,6 +961,8 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Instead of.** I would be most infinitely grateful if you could possibly find a moment of your precious time...
 
+Cases: E0597, E0755, E0596, E0600, E0743, E0454.
+
 **Sources.** Деловая переписка (Telegram); Живой как жизнь; Новые правила деловой переписки. Evidence: assertion 3. Also called: картонная вежливость (cardboard politeness), Вежливость - это не расшаркивания, подобострастные формулы.
 
 > Вежливость означает уважать время того, с кем общаешься.
@@ -930,10 +986,12 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Say.**
 - EN: On Tuesday and Thursday the office windows were open overnight, and after Thursday's rain the floor by the desk was wet. How could we arrange the evening round so that they get checked?
-- RU: Во вторник и в четверг окна в офисе оставались открытыми на ночь, и после четвергового дождя пол у стола был мокрым. Как нам устроить вечерний обход, чтобы окна тоже проверялись?
-- PL: We wtorek i w czwartek okna w biurze były otwarte przez noc, a po czwartkowym deszczu podłoga przy biurku była mokra. Jak możemy ułożyć wieczorny obchód, żeby okna też były sprawdzane?
+- RU: Во вторник и в четверг окна в офисе оставались открытыми на ночь, и после четвергового дождя пол у стола был мокрым. Как нам организовать вечерний обход, чтобы проверяли и окна?
+- PL: We wtorek i w czwartek okna w biurze były otwarte przez całą noc, a po czwartkowym deszczu podłoga przy biurku była mokra. Jak możemy zorganizować wieczorny obchód, żeby sprawdzać też okna?
 
 **Instead of.** I shouldn't have to explain to an adult that windows must be closed when it rains.
+
+See also T12.031. Cases: E0815, E0533, E0088, E0183, E0003.
 
 **Sources.** The Sense of Style; Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы». Evidence: assertion 2. Also called: classic style, на равных.
 
@@ -960,9 +1018,11 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 **Say.**
 - EN: The two dates look almost the same in the file, so it's easy to swap them. The meeting is on 12 June, not the 21st; could you send the correction today?
 - RU: В файле эти две даты почти одинаковые, их легко перепутать. Встреча 12 июня, а не 21-го; сможете сегодня отправить исправление?
-- PL: Te dwie daty wyglądają w pliku prawie tak samo, łatwo je zamienić. Spotkanie jest 12, nie 21 czerwca; czy może Pani dziś wysłać korektę?
+- PL: Te dwie daty wyglądają w pliku prawie tak samo, więc łatwo je pomylić. Spotkanie jest 12, nie 21 czerwca; czy może Pani dziś wysłać korektę?
 
 **Instead of.** Wrong date. Redo.
+
+Cases: E0452.
 
 **Sources.** Talking from 9 to 5; Living Nonviolent Communication; Magic Words. Evidence: research 2, first-hand 1.
 
@@ -993,7 +1053,9 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Instead of.** Hi!! Sorry to bother you, I was just wondering, by the way, if you had perhaps had a chance to think about it :)
 
-**Where the sources differ.** Текст по полочкам counts the conditional mood and heavy politeness as false; our style asks in a courteous form ('could you...'). One polite form around a clear ask is fine, a pile of them isn't.
+**Where the sources differ.** Текст по полочкам counts the conditional mood and excessive politeness as false; our style asks in a courteous form ('could you...'). Our decision: one polite form around a clear ask is fine, a pile of them isn't.
+
+See also T05.002, T05.051. Cases: E0860, E0655, E0857, E0858.
 
 **Sources.** Текст по полочкам; Пиши, сокращай 2025 (pictures); Пиши, сокращай 2025; Dr. Grace Lee (YouTube); Новые правила деловой переписки. Evidence: assertion 2, first-hand 2. Also called: заискивающая тональность, фальшь, напускная холодность.
 
@@ -1019,9 +1081,11 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 **Say.**
 - EN: I see one risk in the plan: the permit takes six weeks and we have four. I suggest we apply for it on Monday, before the design is finished.
 - RU: В плане есть один риск: разрешение оформляют шесть недель, а у нас четыре. Предлагаю подать заявку в понедельник, не дожидаясь готового проекта.
-- PL: Widzę w planie jedno ryzyko: pozwolenie trwa sześć tygodni, a mamy cztery. Proponuję złożyć wniosek w poniedziałek, zanim projekt będzie gotowy.
+- PL: Widzę w planie jedno ryzyko: na pozwolenie czeka się sześć tygodni, a mamy cztery. Proponuję złożyć wniosek w poniedziałek, zanim projekt będzie gotowy.
 
 **Instead of.** This is probably a silly thought, and I'm only a junior here, but maybe...
+
+See also T02.035.
 
 **Sources.** Difficult Conversations; Деловая переписка (Telegram). Evidence: assertion 2. Also called: No More, But No Less.
 
@@ -1051,7 +1115,9 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Instead of.** I hope nobody will be angry with me, I really hate asking, so please don't feel obliged.
 
-**Where the sources differ.** Zinsser (On Writing Well) says not to give a moment's worry to whether the reader likes you. Ury (The Power of a Positive No) and the podcast (Think Fast, Talk Smart) keep respect and warmth and drop only the begging. For mail the second view decides.
+**Where the sources differ.** On Writing Well says not to worry whether the reader likes you or agrees. The Power of a Positive No also cuts lines that exist only to be liked, but keeps the respectful ones; Think Fast, Talk Smart keeps the warm tone and only refuses to blur the ask. Our decision: for mail we follow the last two.
+
+See also T13.116. Cases: E0923.
 
 **Sources.** On Writing Well (30th anniversary ed.); The Power of a Positive No; Think Fast, Talk Smart (podcast). Evidence: assertion 2, first-hand 1. Also called: respect over likability, craft vs attitude.
 
@@ -1077,9 +1143,11 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 **Say.**
 - EN: I know Saturday is your day off. Would it work if the driver came at 9 and I carried the boxes up myself? A yes or no is enough.
 - RU: Знаю, что в субботу у вас выходной. Подойдёт, если водитель приедет в 9, а коробки я подниму без вашей помощи? Достаточно ответить «да» или «нет».
-- PL: Wiem, że w sobotę ma Pan wolne. Czy pasowałoby, gdyby kierowca był o 9, a kartony wniosę bez Pana pomocy? Wystarczy „tak” albo „nie”.
+- PL: Wiem, że w sobotę ma Pan wolne. Czy może być tak, że kierowca przyjedzie o 9, a kartony wniosę bez Pana pomocy? Wystarczy „tak” albo „nie”.
 
 **Instead of.** Please ensure access to the building on Saturday.
+
+Cases: E1578, E0386, E0110, E0857, E0990, E0187.
 
 **Sources.** Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы». Evidence: first-hand 1. Also called: respect and care.
 
@@ -1107,6 +1175,8 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Instead of.** You are required to submit the document. Failure to do so will result in account closure.
 
+Cases: E0452, E0777, E0304.
+
 **Sources.** Magic Words. Evidence: research 1.
 
 > They can communicate respect and understanding or contempt and disregard. They can calm a worried motorist down or make them more anxious.
@@ -1128,10 +1198,12 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Say.**
 - EN: Thank you for answering me yourself on a Friday evening; it let us start the work on Monday. The signed annex is attached.
-- RU: Спасибо, что в пятницу вечером ответили мне лично: благодаря этому в понедельник мы смогли начать работу. Подписанное приложение прикладываю.
+- RU: Спасибо, что в пятницу вечером ответили мне лично: благодаря этому в понедельник мы смогли начать работу. Подписанное приложение к договору - во вложении.
 - PL: Dziękuję, że w piątek wieczorem odpisał mi Pan osobiście, dzięki temu w poniedziałek mogliśmy zacząć prace. Podpisany aneks załączam.
 
 **Instead of.** With reference to your correspondence, please find enclosed the signed annex.
+
+See also T12.032. Cases: E1164.
 
 **Sources.** Setting the Table. Evidence: first-hand 1. Also called: playing not to lose.
 
@@ -1180,9 +1252,11 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 **Say.**
 - EN: I'm glad we found this flat through you, and I'd like to stay. The heating has been off since Monday; could you have it repaired by Wednesday?
 - RU: Спасибо, что сдали нам эту квартиру, нам хочется в ней остаться. Отопления нет с понедельника: сможете прислать мастера до среды?
-- PL: Dobrze nam się u Pana mieszka i chcemy zostać. Ogrzewanie nie działa od poniedziałku - czy naprawa może się odbyć do środy?
+- PL: Dobrze nam się u Pana mieszka i chcemy zostać. Ogrzewanie nie działa od poniedziałku. Czy do środy może Pan przysłać technika?
 
 **Instead of.** Sorry to bother you, it's probably nothing, but it is maybe a little chilly here...
+
+Cases: E0145, E0895.
 
 **Sources.** Letters to His Son (letters on suaviter in modo); Crucial Conversations; The Power of a Positive No; The Next Conversation. Evidence: assertion 2, first-hand 2. Also called: suaviter in modo, fortiter in re, Fool's Choice, power-versus-relationship dilemma, assertive voice.
 
@@ -1207,10 +1281,12 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Say.**
 - EN: We trust your team and know that nobody meant this to happen. On Tuesday Leo was given yoghurt, although milk is on his allergy list: how do we make sure the list is checked before every meal?
-- RU: Мы доверяем вашей команде, и ясно, что никто этого не хотел. Во вторник Лёве дали йогурт, хотя молоко есть в его списке аллергенов: как нам сделать так, чтобы список проверяли перед каждой едой?
+- RU: Мы доверяем вашей команде, и ясно, что никто этого не хотел. Во вторник Лёве дали йогурт, хотя молоко есть в его списке аллергенов: как нам сделать так, чтобы список проверяли каждый раз перед едой?
 - PL: Mamy zaufanie do Państwa zespołu i wiemy, że nikt tego nie chciał. We wtorek Leo dostał jogurt, choć mleko jest na jego liście alergenów: jak możemy zadbać o to, żeby lista była sprawdzana przed każdym posiłkiem?
 
 **Instead of.** You obviously don't read the allergy lists we give you.
+
+See also T01.049, T09.103. Cases: E0898, E0905.
 
 **Sources.** Getting Past No; Getting to Yes; The Power of a Positive No. Evidence: first-hand 1, assertion 1, anecdote 1. Also called: joint problem-solving, soft on the people, hard on the problem.
 
@@ -1235,11 +1311,13 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 - The tenant wants to change ten clauses and I only care about one.
 
 **Say.**
-- EN: The colours, the order of work and the payment dates are open, I'm happy to adjust them with you. The handover on 30 June is something that will have to remain.
-- RU: Цвета, порядок работ и даты оплаты можно менять, с удовольствием подстроимся под вас. Сдача объекта 30 июня должна остаться как есть.
-- PL: Kolory, kolejność prac i terminy płatności są otwarte, chętnie je z Państwem dopasujemy. Odbiór 30 czerwca musi pozostać bez zmian.
+- EN: The colours, the order of work and the payment dates are open, and I'm happy to adjust them with you. The handover on 30 June has to stay as it is.
+- RU: Цвета, порядок работ и даты оплаты можно менять, с удовольствием подстроимся под вас. Срок сдачи, 30 июня, должен остаться без изменений.
+- PL: Kolory, kolejność prac i terminy płatności można jeszcze zmienić, chętnie dopasujemy je do Państwa potrzeb. Odbiór 30 czerwca musi pozostać bez zmian.
 
 **Instead of.** All of our conditions are non-negotiable.
+
+Cases: E1500, E0459, E1495.
 
 **Sources.** The Black Swan Group (YouTube) (2); HBR Guide to Better Business Writing; Never Split the Difference; Words That Work. Evidence: first-hand 3, assertion 2. Also called: positive/playful voice, reservoir of goodwill.
 
@@ -1262,10 +1340,12 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Say.**
 - EN: The contract names 2 May as the delivery day, and the goods arrived on 19 May. Under §5 that comes to a reduction of 600; could you send the corrected invoice by Friday?
-- RU: В договоре указана доставка 2 мая, товар пришёл 19 мая. По пункту 5 это снижает цену на 600: сможете прислать исправленный счёт до пятницы?
-- PL: W umowie dzień dostawy to 2 maja, towar dotarł 19 maja. Zgodnie z §5 obniża to cenę o 600 zł - czy mogę prosić o poprawioną fakturę do piątku?
+- RU: В договоре указана доставка 2 мая, товар пришёл 19 мая. По пункту 5 это снижает цену на 600 злотых: сможете прислать исправленный счёт до пятницы?
+- PL: W umowie jako dzień dostawy wskazano 2 maja, a towar dotarł 19 maja. Zgodnie z § 5 obniża to cenę o 600 zł. Czy mogę prosić o poprawioną fakturę do piątku?
 
 **Instead of.** Somebody had to say it: your company is simply not up to the job.
+
+Cases: E0156, E0093, E0070.
 
 **Sources.** Crucial Conversations; Crucial Accountability (3rd ed.). Evidence: anecdote 1, assertion 1. Also called: Fool's Choice.
 
@@ -1293,6 +1373,8 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Instead of.** I would like to know at last what you have done with our money.
 
+Cases: E0212, E0213.
+
 **Sources.** Difficult Conversations. Evidence: first-hand 1. Also called: Implicit Message about Them.
 
 > Our story invariably (though often unintentionally) communicates a judgment about them — the kind of person they are — and the fact that inside our version of the events, they are the problem.
@@ -1315,9 +1397,11 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 **Say.**
 - EN: Forty families have been without hot water since Monday, and I want to make sure they have it again by Friday. What do you need from us to make that happen?
 - RU: Сорок семей без горячей воды с понедельника, и мне важно, чтобы к пятнице она у них была. Что для этого нужно от нас?
-- PL: Czterdzieści rodzin nie ma ciepłej wody od poniedziałku i zależy mi, żeby miały ją znowu do piątku. Czego potrzebują Państwo od nas, żeby to się udało?
+- PL: Czterdzieści rodzin nie ma ciepłej wody od poniedziałku i zależy mi, żeby najpóźniej w piątek znów ją miały. Czego potrzebują Państwo od nas, żeby to się udało?
 
 **Instead of.** The contractor is ignoring us and couldn't care less.
+
+See also T01.045. Cases: E1369, E0995.
 
 **Sources.** The Power of a Positive No; Words That Work. Evidence: assertion 1, first-hand 1. Also called: Assert without rejecting, Personalize, don't politicize.
 
@@ -1330,7 +1414,7 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Why.** Haste makes people feel unheard and damages trust. Slowing down also calms, and gives people time to say what they really think.
 
-**How.** Say what you know, with dates. Ask how it looks from their side. Say that you'll talk about the solution once you have their answer.
+**How.** Say what you know. Ask how it looks from their side. Stop there: the proposal for a solution goes into the next message, once you have their answer.
 
 **Limits.** For tense cases only. Normally the ask, the owner and the day belong in one compact message.
 
@@ -1342,10 +1426,12 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Say.**
 - EN: I know so far that there were loud words at the till on Friday around 5 p.m. Before we look for a solution, I'd like to hear it from you: how did it go from your side?
-- RU: Пока известно одно: в пятницу около 17:00 у кассы был громкий спор. Прежде чем искать решение, хочу услышать вас: как всё было с вашей стороны?
-- PL: Na razie wiem tyle, że w piątek około 17:00 przy kasie doszło do głośnej sprzeczki. Zanim poszukamy rozwiązania, chcę poznać Pani stronę: jak to wyglądało?
+- RU: Пока известно одно: в пятницу около 17:00 у кассы был громкий спор. Прежде чем искать решение, хочу услышать вас: как это выглядело с вашей стороны?
+- PL: Na razie wiem tyle, że w piątek około 17:00 przy kasie doszło do głośnej sprzeczki. Zanim poszukamy rozwiązania, chcę poznać Pani wersję: jak to wyglądało?
 
 **Instead of.** To close this quickly, I propose the following solution:
+
+See also T10.095, T10.074. Contradictions: R11 in RECONCILIATION.md.
 
 **Sources.** Never Split the Difference. Evidence: first-hand 1. Also called: slow it down.
 
@@ -1402,10 +1488,12 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Say.**
 - EN: The last three reports came two days after the agreed Monday, and I need them to plan the week. What would help to have them here on Mondays?
-- RU: Последние три отчёта пришли на два дня позже понедельника, о котором мы договорились, а по ним я планирую неделю. Что поможет получать их по понедельникам?
-- PL: Ostatnie trzy raporty przyszły dwa dni po umówionym poniedziałku, a na ich podstawie planuję tydzień. Co pomogłoby, żeby były u mnie w poniedziałki?
+- RU: Последние три отчёта пришли в среду, хотя договаривались мы на понедельник, а по ним я планирую неделю. Что поможет получать их по понедельникам?
+- PL: Ostatnie trzy raporty przyszły w środę, choć umawialiśmy się na poniedziałek, a na ich podstawie planuję tydzień. Co pomogłoby, żeby były u mnie w poniedziałki?
 
 **Instead of.** Some of us seem to have a rather creative relationship with the calendar.
+
+See also T11.018, T11.008, T07.048. Cases: E0229, E1155, E0630, E1174, E0069, E0629.
 
 **Sources.** Crucial Accountability (3rd ed.); Difficult Conversations; Think Fast, Talk Smart (podcast); Новые правила деловой переписки; Crucial Conversations. Evidence: assertion 3, first-hand 2. Also called: Playing Charades, Say What You Mean: Don't Make Them Guess, masking (sarcasm, sugarcoating, couching).
 
@@ -1436,6 +1524,8 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Instead of.** Thanks for the link, it was every bit as helpful as the first two times.
 
+**The main entry for this idea is T09.141.**
+
 **Sources.** Business Writing with Heart (2); The Sense of Style; Words That Work; Writing for Busy Readers; Dr. Grace Lee (YouTube); Новые правила деловой переписки. Evidence: research 3, assertion 3, first-hand 1. Also called: overconfidence / egocentrism over email, illusory transparency, sarcasm as the armor of the insecure, пассивная агрессия.
 
 > Avoid sarcasm. Label your emotions. Pick up your phone or meet in person when the situation is awkward.
@@ -1459,10 +1549,12 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Say.**
 - EN: This is only a question, not a complaint: how was the sum of 840 worked out? I can't find my way through the table.
-- RU: Это просто вопрос, а не претензия: из чего сложилась сумма 840? Не могу разобраться в таблице.
+- RU: Это просто вопрос, а не претензия: из чего сложилась сумма 840 злотых? Не могу разобраться в таблице.
 - PL: To tylko pytanie, nie zarzut: z czego wynika kwota 840 zł? Nie mogę się odnaleźć w tabeli.
 
 **Instead of.** And where does this sum come from?
+
+See also T12.034. Cases: E1461, E0506.
 
 **Sources.** Деловая переписка (Telegram); The Next Conversation; Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: assertion 1, first-hand 1, research 1. Also called: Transmission vs connection, Удвоить деликатность.
 
@@ -1491,6 +1583,8 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Instead of.** Moreover, the aforementioned delivery has, unsurprisingly, once again failed to materialise.
 
+**The main entry for this idea is T13.128.**
+
 **Sources.** Words That Work; On Writing Well (30th anniversary ed.). Evidence: assertion 2.
 
 > They’re especially susceptible to misunderstandings. Sarcasm doesn’t always come across. Feelings can be hurt.
@@ -1518,6 +1612,8 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 - PL: Czy mogę prosić o poprawioną listę do środy, do południa?
 
 **Instead of.** Please send the corrected list ASAP. Thanks in advance for your understanding.
+
+Cases: E0883.
 
 **Sources.** Деловая переписка (Telegram); Новые правила деловой переписки. Evidence: first-hand 1, assertion 1. Also called: Нейтральное работает лучше, нейтральная тональность.
 
@@ -1552,6 +1648,8 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Instead of.** Words cannot express the boundless gratitude that fills our hearts for your angelic kindness.
 
+See also T13.092, T12.011. Cases: E0828, E0010, E1059, E0717, E0596.
+
 **Sources.** On Writing Well (30th anniversary ed.); Слово живое и мертвое; Never Split the Difference; Пиши, сокращай 2025. Evidence: assertion 3, first-hand 1. Also called: the effortless style, niceness ruse, Письма фанатов.
 
 > У Дарузес – ни ложной выспренности (вспомните: особа, сопутствует чадам), ни слащавости. Ее переводу, как работам всех кашкинцев, присущи вкус, такт, чувство меры.
@@ -1575,10 +1673,12 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Say.**
 - EN: Two of us are working only on your shop today. You'll have an update from me by 16:00, even if it isn't fixed yet.
-- RU: Сегодня два человека занимаются только вашим магазином. До 16:00 вы получите от меня новости, даже если починить ещё не успеем.
+- RU: Сегодня два человека занимаются только вашим магазином. До 16:00 напишу вам, как идут дела, даже если починить ещё не успеем.
 - PL: Dwie osoby zajmują się dziś wyłącznie Państwa sklepem. Do 16:00 dam znać, na czym stoimy, nawet jeśli naprawa jeszcze potrwa.
 
 **Instead of.** We care deeply about our customers and take every case very seriously.
+
+See also T13.094.
 
 **Sources.** Words That Work; Деловая переписка (Telegram); Thank You for Arguing (4th ed.). Evidence: anecdote 1, assertion 1, first-hand 1. Also called: Show, don't tell, фальшивые подписи, disinterest (eunoia) with practical wisdom.
 
@@ -1606,6 +1706,8 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 - RU: Рады делать этот проект вместе с вашей командой. Первые два этажа будут готовы 14 июня, а цифры вы будете получать каждую пятницу.
 - PL: Cieszymy się, że zrobimy ten projekt razem z Państwa zespołem. Pierwsze dwa piętra będą gotowe 14 czerwca, a dane liczbowe będą Państwo dostawać w każdy piątek.
 
+Cases: E1590.
+
 **Sources.** Science of People (YouTube). Evidence: research 1. Also called: warmth and competence.
 
 > competence without warmth leaves people feeling suspicious that is literally what they found that people who are super smart but don't have enough warmth they are less likely to believe your competence
@@ -1629,10 +1731,12 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Say.**
 - EN: Hi Martha, the invoice for March, 640 euros, was due on Friday and I don't see it in the account yet. Could you check by tomorrow what's going on with it?
-- RU: Марта, добрый день, счёт за март, 640 евро, нужно было оплатить до пятницы, а на нашем счёте оплаты пока не видно. Сможете до завтра проверить, что с ним?
-- PL: Pani Marto, faktura za marzec, 640 euro, miała termin w piątek, a na koncie nie widzę jeszcze wpłaty. Czy może Pani do jutra sprawdzić, co się z nią dzieje?
+- RU: Марта, добрый день! Счёт за март, 640 евро, нужно было оплатить до пятницы, а оплаты мы пока не видим. Сможете до завтра проверить, что с ним?
+- PL: Pani Marto, termin płatności faktury za marzec, 640 euro, minął w piątek, a na koncie nie widzę jeszcze wpłaty. Czy może Pani do jutra sprawdzić, co się z nią dzieje?
 
 **Instead of.** We hereby inform you that payment of the above-mentioned invoice has not been recorded.
+
+Cases: E0858, E0689.
 
 **Sources.** Пиши, сокращай 2025; On Writing Well (30th anniversary ed.). Evidence: assertion 2. Also called: unity of mood, Тональность и площадка.
 
@@ -1656,7 +1760,7 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 **Say.**
 - EN: You don't need to send any more papers. I'll change the name on the contract today, and you'll have the confirmation tomorrow.
 - RU: Больше никаких документов присылать не нужно. Сегодня я изменю имя в договоре, а завтра у вас будет подтверждение.
-- PL: Nie musi Pani przesyłać już żadnych dokumentów. Dziś zmienię dane w umowie, a jutro dostanie Pani potwierdzenie.
+- PL: Nie musi Pani już przesyłać żadnych dokumentów. Dziś zmienię dane w umowie, a jutro dostanie Pani potwierdzenie.
 
 **Instead of.** We inform you that the change of the contracting party will be effected upon verification of the submitted documents.
 
@@ -1682,11 +1786,13 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 - A former boss who treated me badly asks for a contact, and I want to stay correct.
 
 **Say.**
-- EN: Thank you for the cost table. It let us close the report on Tuesday.
-- RU: Спасибо за таблицу с расходами. Благодаря ей мы закрыли отчёт во вторник.
+- EN: Thank you for the cost table. It let us finish the report on Tuesday.
+- RU: Спасибо за таблицу с расходами. Благодаря ей мы закончили отчёт во вторник.
 - PL: Dziękuję za tabelę kosztów. Dzięki niej zamknęliśmy raport we wtorek.
 
 **Instead of.** It's always such a joy to work with you, my dear friend!
+
+Cases: E0107, E1080.
 
 **Sources.** Business Writing with Heart; Letters to His Son (letters on suaviter in modo). Evidence: assertion 2.
 
@@ -1710,6 +1816,8 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 - I think the agent favours another buyer, and I'm wondering whether to write that.
 
 **Instead of.** I'm sure this was just bad luck and has nothing to do with your visit. (when you suspect the opposite)
+
+Cases: E1189.
 
 **Sources.** Letters to His Son (letters on suaviter in modo). Evidence: assertion 1. Also called: truth, but not the whole truth.
 
@@ -1739,6 +1847,8 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Instead of.** Приветик, шеф! Что там с денежкой за сентябрь?
 
+Cases: E0583, E0581, E0584, E1629, E0758.
+
 **Sources.** Живой как жизнь (2); Слово живое и мертвое; Новые правила деловой переписки. Evidence: first-hand 2, anecdote 1, assertion 1. Also called: панибратство, фамильярный стиль.
 
 > Так позволено говорить друзьям, но не посторонним.
@@ -1767,7 +1877,9 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Instead of.** How is your health? You looked so tired last time! By the way, about the order...
 
-**Where the sources differ.** Новые правила деловой переписки rejects all small talk, also weekend wishes; our style allows a light courtesy where the reader uses it too. All three agree on health, looks, family and wishes about what is missing.
+**Where the sources differ.** Новые правила деловой переписки wants no small talk in business messages at all, not even weekend wishes. Our decision: a light courtesy is fine where the reader uses it too.
+
+Cases: E0615, E0596, E1325.
 
 **Sources.** Новые правила деловой переписки; Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы»; Максим Ильяхов (YouTube): Деловая переписка. Evidence: assertion 3. Also called: Соблюдать рамки, неуважение к чужим границам.
 
@@ -1802,6 +1914,8 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Instead of.** Long time no see! Listen, I have a small favour to ask...
 
+Cases: E1439, E0023, E0332, E0445, E0997.
+
 **Sources.** Business Writing with Heart (2); Getting Past No; Getting to Yes; Pre-Suasion; Talking from 9 to 5; The Black Swan Group (YouTube); Letters to His Son (letters on suaviter in modo); Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: anecdote 4, first-hand 3, assertion 1, research 1. Also called: working relationship as a savings account, continuing reciprocal exchange, norm of reciprocity.
 
 > A good working relationship is like a savings account you can draw on in moments of trouble.
@@ -1831,7 +1945,9 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Instead of.** Our condolences. We can't wait to have you back on the project!
 
-**Where the sources differ.** Ilyakhov's advice to keep health and family out of work mails seems to say the opposite. The purpose decides: a separate message about a known, serious event is welcome; a private question used as the opening of a mail about an order is not.
+**Where the sources differ.** Новые правила деловой переписки (T01.065) and Максим Ильяхов's webinar (T01.065) keep family and health out of work messages, which seems to say the opposite. Our reading: they mean rapport tricks and private questions as an opener. A separate message about a serious event you know of is something else, and welcome.
+
+Cases: E0026, E0417, E0850, E1263, E0024, E0155.
 
 **Sources.** Business Writing with Heart (3); Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: anecdote 2, assertion 2.
 
@@ -1854,8 +1970,10 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Say.**
 - EN: On Thursday two of our people are showing how they plan their routes, and I thought of your drivers. Would one of them like to come and listen?
-- RU: В четверг двое наших коллег покажут, как они планируют маршруты, и я сразу думаю о ваших водителях. Может, кто-то из них захочет прийти послушать?
+- RU: В четверг двое наших коллег покажут, как они планируют маршруты, и мне сразу вспомнились ваши водители. Может, кто-то из них захочет прийти послушать?
 - PL: W czwartek dwie osoby od nas pokażą, jak planują trasy, i od razu przyszli mi na myśl Państwa kierowcy. Czy ktoś z nich chciałby przyjść posłuchać?
+
+Cases: E0035.
 
 **Sources.** The Power of a Positive No. Evidence: assertion 1. Also called: Replenish your goodwill account.
 
@@ -1884,6 +2002,8 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 - PL: Wspominała Pani, że czyta raporty w telefonie, więc na górze jest wersja na pół strony, a pełny raport poniżej.
 
 **Instead of.** Let me know if there is anything I can do for you.
+
+Cases: E0621, E1435.
 
 **Sources.** Pre-Suasion; Yes! 50 Scientifically Proven Ways to Be Persuasive. Evidence: research 2. Also called: meaningful and unexpected.
 
@@ -1934,10 +2054,12 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Say.**
 - EN: Site report, 5 May: the roof is closed, the windows come on Wednesday, nothing is blocked. If yours looks like this, three lines a day are all I need.
-- RU: Отчёт за 5 мая: крыша закрыта, окна привезут в среду, ничего не стоит. Если ваши отчёты будут такими же, трёх строк в день достаточно.
+- RU: Отчёт за 5 мая: крыша закрыта, окна привезут в среду, простоев нет. Если ваши отчёты будут такими же, трёх строк в день достаточно.
 - PL: Raport z 5 maja: dach zamknięty, okna przyjadą w środę, nic nas nie wstrzymuje. Jeśli Państwa raporty będą wyglądać podobnie, trzy linijki dziennie w zupełności wystarczą.
 
 **Instead of.** I must ask everyone to finally start writing shorter reports.
+
+Cases: E1020.
 
 **Sources.** Thank You for Arguing (4th ed.). Evidence: first-hand 1. Also called: emulation.
 
@@ -1965,10 +2087,12 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 
 **Say.**
 - EN: The client has asked for a fourth version of the plan. Let's agree with them on what has to be final by Friday.
-- RU: Клиент попросил четвёртую версию плана. Давайте договоримся с ним, что к пятнице должно быть окончательным.
-- PL: Klient poprosił o czwartą wersję planu. Ustalmy z nim, co do piątku ma być ostateczne.
+- RU: Клиент попросил четвёртую версию плана. Давайте договоримся с ним, что именно нужно окончательно утвердить к пятнице.
+- PL: Klient poprosił o czwartą wersję planu. Ustalmy z nim, które elementy mają być ostatecznie zatwierdzone do piątku.
 
 **Instead of.** That nightmare of a client has changed his mind yet again, he has no idea what he wants.
+
+See also T13.160. Cases: E0628, E0004, E0629, E0598, E1325, E1528.
 
 **Sources.** Business Writing with Heart; Деловая переписка (Telegram); Деловая переписка (Telegram), pictures; Thank You for Arguing (4th ed.); Новые правила деловой переписки; Words That Work. Evidence: anecdote 3, assertion 3. Also called: unintended audience, не писать ничего, что нельзя переслать.
 
@@ -2017,11 +2141,13 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 - A business partner hints at suing us, and I have to reply by tomorrow.
 
 **Say.**
-- EN: We agreed on 12 March that the work would be finished by 30 April. On 10 May the bathroom and the hallway are still open.
+- EN: We agreed on 12 March that the work would be finished by 30 April. On 10 May the bathroom and the hallway are still unfinished.
 - RU: 12 марта мы договорились, что работы закончат до 30 апреля. На 10 мая ванная и коридор не готовы.
 - PL: 12 marca ustaliliśmy, że prace zakończą się do 30 kwietnia. Dziś, 10 maja, łazienka i korytarz są nieukończone.
 
 **Instead of.** You are a crook, and I'll make sure the whole town hears about it.
+
+Cases: E0887, E0959.
 
 **Sources.** HBR Guide to Better Business Writing; Polish email and plain-language guides. Evidence: assertion 1, first-hand 1.
 
@@ -2046,6 +2172,8 @@ There are also two questions of pace. Normally the fact, the ask and the day sta
 - EN: Could you read this as if you were the client and tell me two things: what do I want from you, and how does it feel to get it?
 - RU: Прочитайте это, пожалуйста, глазами клиента и скажите две вещи: чего я от вас хочу и каково получить такое письмо?
 - PL: Czy może Pani przeczytać to oczami klienta i powiedzieć mi dwie rzeczy: czego od Pani chcę i jak się taki mail odbiera?
+
+See also T13.162.
 
 **Sources.** Getting Past No; The Power of a Positive No. Evidence: first-hand 1, assertion 1. Also called: rehearse.
 
