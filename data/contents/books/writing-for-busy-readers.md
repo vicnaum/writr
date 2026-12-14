@@ -1,0 +1,75 @@
+# Writing for Busy Readers
+
+Todd Rogers, Jessica Lasky-Fink. `data/books/writing-for-busy-readers.md`, 128 entries in the archive come from here.
+
+- **Introduction** lines 142-215 - good for: subject-line, question (5 entries)
+  - line 196: Avoid negations stacked on negations when asking for a yes or no. (P3607)
+  - line 186: Treat brevity as a courtesy: a long message takes the reader's time, and a short one is the kinder one. (P3605)
+- **PART ONE - Engaging the Reader - 1 - Get Inside Your Reader’s Head** lines 216-339
+- **2 - Think Like a Busy Reader** lines 340-431 - good for: request, follow-up, opening, editing (6 entries)
+  - line 370: Write the subject line and sender line so that the value or urgency for the reader is visible before the message is opened. (P3596)
+  - line 384: Make the message look quick to deal with, because readers answer the easy-looking ones first and postpone the rest. (P3597)
+  - line 414: Assume the reader will skim, and write so that skimming still delivers the key information. (P3598)
+- **3 - Know Your Goals** lines 432-457 - good for: editing (4 entries)
+  - line 448: Treat the first draft as a way to find out what you want, then revise with two questions: what is the most important information, and how do I make ... (P3594)
+  - line 438: Before writing, decide the one thing the reader should come away with if they give the message only five seconds. (P3593)
+  - line 452: If the reader missed the point or did not act, treat it as a fault in the message, not in the reader. (P3595)
+- **PART TWO - Six Principles of Effective Writing - 4 - First Principle: Less Is More** lines 458-723 - good for: request, editing, cold-message, chat (16 entries)
+  - line 524: When editing, deliberately look for things to remove, because the natural habit is to add. (P3604)
+  - line 588: Cut also the details that are true and relevant but not necessary for the reader's next step. (P3610)
+  - line 702: Ask for fewer things at once; asking for more can get you less. (P3611)
+- **5 - Second Principle: Make Reading Easy** lines 724-963 - good for: editing (4 entries)
+  - line 846: Split sentences that carry two ideas into two sentences, even when the word count stays the same. (P3614)
+  - line 818: Choose the short, common word over the fancy or official one. (P3612)
+  - line 832: Write each sentence so that it is understood after one read-through. (P3613)
+- **6 - Third Principle: Design for Easy Navigation** lines 964-1281 - good for: request, opening, meeting-recap, subject-line (25 entries)
+  - line 1262: Do not assume that someone who failed to act decided not to; the message itself may have been hard to understand. (P3624)
+  - line 992: Put the key information where this reader expects to find it, which for most practical messages is the beginning. (P3615)
+  - line 998: When warmth is expected, open with one polite sentence and then go straight to the ask. (P3616)
+- **7 - Fourth Principle: Use Enough Formatting but No More** lines 1282-1449 - good for: editing, request, money (11 entries)
+  - line 1364: Do not put minor details in bullets while the real question sits in a paragraph. (P3631)
+  - line 1378: Use bold, underline or highlight only for the single most important idea, because readers take it as your statement of what matters most. (P3626)
+  - line 1384: Limit how many things you format: each extra highlighted item weakens the others. (P3627)
+- **8 - Fifth Principle: Tell Readers Why They Should Care** lines 1450-1571 - good for: subject-line, cold-message, shared-goal, opening (10 entries)
+  - line 1546: Say why the matter counts now, not only why it counts. (P3635)
+  - line 1552: In a message to several people, say at once who it is for and why they are getting it. (P3636)
+  - line 1546: Lead with the part of the message the reader cares about, not with your own goal. (P3633)
+- **9 - Sixth Principle: Make Responding Easy** lines 1572-1703 - good for: request, question, follow-up, courteous-given (20 entries)
+  - line 1652: Restate the needed facts in the message instead of pointing to an earlier email. (P3641)
+  - line 1658: Offer few options, and where you can, one recommended choice. (P3642)
+  - line 1600: Offer two or three concrete time slots with the length and time zone instead of an open question about availability. (P3639)
+- **PART THREE - Putting the Principles to Work - 10 - Tools, Tips, and FAQs** lines 1704-1941 - good for: follow-up, request, editing, escalate (19 entries)
+  - line 1788: Follow up, because people forget and procrastinate, but only as often as the matter needs. (P3650)
+  - line 1930: Use emojis only when you know how the reader takes them; a smiley can read as warm or as patronising. (P3660)
+  - line 1750: Combine several points in one message only if they concern the same event or action; otherwise send them separately. (P3647)
+- **11 - Our Words, Our Selves** lines 1942-1983 - good for: greeting-signoff, opening, request, editing (7 entries)
+  - line 1982: Do not write vaguely to hide something uncomfortable, because unclear writing can signal exactly that. (P3665)
+  - line 1968: Open with one warm, personal sentence, and only one, before the point. (P3662)
+  - line 1964: Match formality to what the reader expects: both too stiff and too casual can come across as rude. (P3661)
+- **12 - Now What?** lines 1984-2069
+  - line 2002: Before sending, ask one question: "How can I make this easier for the reader?" (P3666)
+- **Appendix - Words and Alternatives** lines 2070-2075
+- **Notes - INTRODUCTION - CHAPTER ONE: GET INSIDE YOUR READER’S HEAD - CHAPTER TWO: THINK LIKE A BUSY READER - CHAPTER THREE: KNOW YOUR GOALS - CHAPTER FOUR: FIRST PRINCIPLE: LESS IS MORE - CHAPTER FIVE: SECOND PRINCIPLE: MAKE READING EASY - CHAPTER SIX: THIRD PRINCIPLE: DESIGN FOR EASY NAVIGATION - CHAPTER SEVEN: FOURTH PRINCIPLE: USE ENOUGH FORMATTING BUT NO MORE - CHAPTER EIGHT: FIFTH PRINCIPLE: TELL READERS WHY THEY SHOULD CARE - CHAPTER NINE: SIXTH PRINCIPLE: MAKE RESPONDING EASY - CHAPTER TEN: TOOLS, TIPS, AND FAQS - CHAPTER ELEVEN: OUR WORDS, OUR SELVES** lines 2090-2117
+- **A** lines 2124-2183
+- **B** lines 2184-2221
+- **C** lines 2222-2293
+- **D** lines 2294-2321
+- **E** lines 2322-2391
+- **F** lines 2392-2443
+- **G** lines 2444-2475
+- **H** lines 2476-2495
+- **I** lines 2496-2543
+- **J** lines 2544-2549
+- **K** lines 2550-2561
+- **L** lines 2562-2587
+- **M** lines 2588-2619
+- **N** lines 2620-2647
+- **O** lines 2648-2657
+- **P** lines 2658-2697
+- **Q** lines 2698-2703
+- **R** lines 2704-2777
+- **S** lines 2778-2839
+- **T** lines 2840-2881
+- **U** lines 2882-2895
+- **V** lines 2896-2909
+- **W** lines 2910-2949

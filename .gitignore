@@ -3,6 +3,7 @@ books-src/
 data/books/
 data/texts/
 data/archive-full/
+data/index/
 sources/
 build/units/
 build/extract/

@@ -19,8 +19,9 @@ else: a few sharp rules and ready wording for one kind of situation, read right 
 |---|---|
 | `STYLE.md` | always: the law, the fist check, 15 moves, skeleton, ladder of three rungs, decisions where authors disagree |
 | `chapters/` | one or two per message: 8-14 rules, lines in EN / RU / PL, avoid -> instead, worked messages, checks |
-| `data/archive/` | on demand, with `scripts/find.py` |
-| books | on demand, if installed |
+| search | for every message that isn't trivial: `scripts/search.py`, by situation |
+| `data/contents/` | the map, for hard cases: situation -> rules, book chapters with line numbers, examples, lines |
+| books | the passages that search or map point to, if installed |
 | the private folder | always: corrections outrank everything else |
 
 `scripts/lint.py` does what a model is bad at: counting words, questions and bare orders, finding a missing date, long dashes,
@@ -29,7 +30,7 @@ blame words, and typical slips of people writing Polish as a foreign language.
 ## Attribution
 
 In chapters, a line with an id (`[L0123]`) is the author's own wording, machine-checked against the source text. A line without an
-id is ours: translated, adapted or new. Rules cite principle ids (`[P0123]`). `python3 scripts/find.py P0123` shows the source.
+id is ours: translated, adapted or new. Rules cite principle ids (`[P0123]`). `python3 scripts/search.py P0123` shows the source.
 
 ## How it was built
 
@@ -47,6 +48,15 @@ Run once by the author, with the copyrighted inputs present locally.
 7. **Language check** of all Polish and Russian lines by a separate agent (104 corrections). The Polish hasn't been checked by a
    native speaker yet: corrections are very welcome.
 8. **Blind tests:** `build/eval/`.
+9. **Places:** `build/locate.py` finds the quote of each entry in its book, which gives every entry an exact line.
+10. **Map:** `build/book_map.py` finds the chapters of each text; `build/contents.py` joins chapters, places and situation labels
+    into `data/contents/`.
+11. **Index:** `build/index.py` embeds rules, archive and book passages with BAAI/bge-m3 (one vector space for all languages).
+    `scripts/searchlib.py` joins meaning and words by reciprocal rank.
+
+## The search
+
+SEARCH_RESULTS
 
 ## Known limits
 

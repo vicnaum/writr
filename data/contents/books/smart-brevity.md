@@ -1,0 +1,85 @@
+# Smart Brevity
+
+Jim VandeHei, Mike Allen, Roy Schwartz. `data/books/smart-brevity.md`, 110 entries in the archive come from here.
+
+- **A Style Is Born** lines 265-298
+- **Smart Brevity’s Core 4** lines 299-330
+  - line 319: Build a message from four parts: a short subject line, one strong first sentence, one line of context on why it matters, and optional detail below. (P2749)
+  - line 313: Right after the news, say in one or two sentences why it matters to this reader. (P2752)
+  - line 317: Offer extra detail as an option through a link, an attachment or a closing section, instead of putting it in the body. (P2767)
+- **Smart Jazz** lines 331-346
+- **The CIA Hunt for Brevity** lines 347-386
+- **EXAMPLE #1** lines 387-434 - good for: request (3 entries)
+- **EXAMPLE #2** lines 435-502 - good for: thanks, request (4 entries)
+- **First Word** lines 503-572
+  - line 561: Start from what the reader needs to hear, not from what you want to say. (P2753)
+- **The Next Right Thing** lines 573-640 - good for: own-mistake, chat, feedback, bad-news (14 entries)
+  - line 615: Apologise in one clean sentence without explanations or the other person's share of the blame. (P2756)
+  - line 619: Give corrective feedback as one specific thing to improve, without padding it with praise and self-criticism. (P2757)
+  - line 601: Test a draft by letting someone read it and say back the one main point. (P2772)
+- **Just Say It** lines 641-666 - good for: bad-news, editing (3 entries)
+  - line 645: Say plainly what you mean; extra framing makes you look insecure and less sincere. (P2758)
+- **Tips & Tricks** lines 667-722 - good for: meeting-prep, editing, opening (4 entries)
+  - line 715: Cut throat-clearing openers such as 'sorry to bother you' or 'I know you are busy'. (P2759)
+  - line 677: Before drafting, write down in under a dozen words the single thing the reader should remember. (P2754)
+  - line 703: When the point is made, stop writing. (P2755)
+- **No Fluff** lines 723-770 - good for: answer-complaint (4 entries)
+  - line 729: With anxious or emotional counterparts, put everything in writing, stick to facts and stay polite. (P2760)
+  - line 733: Answer a message with several questions by pasting each question and putting the answer right under it. (P2761)
+- **Brevity or Perish** lines 771-776
+  - line 773: After drafting, rewrite the first two or three sentences so they say everything that follows. (P2762)
+- **Tips & Tricks** lines 777-834 - good for: editing, request (5 entries)
+  - line 829: Keep the subject line to about six words that name the actual news, without jokes, irony or riddles. (P2750)
+  - line 781: List the points you must make in order of importance and cut them to one or two. (P2763)
+  - line 801: Delete every word, sentence or paragraph that is not essential before sending. (P2764)
+- **The Tony Robbins of Home Sales** lines 835-856
+- **Tips & Tricks** lines 857-970 - good for: subject-line (5 entries)
+- **Stumped** lines 971-1026 - good for: opening, money, request, deadline (8 entries)
+  - line 999: Put the one thing the reader must know in one direct first sentence. (P2751)
+- **Tips & Tricks** lines 1027-1130 - good for: subject-line, bad-news, offer-help, opening (9 entries)
+  - line 1077: When you bring the boss bad news, give the fact, the effect and what you are already doing about it. (P2773)
+- **Tips & Tricks** lines 1131-1178
+- **Tips & Tricks** lines 1179-1210
+  - line 1191: Split three or more facts or related points into bullets. (P2765)
+- **Shining Dimon** lines 1211-1244
+  - line 1233: Choose short, everyday words over fancy words and business-speak. (P2770)
+- **Back to School** lines 1245-1264 - good for: request, editing (2 entries)
+  - line 1257: Put the key points in bold, because many people read only the bold words. (P2766)
+- **Tips & Tricks** lines 1265-1386 - good for: observation (3 entries)
+  - line 1343: Replace 'could', 'may' and 'might' with the actual status: planned, considered, discussed, feared, hoped, expected. (P2768)
+  - line 1349: Use active verbs that show who does what. (P2769)
+- **A Quick Test for Strong Words** lines 1387-1520
+  - line 1413: Use an emoji rarely, at the right place, to signal tone or topic. (P2780)
+- **Mike’s Tips & Tricks** lines 1521-1570 - good for: editing (2 entries)
+  - line 1545: Choose what matters for the reader instead of sending everything and leaving the sorting to them. (P2779)
+- **Word Problems** lines 1571-1588
+- **Tips & Tricks** lines 1589-1682
+  - line 1617: Tell the reader up front how many points follow or how long the reading takes. (P2778)
+- **Tips & Tricks** lines 1683-1712
+- **WIN @WORK** lines 1713-1756
+  - line 1719: If a long document is unavoidable, put a short labelled summary with the conclusion at the top. (P2777)
+- **Tips & Tricks** lines 1757-1776
+  - line 1763: In an email, the first sentence always holds the news or the ask. (P2776)
+- **EXAMPLE #1** lines 1777-1782
+- **EXAMPLE #2** lines 1783-2054 - good for: meeting-prep, meeting-recap, thanks, chat (17 entries)
+  - line 1805: Send a one-sentence objective and an agenda of at most three points before a meeting, ideally the evening before. (P2781)
+  - line 1827: Open a meeting with three lines: the objective, why it matters to this group now, and the exact decisions needed. (P2783)
+  - line 1995: Write down the precise outcome you want, then the three to five points that support it, in the order you would argue a case. (P2789)
+- **Tips & Tricks** lines 2055-2150
+- **Sarah’s Tips & Tricks** lines 2151-2196
+  - line 2175: When there is something you will not discuss, name it openly and give the reason once. (P2792)
+- **Axios In-House Newsletters** lines 2197-2236
+- **The Rundown** lines 2237-2260
+- **Jim’s Tips & Tricks for CEOs & Leaders** lines 2261-2344 - good for: editing (3 entries)
+  - line 2279: Write with candour; people notice a lawyered line or corporate nonsense. (P2791)
+  - line 2287: From a position of power, show gratitude, admit mistakes and laugh at yourself. (P2793)
+  - line 2325: Leave out personal descriptors that are not relevant, and test a sensitive line by swapping the group it refers to. (P2795)
+- **roy’s Tips & Tricks** lines 2345-2364
+  - line 2349: Use plain words and short direct sentences, without insider terms, when the reader may not be a native speaker. (P2794)
+- **Roy’s Story** lines 2365-2382
+- **guiding principleS** lines 2383-2412
+- **Define your audience.** lines 2413-2424
+- **Structure it—smartly and succinctly** lines 2425-2544 - good for: opening, subject-line, editing (7 entries)
+  - line 2507: After cutting, read the message once more for warmth and put some life back if it sounds curt. (P2774)
+  - line 2503: After cutting, check that no needed detail, nuance or connecting phrase was lost. (P2775)
+  - line 2465: Announce a decision by saying what it lets people do and what it does not require of them. (P2796)

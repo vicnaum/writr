@@ -1,0 +1,372 @@
+# ilyakhov-telegram
+
+. `data/books/ilyakhov-telegram.md`, 133 entries in the archive come from here.
+
+- **Деловая переписка (t.me/yavasuslyshal), Максим Ильяхов - 4 | 2018-02-07** lines 1-11
+  - line 8: Check the recipient's name before sending, especially when the surname looks like a first name. (P1013)
+- **5 | 2018-02-07** lines 12-23
+- **6 | 2018-02-07** lines 24-32
+- **8 | 2018-02-07** lines 33-41
+- **10 | 2018-02-07** lines 42-44
+- **11 | 2018-02-07** lines 45-47
+- **12 | 2018-02-08** lines 48-56
+- **15 | 2018-02-09** lines 57-68
+- **17 | 2018-02-09** lines 69-77
+- **18 | 2018-02-12** lines 78-80
+- **19 | 2018-02-12** lines 81-83
+- **22 | 2018-02-13** lines 84-92
+  - line 89: Do not disguise a nudge as thanks: 'thank you for the quick reply' written before any reply is pressure, not politeness. (P1014)
+- **24 | 2018-02-13** lines 93-97
+- **26 | 2018-02-14** lines 98-102 - good for: follow-up (2 entries)
+  - line 101: Never open a message with a reproach about an earlier unanswered one. (P1015)
+- **27 | 2018-02-14** lines 103-105
+- **29 | 2018-02-15** lines 106-112
+  - line 111: Politeness is respect for the reader's time, not the number of polite words. (P1016)
+- **31 | 2018-02-15** lines 113-115
+- **32 | 2018-02-15** lines 116-127 - good for: chat (2 entries)
+  - line 123: Answer in the channel where you were asked; if another channel is needed, say in the first one where the answer is going. (P1017)
+- **33 | 2018-02-16** lines 128-134
+- **34 | 2018-02-16** lines 135-146
+- **35 | 2018-02-19** lines 147-149
+  - line 148: Write every message as if it will be forwarded to the client or the person it is about. (P1018)
+- **36 | 2018-02-19** lines 150-152
+- **38 | 2018-02-19** lines 153-157
+- **39 | 2018-02-20** lines 158-162
+  - line 161: Do not decide for the reader what he thinks, has or feels, for example 'you surely have many questions'. (P1019)
+- **40 | 2018-02-20** lines 163-165
+- **41 | 2018-02-21** lines 166-168
+- **42 | 2018-02-21** lines 169-171
+- **44 | 2018-02-23** lines 172-195
+- **45 | 2018-02-25** lines 196-207
+- **48 | 2018-02-26** lines 208-216
+  - line 211: Put something informative in the subject line: who or what the message is about. (P1020)
+- **51 | 2018-02-27** lines 217-223
+- **52 | 2018-02-27** lines 224-248 - good for: request (2 entries)
+  - line 233: When readers disagree about whether a wording is polite, use the neutral version, even if you are formally right. (P1022)
+- **54 | 2018-02-28** lines 249-257
+  - line 256: Praise the reader only when it does not turn into an uninvited appraisal of him. (P1023)
+- **56 | 2018-02-28** lines 258-264
+- **59 | 2018-03-02** lines 265-279
+- **62 | 2018-03-04** lines 280-294
+  - line 290: For an urgent request, explain why speed matters, give the exact time instead of 'urgent', and ask how the person is for time. (P1025)
+- **65 | 2018-03-05** lines 295-303
+  - line 298: Word a question so that a distracted reader cannot misread it or answer only half of it. (P1026)
+- **68 | 2018-03-06** lines 304-310
+  - line 307: Put one question in one email. (P1027)
+- **69 | 2018-03-06** lines 311-313
+- **70 | 2018-03-07** lines 314-324
+- **71 | 2018-03-07** lines 325-333 - good for: thanks (3 entries)
+  - line 328: Show goodwill by noticing a specific event in the person's life or work, not by a general holiday greeting. (P1028)
+- **72 | 2018-03-07** lines 334-338
+- **73 | 2018-03-08** lines 339-349 - good for: chat (2 entries)
+  - line 344: Ask permission before switching to voice messages, and write text if the person prefers it. (P1029)
+- **76 | 2018-03-09** lines 350-358
+- **77 | 2018-03-09** lines 359-367
+- **79 | 2018-03-09** lines 368-374
+  - line 373: Write dates in words and add the weekday when you expect action by that date. (P1030)
+- **82 | 2018-03-10** lines 375-381
+  - line 380: In a tense exchange speak about yourself, not about the other person's feelings. (P1031)
+- **85 | 2018-03-12** lines 382-388
+  - line 387: Write with double the delicacy you would use in speech and remove even a faint hint of rudeness. (P1032)
+- **87 | 2018-03-12** lines 389-393
+- **88 | 2018-03-13** lines 394-398
+- **91 | 2018-03-16** lines 399-407
+- **93 | 2018-03-17** lines 408-414
+  - line 411: Real care in trouble is an early warning with a proposed solution, not remorse. (P1033)
+- **97 | 2018-03-21** lines 415-429
+  - line 424: Settle the work with the person who decides, not with the person who passes messages. (P1034)
+- **99 | 2018-03-25** lines 430-438
+  - line 435: Discuss serious or emotional topics (pay, dismissal, conflict, results) by voice, and use the message only to prepare the person for the talk. (P1035)
+- **101 | 2018-03-26** lines 439-451
+- **102 | 2018-03-26** lines 452-454
+- **104 | 2018-03-29** lines 455-459
+- **107 | 2018-04-03** lines 460-467
+  - line 466: When you feel something is unfair, write about what the work needs, not about your hurt. (P1036)
+- **109 | 2018-04-03** lines 468-470
+- **111 | 2018-04-05** lines 471-479
+- **112 | 2018-04-06** lines 480-484
+  - line 483: Ask a colleague's permission before giving his contact to someone else. (P1037)
+- **113 | 2018-04-06** lines 485-489
+  - line 488: Support an objection with the reader's interest, not with your own. (P1038)
+- **114 | 2018-04-06** lines 490-501 - good for: disagree (2 entries)
+- **116 | 2018-04-06** lines 502-504
+- **118 | 2018-04-10** lines 505-511
+- **121 | 2018-04-16** lines 512-518
+  - line 515: Criticise the work, never the person, and give a detailed critique only when asked for one. (P1039)
+- **123 | 2018-04-16** lines 519-523 - good for: feedback (3 entries)
+- **125 | 2018-04-18** lines 524-534
+  - line 527: Do not confirm a confirmation or send a separate message with only 'Thank you!'. (P1024)
+- **129 | 2018-04-23** lines 535-543
+  - line 542: Take warm formulas out of the template signature and show care in the message itself. (P1021)
+- **131 | 2018-04-23** lines 544-555
+- **132 | 2018-04-26** lines 556-575 - good for: chat, opening (2 entries)
+  - line 569: Skip 'how are you?' as an opener for a request; state the request, or ask something specific you really want to know. (P1040)
+- **134 | 2018-05-02** lines 576-584
+  - line 581: Ask with care even when the person is obliged to do the job. (P1041)
+- **137 | 2018-05-02** lines 585-613 - good for: answer-complaint (3 entries)
+  - line 602: Answer a complaint in this order: greeting, context, verdict ('you are right'), what is already fixed, what to do, what will prevent it, apology. (P1043)
+- **139 | 2018-05-07** lines 614-624
+  - line 617: Do not renegotiate with a client alone on something that affects the whole team; consult first. (P1044)
+- **142 | 2018-05-07** lines 625-627
+- **144 | 2018-05-08** lines 628-634 - good for: assign-task (2 entries)
+  - line 633: Describe the task at once instead of first asking how busy the person is. (P1045)
+- **146 | 2018-05-15** lines 635-646
+- **148 | 2018-05-16** lines 647-653
+  - line 650: When a colleague declines because he is busy with something more important, accept it and look for another way instead of coaxing. (P1046)
+- **151 | 2018-05-25** lines 654-668 - good for: request (2 entries)
+  - line 667: Build a favour request from three parts: why it matters, help in whatever way suits you, and the right to refuse. (P1042)
+- **153 | 2018-05-28** lines 669-671
+- **154 | 2018-05-28** lines 672-674
+- **155 | 2018-05-29** lines 675-687
+  - line 680: Address by name only those who must act; do not open with 'Colleagues'. (P1047)
+- **156 | 2018-05-29** lines 688-692
+- **157 | 2018-05-29** lines 693-695
+- **158 | 2018-05-29** lines 696-700
+- **159 | 2018-05-29** lines 701-703
+- **160 | 2018-05-29** lines 704-715
+- **161 | 2018-05-30** lines 716-736
+  - line 721: Do not collect decisions from three or more people in one email thread. (P1048)
+- **163 | 2018-05-31** lines 737-746
+  - line 745: Follow up with an open question and an offer of help, not with 'did you manage to...?'. (P1049)
+- **165 | 2018-05-31** lines 747-761
+  - line 760: Judge a wording by its effect on this reader and the work, not by whether it is formally acceptable. (P1050)
+- **166 | 2018-05-31** lines 762-766
+- **167 | 2018-06-05** lines 767-771
+- **168 | 2018-06-07** lines 772-783
+- **170 | 2018-06-13** lines 784-789
+  - line 786: A stranger owes you no answer; a second message is fine if it is not rushed and is written with care. (P1051)
+- **172 | 2018-06-13** lines 790-807
+- **174 | 2018-06-14** lines 808-818
+- **176 | 2018-06-18** lines 819-831
+  - line 830: When you are away, forward mail to your stand-in instead of sending an auto-reply that tells people to write elsewhere. (P1052)
+- **178 | 2018-06-18** lines 832-836
+- **179 | 2018-06-21** lines 837-852
+- **180 | 2018-06-21** lines 853-855
+- **182 | 2018-06-22** lines 856-862
+  - line 861: Do not cushion remarks with 'we liked everything, but...'; say at once that there are remarks or that the work needs discussing. (P1053)
+- **184 | 2018-06-22** lines 863-869
+  - line 866: Wish the other person well before you write; no formula replaces it. (P1054)
+- **186 | 2018-06-28** lines 870-880
+  - line 873: Give uninvited advice only when it is competent and grounded, with an apology for stepping in and a real wish to help. (P1055)
+- **189 | 2018-07-02** lines 881-889
+- **191 | 2018-07-02** lines 890-892
+- **192 | 2018-07-02** lines 893-895
+- **194 | 2018-07-05** lines 896-902 - good for: follow-up (2 entries)
+  - line 899: Do not remind with 'have you forgotten?'; ask what would make it convenient to help. (P1057)
+- **196 | 2018-07-05** lines 903-917 - good for: offer-help (2 entries)
+  - line 914: Take a first step for the other person before asking: prepare part of the work he would have to do. (P1058)
+- **197 | 2018-07-12** lines 918-920
+- **199 | 2018-07-18** lines 921-923
+- **203 | 2018-07-20** lines 924-926
+- **208 | 2018-07-23** lines 927-935
+  - line 932: Read the whole message before answering it. (P1059)
+- **210 | 2018-07-24** lines 936-938
+- **211 | 2018-07-27** lines 939-941
+- **212 | 2018-07-30** lines 942-944
+- **215 | 2018-07-30** lines 945-949
+- **216 | 2018-07-30** lines 950-961
+- **217 | 2018-08-03** lines 962-964
+- **218 | 2018-08-03** lines 965-971
+- **220 | 2018-08-08** lines 972-982
+  - line 981: Do not ask the reader to confirm receipt; explain honestly why the matter is important to you. (P1060)
+- **223 | 2018-08-08** lines 983-985
+- **224 | 2018-08-08** lines 986-994
+- **225 | 2018-08-08** lines 995-1005
+- **226 | 2018-08-08** lines 1006-1017
+- **227 | 2018-08-14** lines 1018-1020
+- **228 | 2018-08-14** lines 1021-1031
+  - line 1030: Talk through a new or unusual task in person or by call; send only routine tasks in writing, ideally from a template. (P1061)
+- **229 | 2018-08-14** lines 1032-1034
+- **231 | 2018-08-14** lines 1035-1053
+- **232 | 2018-08-14** lines 1054-1056
+- **233 | 2018-08-14** lines 1057-1069
+- **234 | 2018-08-14** lines 1070-1074
+- **236 | 2018-08-15** lines 1075-1081
+  - line 1080: Promise an exact date with some margin instead of 'within a week'. (P1062)
+- **238 | 2018-08-16** lines 1082-1086
+- **239 | 2018-08-17** lines 1087-1089
+- **241 | 2018-08-17** lines 1090-1092
+- **242 | 2018-08-21** lines 1093-1105
+  - line 1102: Friendliness in a work request is not weakness; constant kicking makes people slow and silent. (P1063)
+- **245 | 2018-08-21** lines 1106-1110
+- **246 | 2018-08-21** lines 1111-1125
+- **247 | 2018-08-23** lines 1126-1128
+- **248 | 2018-08-23** lines 1129-1131
+- **249 | 2018-08-27** lines 1132-1150
+- **251 | 2018-08-28** lines 1151-1153
+- **252 | 2018-08-28** lines 1154-1156
+- **254 | 2018-08-28** lines 1157-1159
+- **255 | 2018-08-28** lines 1160-1174
+- **256 | 2018-08-29** lines 1175-1183
+- **257 | 2018-08-30** lines 1184-1186
+- **258 | 2018-09-05** lines 1187-1197
+  - line 1190: In a messenger put each question in its own message. (P1064)
+- **260 | 2018-09-06** lines 1198-1204
+  - line 1203: End every story or status with a clear statement of what you need from the reader. (P1065)
+- **262 | 2018-09-07** lines 1205-1211
+- **264 | 2018-09-08** lines 1212-1214
+- **265 | 2018-09-09** lines 1215-1217
+- **266 | 2018-09-10** lines 1218-1234
+  - line 1231: Ask people when and where it is fine to write to them, and follow their preference. (P1067)
+- **267 | 2018-09-10** lines 1235-1247 - good for: bad-news (2 entries)
+- **268 | 2018-09-10** lines 1248-1250
+- **269 | 2018-09-10** lines 1251-1271
+- **270 | 2018-09-11** lines 1272-1280
+  - line 1279: Reread in the morning anything you wrote after ten in the evening before sending it. (P1068)
+- **271 | 2018-09-11** lines 1281-1283
+- **272 | 2018-09-11** lines 1284-1290
+- **273 | 2018-09-11** lines 1291-1293
+- **274 | 2018-09-11** lines 1294-1306 - good for: assign-task (2 entries)
+  - line 1301: Turn a message with loose thoughts to several people into a working one by adding one question or task for a named person. (P1066)
+- **275 | 2018-09-11** lines 1307-1309
+- **276 | 2018-09-12** lines 1310-1312
+- **277 | 2018-09-12** lines 1313-1315
+- **278 | 2018-09-13** lines 1316-1318
+- **279 | 2018-09-14** lines 1319-1321
+- **280 | 2018-09-14** lines 1322-1324
+- **282 | 2018-09-18** lines 1325-1327
+- **283 | 2018-09-18** lines 1328-1330
+- **284 | 2018-09-19** lines 1331-1337
+- **285 | 2018-09-21** lines 1338-1340
+- **286 | 2018-09-21** lines 1341-1343
+- **288 | 2018-09-24** lines 1344-1352
+  - line 1351: Do not scatter bold, capitals and italics over a message; structure the text instead. (P1069)
+- **290 | 2018-10-08** lines 1353-1355
+- **291 | 2018-10-10** lines 1356-1358
+- **292 | 2018-10-10** lines 1359-1361
+- **293 | 2018-10-10** lines 1362-1366
+  - line 1365: When you send several links or files, say next to each one what is in it. (P1070)
+- **294 | 2018-10-10** lines 1367-1369
+- **295 | 2018-10-10** lines 1370-1372
+- **297 | 2018-10-15** lines 1373-1375
+- **298 | 2018-10-15** lines 1376-1383
+- **299 | 2018-10-15** lines 1384-1388
+- **301 | 2018-10-16** lines 1389-1395
+  - line 1392: Give only the information the reader needs to answer; list the times that suit you, not those that don't. (P1071)
+- **303 | 2018-10-21** lines 1396-1398
+- **304 | 2018-10-21** lines 1399-1401
+- **305 | 2018-10-22** lines 1402-1404
+- **307 | 2018-11-12** lines 1405-1411
+  - line 1408: When arranging something, give your available options and then ask an open question, instead of proposing one slot as if it were settled. (P1072)
+- **309 | 2018-11-12** lines 1412-1421
+  - line 1420: Avoid negative question forms such as 'couldn't you...?' or 'wouldn't you like...?'; an open question is better still. (P1073)
+- **310 | 2018-11-16** lines 1422-1441
+  - line 1428: When a conversation is heating up, tone of voice can prevent a conflict that text would feed, so voice may beat text there. (P1074)
+- **311 | 2018-11-20** lines 1442-1446
+  - line 1445: Do not send a message only to apologise for disturbing someone. (P1075)
+- **313 | 2018-11-20** lines 1447-1449
+- **314 | 2018-11-22** lines 1450-1464 - good for: offer-help (2 entries)
+  - line 1453: Cut the effort of replying: the less the reader has to do, the sooner he answers. (P1076)
+- **315 | 2018-11-30** lines 1465-1469
+- **316 | 2018-11-30** lines 1470-1472
+- **317 | 2018-12-13** lines 1473-1503
+  - line 1478: Send payment details as copyable text: each value on its own line in email, each in its own message in a chat, card number without spaces. (P1077)
+- **318 | 2018-12-18** lines 1504-1510
+  - line 1509: In a first message say at once what you offer and why it may matter; do not make the reader call to find out. (P1078)
+- **321 | 2018-12-18** lines 1511-1513
+- **322 | 2018-12-27** lines 1514-1516
+- **323 | 2018-12-27** lines 1517-1519
+- **324 | 2019-01-15** lines 1520-1524
+- **327 | 2019-01-31** lines 1525-1531
+  - line 1530: Say a remark or an awkward request directly and calmly, not wrapped in exaggerated friendliness. (P1079)
+- **328 | 2019-02-08** lines 1532-1547
+  - line 1546: Setting a task is work in itself: describe the situation, the task, what the result should look like, and the deadline with its reason. (P1080)
+- **329 | 2019-02-08** lines 1548-1550
+- **330 | 2019-02-08** lines 1551-1553
+- **331 | 2019-02-19** lines 1554-1568
+- **332 | 2019-03-03** lines 1569-1579
+  - line 1576: The one who wants the meeting or the deal adapts to the other: his channel, his place, his time. (P1081)
+- **335 | 2019-03-24** lines 1580-1590 - good for: money (3 entries)
+- **337 | 2019-03-24** lines 1591-1593
+  - line 1592: Answer a factual question with the facts, in text, in the order asked. (P1082)
+- **338 | 2019-03-25** lines 1594-1600
+- **339 | 2019-05-14** lines 1601-1603
+- **340 | 2019-06-27** lines 1604-1606
+- **341 | 2019-06-27** lines 1607-1609
+- **342 | 2019-06-28** lines 1610-1612
+- **343 | 2019-07-12** lines 1613-1615
+- **344 | 2019-07-18** lines 1616-1618
+- **345 | 2019-07-18** lines 1619-1636
+- **346 | 2019-07-26** lines 1637-1639
+- **347 | 2019-08-26** lines 1640-1646
+- **348 | 2019-10-08** lines 1647-1649
+- **349 | 2019-10-17** lines 1650-1652
+- **352 | 2019-10-24** lines 1653-1675 - good for: question, request (4 entries)
+- **353 | 2019-11-28** lines 1676-1678
+- **354 | 2019-11-28** lines 1679-1681
+- **355 | 2019-11-29** lines 1682-1684
+- **356 | 2019-11-29** lines 1685-1687
+- **357 | 2019-12-13** lines 1688-1716 - good for: deadline (2 entries)
+  - line 1711: When a group must decide, write to each person separately with a concrete question, and close the vote with a deadline and a default. (P1083)
+- **359 | 2019-12-20** lines 1717-1723
+- **360 | 2020-02-27** lines 1724-1726
+- **361 | 2020-03-07** lines 1727-1729
+- **363 | 2020-03-20** lines 1730-1744
+- **364 | 2020-05-25** lines 1745-1778 - good for: their-version (2 entries)
+  - line 1756: Before reacting to an alarming request passed on by a third person, ask the source what they mean. (P1084)
+- **365 | 2020-05-29** lines 1779-1783
+- **366 | 2020-08-31** lines 1784-1788
+- **367 | 2020-08-31** lines 1789-1795
+- **368 | 2020-09-10** lines 1796-1798
+- **369 | 2020-11-23** lines 1799-1801
+- **370 | 2020-12-24** lines 1802-1818 - good for: offer-help, answer-complaint (5 entries)
+  - line 1813: When someone brings you a problem, start with ways to solve it, not with proof that it is not your fault. (P1085)
+- **371 | 2021-01-19** lines 1819-1831 - good for: money (2 entries)
+  - line 1830: Put everything agreed by phone into writing. (P1086)
+- **372 | 2021-03-01** lines 1832-1834
+- **373 | 2021-03-23** lines 1835-1848
+  - line 1847: Remind by simply restating the task, without the word 'reminding'. (P1087)
+- **374 | 2021-03-23** lines 1849-1857 - good for: follow-up (2 entries)
+- **375 | 2021-04-22** lines 1858-1860
+- **376 | 2021-04-23** lines 1861-1883 - good for: own-mistake, feedback (4 entries)
+  - line 1882: Do not shrink an unpleasant thing with 'small' or 'some'; name it honestly and show regret. (P1088)
+- **377 | 2021-04-26** lines 1884-1886
+- **382 | 2021-04-27** lines 1887-1895
+- **383 | 2021-05-05** lines 1896-1898
+- **384 | 2021-05-08** lines 1899-1901
+- **385 | 2021-07-01** lines 1902-1904
+- **386 | 2021-07-23** lines 1905-1907
+- **387 | 2021-08-09** lines 1908-1910
+- **388 | 2021-08-09** lines 1911-1913
+- **389 | 2021-10-18** lines 1914-1926
+  - line 1919: Use a real name, preferably with a surname, in every work channel. (P1089)
+- **390 | 2021-10-18** lines 1927-1943
+- **391 | 2021-10-30** lines 1944-1948
+- **392 | 2021-11-16** lines 1949-1951
+- **393 | 2021-11-16** lines 1952-1966
+  - line 1963: Continue in the existing thread, quote the needed part and attach or link the document you are asking about. (P1090)
+- **394 | 2021-12-27** lines 1967-1969
+- **396 | 2022-02-11** lines 1970-1972
+- **397 | 2022-02-11** lines 1973-2040
+- **398 | 2022-03-28** lines 2041-2043
+- **399 | 2022-04-26** lines 2044-2046
+- **400 | 2022-05-19** lines 2047-2049
+- **409 | 2022-06-03** lines 2050-2052
+- **417 | 2022-06-03** lines 2053-2055
+- **418 | 2022-06-08** lines 2056-2058
+- **419 | 2022-07-10** lines 2059-2061
+- **420 | 2022-08-09** lines 2062-2074
+- **421 | 2022-08-31** lines 2075-2085 - good for: follow-up (3 entries)
+  - line 2082: Do not write 'I understand you are busy, but...'. (P1091)
+- **422 | 2022-09-14** lines 2086-2110 - good for: meeting-recap, chat (4 entries)
+  - line 2093: When you confirm, confirm in full: what, by when and who does what, not just 'ok'. (P1092)
+- **423 | 2022-11-10** lines 2111-2113
+- **424 | 2022-11-10** lines 2114-2120
+- **425 | 2022-11-14** lines 2121-2123
+- **427 | 2022-12-08** lines 2124-2126
+- **428 | 2023-01-11** lines 2127-2129
+- **429 | 2023-01-17** lines 2130-2136
+  - line 2131: Do not play down your own message as 'just a draft' or 'not serious'. (P1093)
+- **430 | 2023-01-19** lines 2137-2139
+- **432 | 2023-02-12** lines 2140-2144
+- **433 | 2023-02-21** lines 2145-2155
+- **434 | 2023-03-06** lines 2156-2165
+- **435 | 2023-05-23** lines 2166-2168
+- **436 | 2023-08-30** lines 2169-2175
+- **438 | 2024-07-18** lines 2176-2180
+- **445 | 2024-07-18** lines 2181-2207
+- **446 | 2024-09-27** lines 2208-2210
+- **447 | 2024-09-27** lines 2211-2217
+- **448 | 2025-02-06** lines 2218-2224
+- **449 | 2026-11-30** lines 2225-2227
+- **450 | 2026-12-09** lines 2228-2246

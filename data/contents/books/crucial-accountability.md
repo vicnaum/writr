@@ -1,0 +1,56 @@
+# Crucial Accountability (3rd ed.)
+
+Grenny, Hale, Patterson, Maxfield, McMillan, Switzler. `data/books/crucial-accountability.md`, 186 entries in the archive come from here.
+
+- **PREFACE - A Note to Those Who’ve Read Crucial Conversations** lines 64-80
+- **1 Why Is Accountability Crucial?** lines 81-104
+- **How we talk ourselves into silence** lines 105-122
+- **it’s a human thing** lines 123-138
+- **Crucial accountability** lines 139-169 - good for: observation, complain (2 entries)
+  - line 149: Describe a problem as a gap: what you expected next to what actually happened. (P0232)
+  - line 143: Raise a broken expectation soon: the health of a relationship depends on how little time passes between the gap and talking about it. (P0231)
+- **is it possible?** lines 170-200 - good for: observation, boundary, face-saving (5 entries)
+  - line 193: Point out a breach with a respectful tone and an assumption of innocence, then state the plain fact. (P0233)
+  - line 184: Do not swing between silent resentment and brutal honesty; say the issue early and civilly instead. (P0234)
+- **How we learned this stuff** lines 201-235
+- **what’s possible if you do** lines 236-255
+- **The Promise** lines 256-274
+- **Part I WHAT TO DO BEFORE YOU OPEN YOUR MOUTH** lines 275-278
+- **2 Choose What and If** lines 279-483 - good for: meeting-prep, disagree, escalate, shared-goal (22 entries)
+  - line 347: Choose the level of the message: content for a first event, pattern for repeats, relationship when trust, competence or respect is at stake. (P0237)
+  - line 468: If you plan to hold people to a stricter standard than the one everyone is used to, announce the new expectation before enforcing it. (P0244)
+  - line 315: If you keep having the same conversation about the same failure, you are writing about the wrong problem. (P0235)
+- **3 Master My Stories** lines 484-635 - good for: complain, their-version, observation, opening (14 entries)
+  - line 571: Do not explain a failure by the other person's character; consider the circumstances around them. (P0250)
+  - line 488: The first one or two sentences set the climate and largely decide how the rest goes. (P0246)
+  - line 508: Write from determined curiosity: firm about the goal, open about what is getting in its way. (P0247)
+- **Part II OPENING YOUR MOUTH** lines 636-639
+- **4 Make It Safe** lines 640-819 - good for: feedback, opening, chat, offer-help (33 entries)
+  - line 795: Do not wrap a reproach in a joke, especially in front of others. (P0265)
+  - line 799: If one person missed the deadline, write to that person, not a general reminder to the group. (P0266)
+  - line 658: People get defensive about why they think you are saying something, not about what you say, so make your intent visible. (P0254)
+- **5 Describe the Gap** lines 820-990 - good for: observation, their-version, worry, opening (32 entries)
+  - line 846: Do not ask a question whose answer you already know in order to catch the person out. (P0268)
+  - line 850: Do not rely on hints; say the point in words. (P0269)
+  - line 878: Do not make the person guess what they did wrong in the name of self-discovery. (P0271)
+- **6 Diagnose What Happened** lines 991-1216 - good for: question (5 entries)
+  - line 1084: Before complaining, check what you yourself did or failed to do that contributed. (P0280)
+  - line 1197: Ask from broad to narrow: first what happened, then will or ability, then the specific obstacle. (P0281)
+  - line 1203: After solving one side, check the other: once barriers are removed ask if they are willing; once they are willing ask if anything blocks them. (P0282)
+- **Part III SOLVING THE PROBLEM** lines 1217-1220
+- **7 Make It Easy** lines 1221-1369 - good for: question, offer-help, their-version, assign-task (19 entries)
+  - line 1299: If you have already decided, say so; do not stage a consultation. (P0286)
+  - line 1322: When asking what others did or did not deliver, ask about the obstacle, not the culprit. (P0289)
+  - line 1231: Do not assume the person did not want to; check whether they could. (P0279)
+- **8 Make It Motivating** lines 1370-1612 - good for: escalate, request, worry, bad-news (25 entries)
+  - line 1566: Before a formal step, check the procedure and the people with authority, and treat similar cases alike. (P0299)
+  - line 1389: Do not open with threats or authority; they buy short-term, grudging compliance. (P0291)
+  - line 1439: Assume that anyone you push around has some way to pay you back. (P0292)
+- **9 Move to Action** lines 1613-1712 - good for: assign-task, meeting-recap, deadline, follow-up (19 entries)
+  - line 1692: End every agreement with who does what by when and how you will follow up. (P0301)
+  - line 1654: Put one person's name on each task; 'we' means nobody. (P0303)
+  - line 1658: Describe the expected result as concrete behaviour and say where its limits are. (P0304)
+- **Part IV ACCOUNTABILITY IN ACTION** lines 1713-1716
+- **10 Putting It All Together** lines 1717-1852 - good for: courteous-given, observation, face-saving, question (10 entries)
+  - line 1749: If a failure annoys you, check whether the person has even noticed it, and point it out with a neutral question. (P0307)
+- **About Crucial Learning** lines 2342-2354

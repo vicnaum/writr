@@ -1,0 +1,112 @@
+# Текст по полочкам
+
+Максим Ильяхов. `data/books/tekst-po-polochkam.md`, 257 entries in the archive come from here.
+
+- **Главное за 15 секунд - О чем эта книга** lines 14-49
+- **Разные инструменты для разных задач** lines 50-81
+- **Текст и иллюстрации** lines 82-97
+  - line 92: Make any action or approval you expect from the other side stand out; being formally right because it was in the text does not save the project. (P3000)
+- **Дополнительные материалы** lines 98-151
+- **Одно сообщение — одно дело** lines 152-244 - good for: request, boundary, subject-line, deadline (10 entries)
+  - line 164: Put one project, task or big question in each email; send several short emails instead of one long mixed one. (P2985)
+  - line 216: When a thread drifts to a new topic, answer the new topic in a new thread and only the original topic in the old one. (P2986)
+  - line 222: Assume that people who reply off-topic simply need you, and do not take it as carelessness or bad will. (P2987)
+- **Любому тексту — заголовок** lines 245-361 - good for: subject-line, complain (10 entries)
+  - line 281: Write a subject line that answers three things: which project, what is needed from the reader (if anything), and by when. (P2988)
+  - line 298: Do not count on the recipient being obliged to open and answer; write as if the email may be put aside and forgotten. (P2989)
+  - line 314: Keep titles and subject lines plain and literal; no wordplay, slogans or creativity. (P2990)
+- **Проверить начала абзацев** lines 362-445 - good for: editing, meeting-recap, opening, request (11 entries)
+  - line 364: Split every email into paragraphs of at most about nine lines; more than 15 lines without a break is unacceptable. (P2993)
+  - line 370: Check that the first words of the paragraphs, read alone, tell the whole story. (P2994)
+  - line 406: Do not open a paragraph with a word that leans on the previous one ('therefore', 'this', 'on the contrary', 'then'). (P2995)
+- **Длинный текст делить на разделы** lines 446-556 - good for: editing, escalate, complain (8 entries)
+  - line 448: From about five paragraphs on, divide the text into labelled sections. (P2996)
+  - line 494: Keep subheadings short (up to two thirds of a line) and built alike. (P2997)
+  - line 515: Bold only the key thought at the start of a paragraph, never words in the middle of it. (P2998)
+- **Ключевое — в перечень** lines 557-664 - good for: editing, assign-task, question (7 entries)
+  - line 653: Put into a list only what matters most to this reader, not everything that can be enumerated. (P3001)
+  - line 569: Ask the reader directly what to focus on before writing an important document. (P3002)
+  - line 609: Write list items so that each is clear without the lead-in sentence, is built the same way, and starts with the main word. (P3003)
+- **Ввести читателя в курс дела** lines 665-816 - good for: opening, deadline, request, chat (32 entries)
+  - line 671: Start with the ask only if the reader already knows the matter; otherwise give the context first. (P3004)
+  - line 689: State the consequence of a late answer as a plain scheduling fact beside the deadline. (P3007)
+  - line 717: Tie a deadline to the event that depends on it. (P3005)
+- **К абстракциям — примеры** lines 817-896 - good for: request, editing (3 entries)
+  - line 831: Back every point a non-specialist must grasp with an example made of people, actions and circumstances. (P3013)
+- **Рассказывай и показывай** lines 897-980
+  - line 931: Show evidence rather than describe it: a chart, diagram, screenshot or photo that carries the point. (P3014)
+- **Контекст и отношения** lines 981-1013 - good for: say-no, boundary (6 entries)
+  - line 995: Relationship and circumstances decide how a message is received, often more than its wording, so do not dismiss them as unbusinesslike. (P3015)
+  - line 1012: When you hit a limit, name it and add in the same breath what you will try or can do instead of stopping at the rule. (P3016)
+- **Дополнительные материалы** lines 1014-1055
+- **Заметить и учесть контекст** lines 1056-1071
+- **Учесть контекст** lines 1072-1253 - good for: own-mistake, answer-rudeness, say-no, money (31 entries)
+  - line 1138: If your message lands in an awkward context, say so first: notice it, then name it. (P3020)
+  - line 1144: In a first message to a stranger, say where you got the contact and why you think the matter is his. (P3022)
+  - line 1084: Before sending, check the context: time, channel, the person's authority over the matter, what he expects, and old grudges. (P3017)
+- **Не делать вид** lines 1254-1386 - good for: cold-message, negotiate, own-mistake, request (18 entries)
+  - line 1385: Match the firmness of the message to the real situation; neither bluff from weakness nor grovel from strength. (P3034)
+  - line 1281: Do not pretend the situation is other than it is, in the hope that the reader will not notice. (P3030)
+  - line 1299: Do not tell the reader what to feel, think or how active to be. (P3031)
+- **Писать о читателе** lines 1387-1482 - good for: cold-message, question (6 entries)
+  - line 1391: Put the reader's interest first in the subject and opening; your own merits go last. (P3035)
+  - line 1471: If you do not know the reader's needs, say that you are guessing, or ask instead of making a firm offer. (P3036)
+  - line 1465: In an offer, write the problem you can solve, how exactly, and at least a rough cost. (P3037)
+- **Матрица полезного действия** lines 1483-1508
+- **Позаботиться о собеседнике** lines 1509-1650 - good for: offer-help, request, escalate, say-no (23 entries)
+  - line 1603: Never forward a thread with only a plea for help; retell it in one paragraph and add options. (P3046)
+  - line 1515: Show care by doing part of the reader's work, not by saying that you care. (P3038)
+  - line 1525: Gather everything the person needs to act and put it inside the request itself. (P3039)
+- **Гигиена труда** lines 1651-1690
+  - line 1679: Do not write or send when tired, angry or hurt; take a break and reread first. (P3049)
+  - line 1687: After a conflict, write to invite cooperation, not to prove who was right. (P3050)
+- **Базовые правила гигиены труда** lines 1691-1720
+- **Цифровой этикет** lines 1721-1814 - good for: chat, cold-message, boundary, follow-up (19 entries)
+  - line 1769: Send work messages in working hours, roughly 10:00 to 18:00 for someone you do not know. (P3051)
+  - line 1729: Treat etiquette as a safe default for strangers and drop it as soon as you know what suits this person. (P3052)
+  - line 1749: Ask in chat before you call, and say how long the call will take. (P3053)
+- **Как выбрать канал для общения** lines 1815-1836
+  - line 1827: Put every oral agreement into a written summary soon after the meeting; whoever called the meeting writes it. (P3060)
+  - line 1819: Choose the channel by emotion and number of people: upset goes to a talk, one person gets an email, an exchange of views gets a meeting. (P3059)
+- **Принципы на практике** lines 1837-1850
+  - line 1849: Treat sample texts as options for a task, not as templates; judge the situation, the history and the reader's needs. (P3064)
+- **Текст о компании** lines 1851-1996 - good for: cold-message, shared-goal, bad-news (3 entries)
+  - line 1995: Describe what you do through what it lets the reader do: 'we do X so that you can Y'. (P3062)
+- **Полезные фразы для рекламы и текста о компании** lines 1997-2012
+- **Резюме встречи** lines 2013-2034 - good for: meeting-recap (2 entries)
+  - line 2025: Order a meeting summary: which meeting, what the reader must do, blocking items, sections by topic, next steps with owner and date. (P3061)
+- **Рассылка о промоакции** lines 2035-2120 - good for: deadline (2 entries)
+  - line 2085: Motivate quick action by showing what the reader gains by a date, not by pushing. (P3063)
+- **Типовой товар в магазине** lines 2121-2186
+  - line 2135: State openly where your offer does not fit and what to use instead. (P3082)
+- **Полезные фразы для рекламы продуктов и услуг** lines 2187-2198
+- **Коммерческое предложение** lines 2199-2250 - good for: opening, cold-message, negotiate (4 entries)
+  - line 2247: In a cold message admit what you do not know and offer a guess, not a diagnosis. (P3081)
+  - line 2207: Open an offer by returning the client's own description of the problem, without judging their people. (P3079)
+  - line 2223: Place the price by how it will land: late if it is high, in the covering message if it is an advantage. (P3080)
+- **Письмо с задачей** lines 2251-2316 - good for: request, assign-task, face-saving (10 entries)
+  - line 2265: Always justify a deadline: say what happens just after it passes. (P3066)
+  - line 2307: When the person is not obliged to help, say openly that they may refuse and what you will do then. (P3067)
+  - line 2297: Do not press a voluntary request with flattery, importance, authority, bonuses or 'it is a small thing'. (P3068)
+- **Претензия коллеге** lines 2317-2386 - good for: feedback, complain, question, their-version (14 entries)
+  - line 2327: An attack in a complaint lowers the other person's ability to hear you, so you lose even when you are right. (P3069)
+  - line 2385: Do not sugar-coat criticism so much that the problem looks small. (P3074)
+  - line 2347: Before judging poor work, ask what the person was going on when they did it that way. (P3070)
+- **Полезные фразы для критики** lines 2387-2392
+- **Благодарность и поздравления** lines 2393-2468 - good for: thanks (10 entries)
+  - line 2405: Thank for the specific effort beyond duty, and mention what it cost the person. (P3076)
+  - line 2421: In thanks, describe what happened because of the person's work instead of grading the work. (P3077)
+  - line 2439: In greetings for a holiday or birthday, thank for something concrete instead of wishing things. (P3078)
+- **Слайд презентации** lines 2469-2528
+- **Дополнительные материалы** lines 2529-2564
+- **Блиц - Как повысить информативность текста** lines 2565-2617 - good for: editing (5 entries)
+  - line 2569: Cut words that carry no meaning: fillers, verbal nouns, extra pronouns, vague 'any' and 'a number of', and cliches. (P3089)
+- **Раздражающие фразы в деловой переписке** lines 2618-2647 - good for: deadline, request (6 entries)
+  - line 2634: Do not thank in advance when the person has not agreed and is not obliged to help. (P3084)
+  - line 2628: Replace ASAP with what depends on the reader's action. (P3083)
+- **Нюансы деловой переписки** lines 2648-2681 - good for: own-mistake, boundary, follow-up (7 entries)
+  - line 2680: Remind just before the deadline and restate the whole task with its materials. (P3085)
+  - line 2660: Set the formality by the greeting and the pronoun. (P3088)
+  - line 2678: Apologise by naming the mistake, taking it fully, giving the repair plan and asking what else is needed. (P3086)
+- **Онлайн-ресурсы** lines 2682-2699
+- **Что дальше** lines 2700-2770

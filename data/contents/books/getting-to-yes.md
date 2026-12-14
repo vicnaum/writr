@@ -1,0 +1,49 @@
+# Getting to Yes
+
+Roger Fisher, William Ury, Bruce Patton. `data/books/getting-to-yes.md`, 387 entries in the archive come from here.
+
+- **Preface to the Third Edition** lines 204-265
+  - line 248: Be soft on the people and hard on the problem: respect and attention go to the person, firmness goes to the substance. (P0777)
+- **Preface to the Second Edition** lines 266-291
+- **Introduction** lines 382-401
+- **I THE PROBLEM** lines 402-405
+- **1 Don’t Bargain Over Positions** lines 406-512 - good for: negotiate, question, their-version, money (16 entries)
+  - line 428: Do not open with a fixed position and defend it; the more you defend it, the harder it is for you to move. (P0778)
+  - line 438: Ask both sides for dates, plans and what is really at stake before arguing about who is right. (P0779)
+  - line 468: Politeness that only yields is not a method: against a hard player, a purely soft style loses. (P0780)
+- **II THE METHOD** lines 513-522
+- **2 Separate the People from the Problem** lines 523-727 - good for: their-version, face-saving, opening, negotiate (63 entries)
+  - line 622: Describe the symptoms apart from the person: facts with a count, the need, then a request for advice with options. (P0790)
+  - line 571: Treat your idea of their motive as a guess and ask for their explanation first. (P0784)
+  - line 620: Do not blame, even when the blame is deserved. (P0789)
+- **3 Focus on Interests, Not Positions** lines 728-895 - good for: negotiate, worry, request, complain (33 entries)
+  - line 858: Say what their interests are, ask whether you have them right, and treat them as part of the problem to solve. (P0824)
+  - line 752: Look for the need behind the demand, theirs and yours. (P0814)
+  - line 785: When you ask 'why', make it clear that you want to understand the need, not to hear a justification. (P0815)
+- **4 Invent Options for Mutual Gain** lines 896-1191 - good for: negotiate, request, offer-help, face-saving (31 entries)
+  - line 1109: Turn the shared interest into a concrete joint goal for the future. (P0833)
+  - line 1158: Trade what is cheap for you and valuable for them, and the other way round. (P0834)
+  - line 1105: Leave the other side satisfied enough to want to keep the agreement. (P0835)
+- **5 Insist on Using Objective Criteria** lines 1192-1339 - good for: negotiate, money, question, boundary (32 entries)
+  - line 1212: Settle a real conflict of interests by a standard independent of both sides: market price, precedent, cost, professional norm, law. (P0844)
+  - line 1283: When you get a bare number, ask how they arrived at it, as if they too were looking for a fair one. (P0846)
+  - line 1293: Stay open to a better standard than yours; do not wave your own as 'a matter of principle'. (P0849)
+- **III YES, BUT . . .** lines 1340-1350
+- **6 What If They Are More Powerful?** lines 1351-1438 - good for: escalate, negotiate, meeting-prep, boundary (6 entries)
+  - line 1419: Before writing a firm message, know what you will really do if they say no. (P0855)
+  - line 1421: Tell them about your alternative if it is good; keep quiet if it is worse than they think. (P0856)
+  - line 1393: Set in advance the point at which you stop and think before agreeing. (P0857)
+- **7 What If They Won’t Play?** lines 1439-1700 - good for: negotiate, money, question, their-version (76 entries)
+  - line 1617: Give pointed facts as questions, not statements. (P0865)
+  - line 1597: When they play on trust, thank them and define trust as a separate matter. (P0852)
+  - line 1459: Do not push back: do not reject their position, defend your idea or answer an attack; turn it towards the problem. (P0859)
+- **8 What If They Use Dirty Tricks?** lines 1701-1856 - good for: negotiate, boundary, escalate, deadline (50 entries)
+  - line 1755: When a settled deal is reopened, treat it calmly as a joint draft that binds neither side. (P0889)
+  - line 1771: You may decline to reveal your thinking, as long as you say openly that you are not revealing it. (P0891)
+  - line 1797: You may announce your own next step if it visibly protects your interests and is not meant to punish. (P0895)
+- **IV IN CONCLUSION - In Conclusion** lines 1857-1882
+- **V TEN QUESTIONS PEOPLE ASK ABOUT GETTING TO YES** lines 1883-1912
+- **Ten Questions People Ask About Getting to YES** lines 1913-2300 - good for: negotiate, money, escalate, question (79 entries)
+  - line 2094: Start an email with a small personal connection before the substance. (P0912)
+  - line 2144: Make an offer when the discussion is ripe, so that it is no surprise. (P0926)
+  - line 2148: Split the difference only between figures that each rest on a legitimate standard. (P0928)

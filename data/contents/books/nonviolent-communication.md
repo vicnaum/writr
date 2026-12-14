@@ -1,0 +1,203 @@
+# Nonviolent Communication (3rd ed.)
+
+Marshall B. Rosenberg. `data/books/nonviolent-communication.md`, 267 entries in the archive come from here.
+
+- **Foreword** lines 511-542
+- **1 - Giving From the Heart - The Heart of Nonviolent Communication** lines 600-611
+- **Introduction** lines 612-629
+- **A Way to Focus Attention** lines 630-687
+- **The NVC Process** lines 688-729 - good for: observation, request (3 entries)
+  - line 706: Build a difficult message from four separate parts: what I observe, how it affects me, what I need, and one specific request. (P1450)
+- **Applying NVC in Our Lives and the World** lines 730-769
+- **Summary** lines 770-799 - good for: answer-rudeness, answer-complaint, their-version (5 entries)
+  - line 798: Meet an accusation by guessing, as a question, what the person is reacting to and what they wanted, before you explain yourself. (P1460)
+- **2 - Communication That Blocks Compassion** lines 800-811
+- **Moralistic Judgments** lines 812-835
+  - line 824: Turn each judgment of the other side into the need or value of yours that it hides, and state that instead. (P1456)
+  - line 826: Do not win compliance through guilt, shame or fear: it costs goodwill for the next request. (P1457)
+- **Making Comparisons** lines 836-845
+- **Denial of Responsibility** lines 846-882 - good for: say-no, boundary (4 entries)
+  - line 869: When you refuse or enforce something, own the decision and give your reason instead of hiding behind 'I have to' or 'it's the policy'. (P1458)
+- **Other Forms of Life-Alienating Communication** lines 883-902
+  - line 885: A request that carries blame or punishment for not complying, even by hint, is a demand, and demands block cooperation. (P1459)
+- **Summary** lines 903-906
+- **3 - Observing Without Evaluating** lines 907-1050 - good for: observation, feedback (2 entries)
+  - line 959: Keep what happened and what you think of it in separate sentences. (P1451)
+  - line 1049: Describe what the person did or said, not what they are. (P1453)
+- **The Highest Form of Human Intelligence** lines 1051-1070 - good for: meeting-prep, observation, feedback (4 entries)
+  - line 1061: Do not present a guess about someone's motives or thoughts as a fact. (P1454)
+  - line 1063: Before raising an issue, list the specific behaviours that bother you and their practical result, and clean the list of evaluation. (P1462)
+- **Distinguishing Observations From Evaluations** lines 1071-1101 - good for: observation, worry, complain, follow-up (11 entries)
+  - line 1094: Replace frequency words such as 'often', 'seldom', 'always' and 'never' with a count or a period. (P1452)
+  - line 1079: State a possible bad outcome as your concern, not as a certainty. (P1455)
+- **Summary** lines 1102-1208 - good for: own-mistake, answer-rudeness, answer-complaint, observation (7 entries)
+  - line 1123: Once you know what the critic wants to hear, check whether you can honestly say it, and if so admit it plainly with 'yes'. (P1461)
+- **4 - Identifying and Expressing Feelings** lines 1209-1214
+- **The Heavy Cost of Unexpressed Feelings** lines 1215-1244 - good for: opening, worry, negotiate (3 entries)
+  - line 1235: Admitting a worry openly, together with your reasons, can win more support than a purely logical case, even at work. (P1465)
+- **Feelings versus Non-Feelings** lines 1245-1374 - good for: worry, complain, editing (3 entries)
+  - line 1247: 'I feel that you...' is an opinion or an accusation in disguise, not a feeling. (P1463)
+  - line 1309: Words such as 'ignored', 'let down', 'pressured', 'manipulated' or 'taken for granted' accuse the other side even after 'I feel'. (P1464)
+- **Building a Vocabulary for Feelings** lines 1375-1870
+  - line 1377: Name the precise feeling, not 'good' or 'bad'. (P1466)
+- **Summary** lines 1871-1904
+- **5 - Taking Responsibility for Our Feelings** lines 1905-1912
+- **Hearing a Negative Message: Four Options** lines 1913-1975 - good for: courteous-given, complain, worry (6 entries)
+  - line 1964: Tie your disappointment to what you were counting on, using 'because I...', not to the other person's fault. (P1467)
+- **The Needs at the Roots of Feelings** lines 1976-2058 - good for: answer-rudeness, question (5 entries)
+  - line 1996: Move a stuck dispute from what is wrong with each side to what each side needs and asks of the other. (P1468)
+- **The Pain of Expressing Our Needs versus the Pain of Not Expressing Our Needs** lines 2059-2082 - good for: boundary, request, editing (4 entries)
+  - line 2065: State the need plainly instead of building a legal case of everything you have done and deserve. (P1469)
+  - line 2077: Do not hint: check that you have actually asked for the thing before being annoyed that you did not get it. (P1470)
+- **From Emotional Slavery to Emotional Liberation** lines 2083-2114
+  - line 2111: Be firm about your need and, in the same message, show that theirs matters equally. (P1471)
+- **Summary** lines 2115-2195 - good for: disagree, worry, thanks (8 entries)
+  - line 2162: When you disagree strongly, show you have understood the other person's concern before giving your own view. (P1472)
+- **6 - Requesting That Which Would Enrich Life** lines 2196-2201
+- **Using Positive Action Language** lines 2202-2257 - good for: request, assign-task, complain, feedback (8 entries)
+  - line 2224: Ask for concrete actions someone can carry out, not for qualities such as fairness, responsibility or help. (P1474)
+  - line 2204: Ask for what you do want, not for what you want to stop. (P1473)
+- **Making Requests Consciously** lines 2258-2283 - good for: request, worry, question, complain (5 entries)
+  - line 2262: A complaint without a stated request reads as blame, because the reader does not know what you want done. (P1475)
+  - line 2276: A bare request, especially a 'why don't you...' question, sounds like a demand or attack unless the reason comes first. (P1476)
+  - line 2280: Know what you want back before you write: an acknowledgement, an honest opinion or an action. (P1477)
+- **Asking for a Reflection** lines 2284-2299 - good for: assign-task, face-saving, follow-up (5 entries)
+  - line 2296: Ask people to repeat an important agreement in their own words, and present it as a check on your clarity, not their attention. (P1478)
+- **Requesting Honesty** lines 2300-2317 - good for: question, request (4 entries)
+  - line 2308: Specify which opinion you want instead of asking 'what do you think?'. (P1479)
+- **Making Requests of a Group** lines 2318-2337 - good for: chat, meeting-prep (3 entries)
+  - line 2332: When you raise a topic with a group, say what response you want from them. (P1480)
+- **Requests versus Demands** lines 2338-2372 - good for: request, negotiate (5 entries)
+  - line 2371: What makes it a request is how you react to 'no': recognise the obstacle first, persuade only afterwards. (P1481)
+  - line 2367: Ask 'would you be willing to...?' so the reader can agree freely. (P1482)
+- **Defining Our Objective When Making Requests** lines 2373-2464 - good for: follow-up, request (4 entries)
+  - line 2419: When repeated reminders of a duty do not work, find out what is in the way instead of sending another reminder. (P1484)
+  - line 2417: Before sending, look for the thoughts 'should', 'supposed to', 'deserve', 'justified' and 'right' behind your request. (P1483)
+- **Summary** lines 2465-2533 - good for: request, offer-help, worry (10 entries)
+  - line 2495: On a sensitive request, offer support and leave the decision and timing with the other person. (P1500)
+- **7 - Receiving Empathically** lines 2534-2545
+- **Presence: Don’t Just Do Something, Stand There** lines 2546-2580 - good for: answer-complaint, chat (6 entries)
+  - line 2558: Ask whether advice or reassurance is wanted before giving it. (P1486)
+  - line 2562: Cut reflex replies from the first lines of an answer: advising, correcting, explaining, educating, consoling, telling your own story. (P1487)
+- **Listening for Feelings and Needs** lines 2581-2603
+  - line 2597: Read a hostile message for what the sender needs, not for what they think of you. (P1485)
+- **Paraphrasing** lines 2604-2675 - good for: answer-complaint, their-version, question (12 entries)
+  - line 2622: If you do ask an open question in a tense exchange, first say why you are asking. (P1489)
+  - line 2654: Restate the other side's point accurately before answering: it saves time. (P1490)
+  - line 2622: When you need clarification, offer your best guess as a question instead of a bare 'what did I do?' or 'what do you want me to do?'. (P1488)
+- **Sustaining Empathy** lines 2676-2687 - good for: their-version (2 entries)
+  - line 2678: Do not jump to the solution while the person still has things to say. (P1492)
+- **When Pain Blocks Our Ability to Empathize** lines 2688-2703 - good for: boundary (4 entries)
+  - line 2700: When you are at your limit, say so as your own state, with no hint that the other person is at fault. (P1497)
+  - line 2702: If you are too angry or hurt to see their side, do not answer yet. (P1498)
+- **Summary** lines 2704-2803 - good for: answer-complaint (7 entries)
+- **8 - The Power of Empathy - Empathy That Heals** lines 2804-2831 - good for: answer-complaint, disagree (2 entries)
+  - line 2826: Treat a boss's or official's criticism as a worry to be answered, not as an order to obey or fight. (P1494)
+- **Empathy and the Ability to Be Vulnerable** lines 2832-2859
+- **Using Empathy to Defuse Danger** lines 2860-2919 - good for: answer-rudeness, say-no (6 entries)
+  - line 2894: Do not answer an angry person with 'but'. (P1493)
+- **Empathy in Hearing Someone’s “No!”** lines 2920-2935 - good for: negotiate (2 entries)
+  - line 2922: Behind a 'no' look for what the person wants to protect, and deal with that. (P1495)
+- **Empathy to Revive a Lifeless Conversation** lines 2936-2959
+  - line 2940: Interrupt a conversation that goes nowhere early and kindly, by naming the point or asking what is needed. (P1499)
+- **Empathy for Silence** lines 2960-2999 - good for: follow-up, question (3 entries)
+  - line 2962: Do not read the worst into silence; check your guess politely. (P1496)
+- **Summary** lines 3000-3003
+- **9 - Connecting Compassionately With Ourselves** lines 3004-3015
+- **Remembering the Specialness of What We Are** lines 3016-3025
+- **Evaluating Ourselves When We’ve Been Less Than Perfect** lines 3026-3041
+  - line 3034: Treat your own mistake with regret and a lesson, not with self-punishment. (P1501)
+- **Translating Self-Judgments and Inner Demands** lines 3042-3049
+- **NVC Mourning** lines 3050-3059
+- **Self-Forgiveness** lines 3060-3069
+- **The Lesson of the Polka-Dotted Suit** lines 3070-3085
+- **Don’t Do Anything That Isn’t Play!** lines 3086-3093
+- **Translating “Have to” to “Choose to” - Step 1** lines 3094-3103
+- **Step 2** lines 3104-3109
+- **Step 3** lines 3110-3119
+- **Cultivating Awareness of the Energy Behind Our Actions** lines 3120-3159
+- **Summary** lines 3160-3165
+- **10 - Expressing Anger Fully** lines 3166-3177
+- **Distinguishing Stimulus From Cause** lines 3178-3205
+- **All Anger Has a Life-Serving Core** lines 3206-3221
+  - line 3212: When angry, do not write yet: stop, name the judgments in your head, find the need behind each, and only then express the need. (P1504)
+- **Stimulus versus Cause: Practical Implications** lines 3222-3270 - good for: worry, complain, request (8 entries)
+  - line 3267: Separate the stimulus (what the other side did) from the cause (what you were needing and telling yourself), and write only the first as fact about ... (P1502)
+  - line 3269: Pressure by blame can work once, but it makes the other side more defensive and less willing to help the next time. (P1503)
+  - line 3239: Approach an official or provider as a person who can help with your need, not as a faceless bureaucrat. (P1505)
+- **Four Steps to Expressing Anger** lines 3271-3286
+- **Offering Empathy First** lines 3287-3330 - good for: answer-rudeness, disagree, complain (5 entries)
+  - line 3325: An admission of guilt is not the goal: a reader busy with being at fault does not hear how the problem affects you. (P1508)
+  - line 3289: In a tense exchange, show you understand their side before you state your own. (P1507)
+- **Taking Our Time** lines 3331-3344
+  - line 3335: Take the time to answer the way you want to, even with a cheat sheet, rather than on reflex. (P1509)
+- **Summary** lines 3345-3421 - good for: feedback, their-version, face-saving (11 entries)
+- **11 - Conflict Resolution and Mediation** lines 3422-3429
+- **Human Connection** lines 3430-3441
+- **NVC Conflict Resolution versus Traditional Mediation** lines 3442-3455
+- **NVC Conflict Resolution Steps—A Quick Overview** lines 3456-3469
+- **On Needs, Strategies, and Analysis** lines 3470-3505 - good for: disagree, negotiate (6 entries)
+  - line 3478: Keep the need apart from the strategy: a need names no person and no particular action, while a solution does. (P1510)
+- **Sensing Others’ Needs, No Matter What They’re Saying** lines 3506-3537 - good for: their-version, negotiate, question (5 entries)
+  - line 3534: A clever analysis of the dispute is often read as criticism of the reader. (P1511)
+  - line 3536: Read a rude, evasive or dismissive reply as a badly expressed need and answer the need. (P1512)
+- **Have the Needs Been Heard?** lines 3538-3545 - good for: meeting-recap (2 entries)
+  - line 3540: Do not assume a clear message was understood; confirm what the other side took from it. (P1513)
+- **Empathy to Ease the Pain That Prevents Hearing** lines 3546-3557
+- **Using Present and Positive Action Language to Resolve Conflict** lines 3558-3565 - good for: question (3 entries)
+  - line 3560: Do not rush to solutions before both sides' needs are on the table. (P1514)
+  - line 3564: Ask for something the reader can do right now, usually an answer, rather than only for the future act. (P1515)
+- **Using Action Verbs** lines 3566-3587 - good for: request, feedback (4 entries)
+  - line 3574: Ask for an action a video camera could record, not for a state of mind such as listening, respect or freedom. (P1516)
+  - line 3568: In a conflict, say what you do want, not what you do not want. (P1517)
+- **Translating “No”** lines 3588-3593
+  - line 3592: Treat a "no" as information: some need of theirs stands in the way of a yes. (P1518)
+- **NVC and the Mediator Role** lines 3594-3597
+- **Your Role, and Trust in the Process** lines 3598-3601
+- **Remember: It’s Not About Us** lines 3602-3607
+- **Emergency First-Aid Empathy** lines 3608-3615
+- **Keep Track: Follow the Bouncing Ball** lines 3616-3623
+  - line 3622: When two sides argue through you, say at the start that you take no side and that each will be heard, and note what each needs where all can see it. (P1519)
+- **Keep the Conversation in the Present** lines 3624-3629
+  - line 3628: Move the discussion from the retold past to what each side needs now. (P1520)
+- **Keep Things Moving** lines 3630-3649
+- **Interrupting** lines 3650-3670 - good for: answer-complaint (2 entries)
+- **When People Say “No” to Meeting Face to Face** lines 3671-3684
+- **Informal Mediation: Sticking Our Nose in Other People’s Business** lines 3685-3702
+  - line 3699: When you step in uninvited in a matter that is not yours, hold back your own view until the person sees that you understand theirs. (P1521)
+- **Summary** lines 3703-3714
+- **12 - The Protective Use of Force - When the Use of Force Is Unavoidable** lines 3715-3724
+- **The Thinking Behind the Use of Force** lines 3725-3734 - good for: feedback (3 entries)
+  - line 3729: When talking does not work or there is no time, a firm step is legitimate, but as protection of a right or a person, not as punishment. (P1522)
+  - line 3729: Treat harmful behaviour as a lack of information first: tell the consequences instead of shaming. (P1523)
+- **Types of Punitive Force** lines 3735-3748
+- **The Costs of Punishment** lines 3749-3760 - good for: boundary (3 entries)
+  - line 3751: Work done out of fear of punishment gets done, but morale, goodwill and later cooperation suffer. (P1524)
+- **Two Questions That Reveal the Limitations of Punishment** lines 3761-3770
+  - line 3765: Before asking, answer two questions: what do I want them to do differently, and what do I want their reasons to be? (P1525)
+- **The Protective Use of Force in Schools** lines 3771-3817 - good for: shared-goal, negotiate, opening, say-no (13 entries)
+  - line 3777: Open a problem talk with your concern, the goal and a request for help understanding it, not with probing questions or charges. (P1526)
+  - line 3814: Let the people who must live with a rule help design it and be seen as its authors. (P1527)
+  - line 3805: Turn down a proposal by naming your concern and the aim you still want, and keep asking for other options. (P1528)
+- **Summary** lines 3818-3838
+- **13 - Liberating Ourselves and Counseling Others - Freeing Ourselves From Old Programming** lines 3839-3852
+- **Resolving Internal Conflicts** lines 3853-3872 - good for: worry, editing (3 entries)
+  - line 3863: Structure a hard message as: when a, I feel b, because I need c; therefore I now would like d. (P1530)
+- **Caring for Our Inner Environment** lines 3873-3892
+- **Replacing Diagnosis With NVC** lines 3893-3924 - good for: their-version, question, face-saving (5 entries)
+  - line 3917: When communication breaks down, own the confusion instead of saying the other person does not follow. (P1531)
+  - line 3911: Spend the words on what should happen next rather than on what is wrong and who is to blame. (P1532)
+- **Summary** lines 3925-3996 - good for: answer-rudeness, feedback (4 entries)
+- **14 - Expressing Appreciation in Nonviolent Communication - The Intention Behind the Appreciation** lines 3997-4020 - good for: thanks (4 entries)
+  - line 4009: Praise that labels the person ("brilliant", "good job") is still a judgment and tells the reader little. (P1533)
+  - line 4013: Do not use praise as a lever to get something; people notice and it stops working. (P1535)
+- **The Three Components of Appreciation** lines 4021-4050 - good for: thanks, feedback (4 entries)
+  - line 4031: Give thanks in three parts: what they did, how you feel, and what need of yours it met. (P1534)
+- **Receiving Appreciation** lines 4051-4076
+  - line 4059: Accept thanks plainly, without either superiority or waving it away. (P1536)
+- **The Hunger for Appreciation** lines 4077-4102
+  - line 4087: Write about what goes right, too, not only when something breaks. (P1537)
+- **Overcoming the Reluctance to Express Appreciation** lines 4103-4114
+  - line 4109: Do not assume people know you are grateful; an imperfect thank-you is better than none. (P1538)
+- **Summary** lines 4115-4120
+- **Epilogue** lines 4121-4198

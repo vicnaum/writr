@@ -29,8 +29,9 @@ forms that fit both. The lines in the chapters are masculine: adapt them.
 
 1. Read **STYLE.md** (the fist check, the moves, the ladder, the decisions). It outranks any book and any chapter.
 2. Read `profile.md`, `lessons.md` and the recipient's note, if they exist.
-3. Pick the situation and read **one or two** chapters from `chapters/`. Don't read them all.
-4. If there are own mails in `emails/`, look at 2-3 similar ones. The user's good lines beat book lines.
+3. **Search by situation** (below), in the user's own words plus 2-3 other angles.
+4. Read the **one or two** chapters that fit, from `chapters/`, above all the rules the search pointed to. Don't read them all.
+5. If there are own mails in `emails/`, look at 2-3 similar ones. The user's good lines beat book lines.
 
 | Chapter | For |
 |---|---|
@@ -48,8 +49,25 @@ forms that fit both. The lines in the chapters are masculine: adapt them.
 | `chapters/12-first-contact.md` | writing to strangers, introductions, pitches |
 | `chapters/13-editing.md` | cutting, clear sentences, words to avoid in EN / RU / PL |
 
-Need more? `python3 scripts/find.py --moment deadline --lang en "reply friday"` searches the archive (4,400
-principles, 4,900 lines, 1,650 examples), and the books themselves if they're installed.
+## Search and map
+
+```bash
+uv run ~/.claude/skills/writr/scripts/search.py "what happened, who they are, what the user wants" "the move" "their likely reaction" --lang pl
+```
+
+It searches the chapters' rules, 4,900 lines, 1,650 examples, 4,400 principles and, where installed, 2 million words of books and
+transcripts - by meaning, in any language: a Polish or Russian question finds English, Russian and Polish material alike. Ask in
+the user's words; add the move you need ("remind without reproach"), the reader's likely excuse, a key phrase. `--lang` sets the
+language of the lines, `--only books` goes deeper into the books, `--moment` narrows to one situation, an id (`P0123`) shows the
+full entry with its place in the book. Without `uv`: `python3 scripts/search.py --words ...`, words only, so try synonyms and English.
+
+- **Skip the search** only for a trivial message (a thank-you, a one-line chat reply).
+- **Hard case** (a long conflict, money at stake, a third reminder, a reply to an attack): also open the map,
+  `data/contents/situations/<label>.md`. It lists the rules, the exact book chapters with line numbers, examples and lines. Then
+  read the best one or two book passages themselves (`data/books/...`, 60-150 lines around the place), not only the snippet.
+- The map of everything: `data/contents/CONTENTS.md`. One book: `data/contents/books/<text>.md`.
+- Found lines are raw material: put them into the user's voice and the recipient's language, and let STYLE.md decide. Skip what
+  doesn't fit; a good message needs two or three ideas, not ten.
 
 ## Ask or write?
 
