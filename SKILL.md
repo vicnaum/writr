@@ -29,9 +29,12 @@ forms that fit both. The lines in the chapters are masculine: adapt them.
 
 1. Read **STYLE.md** (the fist check, the moves, the ladder, the decisions). It outranks any book and any chapter.
 2. Read `profile.md`, `lessons.md` and the recipient's note, if they exist.
-3. **Search by situation** (below), in the user's own words plus 2-3 other angles.
-4. Read the **one or two** chapters that fit, from `chapters/`, above all the rules the search pointed to. Don't read them all.
-5. If there are own mails in `emails/`, look at 2-3 similar ones. The user's good lines beat book lines.
+3. Read **`data/contents/INDEX.md`** whole (one page: all topics with their main entries, the strongest cases, the 33 contradictions) and mark
+   what could fit. You see connections a search can't: a case about a tenant may carry the move for a supplier.
+4. **Search by situation** (below), in the user's own words plus 2-3 other angles. Index and search complete each other: the index shows what there
+   is, the search finds what you wouldn't have looked for. Then open the 2-5 best finds of both in full: `search.py T08.013 E0493 ...`.
+5. Read the **one or two** chapters that fit, from `chapters/`, above all the rules the search pointed to. Don't read them all.
+6. If there are own mails in `emails/`, look at 2-3 similar ones. The user's good lines beat book lines.
 
 | Chapter | For |
 |---|---|
@@ -71,13 +74,13 @@ full entry with its place in the book. It takes about 20 seconds, so put all ang
 Nothing fits? Ask once more with `--only canon` and the bare knot of the matter ("a friend owes me money", "a group that won't decide"). Without `uv`:
 `python3 scripts/search.py --words ...`, words only, so try synonyms and English.
 
-- **Skip the search** only for a trivial message (a thank-you, a one-line chat reply).
+- **Skip index and search** only for a trivial message (a thank-you, a one-line chat reply).
 - **Hard case** (a long conflict, money at stake, a third reminder, a reply to an attack): first the quick table at the end of
   `data/canon/RECONCILIATION.md`, then the map, `data/contents/situations/<label>.md` (read its first 60 lines). It lists the rules, the canon entries (core first), cases, the exact book chapters with line
   numbers, and lines. Read two or three full canon entries and the best case, if needed also the book passage (`data/books/...`).
 - **Two pieces of advice contradict each other?** `data/canon/RECONCILIATION.md`: 33 conflicts (point first or warm line first, reason for a no
   or none, sorry or the fix first...), what decides, test questions. Don't average them: choose.
-- The map of everything: `data/contents/CONTENTS.md`. One book: `data/contents/books/<text>.md`.
+- One topic complete, every entry and case in a line: `data/contents/topics/T08.md` (2,000-6,000 tokens). The map of everything: `data/contents/CONTENTS.md`. One book: `data/contents/books/<text>.md`.
 - Whatever you find goes into the user's voice and the recipient's language, and STYLE.md decides. A good message needs two or
   three ideas, not ten. Never take a fact, a cause or a promise from an example into the message.
 

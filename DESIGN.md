@@ -23,6 +23,7 @@ and ordered it. So:
 | search | for every message that isn't trivial: `scripts/search.py`, by situation |
 | `data/canon/` | through the search: full entries, their limits, and `RECONCILIATION.md` when two pieces of advice collide |
 | `data/cases/` | through the search: one good scene for a hard case |
+| `data/contents/INDEX.md` | always, whole (about 10,000 tokens): choosing by eye; the search finds what one wouldn't have looked for |
 | `data/contents/` | the map, for hard cases: situation -> rules, book chapters with line numbers, examples, lines |
 | books | the passages that search or map point to, if installed |
 | the private folder | always: corrections outrank everything else |

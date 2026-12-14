@@ -42,6 +42,7 @@ corrections and your recipients in a private folder outside this repo.
 | Cases | 480 scenes taken apart: who wanted what, what turned it, the same move in an everyday mail | `data/cases/` |
 | Archive | 4,394 principles, 4,923 lines, 1,653 examples | `data/archive/` |
 | Search | by situation, in any language: meaning (bge-m3 vectors) + words (BM25) over chapters, canon, cases, archive and books | `scripts/search.py` |
+| Index | one page to read whole: main entries, strongest cases, contradictions; plus a complete list per topic | `data/contents/INDEX.md` |
 | Map | 33 situations and 49 texts: which rules, which book chapters, which lines | `data/contents/CONTENTS.md` |
 | Checker | length, missing dates, blame words, too many questions, dashes, Polish slips | `scripts/lint.py` |
 
