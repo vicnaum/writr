@@ -1,0 +1,168 @@
+# HBR Guide to Better Business Writing
+
+Bryan A. Garner. `data/books/hbr-better-business-writing.md`, 161 entries in the archive come from here.
+
+- **HBR Guide to - Better Business - Writing - Harvard Business Review Guides** lines 12-21
+- **The titles include:** lines 22-45
+- **Other Books Written or Edited by Bryan A. Garner** lines 46-87
+- **HBR Guide to - Better - Business - Writing - Bryan A. Garner** lines 88-155
+- **What You’ll Learn** lines 156-194
+- **Introduction: Why you need to write well** lines 273-301
+- **Think of yourself as a professional writer** lines 302-313
+- **Read carefully to pick up good style** lines 314-340
+- **Recognize the payoff** lines 341-348
+- **Section 1 - Delivering the Goods Quickly and Clearly - Chapter 1 - Know why you’re writing** lines 349-360
+  - line 357: Fix the outcome you want before writing, because the purpose decides both the content and the tone. (P0950)
+- **Form follows function** lines 361-446 - good for: escalate, face-saving, complain, their-version (19 entries)
+  - line 445: Match the firmness to the purpose: the same problem can be a friendly question, a request with a deadline, or a notice. (P0951)
+  - line 445: Keep a civil tone even in the sternest letter; firmness does not need hostility. (P0952)
+- **Recap** lines 447-458
+- **Chapter 2 - Understand your readers** lines 459-464
+- **Respect readers’ time constraints** lines 465-501 - good for: opening (2 entries)
+  - line 477: Get to the point at once: readers are busy and feel no duty to read you. (P0953)
+  - line 498: Use a tone that makes you likable, so the reader wants to spend time on your message. (P0954)
+- **Tailor your message** lines 502-505
+- **Connect with particular readers to connect with large audiences** lines 506-520
+  - line 512: Write for one specific, intelligent person who is not a specialist in the subject. (P0956)
+- **Recap** lines 521-535
+  - line 531: Build the message around the reader's goals, pressures and priorities. (P0955)
+- **Chapter 3 - Divide the writing process into four separate tasks** lines 536-558
+- **Get the Madman started** lines 559-580
+- **Let the Architect take the lead** lines 581-584
+- **Give the Carpenter a tight schedule** lines 585-588
+- **Call in the Judge** lines 589-592
+  - line 591: Split the work into four roles in order: gather ideas, outline, draft, edit. (P0957)
+- **Recap** lines 593-612
+- **Chapter 4 - Before writing in earnest, jot down your three main points— in complete sentences** lines 613-622
+  - line 619: Write down your three main points as full sentences before drafting. (P0958)
+- **An example of finding your focus** lines 623-816 - good for: offer-help, assign-task, request (7 entries)
+  - line 815: When writing to a boss, lead with what you will do and put what they need to do at the end, as helpful reminders. (P0959)
+- **Recap** lines 817-828
+- **Chapter 5 - Write in full—rapidly** lines 829-834
+- **Time yourself** lines 835-838
+- **Don’t edit as you go** lines 839-842
+- **Don’t wait for inspiration** lines 843-850
+  - line 849: If a passage will not come, say out loud what you mean, then write that down. (P0960)
+- **Recap** lines 851-868
+- **Chapter 6 - Improve what you’ve written** lines 869-874
+- **Revising** lines 875-906
+  - line 896: Revise first with whole-message questions: is it true, complete, diplomatic and fair, and does it open without a slow wind-up? (P0961)
+- **Editing** lines 907-929
+- **An example of revising and editing** lines 930-1022
+- **Recap** lines 1023-1034
+- **Chapter 7 - Use graphics to illustrate and clarify** lines 1035-1068
+- **Recap** lines 1069-1080
+- **Section 2 - Developing Your Skills - Chapter 8 - Be relentlessly clear** lines 1081-1092
+  - line 1089: Take a clear position; muddy wording reads as cowardice, not tact. (P0963)
+- **Adopt the reader’s perspective** lines 1093-1098
+  - line 1095: Judge clarity from the reader's side: ask someone fresh what your main points are. (P0964)
+- **Keep your language simple** lines 1099-1107
+  - line 1101: Keep the average sentence at 20 words or fewer, mixing very short and longer ones. (P0965)
+- **Show, don’t tell** lines 1108-1146 - good for: observation, feedback, complain (4 entries)
+  - line 1145: When offering something, name numbers and concrete tasks instead of promises. (P0967)
+  - line 1110: Give specific facts and let the reader reach the judgement, instead of stating the judgement yourself. (P0966)
+  - line 1133: Personal letters and notes build goodwill: warm, short, and more 'you' than 'I'. (P0968)
+- **Recap** lines 1147-1161
+- **Chapter 9 - Learn to summarize— accurately** lines 1162-1210 - good for: say-no, opening (3 entries)
+  - line 1209: Cover who, what, when, where, why and how so the reader has no gaps to fill. (P0962)
+  - line 1207: Start with a summary that anyone could understand at any time, not just insiders today. (P0969)
+- **Be brief—but not too brief** lines 1211-1214
+- **Recap** lines 1215-1226
+- **Chapter 10 - Waste no words** lines 1227-1282 - good for: bad-news (4 entries)
+  - line 1263: Remove every word that does no work, but stop before the text sounds curt or unnatural. (P0970)
+- **Recap** lines 1283-1294
+- **Chapter 11 - Be plain-spoken: Avoid bizspeak** lines 1295-1436
+- **Hunt for offending phrases** lines 1437-1522 - good for: opening, deadline, editing (8 entries)
+  - line 1441: Sound like a person, not an institution: drop buzzwords and boilerplate. (P0971)
+- **Recap** lines 1523-1534
+- **Chapter 12 - Use chronology when giving a factual account** lines 1535-1549 - good for: follow-up, meeting-recap, request (5 entries)
+  - line 1543: Tell a factual account in time order: where things stood, what has happened since, what comes next, then the ask. (P0972)
+- **Plot out what happened, and when** lines 1550-1561
+  - line 1552: Before writing about a dispute or a long story, list the relevant events with dates. (P0973)
+- **Recap** lines 1562-1573
+- **Chapter 13 - Be a stickler for continuity** lines 1574-1641
+- **Use subheads as transitions** lines 1642-1655
+  - line 1644: Break up any email longer than a paragraph with signposts. (P0975)
+- **Recap** lines 1656-1670
+- **Chapter 14 - Learn the basics of correct grammar** lines 1671-1676
+- **Telltale indicators** lines 1677-1697
+- **Subject-verb disagreement** lines 1698-1723
+- **Noun-pronoun disagreement** lines 1724-1743
+- **Double negatives** lines 1744-1757
+- **Nonstandard vocabulary** lines 1758-1780
+- **How to correct yourself** lines 1781-1792
+  - line 1787: Join sentences with short link words that show the relation, including the ones that concede a point. (P0974)
+- **Recap** lines 1793-1813
+- **Chapter 15 - Get feedback on your drafts from colleagues** lines 1814-1821
+- **Accept suggestions graciously** lines 1822-1829
+- **Create a culture where editing flourishes** lines 1830-1841
+  - line 1832: Ask for edits on important drafts in writing and thank people, rather than having them explain in person. (P0976)
+- **Recap** lines 1842-1853
+- **Section 3 - Avoiding the Quirks That Turn Readers Off - Chapter 16 - Don’t anesthetize your readers** lines 1854-1869
+- **Use personal pronouns skillfully** lines 1870-1882 - good for: editing (2 entries)
+  - line 1872: Write to 'you' and as 'we'; do not start paragraphs or successive sentences with 'I'. (P0977)
+- **Use contractions** lines 1883-1892
+  - line 1887: Use contractions where you would say them. (P0978)
+- **Stick to simple language** lines 1893-1896
+- **Avoid passive voice** lines 1897-1924
+  - line 1899: Prefer active voice so it is clear who does what. (P0979)
+- **Vary the length and structure of your sentences** lines 1925-1932
+- **Avoid alphabet soup** lines 1933-1940
+  - line 1939: Avoid acronyms the reader may not know. (P0980)
+- **Recap** lines 1941-1958
+- **Chapter 17 - Watch your tone** lines 1959-1964
+- **Avoid hyperformality** lines 1965-1983
+- **Be collegial** lines 1984-1993
+  - line 1990: Ask how you would say it if the person were standing in front of you, and set the distance from that. (P0981)
+  - line 1986: Write every hard message as if a jury might read it later. (P0982)
+  - line 1992: Never try to make readers admit that they are in the wrong. (P0983)
+- **Drop the sarcasm** lines 1994-2002 - good for: answer-rudeness, own-mistake (5 entries)
+  - line 1996: Drop sarcasm: it does not shame people into compliance. (P0984)
+- **Recap** lines 2003-2020
+- **Section 4 - Common Forms of Business Writing - Chapter 18 - E-mails** lines 2021-2145 - good for: request, escalate, subject-line, boundary (17 entries)
+  - line 2044: Write a short, informative subject line, and put the requested action in it. (P0987)
+  - line 2038: Copy only people who will at once see why they are on the thread. (P0988)
+  - line 2104: When asking a favour, make it small, specific, and easy to refuse. (P0989)
+- **Recap** lines 2146-2163
+- **Chapter 19 - Business Letters** lines 2164-2171
+- **Use direct, personal language** lines 2172-2270 - good for: bad-news, offer-help, thanks, opening (10 entries)
+  - line 2193: Open a letter with the reader, and make the opening say something real. (P0991)
+  - line 2216: Stiff, wordy language usually shows the writer is uncomfortable with the message. (P0992)
+- **Motivate readers to act** lines 2271-2337 - good for: request (3 entries)
+  - line 2273: To get people to act, give them reasons they care about and one specific action. (P0993)
+- **Ease into bad news** lines 2338-2404 - good for: bad-news, say-no, money, thanks (13 entries)
+  - line 2340: Put a refusal between genuine positive elements: good note, reason, what you can do. (P0994)
+  - line 2355: Do not overexplain a no or bad news. (P0996)
+  - line 2349: Answer the reader's mood with its best counterpart, not with the same mood. (P0995)
+- **Don’t write in anger** lines 2405-2415 - good for: answer-complaint (6 entries)
+  - line 2407: Be courteous and direct at once, above all in complaints. (P0998)
+  - line 2414: Own a mistake: admit it, and say what you have done or will do to correct it. (P0999)
+- **Recap** lines 2416-2433
+- **Chapter 20 - Memos and Reports** lines 2434-2439
+- **Pick a short, clear title** lines 2440-2450 - good for: subject-line (2 entries)
+- **Summarize key specifics up front** lines 2451-2581 - good for: complain, request (3 entries)
+  - line 2533: Open a problem memo with issue, proposed solution and reason, so anyone could understand it. (P1000)
+- **Recap** lines 2582-2596
+- **Chapter 21 - Performance Appraisals** lines 2597-2647 - good for: feedback (4 entries)
+  - line 2609: Grade criticism by frequency and degree: 'sometimes', 'could show more', 'doesn't always', rather than absolutes. (P1002)
+- **Recap** lines 2648-2659
+  - line 2658: Pair every general judgement of a person, good or bad, with a specific event that supports it. (P1001)
+- **Appendix A - A Checklist for the Four Stages of Writing** lines 2660-2668
+- **Appendix B - A Dozen Grammatical Rules You Absolutely Need to Know** lines 2669-2804
+  - line 2699: End a sentence on its important word. (P1009)
+- **Appendix C - A Dozen Punctuation Rules You Absolutely Need to Know** lines 2805-2900 - good for: complain, editing (3 entries)
+  - line 2870: Do not put words in quotation marks or capitals for emphasis. (P1008)
+  - line 2854: Use bullets to draw the eye, set up by a sentence, parallel in form, and not too often. (P1010)
+- **Appendix D - Common Usage Gaffes** lines 2901-2930
+- **Appendix E - Some Dos and Don’ts of Business-Writing Etiquette** lines 2931-3000 - good for: greeting-signoff, thanks, editing (6 entries)
+  - line 2957: Before sending, check that everyone needed is addressed and every attachment mentioned is there. (P1011)
+  - line 2996: Let a draft cool before sending, and do not write at all while angry or frustrated. (P1003)
+  - line 2978: Do not write 'Thank you in advance'; make the request, write 'Thank you', and thank again when it is done. (P1004)
+- **Appendix F - A Primer of Good Usage** lines 3001-3482 - good for: question, follow-up, request (7 entries)
+  - line 3227: Ask 'whether' when you want an answer either way, not 'if'. (P1012)
+- **Desk References** lines 3483-3486
+- **The Basic Writer’s Bookshelf** lines 3487-3504
+- **The Connoisseur’s Bookshelf** lines 3505-3543
+- **Smart advice and - inspiration from a - source you trust.** lines 4173-4182
+- **HBR Guides Series** lines 4183-4200
+- **HBR’s 10 Must Reads Series** lines 4201-4225

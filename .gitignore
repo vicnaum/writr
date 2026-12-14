@@ -3,6 +3,7 @@ books-src/
 data/books/
 data/texts/
 data/archive-full/
+data/index/
 sources/
 build/units/
 build/extract/
@@ -24,3 +25,6 @@ artifacts/
 worktrees/
 __pycache__/
 .DS_Store
+
+# --- canon: working files of the agents ---
+build/canon/work/

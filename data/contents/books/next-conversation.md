@@ -1,0 +1,87 @@
+# The Next Conversation
+
+Jefferson Fisher. `data/books/next-conversation.md`, 247 entries in the archive come from here.
+
+- **Prologue** lines 142-237
+- **Introduction** lines 238-331
+  - line 252: Before writing, answer one question: what do I want them to know? (P1361)
+  - line 292: Being direct is compatible with empathy: it shows respect for the reader and for yourself. (P1362)
+- **Part I - The Essentials** lines 332-351
+- **Chapter 1 - Never Win an Argument** lines 352-581 - good for: their-version, answer-rudeness, disagree, answer-complaint (8 entries)
+  - line 514: Do not write to win the argument; a won argument costs trust and leaves the issue unresolved. (P1363)
+  - line 488: Telling people they are wrong makes them more sure they are right. (P1364)
+  - line 436: When a reaction is far bigger than the topic, assume something you cannot see is driving it and get curious instead of hitting back. (P1365)
+- **Chapter 2 - Your Next Conversation** lines 582-787 - good for: meeting-prep, follow-up, own-mistake, their-version (19 entries)
+  - line 704: Do not say all is settled just to close the matter; acknowledge their side and then say what is still open. (P1371)
+  - line 620: An exchange that went badly can be repaired in the next message. (P1367)
+  - line 650: Go in with something to learn, not something to prove. (P1368)
+- **Chapter 3 - The Truth About Connection** lines 788-913 - good for: disagree, chat, say-no, bad-news (13 entries)
+  - line 808: Text strips out tone, so a short factual reply can read as bad attitude; put the warmth into words or call. (P1374)
+  - line 834: You can acknowledge someone's point fully without agreeing with it. (P1376)
+  - line 836: Give the reason for a decision the other side will not like, and let them dislike it. (P1377)
+- **Part II - The Application** lines 914-943
+- **Chapter 4 - Control Yourself** lines 944-1213 - good for: answer-rudeness, editing (6 entries)
+  - line 1100: Never announce a talk without its topic. (P1380)
+  - line 1174: A sharp 'why' or a flat 'no' threatens the reader's sense of autonomy and makes them dig in. (P1381)
+  - line 1198: Before a sensitive message, check which threat it may touch: competence, autonomy, purpose, values, reputation, or losing a job or relationship. (P1382)
+- **Chapter 5 - Control the Moment** lines 1214-1553 - good for: boundary, answer-rudeness, disagree, worry (18 entries)
+  - line 1294: Answer a loaded question with a courteous, plain correction and nothing more. (P1385)
+  - line 1426: State your own condition with 'I can tell' and follow it with a concrete need. (P1386)
+  - line 1450: Write a short verb-led reminder at the top of your notes to keep you on course in a tense exchange. (P1388)
+- **Chapter 6 - Control the Pace** lines 1554-1783 - good for: answer-rudeness, editing, their-version, face-saving (6 entries)
+  - line 1624: Delay a reply on purpose: rushing produces reactions and half-formed points, while a pause makes the answer measured. (P1389)
+  - line 1640: Before replying, check whether it must be said, now, and by you, and whether it helps the goal. (P1390)
+  - line 1720: Do not fight for the last word in a hostile thread. (P1391)
+- **Chapter 7 - Assertive Voice** lines 1784-2165 - good for: request, editing, question, opening (47 entries)
+  - line 1884: Announce a next step only if you will take it, then take it. (P1396)
+  - line 1970: Comment only when your input matters; people who remark on everything lose weight. (P1400)
+  - line 1850: Delete 'just' and similar hesitation words; one word can change a line from cautious to sure. (P1394)
+- **Chapter 8 - Difficult People** lines 2166-2567 - good for: answer-rudeness, boundary, own-mistake, disagree (35 entries)
+  - line 2364: A real apology names what you did: not the other person's feelings, not an 'if', not your stress, not a joke. (P1413)
+  - line 2182: Playing nice does not mean playing soft: you need not push back, but you should not be pushed over. (P1409)
+  - line 2222: Treat an insult as a bid for a reaction and do not supply it. (P1410)
+- **Chapter 9 - Boundaries** lines 2568-2823 - good for: boundary, say-no, escalate, answer-rudeness (22 entries)
+  - line 2788: Carry out the consequence and do not let the reaction pull you back into debate. (P1425)
+  - line 2606: Answer an unwanted invitation or request with a clear no rather than silence. (P1419)
+  - line 2666: Refuse in this order: the no, then thanks, then a kind wish. (P1420)
+- **Chapter 10 - Frames** lines 2824-3053 - good for: meeting-prep, shared-goal, opening, own-mistake (21 entries)
+  - line 2854: Frame the exchange at the start: the topic, the result you want, and their consent. (P1427)
+  - line 2906: State the intended outcome as something good for both sides. (P1428)
+  - line 2886: Avoid vague openings such as 'It's probably nothing, but...'. (P1429)
+- **Chapter 11 - Defensiveness** lines 3054-3313 - good for: disagree, answer-complaint, chat, complain (24 entries)
+  - line 3208: Assume good intent behind a curt message until proven otherwise. (P1438)
+  - line 3266: Replace 'why' with 'what', 'when' or 'how' in questions about someone's actions. (P1441)
+  - line 3154: Look for a circumstance before you blame character. (P1437)
+- **Chapter 12 - Difficult Conversations** lines 3314-3599 - good for: bad-news, request, feedback, meeting-prep (26 entries)
+  - line 3446: Skip small talk before bad news and say at once what kind of message this is. (P1445)
+  - line 3394: Ask for a hard conversation by naming the topic and one narrow time slot in the future. (P1443)
+  - line 3406: Say honestly how much time you need. (P1444)
+- **Afterword** lines 3600-3673
+- **The 47-Second Version** lines 3674-3685
+- **The Next Steps** lines 3686-3701
+- **Attorney-Client Privilege: Narcissists and Gaslighting** lines 3702-3711
+- **Notes - Chapter 4: Control Yourself - Chapter 5: Control the Moment - Chapter 7: Assertive Voice - Chapter 8: Difficult People - Chapter 9: Boundaries - Chapter 10: Frames - Chapter 11: Defensiveness - Chapter 12: Difficult Conversations** lines 3744-3763
+- **A** lines 3772-3855
+- **B** lines 3856-3897
+- **C** lines 3898-4009
+- **D** lines 4010-4081
+- **E** lines 4082-4143
+- **F** lines 4144-4217
+- **G** lines 4218-4229
+- **H** lines 4230-4241
+- **I** lines 4242-4315
+- **J** lines 4316-4319
+- **K** lines 4320-4323
+- **L** lines 4324-4357
+- **M** lines 4358-4381
+- **N** lines 4382-4399
+- **O** lines 4400-4405
+- **P** lines 4406-4511
+- **Q** lines 4512-4517
+- **R** lines 4518-4539
+- **S** lines 4540-4617
+- **T** lines 4618-4641
+- **U** lines 4642-4649
+- **V** lines 4650-4671
+- **W** lines 4672-4687
+- **Y** lines 4688-4697

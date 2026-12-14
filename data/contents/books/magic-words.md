@@ -1,0 +1,47 @@
+# Magic Words
+
+Jonah Berger. `data/books/magic-words.md`, 126 entries in the archive come from here.
+
+- **Introduction** lines 76-219 - good for: request (5 entries)
+  - line 120: Attach a reason to a request with the word "because"; a request with a reason gets far more yeses than the bare request. (P1152)
+  - line 132: Say you "recommend" something rather than that you "like" it when you want the reader to follow your suggestion. (P1153)
+- **1 - Activate Identity and Agency** lines 220-567 - good for: observation, follow-up, face-saving, boundary (33 entries)
+  - line 376: If the reader controls the constraint that blocks their request, spell it out and let them choose which of the two things matters more. (P1160)
+  - line 548: Ask whether the thing has happened, not whether the person did it. (P1164)
+  - line 276: Turn the action you ask for into a role the reader would like to have: ask for a helper, not for help. (P1154)
+- **Making Magic** lines 568-581
+- **2 - Convey Confidence** lines 582-911 - good for: observation, negotiate, disagree, complain (18 entries)
+  - line 756: Work out what you want to say before you start, and leave fillers out of key lines in a meeting. (P1172)
+  - line 644: State facts plainly, without hedges, fillers or tag questions; the same facts then sound more credible and get a better result. (P1168)
+  - line 702: Cut hedges such as "might", "probably" and "I think" from your own advice and recommendations. (P1169)
+- **Making Magic** lines 912-927
+- **3 - Ask the Right Questions** lines 928-1304 - good for: question, their-version, negotiate, chat (28 entries)
+  - line 1148: To get bad news out of someone, ask a question that assumes there are problems: "What problems does it have?" (P1182)
+  - line 1132: Do not rely on a general "What can you tell me about it?" when you need to know the risks; nobody will volunteer them. (P1183)
+  - line 962: Ask for advice openly; it makes you look more competent, not less. (P1178)
+- **Making Magic** lines 1305-1322
+  - line 1316: Avoid questions that assume a problem away when you want to hear about possible negative facts. (P1201)
+  - line 1315: Answer an unfair or too personal question with a related question of your own. (P1202)
+- **4 - Leverage Concreteness** lines 1323-1542 - good for: answer-complaint, cold-message, opening, editing (16 entries)
+  - line 1331: Stock courtesy phrases save the writer effort but read as a script and can irritate a person who has a real problem. (P1189)
+  - line 1399: Show the other person they were heard by repeating the specific details of what they said instead of using a generic phrase. (P1187)
+  - line 1375: In a promise or status update, choose the most tangible word for what the reader will get and where. (P1191)
+- **Making Magic** lines 1543-1560
+- **5 - Employ Emotion** lines 1561-1965 - good for: opening, cold-message (6 entries)
+  - line 1918: Grabbing attention is not the same as holding it: a sensational subject line or gimmick gets the message opened but not read. (P1199)
+  - line 1890: Connect first, then solve: open a problem-solving exchange with warmer language and move to factual problem language after it. (P1196)
+  - line 1856: For practical matters use positive but unemotional words; keep emotional praise for things people enjoy for pleasure. (P1197)
+- **Making Magic** lines 1966-1980
+- **6 - Harness Similarity (and Difference)** lines 1981-2333 - good for: meeting-prep, cold-message, chat, opening (5 entries)
+  - line 2095: Match the linguistic style of the people you write to: their terms, sentence length and small style words, not only their topics. (P1203)
+  - line 2091: In a new company or group, keep adapting to how people there write; willingness to adapt matters more than fitting in from day one. (P1204)
+  - line 2332: When the goal is to inform, move slowly from one idea to a closely related next one rather than jumping between topics. (P1205)
+- **Making Magic** lines 2334-2345
+- **7 - What Language Reveals** lines 2346-2593 - good for: money, request, greeting-signoff, thanks (10 entries)
+  - line 2459: In messages about money, facts about the sum, its purpose and your payment record mark a reliable payer; pleading, hardship and promises mark a risky ... (P1208)
+  - line 2506: When recommending or praising someone, check whether you name competence or only warmth. (P1209)
+  - line 2558: Respect in a tense, unequal exchange is carried by small wording choices: formal address, reassurance, thanks and giving the person options. (P1211)
+- **Epilogue** lines 2594-2663 - good for: thanks, feedback (3 entries)
+  - line 2658: Praise what the person did in this instance, not a fixed trait they have. (P1210)
+  - line 2624: Say 'I want' or 'I would like' when it is a wish, and keep 'I need' for real necessity. (P1219)
+- **Appendix - Reference Guide for Using and Applying Natural Language Processing** lines 2668-2737

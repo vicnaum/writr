@@ -19,8 +19,9 @@ else: a few sharp rules and ready wording for one kind of situation, read right 
 |---|---|
 | `STYLE.md` | always: the law, the fist check, 15 moves, skeleton, ladder of three rungs, decisions where authors disagree |
 | `chapters/` | one or two per message: 8-14 rules, lines in EN / RU / PL, avoid -> instead, worked messages, checks |
-| `data/archive/` | on demand, with `scripts/find.py` |
-| books | on demand, if installed |
+| search | for every message that isn't trivial: `scripts/search.py`, by situation |
+| `data/contents/` | the map, for hard cases: situation -> rules, book chapters with line numbers, examples, lines |
+| books | the passages that search or map point to, if installed |
 | the private folder | always: corrections outrank everything else |
 
 `scripts/lint.py` does what a model is bad at: counting words, questions and bare orders, finding a missing date, long dashes,
@@ -29,7 +30,7 @@ blame words, and typical slips of people writing Polish as a foreign language.
 ## Attribution
 
 In chapters, a line with an id (`[L0123]`) is the author's own wording, machine-checked against the source text. A line without an
-id is ours: translated, adapted or new. Rules cite principle ids (`[P0123]`). `python3 scripts/find.py P0123` shows the source.
+id is ours: translated, adapted or new. Rules cite principle ids (`[P0123]`). `python3 scripts/search.py P0123` shows the source.
 
 ## How it was built
 
@@ -47,6 +48,34 @@ Run once by the author, with the copyrighted inputs present locally.
 7. **Language check** of all Polish and Russian lines by a separate agent (104 corrections). The Polish hasn't been checked by a
    native speaker yet: corrections are very welcome.
 8. **Blind tests:** `build/eval/`.
+9. **Places:** `build/locate.py` finds the quote of each entry in its book, which gives every entry an exact line.
+10. **Map:** `build/book_map.py` finds the chapters of each text; `build/contents.py` joins chapters, places and situation labels
+    into `data/contents/`.
+11. **Index:** `build/index.py` embeds rules, archive and book passages with BAAI/bge-m3 (one vector space for all languages).
+    `scripts/searchlib.py` joins meaning and words by reciprocal rank.
+
+## The search
+
+The first version had a plain word search. It missed synonyms and other languages, and the books had no map at all. Measured with
+`build/eval/search_eval.py`: 24 invented situations (8 English, 8 Russian, 8 Polish), one raw sentence each; the number is the share
+of the top 8 results whose situation label fits. The labels were given when the books were read, before this search existed.
+
+| | English | Russian | Polish | All |
+|---|---|---|---|---|
+| old word search | 25% | 22% | 14% | 20% |
+| meaning + words | 50% | 62% | 56% | 56% |
+
+What mattered:
+
+- **A line's vector holds only the situation it is for** ("The customer is wrong but upset"), not its own words. Otherwise the search finds
+  look-alikes: 45% vs 56% for lines.
+- **Each chapter rule carries four typical situations** (`data/rule-situations.json`), each with its own vector. Rules are general, users are
+  concrete: the right rule came into the top 5 in 7 of 10 cases, before in 4 of 10 into the top 6 (`build/eval/rules_eval.py`).
+- **The word part gets a small weight** (0.3). At equal weight it pulls the result down to 46%.
+- **The chapters' tables are searchable too.** The archive has only 72 Polish lines; the proofread Polish is in the chapters.
+- Book passages in which the readers found something useful rank above the others. The table was measured without this bonus.
+
+A label is a rough measure: a result can fit and have another label, or the other way round. Ask with 2-3 angles instead of one sentence.
 
 ## Known limits
 

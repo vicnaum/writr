@@ -11,7 +11,9 @@ propose.
 ```bash
 git --version; python3 --version
 ```
-Python 3.9 or newer is enough. There is nothing else to install: no packages, no model, no index.
+You need Python 3.9 or newer, and `uv` for the search by meaning. If `uv --version` fails, ask the user whether to install it
+(macOS: `brew install uv`; others: https://docs.astral.sh/uv/). It then downloads its packages and a 2.3 GB model once, so check that
+about 5 GB of disk are free. If the user doesn't want that, writr works without it: `bash setup.sh --no-model`, search by words only.
 
 ## 1. Clone (or update)
 
@@ -29,7 +31,9 @@ there yet) and set it in the current shell before the next command.
 ```bash
 cd ~/github/writr && bash setup.sh
 ```
-It ends with "Done.". Read its step 4 line:
+Building the index takes about 10 minutes on a laptop with a GPU (Apple M-series), longer on a plain CPU: run it in the background.
+If the user gave you the books zip, use `bash setup.sh --no-model` here and do step 3 next: the zip brings a finished index.
+It ends with "Done.". Read its step 5 line:
 - `linked ...` or `skill link OK`: fine.
 - `NOTE: ... already exists -> <other path>`: another copy is installed and `/writr` keeps using it. Ask the user before you
   re-point it with the `ln -sfn` command the script printed.
@@ -40,21 +44,22 @@ The skill works fully without them. `writr-books.zip` is private and never commi
 ```bash
 cd ~/github/writr && bash scripts/install_books.sh /path/to/writr-books.zip
 ```
-It ends with "Book layer installed: ... texts". It takes seconds and can be done at any time later.
+It ends with "Book layer installed: ... texts". It reuses the index in the zip and computes only what is missing. It can be done at any time later.
 
 If the user has their own ebooks instead: put them into `books-src/`, named as in `build/books.tsv` (column `file`; change the
 extension there if needed), then run `python3 build/convert_books.py`. It needs pandoc, calibre and poppler (macOS:
-`brew install pandoc poppler && brew install --cask calibre`) and skips books it can't find.
+`brew install pandoc poppler && brew install --cask calibre`) and skips books it can't find. Then update the index: `uv run build/index.py`.
 
 ## 4. Verify
 
 ```bash
 cd ~/github/writr
-python3 scripts/find.py --n 2 "late payment reminder"
+uv run scripts/search.py --k 2 "wynajmujący nie oddaje kaucji"
 printf 'Dzień dobry,\n\nnie rozumiem tej faktury.\n' | python3 scripts/lint.py --lang pl
 readlink ~/.claude/skills/writr
 ```
-Expected: groups `== lines ==`, `== principles ==`, `== examples ==` (plus `== books ==` with the book layer); the checker
+Expected: groups `== rules ==`, `== lines ==`, `== examples ==`, `== principles ==` (plus `== books ==` with the book layer), with
+English and Russian results for this Polish question ("the landlord won't return the deposit"), and no note about searching by words only; the checker
 reports one ERROR for "nie rozumiem"; the link points at this repo, or at the copy the user chose to keep.
 
 ## 5. Tell the user

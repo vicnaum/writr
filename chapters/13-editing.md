@@ -178,6 +178,10 @@ First urzędowy -> prosty, then typical mistakes of a Russian speaker.
 | Przyjadę przez dwa dni (= через) | Przyjadę za dwa dni |
 | U mnie jest pytanie po fakturze | Mam pytanie w sprawie faktury |
 | Nie dostałem fakturę | Nie dostałem faktury |
+| Termin wizyty jest wciąż otwarty | Nadal nie znam terminu wizyty |
+| Dziękuję za otwartą informację | Dziękuję za szczerą informację |
+| Na Państwa fakturze serwis ma 12 miesięcy gwarancji | Zgodnie z Państwa fakturą serwis jest objęty 12-miesięczną gwarancją |
+| Każdy czynsz był zapłacony w terminie | Czynsz zawsze płaciliśmy w terminie |
 | 5-go maja, 5 maj | 5 maja |
 
 ## Avoid -> write instead

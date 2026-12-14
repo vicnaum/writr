@@ -37,7 +37,9 @@ corrections and your recipients in a private folder outside this repo.
 |---|---|---|
 | Style | one law, the "fist check", 15 moves, a three-rung escalation ladder, decisions where authors disagree | `STYLE.md` |
 | Chapters | 13 situations: rules with sources, lines in EN / RU / PL, avoid -> instead, worked messages | `chapters/` |
-| Archive | 4,394 principles, 4,923 lines, 1,653 examples, searchable | `data/archive/`, `scripts/find.py` |
+| Archive | 4,394 principles, 4,923 lines, 1,653 examples | `data/archive/` |
+| Search | by situation, in any language: meaning (bge-m3 vectors) + words (BM25) over chapters, archive and books | `scripts/search.py` |
+| Map | 33 situations and 49 texts: which rules, which book chapters, which lines | `data/contents/CONTENTS.md` |
 | Checker | length, missing dates, blame words, too many questions, dashes, Polish slips | `scripts/lint.py` |
 
 A line with an id like `[L0123]` is the author's own wording; everything without an id is ours. How it was built and tested:
@@ -110,7 +112,10 @@ git clone https://github.com/vicnaum/writr.git ~/github/writr
 cd ~/github/writr && bash setup.sh
 export WRITR_HOME=~/somewhere/private   # optional; default ~/.writr
 ```
-Only Python 3 is needed. `setup.sh` checks the tools, creates the private folder and links the repo to `~/.claude/skills/writr`.
+`setup.sh` checks the tools, builds the search index, creates the private folder and links the repo to `~/.claude/skills/writr`.
+
+The search by meaning needs [uv](https://docs.astral.sh/uv/) and downloads a 2.3 GB multilingual model once. Everything runs on your
+machine. Without uv, or with `bash setup.sh --no-model`, Python 3 is enough and the search goes by words only.
 
 ## Your private folder
 
@@ -126,13 +131,15 @@ It lives in `~/.writr/` (or `$WRITR_HOME`), outside the repo:
 The skill works without the books: the chapters already distil them. The book layer adds full sample letters and a search in the
 original texts. Books are never committed. Two ways:
 
-1. **The books zip (seconds, no tools needed).** On a machine that has them, run `python3 build/make_books_zip.py`. On the other one:
+1. **The books zip (a few minutes).** On a machine that has them, run `python3 build/make_books_zip.py`. On the other one:
    `bash scripts/install_books.sh /path/to/writr-books.zip`.
 2. **Your own ebooks.** Put them into `books-src/`, named as in `build/books.tsv` (column `file`), then run
    `python3 build/convert_books.py`. It needs pandoc, calibre and poppler, and skips what it can't find. This gives the search in the
    books, not the full sample letters of the archive.
 
-Search then shows a fourth group, `books`. Nothing needs indexing.
+3. Afterwards `uv run build/index.py` updates the index (the zip installer does it for you; the zip brings the finished index along).
+
+Search then shows a fifth group, `books`, and the line numbers in the map point into `data/books/`.
 
 ## Licence
 
