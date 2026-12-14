@@ -143,7 +143,8 @@ number, the name of the team and a day. Rung 3 says what will happen, never hint
 - a threat or a hint at one; feelings about the person; adjectives about their work
 - admitting fault in writing where it could cost something; a kind line that reads as an admission once forwarded
 - numbered essays, defensive detail, several topics of equal weight
-- invented facts, rules or feelings: what isn't known goes in [brackets]
+- invented facts, rules or feelings: what isn't known goes in [brackets]. That includes a guessed cause ("perhaps this line comes
+  from another order"): it gives them something to dispute. State the difference and ask
 - doublespeak: if the glove hides the point, drop the glove
 - long dashes: only "-"
 - empty formulas: "I hope this email finds you well", "Uprzejmie informuję, że", "Przypominam się", «Доброго времени

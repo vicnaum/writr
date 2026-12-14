@@ -56,7 +56,24 @@ Run once by the author, with the copyrighted inputs present locally.
 
 ## The search
 
-SEARCH_RESULTS
+The first version had a plain word search. It missed synonyms and other languages, and the books had no map at all. Measured with
+`build/eval/search_eval.py`: 24 invented situations (8 English, 8 Russian, 8 Polish), one raw sentence each; the number is the share
+of the top 8 results whose situation label fits. The labels were given when the books were read, before this search existed.
+
+| | English | Russian | Polish | All |
+|---|---|---|---|---|
+| old word search | 25% | 22% | 14% | 20% |
+| meaning + words | 50% | 62% | 56% | 56% |
+
+What mattered:
+
+- **A line's vector holds only the situation it is for** ("The customer is wrong but upset"), not its own words. Otherwise the search finds
+  look-alikes: 45% vs 56% for lines.
+- **The word part gets a small weight** (0.3). At equal weight it pulls the result down to 46%.
+- **The chapters' tables are searchable too.** The archive has only 72 Polish lines; the proofread Polish is in the chapters.
+- Book passages in which the readers found something useful rank above the others. The table was measured without this bonus.
+
+A label is a rough measure: a result can fit and have another label, or the other way round. Ask with 2-3 angles instead of one sentence.
 
 ## Known limits
 

@@ -55,19 +55,25 @@ forms that fit both. The lines in the chapters are masculine: adapt them.
 uv run ~/.claude/skills/writr/scripts/search.py "what happened, who they are, what the user wants" "the move" "their likely reaction" --lang pl
 ```
 
-It searches the chapters' rules, 4,900 lines, 1,650 examples, 4,400 principles and, where installed, 2 million words of books and
-transcripts - by meaning, in any language: a Polish or Russian question finds English, Russian and Polish material alike. Ask in
-the user's words; add the move you need ("remind without reproach"), the reader's likely excuse, a key phrase. `--lang` sets the
-language of the lines, `--only books` goes deeper into the books, `--moment` narrows to one situation, an id (`P0123`) shows the
-full entry with its place in the book. Without `uv`: `python3 scripts/search.py --words ...`, words only, so try synonyms and English.
+It searches by meaning, in any language: a Polish or Russian question finds English, Russian and Polish material alike. Two kinds
+of results:
+
+- **From the chapters, checked: `rules`, `ready` (lines), `models` (whole messages).** They lead. For a routine message they are enough.
+- **Raw material from the sources: `lines`, `examples`, `principles`, `books`** (2 million words, where installed). For the unusual
+  and the hard: a better argument, a move you hadn't thought of, how someone solved the same knot. About half of it won't fit: skip it.
+
+Ask in the user's words; add the move you need ("remind without reproach"), the reader's likely excuse, a key phrase. `--lang` is the
+language of the message, `--only books` goes deeper into the books, `--moment` narrows to one situation, an id (`P0123`) shows the
+full entry with its place in the book. It takes about 20 seconds, so put all angles into one call. Without `uv`:
+`python3 scripts/search.py --words ...`, words only, so try synonyms and English.
 
 - **Skip the search** only for a trivial message (a thank-you, a one-line chat reply).
 - **Hard case** (a long conflict, money at stake, a third reminder, a reply to an attack): also open the map,
   `data/contents/situations/<label>.md`. It lists the rules, the exact book chapters with line numbers, examples and lines. Then
   read the best one or two book passages themselves (`data/books/...`, 60-150 lines around the place), not only the snippet.
 - The map of everything: `data/contents/CONTENTS.md`. One book: `data/contents/books/<text>.md`.
-- Found lines are raw material: put them into the user's voice and the recipient's language, and let STYLE.md decide. Skip what
-  doesn't fit; a good message needs two or three ideas, not ten.
+- Whatever you find goes into the user's voice and the recipient's language, and STYLE.md decides. A good message needs two or
+  three ideas, not ten. Never take a fact, a cause or a promise from an example into the message.
 
 ## Ask or write?
 

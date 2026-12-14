@@ -38,7 +38,7 @@ corrections and your recipients in a private folder outside this repo.
 | Style | one law, the "fist check", 15 moves, a three-rung escalation ladder, decisions where authors disagree | `STYLE.md` |
 | Chapters | 13 situations: rules with sources, lines in EN / RU / PL, avoid -> instead, worked messages | `chapters/` |
 | Archive | 4,394 principles, 4,923 lines, 1,653 examples | `data/archive/` |
-| Search | by situation, in any language: meaning (bge-m3 vectors) + words (BM25) over rules, archive and books | `scripts/search.py` |
+| Search | by situation, in any language: meaning (bge-m3 vectors) + words (BM25) over chapters, archive and books | `scripts/search.py` |
 | Map | 33 situations and 49 texts: which rules, which book chapters, which lines | `data/contents/CONTENTS.md` |
 | Checker | length, missing dates, blame words, too many questions, dashes, Polish slips | `scripts/lint.py` |
 

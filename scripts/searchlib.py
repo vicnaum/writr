@@ -1,7 +1,8 @@
 """Shared by scripts/search.py, build/index.py and build/eval/search_eval.py: the records, the model, the ranking.
 
 Search is hybrid: meaning (BAAI/bge-m3 vectors, one space for English, Russian, Polish and 100 other languages) plus words (BM25 on
-word stems), joined by reciprocal rank. Groups: rules (the chapters' rules), lines, examples, principles, books.
+word stems), joined by reciprocal rank. Groups: rules, ready lines and model messages from the chapters; lines, examples and
+principles from the archive; passages from the books.
 """
 import hashlib, json, math, pathlib, pickle, re, sys
 from collections import Counter, defaultdict
@@ -10,7 +11,7 @@ from importlib.util import find_spec
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DATA, INDEX = ROOT / "data", ROOT / "data/index"
 MODEL = "BAAI/bge-m3"
-GROUPS = ["rules", "lines", "examples", "principles", "books"]
+GROUPS = ["rules", "ready", "models", "lines", "examples", "principles", "books"]
 sys.path.insert(0, str(ROOT / "build"))
 
 
@@ -34,11 +35,45 @@ def rules():
     return out
 
 
+def ready():
+    """The chapters' proofread wording: table rows (one record per row, with its EN / RU / PL versions) and worked messages."""
+    rows, models = [], []
+    for p in sorted((ROOT / "chapters").glob("*.md")):
+        lines = p.read_text(encoding="utf-8").split("\n")
+        title, part, head, cols = lines[0].lstrip("# ").strip(), "", "", []
+        for n, ln in enumerate(lines, 1):
+            if ln.startswith("## "):
+                part, head = ln[3:].strip(), ""
+            elif ln.startswith("### "):
+                head = ln[4:].strip()
+                if part == "Worked messages":
+                    a = next(i for i in range(n, len(lines)) if lines[i].startswith("```"))
+                    b = next(i for i in range(a + 1, len(lines)) if lines[i].startswith("```"))
+                    lang = "pl" if "Polish" in head else "ru" if "Russian" in head else "en"
+                    note = " ".join(x for x in lines[b + 1:b + 5] if x.strip() and not x.startswith("#"))
+                    models.append({"id": f"{p.stem[:2]}:{n}", "file": f"chapters/{p.name}", "l0": n, "l1": b + 1, "lang": lang, "title": head,
+                                   "text": "\n".join(lines[a + 1:b]), "note": note, "embed": f"{title}: {head}. {note}",
+                                   "words": " ".join([title, head, note, *lines[a + 1:b]])})
+            elif ln.startswith("|"):
+                cells = [c.strip() for c in ln.strip("|").split("|")]
+                if cells[:3] == ["EN", "RU", "PL"]:
+                    cols = ["en", "ru", "pl"]
+                elif not ln.startswith("|--") and cols and len(cells) >= 3 and part == "Lines":
+                    say = {c: re.sub(r" ?\[[PLE\d ]+\]", "", x) for c, x in zip(cols, cells) if x and x != "-"}
+                    rows.append({"id": f"{p.stem[:2]}:{n}", "file": f"chapters/{p.name}", "l0": n, "say": say, "title": head or title,
+                                 "embed": f"{title}: {head}. {say.get('en') or next(iter(say.values()), '')}", "words": " ".join([title, head, *say.values()])})
+            elif ln.strip():
+                cols = []
+    return rows, models
+
+
 def records():
     """All searchable records by group. `embed` is the text that gets a vector, `words` the text for BM25."""
     full = DATA / "archive-full"
     arch = full if (full / "phrasings.jsonl").exists() else DATA / "archive"
     g = {"rules": rules(), "lines": [], "examples": [], "principles": [], "books": []}
+    g["ready"], g["models"] = ready()
+    g = {k: g[k] for k in GROUPS}
     for r in g["rules"]:
         r["embed"] = f"{r['title']}. {r['text']}"
     for r in jsonl(arch / "phrasings.jsonl"):
@@ -57,9 +92,14 @@ def records():
         g["principles"].append(r)
     if (DATA / "books").exists():
         from book_map import passages
+        used = defaultdict(list)  # places where the readers of the books found something useful
+        if (DATA / "locations.json").exists():
+            for stem, n in json.loads((DATA / "locations.json").read_text()).values():
+                used[stem].append(n)
         for p in sorted((DATA / "books").glob("*.md")):
             for r in passages(p):
                 r["embed"] = " - ".join(x for x in (r["book"], r["chapter"], r["section"]) if x) + ". " + r["text"]
+                r["prior"] = 1.0 if any(r["l0"] <= n <= r["l1"] for n in used[p.stem]) else 0.6
                 g["books"].append(r)
     for rows in g.values():
         for r in rows:
@@ -98,7 +138,7 @@ class BM25:
 def prepared():
     """Records and word indexes. Rereading all the texts takes about 10 seconds, so the result is cached until a source file changes."""
     src = [p for d, g in (("chapters", "*.md"), ("data/archive", "*.jsonl"), ("data/archive-full", "*.jsonl"), ("data/books", "*.md"),
-                          ("scripts", "searchlib.py"), ("build", "book_map.py")) for p in sorted((ROOT / d).glob(g))]
+                          ("scripts", "searchlib.py"), ("data", "locations.json"), ("build", "book_map.py")) for p in sorted((ROOT / d).glob(g))]
     key = hashlib.sha1(repr([(str(p.relative_to(ROOT)), p.stat().st_size, p.stat().st_mtime_ns) for p in src]).encode()).hexdigest()
     cache = INDEX / "cache.pickle"
     try:
@@ -164,7 +204,7 @@ class Search:
                 bs = self.bm[group].scores(q)
                 for r, i in enumerate(sorted((i for i in bs if i in allow), key=lambda i: -bs[i])[:depth]):
                     fused[i] += w_bm / (30 + r)
-        return [rows[i] for i in sorted(fused, key=lambda i: -fused[i])[:k]]
+        return [rows[i] for i in sorted(fused, key=lambda i: -fused[i] * rows[i].get("prior", 1))[:k]]
 
 
 def load_model():

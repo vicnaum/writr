@@ -9,8 +9,9 @@
 Give the situation in plain words (English, Russian, Polish, mixed) plus 2-3 other angles: the move you need, the reader's likely
 reaction, the key phrase. All queries are searched by meaning and by words, and the results are joined.
 
-  --only rules|lines|examples|principles|books   one group (default: all)
-  --lang en|ru|pl      language of the lines to return (the query can be in any language)
+  --only rules|ready|models|lines|examples|principles|books   one group (default: all)
+                       rules, ready lines, model messages: from the chapters, checked; the rest: raw material from the sources
+  --lang en|ru|pl      language of the message you write (the query can be in any language)
   --moment X           only one situation label, see data/contents/situations/
   --k 6                results per group
   --words              words only: no model, starts at once, works with plain python3
@@ -63,7 +64,7 @@ ids = [a for a in args if re.fullmatch(r"[PLE]\d{4}|\d\d\.\d+", a)]
 if ids:
     for rows in records().values():
         for r in rows:
-            if r["id"] in ids:
+            if r["id"] in ids and "say" not in r:
                 print(json.dumps({k: v for k, v in r.items() if v not in (None, "", []) and k not in ("h", "embed", "words", "tags", "unit")},
                                  ensure_ascii=False, indent=1) + place(r))
     sys.exit()
@@ -86,12 +87,19 @@ for g in [only] if only else GROUPS:
         if only:
             print("No books on this machine (see README, Plugging in the books).")
         continue
-    ok = lambda r: (not moment or g in ("rules", "books") or moment in r["tags"]) and (g != "lines" or not lang or r["lang"] == lang)
-    rows = s.rank(g, args, qv, k=k if only else {"rules": 5, "books": 5}.get(g, k), ok=ok)
+    # the archive has almost no Polish lines, so for a Polish message it gives English and Russian ones as raw material
+    ok = lambda r: (not moment or "tags" not in r or moment in r["tags"]) and (g != "lines" or lang in (None, "pl") or r["lang"] == lang) \
+        and (g != "ready" or not lang or lang in r["say"]) and (g != "models" or not lang or r["lang"] == lang)
+    rows = s.rank(g, args, qv, k=k if only else {"rules": 5, "books": 4, "models": 2}.get(g, k), ok=ok)
     print(f"\n== {g} ==")
     for r in rows:
         if g == "rules":
             print(f"- {r['id']} {short(r['text'], 330)}\n    {r['file']} lines {r['l0']}-{r['l1']}")
+        elif g == "ready":
+            say = [r["say"][lang]] if lang else [f"{c.upper()}: {x}" for c, x in r["say"].items()]
+            print(f"- {' | '.join(say)}\n    for: {r['title']} - {r['file']} line {r['l0']}")
+        elif g == "models":
+            print(f"- {r['title']} - {r['file']} lines {r['l0']}-{r['l1']}\n    " + r["text"].strip().replace("\n", "\n    ") + f"\n    why: {short(r['note'], 200)}")
         elif g == "lines":
             better = f"\n    better: {flat(r['instead'])}" if r.get("instead") else f"\n    adapted: {flat(r['adapted'])}" if r.get("adapted") else ""
             print(f"- {r['id']} ({r['lang']}, {r['moment']}; {r['title']}) {'AVOID: ' if r['avoid'] else ''}{flat(r['line'])}{better}\n    when: {short(r['use_when'], 160)}"
