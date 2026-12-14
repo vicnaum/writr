@@ -4,13 +4,13 @@
 
 ## Rules (read these first)
 
-- **09.9** Let the first line prove that you read the complaint. Repeating their own details beats any formula of understanding. (Berger, Cialdini and co-authors, research; Ury)  ... - `chapters/09-bad-news-own-mistakes.md` lines 32-33
-- **09.10** Justified complaint: verdict, what's done, date, fallback, prevention. They want "you're right" before anything else. (Ilyakhov; *Деловая переписка* channel)  Say ... - `chapters/09-bad-news-own-mistakes.md` lines 34-35
-- **09.11** Unjustified or half-justified: agree with the true part, then state the facts. Being heard is separate from being agreed with. (Meyer, *Crucial Conversations*, ... - `chapters/09-bad-news-own-mistakes.md` lines 36-37
-- **09.6** Apologise once, for your own act, without "but" or "if". Justifications turn an apology into a defence and keep the argument alive. (Tannen, Fisher, *Smart Brevity*, ... - `chapters/09-bad-news-own-mistakes.md` lines 26-27
-- **09.1** Decide first what your sentence could be used for. The same "sorry" is courtesy in one mail and evidence in another. (Tarasov, Tannen, *Business Writing with Heart*)  - ... - `chapters/09-bad-news-own-mistakes.md` lines 13-17
-- **09.4** Bring the repair in the same message and leave the reader one small decision. Owning the cause and adding a plan is judged better than blaming circumstances; in a money ... - `chapters/09-bad-news-own-mistakes.md` lines 22-23
-- **09.8** Answer a complaint the same day, even without a result. Silence is read as an admission. (Luntz, Meyer)  Three facts are enough: received, what I'm checking, when you'll ... - `chapters/09-bad-news-own-mistakes.md` lines 30-31
+- **09.9** Let the first line prove that you read the complaint. Repeating their own details beats any formula of understanding. (Berger, Cialdini and co-authors, research; Ury)  ... - `chapters/09-bad-news-own-mistakes.md` lines 33-34
+- **09.10** Justified complaint: verdict, what's done, date, fallback, prevention. They want "you're right" before anything else. (Ilyakhov; *Деловая переписка* channel)  Say ... - `chapters/09-bad-news-own-mistakes.md` lines 35-36
+- **09.11** Unjustified or half-justified: agree with the true part, then state the facts. Being heard is separate from being agreed with. (Meyer, *Crucial Conversations*, ... - `chapters/09-bad-news-own-mistakes.md` lines 37-38
+- **09.6** Apologise once, for your own act, without "but" or "if". Justifications turn an apology into a defence and keep the argument alive. (Tannen, Fisher, *Smart Brevity*, ... - `chapters/09-bad-news-own-mistakes.md` lines 27-28
+- **09.1** Decide first what your sentence could be used for. The same "sorry" is courtesy in one mail and evidence in another. (Tarasov, Tannen, *Business Writing with Heart*)  - ... - `chapters/09-bad-news-own-mistakes.md` lines 13-18
+- **09.4** Bring the repair in the same message and leave the reader one small decision. Owning the cause and adding a plan is judged better than blaming circumstances; in a money ... - `chapters/09-bad-news-own-mistakes.md` lines 23-24
+- **09.8** Answer a complaint the same day, even without a result. Silence is read as an admission. (Luntz, Meyer)  Three facts are enough: received, what I'm checking, when you'll ... - `chapters/09-bad-news-own-mistakes.md` lines 31-32
 - **08.13** In a rude message, find the factual claim and answer only that. Don't quote the jab, explain how it felt, or lecture. Stay warm, not icy: extra formality reads as ... - `chapters/08-no-and-boundaries.md` lines 62-65
 
 ## Where in the books

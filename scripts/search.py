@@ -65,7 +65,7 @@ if ids:
     for rows in records().values():
         for r in rows:
             if r["id"] in ids and "say" not in r:
-                print(json.dumps({k: v for k, v in r.items() if v not in (None, "", []) and k not in ("h", "embed", "words", "tags", "unit")},
+                print(json.dumps({k: v for k, v in r.items() if v not in (None, "", []) and k not in ("h", "embed", "words", "tags", "unit", "prior")},
                                  ensure_ascii=False, indent=1) + place(r))
     sys.exit()
 if not args:

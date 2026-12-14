@@ -14,7 +14,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "scripts"))
 from searchlib import INDEX, load_model, records
 
 g = records()
-need = {r["h"]: r["embed"] for rows in g.values() for r in rows}
+need = {h: x for rows in g.values() for r in rows for h, x in zip(r["h"], (r["embed"], *r.get("when", [])))}
 have = {}
 if (INDEX / "vectors.npy").exists():
     old = np.load(INDEX / "vectors.npy")

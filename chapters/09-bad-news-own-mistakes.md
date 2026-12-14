@@ -14,6 +14,7 @@ which apology case (rule 1) you assumed.
 - *Small everyday slip* (late answer, wrong file, clumsy wording): one short apology for your act, then the fix. **Przepraszam / Простите / Sorry.**
 - *Money, contract, damage, liability, dispute*: regret about the effect, the repair, the date, an offer to call. **Przykro mi, że... / Мне жаль, что... / I'm sorry you had to...** Nothing like "our fault", "our error", "we should have", "we'll cover it".
 - You may confirm and correct a checkable fact ("we agreed 1,200, the invoice shows 1,500"); you don't judge whose fault it is. Never deny what you know: if the cause is open, say it's open. Unsure which case? Take the second and ask the user.
+- *Own it once*: the reader trusts the user, the cause is clear, the repair is already running, and nothing is in dispute (no insurance, penalty or lawyer). Then one plain sentence, even with money involved: **This was my mistake. / Это моя ошибка. / To mój błąd.** No self-blame around it, straight on to the repair. "The cause was a wrong setting" without an owner makes them ask, and costs trust. (ours)
 
 **2. Write as soon as you see the risk, not on the day it's due.** Early, the reader can still change plans. (Ilyakhov, *Crucial Conversations*, Heinrichs) [P1587 P0349 P1033 P3239] No solution yet? Write anyway, with the time of the next update. A safety risk goes out at once, with what to do now. [P2334]
 
@@ -181,7 +182,7 @@ Pozdrawiam
 Decision, one true reason, recognition only this reader could get, one dated ask. (ours, pattern of [E0915 E0217])
 
 ## Check before sending
-- Which case is it: small slip or money/liability? In the second, could any sentence be quoted as an admission of fault?
+- Which case is it: small slip or money/liability? In the second, could any sentence be quoted as an admission of fault? With a trusting reader and no dispute: is it clear whose mistake it was?
 - Do the first two lines contain the bad fact and the new date (or the time of the next update)?
 - Is every "sorry" about my act or the concrete effect, said once, with no excuse, and followed by the repair?
 - For a complaint: would they recognise their own facts in my first lines, and do they know what to do if the fix fails?

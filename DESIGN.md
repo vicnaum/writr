@@ -69,6 +69,8 @@ What mattered:
 
 - **A line's vector holds only the situation it is for** ("The customer is wrong but upset"), not its own words. Otherwise the search finds
   look-alikes: 45% vs 56% for lines.
+- **Each chapter rule carries four typical situations** (`data/rule-situations.json`), each with its own vector. Rules are general, users are
+  concrete: the right rule came into the top 5 in 7 of 10 cases, before in 4 of 10 into the top 6 (`build/eval/rules_eval.py`).
 - **The word part gets a small weight** (0.3). At equal weight it pulls the result down to 46%.
 - **The chapters' tables are searchable too.** The archive has only 72 Polish lines; the proofread Polish is in the chapters.
 - Book passages in which the readers found something useful rank above the others. The table was measured without this bonus.

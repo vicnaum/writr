@@ -4,7 +4,7 @@ Search is hybrid: meaning (BAAI/bge-m3 vectors, one space for English, Russian, 
 word stems), joined by reciprocal rank. Groups: rules, ready lines and model messages from the chapters; lines, examples and
 principles from the archive; passages from the books.
 """
-import hashlib, json, math, pathlib, pickle, re, sys
+import hashlib, itertools, json, math, pathlib, pickle, re, sys
 from collections import Counter, defaultdict
 from importlib.util import find_spec
 
@@ -12,6 +12,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 DATA, INDEX = ROOT / "data", ROOT / "data/index"
 MODEL = "BAAI/bge-m3"
 GROUPS = ["rules", "ready", "models", "lines", "examples", "principles", "books"]
+IDS = r"\[[PLE]\d{4}(?: [PLE]\d{4})*\]"  # source ids in the chapters; other [brackets] are gaps to fill in
 sys.path.insert(0, str(ROOT / "build"))
 
 
@@ -31,7 +32,7 @@ def rules():
             end = next((j for j in range(i + 1, len(lines)) if re.match(r"^(\*\*\d+\. |#+ )", lines[j])), len(lines))
             text = re.sub(r"\s+", " ", " ".join(lines[i:end])).strip()
             out.append({"id": f"{p.stem[:2]}.{re.match(r'..(.*?)[.]', text)[1]}", "file": f"chapters/{p.name}", "l0": i + 1, "l1": end,
-                        "title": title, "text": re.sub(r"\*\*|\[[PLE\d ]+\]", "", text), "cites": re.findall(r"\b[PLE]\d{4}\b", text)})
+                        "title": title, "text": re.sub(r"\*\*|" + IDS, "", text), "cites": re.findall(r"\b[PLE]\d{4}\b", text)})
     return out
 
 
@@ -50,7 +51,7 @@ def ready():
                     a = next(i for i in range(n, len(lines)) if lines[i].startswith("```"))
                     b = next(i for i in range(a + 1, len(lines)) if lines[i].startswith("```"))
                     lang = "pl" if "Polish" in head else "ru" if "Russian" in head else "en"
-                    note = " ".join(x for x in lines[b + 1:b + 5] if x.strip() and not x.startswith("#"))
+                    note = " ".join(x for x in itertools.takewhile(lambda x: not x.startswith(("#", "```", "|")), lines[b + 1:b + 6]) if x.strip())
                     models.append({"id": f"{p.stem[:2]}:{n}", "file": f"chapters/{p.name}", "l0": n, "l1": b + 1, "lang": lang, "title": head,
                                    "text": "\n".join(lines[a + 1:b]), "note": note, "embed": f"{title}: {head}. {note}",
                                    "words": " ".join([title, head, note, *lines[a + 1:b]])})
@@ -59,7 +60,7 @@ def ready():
                 if cells[:3] == ["EN", "RU", "PL"]:
                     cols = ["en", "ru", "pl"]
                 elif not ln.startswith("|--") and cols and len(cells) >= 3 and part == "Lines":
-                    say = {c: re.sub(r" ?\[[PLE\d ]+\]", "", x) for c, x in zip(cols, cells) if x and x != "-"}
+                    say = {c: re.sub(" ?" + IDS, "", x) for c, x in zip(cols, cells) if x and x != "-"}
                     rows.append({"id": f"{p.stem[:2]}:{n}", "file": f"chapters/{p.name}", "l0": n, "say": say, "title": head or title,
                                  "embed": f"{title}: {head}. {say.get('en') or next(iter(say.values()), '')}", "words": " ".join([title, head, *say.values()])})
             elif ln.strip():
@@ -68,14 +69,17 @@ def ready():
 
 
 def records():
-    """All searchable records by group. `embed` is the text that gets a vector, `words` the text for BM25."""
+    """All searchable records by group. `embed` is the text that gets a vector, `words` the text for BM25. `when` is a list of typical
+    situations: each gets its own vector, and the best of them counts."""
     full = DATA / "archive-full"
     arch = full if (full / "phrasings.jsonl").exists() else DATA / "archive"
     g = {"rules": rules(), "lines": [], "examples": [], "principles": [], "books": []}
     g["ready"], g["models"] = ready()
     g = {k: g[k] for k in GROUPS}
+    when = json.loads((DATA / "rule-situations.json").read_text(encoding="utf-8"))
     for r in g["rules"]:
-        r["embed"] = f"{r['title']}. {r['text']}"
+        r["embed"], r["when"] = f"{r['title']}. {r['text']}", when.get(r["id"], [])
+        r["words"] = " ".join([r["embed"], *r["when"]])
     for r in jsonl(arch / "phrasings.jsonl"):
         r["tags"] = [r["moment"]]
         r["embed"] = r["use_when"]  # only the situation: with the line's own words in the vector the search finds look-alikes (45% vs 56%)
@@ -103,7 +107,7 @@ def records():
                 g["books"].append(r)
     for rows in g.values():
         for r in rows:
-            r["h"] = hashlib.sha1(r["embed"].encode()).hexdigest()[:16]
+            r["h"] = [hashlib.sha1(x.encode()).hexdigest()[:16] for x in (r["embed"], *r.get("when", []))]
     return g
 
 
@@ -169,15 +173,20 @@ class Search:
             import numpy as np
             keys = {h: i for i, h in enumerate(json.loads((INDEX / "keys.json").read_text()))}
             vec = np.load(INDEX / "vectors.npy", mmap_mode="r")
-            self.missing = sum(r["h"] not in keys for rows in self.g.values() for r in rows)
+            self.missing = sum(h not in keys for rows in self.g.values() for r in rows for h in r["h"])
             self.X = {}
             for k, rows in self.g.items():
-                X = np.zeros((len(rows), vec.shape[1]), dtype=np.float32)
-                at = [(i, keys[r["h"]]) for i, r in enumerate(rows) if r["h"] in keys]
-                if at:
-                    a, b = zip(*at)
-                    X[list(a)] = vec[list(b)]
-                self.X[k] = X
+                at = [(i, keys[h]) for i, r in enumerate(rows) for h in r["h"] if h in keys]
+                a, b = zip(*at) if at else ((), ())
+                self.X[k] = np.array(a, dtype=int), np.array(vec[list(b)], dtype=np.float32).reshape(len(b), vec.shape[1])
+
+    def meaning(self, group, q):
+        """Closeness of a query vector to each record: the best of the record's vectors."""
+        import numpy as np
+        owner, X = self.X[group]
+        s = np.full(len(self.g[group]), -1.0, dtype=np.float32)
+        np.maximum.at(s, owner, X @ q)
+        return s
 
     def embed(self, queries):
         if not hasattr(self, "model"):
@@ -192,7 +201,7 @@ class Search:
         for j, q in enumerate(queries):
             if qv is not None and self.X is not None and w_vec:
                 import numpy as np
-                s = self.X[group] @ qv[j]
+                s = self.meaning(group, qv[j])
                 if len(allowed) < len(rows):
                     mask = np.full(len(rows), -9.0, dtype=np.float32)
                     mask[allowed] = 0

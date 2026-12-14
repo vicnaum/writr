@@ -4,13 +4,13 @@
 
 ## Rules (read these first)
 
-- **09.2** Write as soon as you see the risk, not on the day it's due. Early, the reader can still change plans. (Ilyakhov, *Crucial Conversations*, Heinrichs)  No solution yet? ... - `chapters/09-bad-news-own-mistakes.md` lines 18-19
-- **09.3** Put the bad fact in the first two lines, in its ordinary word. Vague or official wording makes people suspect that something is hidden. (Fisher, Ilyakhov, Zinsser, ... - `chapters/09-bad-news-own-mistakes.md` lines 20-21
-- **09.4** Bring the repair in the same message and leave the reader one small decision. Owning the cause and adding a plan is judged better than blaming circumstances; in a money ... - `chapters/09-bad-news-own-mistakes.md` lines 22-23
-- **09.12** Unwelcome decision: say it's decided, give the true reason, regret the effect. A decision dressed up as a question invites bargaining. (*Difficult Conversations*, ... - `chapters/09-bad-news-own-mistakes.md` lines 38-39
-- **09.5** Give a date you will keep, plus something usable now. Add a buffer, send the finished part today, ask which part is needed first.  "We're doing our best" is no status: ... - `chapters/09-bad-news-own-mistakes.md` lines 24-25
+- **09.2** Write as soon as you see the risk, not on the day it's due. Early, the reader can still change plans. (Ilyakhov, *Crucial Conversations*, Heinrichs)  No solution yet? ... - `chapters/09-bad-news-own-mistakes.md` lines 19-20
+- **09.3** Put the bad fact in the first two lines, in its ordinary word. Vague or official wording makes people suspect that something is hidden. (Fisher, Ilyakhov, Zinsser, ... - `chapters/09-bad-news-own-mistakes.md` lines 21-22
+- **09.4** Bring the repair in the same message and leave the reader one small decision. Owning the cause and adding a plan is judged better than blaming circumstances; in a money ... - `chapters/09-bad-news-own-mistakes.md` lines 23-24
+- **09.12** Unwelcome decision: say it's decided, give the true reason, regret the effect. A decision dressed up as a question invites bargaining. (*Difficult Conversations*, ... - `chapters/09-bad-news-own-mistakes.md` lines 39-40
+- **09.5** Give a date you will keep, plus something usable now. Add a buffer, send the finished part today, ask which part is needed first.  "We're doing our best" is no status: ... - `chapters/09-bad-news-own-mistakes.md` lines 25-26
 - **08.6** Send the no early, in proportion to their effort. A quick no lets them find another way; silence costs them weeks. If you need time, name the day of your answer. If they ... - `chapters/08-no-and-boundaries.md` lines 29-32
-- **09.1** Decide first what your sentence could be used for. The same "sorry" is courtesy in one mail and evidence in another. (Tarasov, Tannen, *Business Writing with Heart*)  - ... - `chapters/09-bad-news-own-mistakes.md` lines 13-17
+- **09.1** Decide first what your sentence could be used for. The same "sorry" is courtesy in one mail and evidence in another. (Tarasov, Tannen, *Business Writing with Heart*)  - ... - `chapters/09-bad-news-own-mistakes.md` lines 13-18
 - **10.1** Give the verdict in one plain sentence, in the subject or right beside the first kind word. Praise on its own is taken as the verdict and the changes as optional: a ... - `chapters/10-feedback.md` lines 10-14
 - **01.7** If the moment is awkward, say so in one line. A weekend, their holiday, a long silence: name it, say whether it can wait, go on. Only what is true, and only once. ... - `chapters/01-opening.md` lines 38-40
 

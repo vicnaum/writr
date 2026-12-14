@@ -4,15 +4,15 @@
 
 ## Rules (read these first)
 
-- **09.2** Write as soon as you see the risk, not on the day it's due. Early, the reader can still change plans. (Ilyakhov, *Crucial Conversations*, Heinrichs)  No solution yet? ... - `chapters/09-bad-news-own-mistakes.md` lines 18-19
-- **09.4** Bring the repair in the same message and leave the reader one small decision. Owning the cause and adding a plan is judged better than blaming circumstances; in a money ... - `chapters/09-bad-news-own-mistakes.md` lines 22-23
-- **09.6** Apologise once, for your own act, without "but" or "if". Justifications turn an apology into a defence and keep the argument alive. (Tannen, Fisher, *Smart Brevity*, ... - `chapters/09-bad-news-own-mistakes.md` lines 26-27
-- **09.5** Give a date you will keep, plus something usable now. Add a buffer, send the finished part today, ask which part is needed first.  "We're doing our best" is no status: ... - `chapters/09-bad-news-own-mistakes.md` lines 24-25
-- **09.1** Decide first what your sentence could be used for. The same "sorry" is courtesy in one mail and evidence in another. (Tarasov, Tannen, *Business Writing with Heart*)  - ... - `chapters/09-bad-news-own-mistakes.md` lines 13-17
+- **09.2** Write as soon as you see the risk, not on the day it's due. Early, the reader can still change plans. (Ilyakhov, *Crucial Conversations*, Heinrichs)  No solution yet? ... - `chapters/09-bad-news-own-mistakes.md` lines 19-20
+- **09.4** Bring the repair in the same message and leave the reader one small decision. Owning the cause and adding a plan is judged better than blaming circumstances; in a money ... - `chapters/09-bad-news-own-mistakes.md` lines 23-24
+- **09.6** Apologise once, for your own act, without "but" or "if". Justifications turn an apology into a defence and keep the argument alive. (Tannen, Fisher, *Smart Brevity*, ... - `chapters/09-bad-news-own-mistakes.md` lines 27-28
+- **09.5** Give a date you will keep, plus something usable now. Add a buffer, send the finished part today, ask which part is needed first.  "We're doing our best" is no status: ... - `chapters/09-bad-news-own-mistakes.md` lines 25-26
+- **09.1** Decide first what your sentence could be used for. The same "sorry" is courtesy in one mail and evidence in another. (Tarasov, Tannen, *Business Writing with Heart*)  - ... - `chapters/09-bad-news-own-mistakes.md` lines 13-18
 - **01.7** If the moment is awkward, say so in one line. A weekend, their holiday, a long silence: name it, say whether it can wait, go on. Only what is true, and only once. ... - `chapters/01-opening.md` lines 38-40
-- **09.7** If your slip creates a favour to ask, own it before you ask. A hint that they were late turns a routine request into a quarrel. (Ilyakhov)  "Wczoraj zapomniałem wysłać ... - `chapters/09-bad-news-own-mistakes.md` lines 28-29
-- **09.10** Justified complaint: verdict, what's done, date, fallback, prevention. They want "you're right" before anything else. (Ilyakhov; *Деловая переписка* channel)  Say ... - `chapters/09-bad-news-own-mistakes.md` lines 34-35
-- **09.3** Put the bad fact in the first two lines, in its ordinary word. Vague or official wording makes people suspect that something is hidden. (Fisher, Ilyakhov, Zinsser, ... - `chapters/09-bad-news-own-mistakes.md` lines 20-21
+- **09.7** If your slip creates a favour to ask, own it before you ask. A hint that they were late turns a routine request into a quarrel. (Ilyakhov)  "Wczoraj zapomniałem wysłać ... - `chapters/09-bad-news-own-mistakes.md` lines 29-30
+- **09.10** Justified complaint: verdict, what's done, date, fallback, prevention. They want "you're right" before anything else. (Ilyakhov; *Деловая переписка* channel)  Say ... - `chapters/09-bad-news-own-mistakes.md` lines 35-36
+- **09.3** Put the bad fact in the first two lines, in its ordinary word. Vague or official wording makes people suspect that something is hidden. (Fisher, Ilyakhov, Zinsser, ... - `chapters/09-bad-news-own-mistakes.md` lines 21-22
 
 ## Where in the books
 

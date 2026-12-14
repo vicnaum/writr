@@ -10,7 +10,7 @@
 - **08.4** Open a door only if it's really open. Say what would turn the no into a yes: a date, a condition, another person, a smaller version. The offer mustn't bring back what ... - `chapters/08-no-and-boundaries.md` lines 21-24
 - **08.5** Own the no. Hiding behind "policy", "my boss" or "not my area" tells the reader that nobody will think about their case. Write "I" or "we", and explain what the rule is ... - `chapters/08-no-and-boundaries.md` lines 25-28
 - **08.6** Send the no early, in proportion to their effort. A quick no lets them find another way; silence costs them weeks. If you need time, name the day of your answer. If they ... - `chapters/08-no-and-boundaries.md` lines 29-32
-- **09.12** Unwelcome decision: say it's decided, give the true reason, regret the effect. A decision dressed up as a question invites bargaining. (*Difficult Conversations*, ... - `chapters/09-bad-news-own-mistakes.md` lines 38-39
+- **09.12** Unwelcome decision: say it's decided, give the true reason, regret the effect. A decision dressed up as a question invites bargaining. (*Difficult Conversations*, ... - `chapters/09-bad-news-own-mistakes.md` lines 39-40
 - **08.11** Show that you understood by restating their point, then join yours with "and". A fair paraphrase plus a real question makes the writer look more reasonable, with the ... - `chapters/08-no-and-boundaries.md` lines 53-57
 - **07.3** Name one exact number, as your own fact. "Our budget is 6,400" can't be argued with; "this is above the market" can. Give it a short reason and real arithmetic; never ... - `chapters/07-money-negotiation.md` lines 19-21
 

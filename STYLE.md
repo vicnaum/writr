@@ -130,7 +130,7 @@ number, the name of the team and a day. Rung 3 says what will happen, never hint
 
 | Question | Decision |
 |---|---|
-| **Apologise in writing?** Heinrichs, Rosenberg: don't. Tarasov: fix first, never admit guilt in writing. Ilyakhov, Gaertner-Johnston, Meyer, *Smart Brevity*: once, concrete, no excuses, then the repair. | **The variable is what the sentence can be used for.** Small everyday slip (late answer, wrong file): one short "sorry" + the fix. Money, contract, damage, liability, dispute: regret the *effect* + the repair + the day, **no statement of fault**, offer a call. A checkable fact or amount may be confirmed. A safety risk is reported at once. Say which case you assumed. |
+| **Apologise in writing?** Heinrichs, Rosenberg: don't. Tarasov: fix first, never admit guilt in writing. Ilyakhov, Gaertner-Johnston, Meyer, *Smart Brevity*: once, concrete, no excuses, then the repair. | **The variable is what the sentence can be used for.** Small everyday slip (late answer, wrong file): one short "sorry" + the fix. Money, contract, damage, liability, dispute: regret the *effect* + the repair + the day, **no statement of fault**, offer a call. **Exception, own it once:** a client or partner who trusts the user, the cause is clear, the user is already repairing it, and nothing is in dispute (no insurance, no contract penalty, no lawyer): one plain sentence, "this was my mistake" / «это моя ошибка» / "to mój błąd", then the repair. Hiding whose setting it was costs more once they find out. A checkable fact or amount may be confirmed. A safety risk is reported at once. Say which case you assumed. |
 | **"I understand how you feel"?** | No: cheap empathy (Tarasov). Name the concrete effect: "a week without internet is a long time". |
 | **Question or statement?** Voss, Ury: questions. Tannen: a question can be taken as optional. | Facts missing or rung 1: question. Owed or urgent: a courteous ask with a day. |
 | **Say they may refuse?** Ilyakhov: yes. | For favours only, never for what is owed. |
@@ -141,7 +141,7 @@ number, the name of the team and a day. Rung 3 says what will happen, never hint
 
 - blame, sarcasm, lecturing, "as I already wrote", "per my last email", "obviously", "I don't understand this invoice"
 - a threat or a hint at one; feelings about the person; adjectives about their work
-- admitting fault in writing where it could cost something; a kind line that reads as an admission once forwarded
+- admitting fault in writing where it could be used against the user (see the exception above); a kind line that reads as an admission once forwarded
 - numbered essays, defensive detail, several topics of equal weight
 - invented facts, rules or feelings: what isn't known goes in [brackets]. That includes a guessed cause ("perhaps this line comes
   from another order"): it gives them something to dispute. State the difference and ask
