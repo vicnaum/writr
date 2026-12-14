@@ -9,13 +9,14 @@
 Give the situation in plain words (English, Russian, Polish, mixed) plus 2-3 other angles: the move you need, the reader's likely
 reaction, the key phrase. All queries are searched by meaning and by words, and the results are joined.
 
-  --only rules|ready|models|lines|examples|principles|books   one group (default: all)
-                       rules, ready lines, model messages: from the chapters, checked; the rest: raw material from the sources
+  --only rules|canon|ready|models|lines|examples|principles|books   one group (default: all but principles)
+                       rules, ready lines, model messages: from the chapters; canon: every idea of the sources, merged and ordered;
+                       the rest: raw material
   --lang en|ru|pl      language of the message you write (the query can be in any language)
   --moment X           only one situation label, see data/contents/situations/
   --k 6                results per group
   --words              words only: no model, starts at once, works with plain python3
-  P0123 L0456 E0789 05.3   show entries in full, with their place in the book
+  T08.013 P0123 L0456 E0789 05.3   show entries in full, with their place in the book
 
 Moments: opening greeting-signoff subject-line thanks observation worry courteous-given their-version face-saving question request
 assign-task shared-goal offer-help deadline follow-up complain escalate money negotiate say-no boundary disagree answer-rudeness
@@ -60,7 +61,7 @@ def place(r):
     return ""
 
 
-ids = [a for a in args if re.fullmatch(r"[PLE]\d{4}|\d\d\.\d+", a)]
+ids = [a for a in args if re.fullmatch(r"[PLE]\d{4}|T?\d\d\.\d+", a)]
 if ids:
     for rows in records().values():
         for r in rows:
@@ -82,7 +83,7 @@ if s.X is not None and s.missing:
 
 short = lambda t, n: t if len(t) <= n else t[:n].rsplit(" ", 1)[0] + " ..."
 flat = lambda t: re.sub(r"\s*\n\s*", " / ", t.strip())
-for g in [only] if only else GROUPS:
+for g in [only] if only else [x for x in GROUPS if x != "principles" or not s.g["canon"]]:
     if not s.g[g]:
         if only:
             print("No books on this machine (see README, Plugging in the books).")
@@ -90,11 +91,15 @@ for g in [only] if only else GROUPS:
     # the archive has almost no Polish lines, so for a Polish message it gives English and Russian ones as raw material
     ok = lambda r: (not moment or "tags" not in r or moment in r["tags"]) and (g != "lines" or lang in (None, "pl") or r["lang"] == lang) \
         and (g != "ready" or not lang or lang in r["say"]) and (g != "models" or not lang or r["lang"] == lang)
-    rows = s.rank(g, args, qv, k=k if only else {"rules": 5, "books": 4, "models": 2}.get(g, k), ok=ok)
+    rows = s.rank(g, args, qv, k=k if only else {"rules": 4, "books": 3, "models": 2, "canon": 7, "examples": 4, "lines": 5}.get(g, k), ok=ok)
     print(f"\n== {g} ==")
     for r in rows:
         if g == "rules":
             print(f"- {r['id']} {short(r['text'], 330)}\n    {r['file']} lines {r['l0']}-{r['l1']}")
+        elif g == "canon":
+            say = (r["say"] or {}).get(lang or "en")
+            print(f"- {r['id']} {r['title']}{' (core)' if r['tier'] == 'core' else ''}: {short(r['claim'], 300)}" + (f"\n    say: {flat(say)}" if say else "")
+                  + f"\n    {r['file']} lines {r['l0']}-{r['l1']}; {len(r['members'])} principles, {len(r['sources'])} sources" + (f"; cases {' '.join(r['cases'][:3])}" if r.get("cases") else ""))
         elif g == "ready":
             say = [r["say"][lang]] if lang else [f"{c.upper()}: {x}" for c, x in r["say"].items()]
             print(f"- {' | '.join(say)}\n    for: {r['title']} - {r['file']} line {r['l0']}")
