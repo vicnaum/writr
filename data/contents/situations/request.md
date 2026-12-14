@@ -14,6 +14,48 @@
 - **04.8** Never tell them what they feel, how long it takes or who they are. "Easy for a professional like you" is pressure, and they notice. Describe the size (pages, rooms, ... - `chapters/04-requests.md` lines 43-46
 - **04.9** With what is owed, keep the courtesy and drop the exit. An order in question form can be taken as a thought to consider, above all by a direct or unwilling reader. So ... - `chapters/04-requests.md` lines 47-50
 
+## Canon (390 entries touch this situation; the most important)
+
+- **T05.038** Give their reason, not yours (core): Next to the ask say in one line what it changes for this reader: cost, time, risk, peace of mind, a goal they are working on. Being right, or needing it badly, is not enough.
+- **T05.029** Put the decision and its figures in the mail itself (core): Write what is to be decided, the sum, the date and the conclusion in the body of the message. The attachment, the link and the old thread are only backup.
+- **T05.025** Give the ask its own line, where the eye lands (core): Put the ask, the limit or the date into a short sentence of its own, in a separate paragraph at the start or the end. Never leave it in the middle of a paragraph.
+- **T05.098** Do part of their work, and say what is left (core): Before you ask, do a piece of the work the reader would have to do. Say in one line what is done and name the one thing left for them.
+- **T05.100** Fix the result, let them choose how or when (core): Say what is settled and why, then leave the reader a real choice in how or when: two ways or two days you can both accept. This also replaces a verdict on how a decent supplier behaves.
+- **T05.101** No answer to open questions? Give two or three options (core): When the reader can't decide, doesn't answer, or says only "cheaper", put down two or three clearly different options you can live with and ask which suits better. Leave room for another ...
+- **T05.059** Ask courteously; let the day and the reason command (core): Word every ask as a courteous request, also to people below you. The softness is in the form; a day and a reason leave no doubt that it will be done.
+- **T05.080** A favour: ask plainly, and say that a no is fine (core): When the reader owes you nothing, ask for one small, specific thing and say openly that they may refuse. Don't press with flattery, importance, bonuses or "it's only five minutes".
+- **T05.099** Propose the answer, so that a yes is enough (core): Instead of an open question send one complete proposal, who, what, when, how much, that can start the moment they say yes.
+- **T05.137** Unsure? Show that people like them did it (core): When the reader hesitates or fears a risk, add one true fact about people like him: most others in the same position already do it, or somebody comparable has done it, with the result. ...
+- **T12.046** Keep one message to one matter (core): Put one project, task or matter into each message. Unrelated things go into separate messages, each with its own subject line, reason and date, even to the same person on the same day.
+- **T12.047** Let them finish with one reply (core): Set the message up so that the reader can deal with it at first sight: everything needed is inside, and one short reply completes the task.
+- **T12.065** Offer two or three exact time slots (core): When you ask for a meeting or a call, put two or three slots with day, hour and length into the first message, and leave room for another time. A booking link is only an extra beside them.
+- **T05.002** Say openly what you need, without judging them (core): Put what you need or want into one plain sentence with a concrete object, close to the top. Leave out every criticism of the reader and every hint of a demand.
+- **T05.027** Expect resistance? Two lines of reasons, then the ask (core): When the ask or the conclusion will surprise, annoy or be disputed, give two or three lines of facts first and the ask right after them, in the same message.
+- **T05.133** Problem first, then your solution and why it fits (core): Open a proposal with the problem as the reader knows it and what it costs. Then the solution, with one line on why this particular step removes the problem.
+- **T05.134** Give the one or two facts that decide (core): Choose the strongest one to three arguments or numbers, put them beside the ask, say that they matter most, and stop.
+- **T05.187** Ask one named person, and say why them (core): Address a request to one named person, with one task and one date, and say why you are asking this person. If several people must act, write to each of them.
+- **T05.196** Rule against you? Ask how they would proceed (core): When somebody holds a rule, a price or a poor offer against you, show them the facts of your situation and ask what they would do in your place. Do this instead of demanding an exception.
+- **T13.117** Take the hedges out of the key line (core): State your recommendation, view or ask in one plain sentence, without 'might', 'probably', 'I guess' or an automatic 'I think'. Keep the softness in the tone around it, not in its meaning.
+- **T03.052** Show the effect they cannot see from there (core): Tell people in one or two factual lines what their delay or error causes on your side: who waits, what stops, what it costs. Leave out the consequences they already know.
+- **T05.014** Ask for a visible deed, not a quality (core): Ask for an action that a camera could record. Do not ask for an attitude such as responsibility, respect, listening or "better communication".
+- **T05.039** One true "because"; the bigger the ask, the stronger (core): Attach one short, real reason to every request, in the same sentence, even when it seems obvious to you. The more the ask costs the reader, the stronger the reason has to be.
+- **T05.195** Bring the boss a decision to make, not a problem (core): When you need a decision from above, put it all into one mail: the conflict in one line, the facts and dates, two or three worked-out options with their drawbacks, and by when you need the ...
+
+## Cases
+
+- E1411 Two kind sentences that cost some answers (A): Decide before writing which matters more this time, the answer or the relationship. For the answer, keep one line of thanks and go to the link. For the relationship, ... - `data/cases/T02.md` lines 307-332
+- E0010 The thank-you letter with a collector behind it (A): Thank in a separate letter: name the gift, report the result in a number, answer the doubt they wouldn't voice, stop. Ask again another time, in another letter. - `data/cases/T02.md` lines 384-409
+- E0961 Good news, Bob, and one little favour (A): If a request comes straight after a favour, split the answer: thank now, decide tomorrow, and name the hour. If you are the one who asks, do it on another day, or say ... - `data/cases/T02.md` lines 435-460
+- E0185 Ruby, Trevor and the late paperwork (A): When reminders don't help, stop repeating the rule. Ask what keeps them, say back what's good in their reason, then describe hour by hour what their delay does on your ... - `data/cases/T03.md` lines 441-464
+- E1479 The head nurse who always said no (A): When somebody refuses by habit, ask whether anything speaks against one concrete proposal. Turn the 'no' into a date in the same exchange. - `data/cases/T04.md` lines 249-272
+- E1408 A vote on slavery nobody could decode (A): Before you send a yes/no question, write down what will happen after each answer. If that isn't obvious from the question, put the two results into the message. - `data/cases/T04.md` lines 297-321
+- E0549 The perfect request that died at the first no (A): Before you ask, write down what you will answer to a no. If that answer would be a reproach, you are not asking: state the expectation with a reason and a time, and ... - `data/cases/T05.md` lines 5-28
+- E0568 "I do listen": one quarrel for twelve years (A): When a request keeps getting "but I do", replace the quality with a deed both of you can see, and ask for that deed once. - `data/cases/T05.md` lines 79-102
+- E0269 The introduction that wasn't a phone number (A): Ask for a word on your behalf, not for the contact. Say that you don't need the number, and agree on the day when you'll ask how it went. - `data/cases/T05.md` lines 103-127
+- E0425 He stopped tapping on the book (A): Before you write 'please stop' or 'please don't', ask what you'd see if it went well. Ask for that, with its purpose. - `data/cases/T05.md` lines 128-151
+- E0323 The red truck that barely missed a seven-year-old (A): When your ask will sound like an order, begin with two or three facts they can check, name the damage nobody wants, and only then say what you want and by when. - `data/cases/T05.md` lines 204-227
+- E1230 Fyodor gets a task from an unknown department (A): For a newcomer write two sentences on what is going on and why him, then a labelled request with a sample, then the day, its reason and what moves if it is missed. - `data/cases/T05.md` lines 228-253
+
 ## Where in the books
 
 - *Talking from 9 to 5*, “Why Don’t You Say What You Mean?”: Indirectness at Work: `data/books/talking-from-9-to-5.md` lines 541-811
@@ -41,7 +83,7 @@
 - *Pre-Suasion*, 10 - Six Main Roads to Change: Broad Boulevards as Smart Shortcuts: `data/books/pre-suasion.md` lines 1160-1309
   - If your message rests on an expert's view or a document, say so before you present the point. (P2379, line 1186)
 
-## Examples
+## Short examples
 
 - E1406 (before-after; Writing for Busy Readers) A Harvard professor emails 7,002 US school board members he does not know, asking them to fill in a short online survey. A 127-word and a 49-word version were tested. Lesson: Sympathetic padding before the ask costs replies: it hides the request at the end and makes the task look bigger than it is.
 - E0177 (story; Crucial Conversations) A product owner invites experts to 'discuss new product features', gets a near consensus, then checks research, finance and tests and emails the group a different final ... Lesson: The decision process was fine; the missing sentence in the invitation caused the anger. Say who decides when you ask for input.
@@ -57,39 +99,6 @@
 - E0431 (before-after; Magic Words) An adult asks a child to tidy up while the child is busy with something else. Lesson: The same task becomes a chance to be a good person; asking for a "helper" raised helping by almost a third.
 - E0452 (before-after; Magic Words) Police officers speak to drivers at routine traffic stops. These are lines typical of two groups of drivers, taken from a study of body camera footage. Lesson: Over-familiar address plus an order reads as disrespect; formal address plus a friendly wish reads as respect. The two lines do not carry the same request, so compare ...
 - E0513 (before-after; The Next Conversation) Asking a boss or client to explain what they expect. Lesson: Four hedges gone, and the need is clear and still polite.
-
-## Principles
-
-- P3954 (Exactly What to Say (YouTube)) Word the thing you expect as already given and ask only about the detail.
-- P0790 (Getting to Yes) Describe the symptoms apart from the person: facts with a count, the need, then a request for advice with options.
-- P1152 (Magic Words) Attach a reason to a request with the word "because"; a request with a reason gets far more yeses than the bare request.
-- P2382 (Pre-Suasion) A contribution already made moves people more than the same contribution promised for afterwards.
-- P2833 (Talking from 9 to 5) Points raised in a softened way are more likely to be dropped, above all when they go upward.
-- P3611 (Writing for Busy Readers) Ask for fewer things at once; asking for more can get you less.
-- P3642 (Writing for Busy Readers) Offer few options, and where you can, one recommended choice.
-- P3693 (Yes! 50 Scientifically Proven Ways to Be Persuasive) Ask for an active confirmation instead of treating silence as agreement when you need people to turn up or deliver.
-- P3698 (Yes! 50 Scientifically Proven Ways to Be Persuasive) Say explicitly that a small contribution is enough to be useful.
-- P3718 (Yes! 50 Scientifically Proven Ways to Be Persuasive) Attach a reason to every request, even when the reason seems obvious to you.
-- P3719 (Yes! 50 Scientifically Proven Ways to Be Persuasive) The bigger the favour, the stronger the reason must be.
-- P4317 (Think Fast, Talk Smart (podcast)) Say that most people in the same situation already do what you ask.
-- P0194 (Letters to His Son (letters on suaviter in modo)) Pursue your aim as steadily as the pushiest person would, but with an outward air of modesty.
-- P0843 (Getting to Yes) Word the proposal so that a single 'yes' is enough to put it into effect.
-- P0989 (HBR Guide to Better Business Writing) When asking a favour, make it small, specific, and easy to refuse.
-- P1099 (Living Nonviolent Communication) If writing your request in plain, concrete words feels embarrassing, the request itself is unreasonable and the vague wording was hiding that.
-- P1135 (Living Nonviolent Communication) Leave the reader visible room to choose: people resist a single-minded push even when they agree with its purpose.
-- P1140 (Living Nonviolent Communication) Polite wording does not turn a demand into a request; what happens after a 'no' does.
-- P1261 (Never Split the Difference) Tell the other side openly that they may say no.
-- P1474 (Nonviolent Communication (3rd ed.)) Ask for concrete actions someone can carry out, not for qualities such as fairness, responsibility or help.
-- P1566 (Новые правила деловой переписки) Do as much of the reader's work in advance as you reasonably can.
-- P1590 (Новые правила деловой переписки) When asking for something outside a person's duties, admit it is not their job, give the reason, name the size of the task, take a part yourself and ask what would make it easier.
-- P1613 (Новые правила деловой переписки) Never state what the reader thinks, feels, wants or how long the task will take him; ask or suppose instead.
-- P1725 (Новые правила деловой переписки) State openly that the reader may refuse.
-- P1931 (Деловая переписка (Telegram), pictures) Explain why the task matters instead of declaring that it is important or a priority.
-- P1934 (Деловая переписка (Telegram), pictures) Do not judge for the other person how long a task takes or whether they have capacity; describe the task and ask them for the estimate.
-- P2256 (The Power of a Positive No) Ask for an observable action, not for an attitude or feeling.
-- P3000 (Текст по полочкам) Make any action or approval you expect from the other side stand out; being formally right because it was in the text does not save the project.
-- P3067 (Текст по полочкам) When the person is not obliged to help, say openly that they may refuse and what you will do then.
-- P3068 (Текст по полочкам) Do not press a voluntary request with flattery, importance, authority, bonuses or 'it is a small thing'.
 
 ## Lines
 

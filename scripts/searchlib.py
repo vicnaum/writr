@@ -2,7 +2,7 @@
 
 Search is hybrid: meaning (BAAI/bge-m3 vectors, one space for English, Russian, Polish and 100 other languages) plus words (BM25 on
 word stems), joined by reciprocal rank. Groups: rules, ready lines and model messages from the chapters; lines, examples and
-principles from the archive; passages from the books.
+principles from the archive; passages from the books. The canon is the merged, ordered form of the principles.
 """
 import hashlib, itertools, json, math, pathlib, pickle, re, sys
 from collections import Counter, defaultdict
@@ -11,7 +11,7 @@ from importlib.util import find_spec
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DATA, INDEX = ROOT / "data", ROOT / "data/index"
 MODEL = "BAAI/bge-m3"
-GROUPS = ["rules", "ready", "models", "lines", "examples", "principles", "books"]
+GROUPS = ["rules", "canon", "ready", "models", "cases", "lines", "examples", "principles", "books"]
 IDS = r"\[[PLE]\d{4}(?: [PLE]\d{4})*\]"  # source ids in the chapters; other [brackets] are gaps to fill in
 sys.path.insert(0, str(ROOT / "build"))
 
@@ -53,7 +53,7 @@ def ready():
                     lang = "pl" if "Polish" in head else "ru" if "Russian" in head else "en"
                     note = " ".join(x for x in itertools.takewhile(lambda x: not x.startswith(("#", "```", "|")), lines[b + 1:b + 6]) if x.strip())
                     models.append({"id": f"{p.stem[:2]}:{n}", "file": f"chapters/{p.name}", "l0": n, "l1": b + 1, "lang": lang, "title": head,
-                                   "text": "\n".join(lines[a + 1:b]), "note": note, "embed": f"{title}: {head}. {note}",
+                                   "text": "\n".join(lines[a + 1:b]), "note": note, "embed": f"{title}: {head}. {note}", "when": [" ".join(lines[a + 1:b])[:700]],
                                    "words": " ".join([title, head, note, *lines[a + 1:b]])})
             elif ln.startswith("|"):
                 cells = [c.strip() for c in ln.strip("|").split("|")]
@@ -73,13 +73,30 @@ def records():
     situations: each gets its own vector, and the best of them counts."""
     full = DATA / "archive-full"
     arch = full if (full / "phrasings.jsonl").exists() else DATA / "archive"
-    g = {"rules": rules(), "lines": [], "examples": [], "principles": [], "books": []}
+    g = {"rules": rules(), "canon": [], "cases": [], "lines": [], "examples": [], "principles": [], "books": []}
     g["ready"], g["models"] = ready()
     g = {k: g[k] for k in GROUPS}
     when = json.loads((DATA / "rule-situations.json").read_text(encoding="utf-8"))
     for r in g["rules"]:
         r["embed"], r["when"] = f"{r['title']}. {r['text']}", when.get(r["id"], [])
         r["words"] = " ".join([r["embed"], *r["when"]])
+    if (DATA / "canon/canon.json").exists():
+        for r in json.loads((DATA / "canon/canon.json").read_text(encoding="utf-8")):
+            if r.get("same_as"):
+                continue  # the same idea has its main entry in another topic
+            r["tags"] = r["moments"]
+            r["embed"] = f"{r['title']}. {r['claim']} {r['mechanism']}"
+            r["words"] = " ".join([r["embed"], r["how"], *r["when"], *(r["terms"] or []), *((r["say"] or {}).values())])
+            r["prior"] = {"core": 1.1, "standard": 1.0, "niche": 0.85}[r["tier"]]
+            g["canon"].append(r)
+    if (DATA / "cases/cases.json").exists():
+        for r in json.loads((DATA / "cases/cases.json").read_text(encoding="utf-8")):
+            if r["grade"] != "C":
+                m = r["in_a_mail"]
+                r["embed"], r["when"] = f"{r['title']}. {r['scene']}", [m["situation"], r["move"]]
+                r["words"] = " ".join([r["embed"], r["analysis"], r["move"], m["situation"], m["mail"]])
+                r["prior"] = 1.1 if r["grade"] == "A" else 1.0
+                g["cases"].append(r)
     for r in jsonl(arch / "phrasings.jsonl"):
         r["tags"] = [r["moment"]]
         r["embed"] = r["use_when"]  # only the situation: with the line's own words in the vector the search finds look-alikes (45% vs 56%)
@@ -142,7 +159,7 @@ class BM25:
 def prepared():
     """Records and word indexes. Rereading all the texts takes about 10 seconds, so the result is cached until a source file changes."""
     src = [p for d, g in (("chapters", "*.md"), ("data/archive", "*.jsonl"), ("data/archive-full", "*.jsonl"), ("data/books", "*.md"),
-                          ("scripts", "searchlib.py"), ("data", "locations.json"), ("build", "book_map.py")) for p in sorted((ROOT / d).glob(g))]
+                          ("scripts", "searchlib.py"), ("data", "locations.json"), ("data/canon", "canon.json"), ("data/cases", "cases.json"), ("data", "rule-situations.json"), ("build", "book_map.py")) for p in sorted((ROOT / d).glob(g))]
     key = hashlib.sha1(repr([(str(p.relative_to(ROOT)), p.stat().st_size, p.stat().st_mtime_ns) for p in src]).encode()).hexdigest()
     cache = INDEX / "cache.pickle"
     try:

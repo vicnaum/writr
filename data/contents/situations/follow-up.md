@@ -14,6 +14,48 @@
 - **05.10** Offer two ways out: do it, or tell me who does. Silence often hides a constraint that is embarrassing to admit: no authority, no money, a forgotten task. Other honest ... - `chapters/05-deadlines-followups.md` lines 55-59
 - **05.11** After the second reminder, ask about the obstacle. Repeating the duty a third time adds nothing. "What is holding this up on your side?" finds the real problem; naming ... - `chapters/05-deadlines-followups.md` lines 60-63
 
+## Canon (177 entries touch this situation; the most important)
+
+- **T06.055** Send the ask again in full, without 'as I wrote' (core): Write the follow-up as if you were asking for the first time: the matter, the deed, the day, the materials. No 'you haven't answered', no 'per my last email', no 'friendly reminder', and no ...
+- **T06.067** Missed or misunderstood? Fix the message, not the volume (core): If the reader missed the point or answered beside it, look for the fault in your message first. Send the one point again: shorter, plainer, calmer. Not louder, and not with 'it was all in ...
+- **T06.037** No answer yet? Say so, and name the day (core): If the real answer needs time, send one or two lines by the next working day: it has arrived, what you are checking, when they will hear from you. Don't go quiet, and don't use silence as a ...
+- **T06.018** After a yes or 'I'll try', ask how (core): A yes is worth little until the other side has said how it will be done. Ask for the first step, with a name and a day, and for what could get in the way. Do it above all after a quick ...
+- **T04.052** Ask what is holding it up, and offer help (core): When somebody is silent or late, ask what stands in the way instead of asking whether they managed it or why they didn't. Assume an obstacle before you assume a lack of will.
+- **T06.066** Persist: steady, courteous, not too often (core): Keep following up at regular intervals, equally polite each time, with the same definite ask, until the matter is settled. The persistence is the pressure, not the tone.
+- **T07.039** From the third time, write about the pattern (core): First time, write about the event: facts and a question, no theory about motives. When it repeats, make the repetition itself the topic, with dates, and say what it means for how you work ...
+- **T06.056** Bring one new fact to the follow-up (core): Give the next message something that wasn't there before: a new fact, a real closing date, or something that makes acting easier. Put it in the first line, then the same ask.
+- **T10.067** Answer today, even if only with a day (core): Answer a complaint or a worried question the same day, before you have the full answer: I have read it, this is being checked, you will hear from me by this day.
+- **T06.030** Send the recap the same day and invite corrections (core): After every talk or long thread that ends in an agreement, one person sends one short message the same day: what was agreed, who does it, by when. It ends by asking what is wrong or missing.
+- **T12.047** Let them finish with one reply (core): Set the message up so that the reader can deal with it at first sight: everything needed is inside, and one short reply completes the task.
+- **T06.012** When mail stops working, offer a short call (core): If two messages haven't brought out the reason, the thread is getting irritated, or your text runs past three paragraphs, don't send another long mail. Send two lines that propose a short ...
+- **T12.001** Pick the channel by speed and record (core): Choose the channel by what the message must do: chat or a call for something needed within hours, email for facts, details and anything that needs a record, paper for what must last.
+- **T09.082** Respect their no first, then say what you need (core): When somebody refuses or cancels, first show that you see their reason. Only then say what it means for you and look for another way.
+- **T06.019** Get an active yes, never count silence (core): When people have to turn up or deliver, end with a short question that needs a 'yes'. Don't write 'if I hear nothing, I'll assume you're coming'.
+- **T05.160** A grudging yes: ask what's missing: "Fine, if we must", "ok whatever", "you're right" are not commitments. Before you act on them ask one easy question about what is missing.
+- **T06.073** End the chase: go on or stop?: When normal follow-ups stay unanswered, send one short question that can be answered with 'no' or 'stop': is the matter still alive? Do it once, and only if you really are ready to close it.
+- **T12.048** New topic, new thread - and move strays kindly: When the matter changes, start a new mail with a subject that names it, even to the same person. If others drift, move the talk yourself, without a remark about their habits.
+- **T04.055** Reminders don't work? Change the question: When reminders or instructions have not worked, don't repeat them harder. Name the pattern once, include your own part in it, and ask what makes it difficult.
+- **T06.051** Remind close to the moment of action: Send the reminder shortly before the person has to act, with enough time left to do it. Don't argue again; bring back what they already accepted.
+- **T06.068** Hint or soft request ignored? Name the deed: If a hint or a very polite request brought nothing, or only a friendly remark, don't hint again and don't get politer. Write the exact deed and the day, with the same courtesy, and ask for ...
+- **T06.070** They answer beside your point? Acknowledge, then return: When a reply passes over your point or goes off at a tangent, don't resend yours in stronger words. Show in a sentence or two that you understood theirs, then put your question again in ...
+- **T06.074** Second mail to a stranger: no reproach, full text: Someone who owes you nothing owes you no answer either. Write again without a word of blame, let the silence have an innocent reason, and repeat the point in full.
+- **T06.050** Agree the next check when you agree the task: Put the check-in into the same message as the task or agreement: at which step or on which day you will look at it together.
+
+## Cases
+
+- E0457 Bobby wants out but doesn't know how (A): If they ask 'how?', stop convincing and give one small step with a place, a time and a person. Then ask what on your own side could still block it. - `data/cases/T04.md` lines 442-465
+- E0424 The garbage war and the question that ended it (A): When the third reminder has failed, stop reminding. Name the pattern and your own part in it in one concrete sentence, say what must be true in the end, and let them ... - `data/cases/T04.md` lines 466-489
+- E1298 The doctor who found nothing wrong (A): When you hear 'we found nothing', ask what the check covered and when, put your own observation beside it, and ask what we check next. - `data/cases/T04.md` lines 658-681
+- E0581 Igor, what shall I tell the client? (A): Describe the person who is waiting, take it on yourself to speak with them, and ask the late one which day you may name. The date becomes theirs, and they give it to an ... - `data/cases/T06.md` lines 101-125
+- E0986 One 'okay?' and more people give blood (A): End an arrangement with a short question and wait for the yes before you thank them. Treat the matter as open until the answer is there. - `data/cases/T06.md` lines 222-245
+- E0044 Three hundred mails she almost didn't send (A): Tell the people who have helped you where things stand, even if there is no success yet: thanks for what they did, what you are still looking for in one line, and one ... - `data/cases/T06.md` lines 467-490
+- E0667 Katya asks Vika: so, will it be ready tomorrow? (A): Before a due date state what was agreed as a given, ask how it's going and what they need from you. If they bristle, say sorry for the poke and give the real reason you ... - `data/cases/T06.md` lines 491-514
+- E1543 'Ping' to someone who may not have forgotten (A): Don't remind, ask again as if for the first time: days left, the whole task, the materials, and an easy way to say that it's getting tight. End with one question that ... - `data/cases/T06.md` lines 515-538
+- E0126 Seven opinions are in, one is missing (A): If you know who is missing, write to that person alone, say that theirs is the last one and what it's needed for. To the group you write only if you don't know or if ... - `data/cases/T06.md` lines 587-611
+- E1433 The park sign that nearly tripled the theft (A): When you write to a group about a bad habit, cut the sentence that says how common it is. Say what you want and what it's good for; if most people already do it right, ... - `data/cases/T06.md` lines 612-635
+- E0497 The Coca-Cola contact who went silent in November (A): When a reliable person ignores a fair question, stop repeating it and ask yourself what they might be ashamed to write. Then offer a way out that costs no confession: a ... - `data/cases/T06.md` lines 636-659
+- E0465 One line after two ignored mails (A): After two unanswered mails ask one short question about the life of the matter itself, without the old ask and without reproach. Send it only if you will really close ... - `data/cases/T06.md` lines 660-683
+
 ## Where in the books
 
 - *Business Writing with Heart*, 14 - Remind People Without Nagging or Whining: `data/books/business-writing-with-heart.md` lines 3687-3914
@@ -41,7 +83,7 @@
 - *Talking from 9 to 5*, “Why Don’t You Say What You Mean?”: Indirectness at Work: `data/books/talking-from-9-to-5.md` lines 541-811
   - An order put as 'What would you think about...?' can be agreed to as a thought, not as a task. (P2831, line 807)
 
-## Examples
+## Short examples
 
 - E0005 (story; Business Writing with Heart) An external consultant gets no reply to several emails and writes an angry one with the woman's boss on copy. Lesson: Silence has causes you cannot see. Check by phone before you reproach or escalate.
 - E0185 (story; Difficult Conversations) Ruby, a financial administrator, cannot get Trevor, a social worker, to hand in his paperwork on time. She has reminded him over and over and he gets annoyed. Lesson: First hear why, then show the concrete cost. A reminder repeats the rule; a described consequence gives a reason to follow it.
@@ -57,39 +99,6 @@
 - E0419 (before-after; Living Nonviolent Communication) A prisoner asked the prison authorities for job training. Three weeks later nobody has answered, his release is coming and he has to write or speak to the officials. Lesson: Fact with a date, the worry, what depends on it, then one question about the obstacle. It is a full follow-up in four sentences; for business use trim the feeling words ...
 - E0424 (before-after; Living Nonviolent Communication) A father has to get his twelve-year-old to take the garbage out twice a week. It is a five-minute job, yet every reminder turns into a fight. Lesson: Scoring points in reminders feeds the fight. Owning your part and asking 'how do we' moved the matter, and the rule that worked came from the other side.
 - E0435 (before-after; Magic Words) Someone wanted a conversation that did not take place because the other person was busy. Lesson: Replacing "you" with the timing keeps the fact and removes the finger-pointing.
-
-## Principles
-
-- P2340 (Pre-Suasion) Say what has changed: a change takes the reader's attention before anything else.
-- P2347 (Pre-Suasion) Open matters stay in mind; closed ones are dropped.
-- P2373 (Pre-Suasion) 'I plan to' and 'I intend to' are weak commitments; ask when and after what it will be done.
-- P2842 (Talking from 9 to 5) If a hint is missed, go one step more direct each time instead of repeating it at the same level.
-- P2886 (Talking from 9 to 5) Polite requests get ignored by readers who do not use them, so be ready to step up in firmness with such a reader.
-- P3624 (Writing for Busy Readers) Do not assume that someone who failed to act decided not to; the message itself may have been hard to understand.
-- P3641 (Writing for Busy Readers) Restate the needed facts in the message instead of pointing to an earlier email.
-- P3650 (Writing for Busy Readers) Follow up, because people forget and procrastinate, but only as often as the matter needs.
-- P0096 (Business Writing with Heart) If you promise an update on a certain day, send it, even if only to say there is nothing new.
-- P0126 (Business Writing with Heart) End a reminder with the next step you yourself will take.
-- P0128 (Business Writing with Heart) Make the reminder useful in itself: updated times, contact data, new information.
-- P0133 (Business Writing with Heart) Follow up on an unanswered mail with something new or a truly closing window rather than 'just following up'.
-- P0181 (Letters to His Son (letters on suaviter in modo)) Follow up steadily and decently until the matter is settled.
-- P0266 (Crucial Accountability (3rd ed.)) If one person missed the deadline, write to that person, not a general reminder to the group.
-- P0440 (Difficult Conversations) When reminders do not work, stop repeating the rule and explain the concrete extra work that the delay causes you.
-- P0527 (Difficult Conversations) If the answer leaves a gap, grant the part that makes sense and name exactly what is still unclear.
-- P0604 (Difficult Conversations) When an instruction has not worked, do not repeat it harder; find out why it is not happening.
-- P0622 (Difficult Conversations) If you cannot answer soon, send a short note saying why and when you will.
-- P0738 (Getting Past No) Before blaming a stall on the person's character, check four ordinary reasons: it is not their idea, an interest is unmet, they fear losing face, or it is too much too fast.
-- P1141 (Living Nonviolent Communication) Do not take a quick 'OK' as a commitment: someone who heard a demand may agree and then not do it, or do it with resentment.
-- P1272 (Never Split the Difference) Treat 'You're right' as a warning sign: the person wants the conversation to end and will not act.
-- P1273 (Never Split the Difference) A 'yes' is worth little until it is clear how it will be done.
-- P1357 (Never Split the Difference) Silence often hides a constraint the person is embarrassed to admit; make it easy to tell you or to pass you on.
-- P1358 (Never Split the Difference) Move delicate matters from email to a personal conversation.
-- P1371 (The Next Conversation) Do not say all is settled just to close the matter; acknowledge their side and then say what is still open.
-- P1484 (Nonviolent Communication (3rd ed.)) When repeated reminders of a duty do not work, find out what is in the way instead of sending another reminder.
-- P1635 (Новые правила деловой переписки) Turn a reminder into an offer of help by using an open question about how it would be easier for them.
-- P1747 (On Writing Well (30th anniversary ed.)) If the reader is lost, assume the writing was careless, not that the reader is dumb or lazy.
-- P2607 (Setting the Table) When reminders do not work, stop repeating them and hold a named person to account for the fix.
-- P2610 (Setting the Table) Pressure works only when it is constant, gentle and real pressure at once; a message or a chain of messages missing one of the three fails in a predictable way.
 
 ## Lines
 

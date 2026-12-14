@@ -14,6 +14,48 @@
 - **03.2** Say what you know, ask only what you don't. A question whose answer you already hold is a trap: the reader walks into a denial and stops trusting your later questions. ... - `chapters/03-questions.md` lines 17-21
 - **06.14** Suggest a call when writing will make it slower or worse. Call if it can still be fixed today, if it concerns someone's behaviour, or if the user is hurt rather than ... - `chapters/06-complaints-escalation.md` lines 69-73
 
+## Canon (133 entries touch this situation; the most important)
+
+- **T12.064** Asking to talk? Name the topic and the real length (core): Never announce a conversation without its topic. Say in neutral words what it is about, what for and how long it really takes, and offer a time.
+- **T01.020** Work out how they see it before persuading (core): Before you write, work out who the reader is in this matter: their job, what they know, what worries them, what they will suspect when they read you. Choose words and arguments from that.
+- **T04.110** Asking for opinions? Say who decides (core): When you ask for opinions, say in the same message who will decide, by when and by which criteria.
+- **T13.001** Write your one point as one plain sentence first (core): Before you draft, finish the sentence 'I want them to know or do...' in under a dozen words. If you can't, the message isn't ready. Once you have the line, build everything around it.
+- **T13.156** Read it aloud, flat, before it goes (core): Read the message aloud once, exactly as written, without adding warmth in your voice. Rewrite every place where you stumble, run out of breath or hear blame you didn't intend.
+- **T04.002** Show what you checked, ask only what's missing (core): Before you ask, read the contract, the thread and the website. Say in a line what you already know or tried, then ask the one thing that only this reader can answer.
+- **T08.001** Have a real plan B and measure every offer by it (core): Before you demand, refuse or accept, know what you will do if there is no agreement, and make that alternative real. Never take a deal that is worse than it, or that gives away the one ...
+- **T12.002** Emotional or personal? Write only to arrange a talk (core): When the matter is emotional, personal or about the relationship, do not have it out in writing. Write only to name the topic and offer a call or a meeting.
+- **T12.065** Offer two or three exact time slots (core): When you ask for a meeting or a call, put two or three slots with day, hour and length into the first message, and leave room for another time. A booking link is only an extra beside them.
+- **T12.069** Send the goal, agenda and material ahead: Send the goal in one sentence, an agenda of a few points, the decisions needed and the material before the meeting. Use the meeting itself for the open questions.
+- **T12.070** Write one page before the important talk: Before an important meeting or call, write down the goal, the one line you must say, the key questions, your answers to theirs, and your polite no.
+- **T01.004** Ask for a next step, not a confession: Give a hard message one small purpose that can really be reached: state your position, ask, get a date or a repair. Not 'make them admit it', and not full agreement that you are right.
+- **T01.018** Make short notes before a conflict mail: Before writing into a conflict, sort it on paper: what happened, what you need, what they may need, and whose good name is at stake. Only part of the notes goes into the message.
+- **T01.024** Give big picture or details, as they think: Fit the message to how this reader takes things in: the result, the steps and data, a picture, or some human contact. Don't write for a second version of yourself.
+- **T05.188** Don't decide or debate in a mail thread: When three or more people have to exchange views or decide together, don't run it as one thread. Propose a short call or chat, or write to each person separately with their own question.
+- **T12.054** Sum up the tangled thread, then one step: When a thread goes in circles, reply once with a short summary that gives each side its point, then ask or propose the one step that settles it.
+- **T12.071** Before the meeting, ask what they want covered: Before a meeting or a presentation, ask the people what worries them and what they want settled. Say in the invitation that this will be covered.
+- **T01.013** Don't settle a hard matter tired or upset: Check your own state before you answer an unfriendly mail or an important offer. Choose the time and the channel for a difficult exchange, and don't do it late, tired or hungry.
+- **T01.015** Question your story about them before you write it: Before the final draft, question the story behind your feeling: what might their version be, could it be unintended, what did you add to it yourself? Then write what you still feel and want.
+- **T01.023** Ask the reader what matters before you write: Before an important document or an announcement to many, ask the readers what worries them or what to focus on, instead of guessing.
+- **T04.116** Nobody objects? Object to your own plan first: If you want real opinions, say in advance that disagreement is expected and useful. If people still stay silent, bring one concrete objection to your own plan and ask for the rest.
+- **T05.192** Collect views one by one before the meeting: Before a decision meeting, write to each participant separately and ask for their view and their concerns. Put the proposal to the group only after that.
+- **T08.012** Invite to a talk with topic, result and consent: Say at the start what it is about, which shared result you would like to have at the end, and ask whether that works for them.
+- **T12.004** Big proposal: settle person, moment and channel first: Before drafting an important proposal, settle three things: who really decides, when that person can give it attention, and whether it should be a mail, a chat message, a call or a meeting.
+
+## Cases
+
+- E0177 Why did you even ask us? (A): In the same message that asks for opinions, say who decides, by when, and what else will count. When the result differs from the advice, name the reason in the ... - `data/cases/T04.md` lines 970-993
+- E0345 The architect who called his own plan unsatisfying (A): When people are stuck between two versions, write a third one from what each needs the thing for. Call it unfinished, ask what is wrong with it, and ask for agreement ... - `data/cases/T05.md` lines 1523-1547
+- E0900 Don't tell us how to run our business (A): Before a hard request get yourself a real alternative and leave it in the drawer. Then don't offer a proud partner a cure; name your problem, ask where they see room, ... - `data/cases/T08.md` lines 5-29
+- E0548 Twenty minutes on 'I thought it was interesting' (A): When you bring something to a group, end with the answer you want: a decision, a volunteer, an opinion by a certain day, or 'just for your information'. If someone else ... - `data/cases/T12.md` lines 529-553
+- E1321 The quiet one who got better canteen food (A): In a tangled discussion let the others finish, then reply once: each concern in a few words, then one cheap trial step with an 'if yes' and an 'if no'. Make your own ... - `data/cases/T12.md` lines 554-578
+- E1425 The same invitation with one link more (A): Put the next step into the request itself: two or three exact times, so that one word is enough for an answer, and a link only as an extra. Read your last line and ask ... - `data/cases/T12.md` lines 579-602
+- E0118 The principal and the mommy-daughter lunch (A): When the dispute is about who decides, ask for a pause with an hour at which you'll be back. List what is mixed up, and pick the one thing you really want. Then name the ... - `data/cases/T12.md` lines 603-628
+- E0319 He always pays when asked; he never pays unasked (A): Before you write about a disputed matter, take each of your arguments and write down how the same fact looks from their chair. Drop the ones that turn against you, and ... - `data/cases/T13.md` lines 55-78
+- E1192 The operator with fifteen years at the machine (A): Fix the goal and the limit, ask the experienced person how, and say whose idea is tried first and when you'll switch to the other. - `data/cases/T05.md` lines 903-926
+- E0901 Joan stops nagging and doesn't give in (A): When reminders have become a habit, announce their end and rule out that your silence means consent. Say on which day you'll decide about your own next step, and that ... - `data/cases/T07.md` lines 566-589
+- E0642 'I like everything' to forty unread pages (A): If a yes must be an informed one, don't send the long document for 'comments'. Say how long it is and why it needs explaining, and ask for a definite hour. Treat a quick ... - `data/cases/T08.md` lines 918-941
+- E1239 'If you agree, just don't reply until tomorrow' (A): Describe the state of the thread without names, propose a pause until a fixed hour, and make silence the way to accept. Then open the thread again yourself at that hour. - `data/cases/T09.md` lines 1166-1189
+
 ## Where in the books
 
 - *Getting Past No*, PREPARE, PREPARE, PREPARE: `data/books/getting-past-no.md` lines 238-367
@@ -41,7 +83,7 @@
 - *Yes! 50 Scientifically Proven Ways to Be Persuasive*, Appendix:: `data/books/yes-50-ways.md` lines 1306-1466
   - Ask invitees beforehand which questions they want answered, and tell them in the invitation that those questions will be covered. (P3749, line 1376)
 
-## Examples
+## Short examples
 
 - E0177 (story; Crucial Conversations) A product owner invites experts to 'discuss new product features', gets a near consensus, then checks research, finance and tests and emails the group a different final ... Lesson: The decision process was fine; the missing sentence in the invitation caused the anger. Say who decides when you ask for input.
 - E0548 (story; Nonviolent Communication (3rd ed.)) Members of a citizens' group discuss a newspaper article that one of them raised at the start of a meeting. Lesson: An item put to a group needs a stated expected response; any participant can politely ask for it.
@@ -57,39 +99,6 @@
 - E0280 (story; Getting Past No) A British administrator in the Middle East visits a different village each day and is besieged with requests from arrival to sunset. Lesson: One question before and one after keep your own objective alive in a busy meeting or a long thread.
 - E0414 (story; Living Nonviolent Communication) At a dull social evening the author interrupts and says that he is impatient and would like to know whether the others enjoy the conversation. Lesson: If you find a discussion pointless, others probably do as well. Say it as your own state with a question, not as a verdict.
 - E0438 (story; Magic Words) Lindsey Samuels, a sales executive, had clear slides but clients often ignored her suggestions. Lesson: Reading your own words in writing shows the fillers; preparing key lines and answers removes them.
-
-## Principles
-
-- P1172 (Magic Words) Work out what you want to say before you start, and leave fillers out of key lines in a meeting.
-- P2346 (Pre-Suasion) Do not present your key point right before or right after the decision-maker's own turn to speak.
-- P2971 (Talking from 9 to 5) Sound people out privately before a decision meeting, so that differences are settled without anyone having to back down in public.
-- P4265 (Think Fast, Talk Smart (podcast)) Call a meeting only for a decision, a direction or a discussion; send plain information in writing.
-- P0411 (Crucial Conversations) When you ask for opinions, say in the same message who will decide and how.
-- P0496 (Difficult Conversations) Prepare for the hardest reply before you send.
-- P0676 (Getting Past No) Before any contact, name in one sentence what you want to have achieved by the end of it, and check afterwards whether you got it.
-- P1081 (Деловая переписка (Telegram)) The one who wants the meeting or the deal adapts to the other: his channel, his place, his time.
-- P1348 (Never Split the Difference) Prepare your labels, questions and answers before the meeting, with an ambitious but legitimate goal.
-- P2103 (Пиши, сокращай 2025) Send the material before the meeting and use the meeting only for the open points.
-- P2104 (Пиши, сокращай 2025) Ask people which point needs discussion instead of walking them through all of them.
-- P2781 (Smart Brevity) Send a one-sentence objective and an agenda of at most three points before a meeting, ideally the evening before.
-- P2783 (Smart Brevity) Open a meeting with three lines: the objective, why it matters to this group now, and the exact decisions needed.
-- P3269 (Thank You for Arguing (4th ed.)) In a long discussion, hold back until the others run out of steam, then sum up what was said and attach your proposal to the summary.
-- P3970 (Dr. Grace Lee (YouTube)) With senior people, leave out the day-to-day detail and the list of things you did; talk about the result the business is after.
-- P4005 (Dr. Grace Lee (YouTube)) Never announce a conversation without its topic; 'we have to talk' makes people defensive before it starts.
-- P4092 (Максим Ильяхов (YouTube): Деловая переписка) Send a meeting invitation with the agenda by points and the materials attached for reading beforehand.
-- P0299 (Crucial Accountability (3rd ed.)) Before a formal step, check the procedure and the people with authority, and treat similar cases alike.
-- P0323 (Crucial Conversations) Before drafting, reduce the matter to one blunt sentence for yourself.
-- P0390 (Crucial Conversations) If invited people stay silent, argue against your own proposal yourself.
-- P1301 (Never Split the Difference) Decide first where the conversation should end up, then design the question that leads there.
-- P1358 (Never Split the Difference) Move delicate matters from email to a personal conversation.
-- P1480 (Nonviolent Communication (3rd ed.)) When you raise a topic with a group, say what response you want from them.
-- P1499 (Nonviolent Communication (3rd ed.)) Interrupt a conversation that goes nowhere early and kindly, by naming the point or asking what is needed.
-- P2959 (Talking from 9 to 5) Credit drifts to the person who expands an idea at length, not the one who raised it briefly, even when nobody means to steal it.
-- P3100 (Thank You for Arguing (4th ed.)) Wait, acknowledge that everyone has a point, then ask a future question that frames the decision.
-- P4074 (Максим Ильяхов (YouTube): Деловая переписка) Do not hold multi-person discussions by email; move them to a call or a chat at an agreed time.
-- P4081 (Максим Ильяхов (YouTube): Деловая переписка) Put long information into a shared document and use the chat only for a short message with the link and for discussion.
-- P3700 (Yes! 50 Scientifically Proven Ways to Be Persuasive) Let someone else state your credentials, or introduce a colleague with theirs, instead of praising yourself.
-- P4309 (Think Fast, Talk Smart (podcast)) Do not send a proposal until you can say why the other side would say yes to it.
 
 ## Lines
 

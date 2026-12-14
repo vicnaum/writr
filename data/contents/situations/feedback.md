@@ -14,6 +14,48 @@
 - **10.9** Keep the size of the problem true, also after a hurt reply. Careful criticism can hurt as much as a crude insult, so a hurt reply doesn't prove the message was wrong. ... - `chapters/10-feedback.md` lines 44-48
 - **10.10** Criticise one to one and soon; praise may be public. In front of others it costs face, however well it's worded. Take people out of copy, also when they asked for ... - `chapters/10-feedback.md` lines 49-53
 
+## Canon (181 entries touch this situation; the most important)
+
+- **T11.050** Praise with a fact that is true only here (core): Praise with one specific fact about this piece of work, person or company. Cross out formulas and superlatives; at most one strong word may stay. If you have no such fact, praise less.
+- **T12.002** Emotional or personal? Write only to arrange a talk (core): When the matter is emotional, personal or about the relationship, do not have it out in writing. Write only to name the topic and offer a call or a meeting.
+- **T11.001** Criticise one to one, with nobody in copy (core): Criticism, a correction or a dispute goes to the one person concerned: not to the group, not to everyone in the thread, not with their boss in copy. This holds even if they asked for ...
+- **T11.012** Match your directness to this reader (core): Criticise in the degree of directness this reader is used to, by person and by culture, not the one you would like yourself. The point stays exact; only the wording around it changes.
+- **T11.025** Only a suggestion? Start from one good thing you really saw (core): When you suggest an improvement, first name one real, specific thing that already works. Then describe the version you would like by what it does for the shared goal, instead of listing ...
+- **T11.049** Say it when the work is good (core): Tell people in so many words when their work is good, and do it regularly. They should not hear from you only when something is wrong.
+- **T11.018** Name the spot, the gap and the fix (core): Give corrective feedback in three plain parts: what exactly is off or missing, what was expected, what would put it right. Point only at things that can be changed.
+- **T11.019** Judge the work against the standard, never the person (core): Measure the piece of work against a named standard and say exactly where it falls short. Say nothing about the person's ability, character or motives. That alone makes criticism respectful, ...
+- **T11.024** Must change? Put the verdict before the praise (core): When changes are required, say so in the first line and at its real size. Praise comes after it, and only if it is true and relevant; don't wrap the point in compliments.
+- **T11.026** End the praise before you name the fix (core): Never join praise and criticism with 'but'. Finish the praise with a full stop and start a new sentence or paragraph for what needs changing.
+- **T11.044** If it hurt, reassure and resize, don't retract (core): When criticism hits harder than you meant, say what is not in question and give the remark its true size. Keep the fact: a hurt reaction doesn't prove that the message was wrong.
+- **T02.056** Thank for the deed and what it changed (core): Name exactly what the person did and what it did for you. Leave out labels for the person ('the best boss') and ecstatic adjectives ('amazing').
+- **T10.037** Say the hard fact once, in its plain word (core): Say the unpleasant fact once, in its ordinary word: closure, delay, layoffs, 'it smells of sewage'. No hints, no euphemism, no official formula. Put the kindness into the sentences around ...
+- **T11.020** Replace the verdict with its effect (core): Instead of 'bad', 'unprofessional' or 'I don't like it', write what the problem did: what can't happen with the work as it is, or what happened to you when you used it.
+- **T07.010** Hard on the problem: situation, deed, effect (core): Raise a problem in three steps: when and where, what was observably done, and what it led to. That one fact is all you say about the reader. Keep blame and adjectives out, even when the ...
+- **T11.051** Describe the effect, don't give a grade (core): Praise and thank by saying what happened because of the work or what you did with it, not by marking the person or the quality.
+- **T01.052** No hints: say the point, to the right person (core): Put the point, the criticism or the objection into plain, neutral words and send them to the person responsible. No hints, jokes, loaded questions or ironic praise, no 'some people may ...
+- **T03.036** One softener on the reading, none on the ask (core): Put one 'it seems' or 'perhaps' on your interpretation and keep the fact, the ask and the date bare, above all when you write to somebody with more power.
+- **T07.014** Name the real matter at its real size (core): Write about what really bothers you, not about a small, easy point in the hope that the reader will guess the rest. Say once, in facts, how serious it is for you.
+- **T11.011** Find the line that threatens their self-image (core): Before a sensitive message, check which sentence could tell the reader they are incapable, unfair, not trusted or about to lose something. Reword it to be about the one event, and say what ...
+- **T13.116** Soften the frame, leave the fact exact (core): Be fully kind and fully truthful at once. A message can be respectful and still be hard to read, so don't delete the hard point because it may cause discomfort.
+- **T03.012** Describe what they did, not what they are: Replace every word about the person or the firm ('disorganised', 'unreliable', 'tyrant') with the act you saw, its effect, and what you would like instead.
+- **T11.022** Mark the spots, don't rewrite it for them: Show the places that don't work and give the work back. The decision or the repair stays with its author.
+- **T11.038** To stop it: their side, the effect, what applies now: When behaviour has to stop, begin with how it looks from their side, name one act and what it caused, and end with what you expect from now on.
+
+## Cases
+
+- E0229 Lost Saturdays and the remark about housework (A): If you notice that you are raising a side issue, ask what you would want if you had a full right to it, and say that. If your annoyance has already shown, explain it in ... - `data/cases/T01.md` lines 135-160
+- E0537 "Ed, you have a big mouth" (A): Before you complain, ask yourself what a visitor would see the person do and what it costs in minutes or money. Write that. If you have only hinted so far, count it as ... - `data/cases/T03.md` lines 101-124
+- E1155 The editor who couldn't say "cut it" (A): Allow yourself one softener: a true word about what works. The very next sentence names the change, the place and the reason. - `data/cases/T03.md` lines 369-392
+- E0273 'The house is a mess': a quarrel in nine lines (A): When you raise a shared problem, name your own part and your own next step in the same breath. If a counter-charge comes, look for the true fact in it, admit that one ... - `data/cases/T03.md` lines 561-584
+- E0630 Two extra guests at Kristina's meeting (A): Take it out of the round and speak to the one person who can change it: what happened, what it does to the shared project, and one rule for the next time. - `data/cases/T11.md` lines 5-28
+- E1554 The giant spreadsheet instead of slides (A): Say what you can't do with the result and who is waiting for it. Then ask how the two of you get it into the form you need, with the day. - `data/cases/T11.md` lines 84-107
+- E0687 Zinsser's brackets around the extra words (A): Mark what you would take out, leave it readable, and give the author a test he can do himself. Say clearly what is taste and what is an error that must be fixed. - `data/cases/T11.md` lines 108-131
+- E0073 Four hours of training? Is he insane? (A): Write down the furious version for yourself. Then translate each line into what can stay, what it will run into, and a concrete replacement. Lay your own interest open ... - `data/cases/T11.md` lines 132-161
+- E1152 You told me before it was fine (A): If the work must be redone, say so in the first sentence, with the changes that decide it. Put the praise afterwards, as a list of what stays. - `data/cases/T11.md` lines 162-185
+- E0148 Ten designs on one table (A): Put the recent work beside the earlier work, name what is still right and the one thing that has faded, and ask how they see it. If they explain the last case, accept it ... - `data/cases/T11.md` lines 308-331
+- E0377 Ted's joke to the whole team (A): In a reprimand name the act with its date, who was affected, the rule including the excuse it doesn't accept, and the next step if it happens again. End with the trust ... - `data/cases/T11.md` lines 332-356
+- E0161 The crushed assistant who was only late (A): When a criticism lands too hard, say first which conclusion is wrong, then what is true about the rest, then repeat the one point unchanged. Never buy relief with 'it's ... - `data/cases/T11.md` lines 357-380
+
 ## Where in the books
 
 - *Business Writing with Heart*, 16 - Share Constructive Feedback to Improve Performance — and Relationships: `data/books/business-writing-with-heart.md` lines 4119-4365
@@ -41,7 +83,7 @@
 - *Difficult Conversations*, The Feelings Conversation - 5: `data/books/difficult-conversations.md` lines 1483-1822
   - If the real issue is how you were treated, solving only the practical question will not end it. (P0475, line 1515)
 
-## Examples
+## Short examples
 
 - E0468 (story; Never Split the Difference) On a crisis line, Voss argues a frequent caller, Daryl, into admitting that he has nothing to fear outside. Lesson: Leading questions that corner someone bring a polite yes and no action. Let them own the conclusion and the next step.
 - E0185 (story; Difficult Conversations) Ruby, a financial administrator, cannot get Trevor, a social worker, to hand in his paperwork on time. She has reminded him over and over and he gets annoyed. Lesson: First hear why, then show the concrete cost. A reminder repeats the rule; a described consequence gives a reason to follow it.
@@ -57,39 +99,6 @@
 - E0377 (before-after; HBR Guide to Better Business Writing) An office manager writes to an employee who sent an offensive joke to the whole team. Lesson: The good version is firmer because it is specific: which email, effect, rule, next step, trust. Anger only communicates anger.
 - E0471 (before-after; Never Split the Difference) A father and a coach want a young football player to avoid blockers instead of running into them. Lesson: 'You're right' ends the talk and changes nothing. Naming the reason behind the behaviour lets the person change it himself.
 - E0537 (before-after; Nonviolent Communication (3rd ed.)) Teachers want their principal to stop telling long stories in staff meetings. In the meeting one of them finally speaks up. Lesson: Behaviour plus measurable effect can be accepted; a label cannot. Hints and judgments do not count as having told someone.
-
-## Principles
-
-- P0042 (Business Writing with Heart) Tell people regularly, in so many words, that their work is good, because they will not guess it from the absence of complaints.
-- P0405 (Crucial Conversations) Soft, well-formed criticism can hurt as much as a crude insult, so do not read a hurt reaction as proof that the message was wrong.
-- P1210 (Magic Words) Praise what the person did in this instance, not a fixed trait they have.
-- P2843 (Talking from 9 to 5) Do not ask whether a third person would understand when you want a line added.
-- P2844 (Talking from 9 to 5) Give the reason for a correction in terms of the final reader, not of your own weakness.
-- P0036 (Business Writing with Heart) Pair every critical remark with an equally specific positive one, and describe a correction by what it does for the goal.
-- P0044 (Business Writing with Heart) To find specifics worth praising, compare what the person did with what a bad performance would have looked like.
-- P0045 (Business Writing with Heart) Never put 'but' after a compliment; put what needs fixing in its own sentence or paragraph.
-- P0090 (Business Writing with Heart) Point out a person's mistake to them privately, not in an email copied to their boss.
-- P0143 (Business Writing with Heart) Never put 'but' after a compliment; end the sentence and start a new one.
-- P0144 (Business Writing with Heart) Use 'you' for praise and drop it for criticism.
-- P0145 (Business Writing with Heart) Say exactly what is off and what would fix it; vague criticism reads as a put-down.
-- P0146 (Business Writing with Heart) Before correcting, ask whether it is wrong or only different from how you do it.
-- P0148 (Business Writing with Heart) Announce the size of your comments before giving them.
-- P0150 (Business Writing with Heart) Do not criticise when the result can no longer be changed.
-- P0152 (Business Writing with Heart) Raise problems promptly one by one instead of storing them up for one big message.
-- P0368 (Crucial Conversations) When a remark hits harder than meant, give it its true size; do not take it back.
-- P0377 (Crucial Conversations) Do not choose between blunt and silent, and do not sugarcoat: the reader must finish the message knowing your real opinion and still feeling respected.
-- P0637 (Exactly What to Say) The word 'but' cancels what came before it, so avoid it after praise and put the part you want remembered after it.
-- P1053 (Деловая переписка (Telegram)) Do not cushion remarks with 'we liked everything, but...'; say at once that there are remarks or that the work needs discussing.
-- P1055 (Деловая переписка (Telegram)) Give uninvited advice only when it is competent and grounded, with an apology for stepping in and a real wish to help.
-- P1614 (Новые правила деловой переписки) Judge the work or the action, never the person.
-- P1616 (Новые правила деловой переписки) Say how the thing affected you instead of giving a verdict on it.
-- P1620 (Новые правила деловой переписки) Criticise the work and its effects, never the person; that alone makes criticism respectful, without euphemisms.
-- P1754 (On Writing Well (30th anniversary ed.)) When correcting someone's text, offer the cut as a suggestion with a test and leave the decision to them.
-- P1909 (Текст по полочкам; Пиши, сокращай 2025 (pictures)) Do not shrink a problem to sound nice: say plainly that there are remarks, from whom, and by when they matter.
-- P2199 (The Power of a Positive No) Criticise in private, never in front of other people.
-- P2600 (Setting the Table) Hold people to high standards and leave them their dignity at the same time.
-- P2725 (Слово живое и мертвое) When correcting someone's work, mark the spot and hint at the direction instead of handing over your own solution.
-- P2726 (Слово живое и мертвое) 'I don't like it' in a tone that allows no reply is not feedback.
 
 ## Lines
 

@@ -14,6 +14,48 @@
 - **03.8** For a tired or cautious reader, make "no" the easy answer. Saying "no" feels safe, and it makes real objections easier to voice. Offer one concrete proposal, then ask ... - `chapters/03-questions.md` lines 46-50
 - **03.9** Do the reader's work. Test: could they answer from a phone at a traffic light? Offer a proposed answer to confirm, or two real options and "which". After "the first or ... - `chapters/03-questions.md` lines 51-55
 
+## Canon (202 entries touch this situation; the most important)
+
+- **T08.017** Ask what the demand is for (core): When they insist on a position or suddenly change course, neither reject it nor accept it. Show that you have understood it, then ask what they need it for.
+- **T04.001** State what you know, ask what you don't (core): Use a question mark only where you want to learn something. A fact, a worry, a request or a verdict you already hold is stated plainly; then ask about the one part you really don't know.
+- **T04.018** Say how many answers you need, and number them (core): If one message must carry several questions, take them out of the text, announce how many there are, and number them, each with a simple answer.
+- **T04.002** Show what you checked, ask only what's missing (core): Before you ask, read the contract, the thread and the website. Say in a line what you already know or tried, then ask the one thing that only this reader can answer.
+- **T04.017** Put the key question alone on the last line, then stop (core): Take the question that matters out of the paragraph, give it its own line at the end, and write nothing after it but the sign-off.
+- **T04.042** Replace 'why did you' with 'what led to' (core): Don't ask 'Why did you...?' or 'How could you...?' about what someone did. Ask what led to it, what got in the way, or how they decided.
+- **T05.115** Ask for advice, not for an opinion (core): When you need support, input or a way out, ask the reader for advice on one concrete point in their field. Don't ask what they think of it, and don't hide that you are stuck. This works ...
+- **T09.083** Ask what speaks against it, not for approval (core): Before a decision, ask openly what is wrong with your proposal or what you are missing. Word it so that disagreeing is the easy answer.
+- **T04.008** Say in half a line why you are asking (core): When a question is sensitive or blunt, or the exchange is tense, give the reason together with the question, best in terms of the work.
+- **T04.041** State the fact, drop the moral, ask what happened (core): Describe the gap between what was agreed and what you see, and end with one honest question such as 'What happened?'. Keep the verdict and the claim for later; a sermon at the end closes ...
+- **T04.007** Ask 'what problems does it have?' (core): If you need to hear the bad news, ask directly what problems there are or have been, and name the exact risk. General questions and 'everything is fine, right?' won't bring it out.
+- **T04.091** Before you refuse, ask what the request is for (core): People ask for a particular solution without naming the problem. Before you say no, ask what it would make possible for them, then offer something within your limits that covers it, or give ...
+- **T05.015** One ask at a time: the one that decides the rest (core): Ask for the one thing that matters most and leave out the extras. If several things wait, start with the one on which the others depend.
+- **T04.006** Start with 'what' or 'how', not with a yes/no question (core): When you need an explanation or a solution, start the question with 'what' or 'how'. Avoid yes/no questions and menus of your own guesses.
+- **T04.009** Ask about one concrete thing, not 'is everything OK?' (core): An empty general question gets an empty answer. Ask about one concrete thing you noticed or need to know, or leave the question out.
+- **T04.043** Turn the reproach into 'how do we get there?' (core): Where you want to write a reproach or a demand, state the facts and the goal, then ask how to get there or what stands in the way. The goal stays firm; only the cause is left open.
+- **T04.003** Find the decent reason before you write (core): Before you write about something that annoys you, ask why a reasonable, decent person might have done or thought this. Look at the circumstances before you blame the character.
+- **T08.018** Ask what matters most before you send an offer (core): Start a negotiation with one open question about what matters most to them, or how they want things to look in the end. Hold back your offer and your arguments until you know.
+- **T12.039** One chat message, one thing to answer (core): In chat one message holds one thing the reader must react to. Each separate question gets its own message; a single task stays whole in one message, in short paragraphs.
+- **T04.052** Ask what is holding it up, and offer help (core): When somebody is silent or late, ask what stands in the way instead of asking whether they managed it or why they didn't. Assume an obstacle before you assume a lack of will.
+- **T04.090** Told no? Ask what stands in the way (core): Treat a refusal, a rejection or an instruction without a reason as information: something they need to protect stands in the way of a yes. Accept the answer and ask about the obstacle, ...
+- **T05.196** Rule against you? Ask how they would proceed (core): When somebody holds a rule, a price or a poor offer against you, show them the facts of your situation and ask what they would do in your place. Do this instead of demanding an exception.
+- **T04.110** Asking for opinions? Say who decides (core): When you ask for opinions, say in the same message who will decide, by when and by which criteria.
+- **T03.051** Say the worry early, as yours, with its reason (core): Raise a doubt as soon as it appears. Word it as your worry, which may be unfounded, give the fact behind it, and ask how they see it.
+
+## Cases
+
+- E0544 Seventeen to one, and back again (A): When you reopen something that was refused, say in one sentence that you know the decision and that it isn't easy to come back. Then give the reason why you do, best of ... - `data/cases/T03.md` lines 417-440
+- E0572 The trainer who hadn't understood the patient (A): When an answer makes no sense to you, make yourself the subject and name the two things you can't connect. Ask for the link before you decide whose gap it is. - `data/cases/T03.md` lines 609-632
+- E0220 The guessing game about Vancouver (A): If you know the answer, don't ask. Say the concern and the facts in two sentences, then ask about the part you really don't know: how it came about and what should ... - `data/cases/T04.md` lines 5-28
+- E0442 The iPod that froze twice (A): If the other side gains from keeping quiet, don't ask whether there are problems but which ones. Add the risk that matters most to you, and ask when it last happened. - `data/cases/T04.md` lines 29-52
+- E1556 Three questions at a traffic light (A): Let each question travel in its own message when the answers take different amounts of time. Add your own proposal, so that 'yes' or '2' settles it. - `data/cases/T04.md` lines 201-224
+- E1479 The head nurse who always said no (A): When somebody refuses by habit, ask whether anything speaks against one concrete proposal. Turn the 'no' into a date in the same exchange. - `data/cases/T04.md` lines 249-272
+- E1408 A vote on slavery nobody could decode (A): Before you send a yes/no question, write down what will happen after each answer. If that isn't obvious from the question, put the two results into the message. - `data/cases/T04.md` lines 297-321
+- E0120 The CIO storms the testing team (A): Say what failed, what depends on it and by when it must work. Leave the cause open, ask for it first, and then ask for the plan. - `data/cases/T04.md` lines 346-369
+- E1553 The Excel export nobody could show (A): Ask about the use before you judge the work: what for, for whom, what will they do with it? Correct the wrong assumption, then the piece. - `data/cases/T04.md` lines 394-417
+- E1256 Oleg finds the missing thirty-first himself (A): Put the brief and the result side by side and ask one factual question about the spot. When they have seen it, add the consequence as a plain fact and leave the next ... - `data/cases/T04.md` lines 418-441
+- E0457 Bobby wants out but doesn't know how (A): If they ask 'how?', stop convincing and give one small step with a place, a time and a person. Then ask what on your own side could still block it. - `data/cases/T04.md` lines 442-465
+- E0424 The garbage war and the question that ended it (A): When the third reminder has failed, stop reminding. Name the pattern and your own part in it in one concrete sentence, say what must be true in the end, and let them ... - `data/cases/T04.md` lines 466-489
+
 ## Where in the books
 
 - *yt-tfts*, Stop Talking, Start Asking - A Journalist’s Guide To Better Communication: `data/books/yt-tfts.md` lines 803-855
@@ -41,7 +83,7 @@
 - *Exactly What to Say*, 23 - Just Out of Curiosity: `data/books/exactly-what-to-say.md` lines 986-1025
   - Soften a blunt question by giving a reason for it, such as curiosity. (P0667, line 1002)
 
-## Examples
+## Short examples
 
 - E0761 (before-after; Деловая переписка (Telegram), pictures) A colleague asks which of two versions to send. Lesson: Ask 'which', not 'this or that': the form of the question forces a usable answer.
 - E0442 (story; Magic Words) Sellers of a used iPod knew it had frozen twice and lost all its music. Buyers asked about it in three different ways. Lesson: The assumption built into a question decides how honest the answer is: presume there are issues if you need to hear about them.
@@ -57,39 +99,6 @@
 - E0572 (before-after; Nonviolent Communication (3rd ed.)) A workshop leader cannot see how a participant's remark relates to what he said. Lesson: Owning the confusion is kinder and also safer, since the gap may be yours.
 - E0601 (before-after; Новые правила деловой переписки) Stas writes to a colleague about a client survey, with several doubts, and wants his opinion. Lesson: The writer does the sorting himself and gives numbered questions plus an offer to call, so answering is easy.
 - E0610 (before-after; Новые правила деловой переписки) A catering manager answers a website request for office lunches. Lesson: One easy question replaces a questionnaire. Real care in the process makes the slogan "with care for your business" unnecessary.
-
-## Principles
-
-- P1182 (Magic Words) To get bad news out of someone, ask a question that assumes there are problems: "What problems does it have?"
-- P1183 (Magic Words) Do not rely on a general "What can you tell me about it?" when you need to know the risks; nobody will volunteer them.
-- P1216 (Magic Words) Asking a direct question that presumes there may be a problem does not make you look pushy.
-- P2374 (Pre-Suasion) A short question can make someone recall what they already know and correct themselves.
-- P2905 (Talking from 9 to 5) Do not ask again for information the person has already given you.
-- P3763 (Author talks: Berger, Rogers, Ury) If the question is the point of the message, take it out of the paragraph and put it on its own line underneath.
-- P0268 (Crucial Accountability (3rd ed.)) Do not ask a question whose answer you already know in order to catch the person out.
-- P0271 (Crucial Accountability (3rd ed.)) Do not make the person guess what they did wrong in the name of self-discovery.
-- P0286 (Crucial Accountability (3rd ed.)) If you have already decided, say so; do not stage a consultation.
-- P0289 (Crucial Accountability (3rd ed.)) When asking what others did or did not deliver, ask about the obstacle, not the culprit.
-- P0521 (Difficult Conversations) Do not dress up a statement, request or complaint as a question.
-- P0523 (Difficult Conversations) Use questions to learn and statements to convey; a good message contains both.
-- P0591 (Difficult Conversations) A neutral question can be heard as an accusation, so phrase questions to leave no room for a hostile reading.
-- P0620 (Difficult Conversations) Be extra explicit in writing about why you are asking, how you reason and, when appropriate, what you feel.
-- P0672 (Getting Past No) Let the other side reach the conclusion themselves instead of telling them what to do.
-- P0717 (Getting Past No) Ask a question instead of making an assertion, so that the problem teaches them.
-- P0724 (Getting Past No) Ask questions that cannot be answered with no: begin with how, what, why or who.
-- P0725 (Getting Past No) After asking a good question, stop and wait for the answer.
-- P0865 (Getting to Yes) Give pointed facts as questions, not statements.
-- P1026 (Деловая переписка (Telegram)) Word a question so that a distracted reader cannot misread it or answer only half of it.
-- P1104 (Living Nonviolent Communication) Avoid 'why' questions in a tense exchange: they are among the messages that people find most threatening.
-- P1164 (Magic Words) Ask whether the thing has happened, not whether the person did it.
-- P1201 (Magic Words) Avoid questions that assume a problem away when you want to hear about possible negative facts.
-- P1220 (Never Split the Difference) Answer a demand you cannot meet with an open how/what question instead of a refusal, so the other side has to work on your obstacle.
-- P1236 (Never Split the Difference) After a strong fact or question, stop writing; do not step on it with more questions.
-- P1263 (Never Split the Difference) Word a question so that the comfortable answer is 'no'.
-- P1264 (Never Split the Difference) Let the other side reach the conclusion through your questions, so that the solution is theirs.
-- P1300 (Never Split the Difference) Turn a hostile statement or a demand into an open 'how' or 'what' question, so the other side works on the problem instead of defending itself.
-- P1301 (Never Split the Difference) Decide first where the conversation should end up, then design the question that leads there.
-- P1441 (The Next Conversation) Replace 'why' with 'what', 'when' or 'how' in questions about someone's actions.
 
 ## Lines
 

@@ -10,16 +10,20 @@ modo, fortiter in re* asks for both at once. Two findings shape the skill:
 - **The danger of this style is giving away the substance while being nice.** In our first blind test the skill lost to the same
   model without it, for exactly this reason. Hence "The fist check" in `STYLE.md`, done before any polishing of the tone.
 
-## Why chapters and not a big canon
+## Chapters and canon
 
-The sister project careermaxxr coaches on open questions and searches a canon of 2,655 entries. A ten-line mail needs something
-else: a few sharp rules and ready wording for one kind of situation, read right before writing. So:
+A ten-line mail needs a few sharp rules and ready wording for one kind of situation, read right before writing: that is what the chapters
+are for. But they cite only 777 of the 4,394 principles and 55 of the 1,653 examples. The rest lay unused until the canon merged
+and ordered it. So:
 
 | Layer | Read when |
 |---|---|
 | `STYLE.md` | always: the law, the fist check, 15 moves, skeleton, ladder of three rungs, decisions where authors disagree |
 | `chapters/` | one or two per message: 8-14 rules, lines in EN / RU / PL, avoid -> instead, worked messages, checks |
 | search | for every message that isn't trivial: `scripts/search.py`, by situation |
+| `data/canon/` | through the search: full entries, their limits, and `RECONCILIATION.md` when two pieces of advice collide |
+| `data/cases/` | through the search: one good scene for a hard case |
+| `data/contents/INDEX.md` | always, whole (about 10,000 tokens): choosing by eye; the search finds what one wouldn't have looked for |
 | `data/contents/` | the map, for hard cases: situation -> rules, book chapters with line numbers, examples, lines |
 | books | the passages that search or map point to, if installed |
 | the private folder | always: corrections outrank everything else |
@@ -54,6 +58,26 @@ Run once by the author, with the copyrighted inputs present locally.
 11. **Index:** `build/index.py` embeds rules, archive and book passages with BAAI/bge-m3 (one vector space for all languages).
     `scripts/searchlib.py` joins meaning and words by reciprocal rank.
 
+## The canon
+
+Scripts and briefs are in `build/canon/`.
+
+1. `cluster.py`: the 4,394 principles grouped by meaning (1,450 clusters), cut into 22 batches.
+2. **Drafts** (`draft-prompt.md`, `check_draft.py`): one agent per batch; every principle must end up in an entry or be dropped with a reason.
+   2,135 drafts, 3 principles dropped.
+3. `gather_topic.py`: close drafts of different batches brought together; **final form** (`final-prompt.md`, `check_final.py`): one agent per topic
+   merges, orders and ranks. 1,497 entries, about a fifth of them core. `assemble.py` writes the files.
+4. **Checks.** 90 random entries against the sources: 50 faithful, 35 with small slips, 5 wrong in one detail. The slips sat mostly in the
+   remarks on disagreeing authors, so all of these were checked: 300 of 335 corrected, above all verdicts of ours that weren't marked as ours. The
+   sentences in three languages were proofread by agents: 397 Polish, 309 Russian and 43 English corrections. `patches.json` holds all of them.
+5. `reconcile_input.py`: duplicates between topics (29 hidden behind their main entry) and the chapter on contradictions, checked once more.
+6. **Cases** (`link.py`, `case-prompt.md`, `check_cases.py`, `assemble_cases.py`): 480 examples chosen so that nearly every core entry has one, each
+   analysed next to its passage in the book; 257 strong, 202 useful, 21 thin.
+
+Does it write better mails? A blind test on six new situations, the version with the canon against the same version without it: **6 votes to 6**.
+It won where the choice of the move mattered (a touchy boss, a school, parting with an old supplier) and lost where it applied a good idea in the wrong
+place, such as an open question to somebody who had already broken two promises. Those lessons went into "The fist check".
+
 ## The search
 
 The first version had a plain word search. It missed synonyms and other languages, and the books had no map at all. Measured with
@@ -64,6 +88,8 @@ of the top 8 results whose situation label fits. The labels were given when the 
 |---|---|---|---|---|
 | old word search | 25% | 22% | 14% | 20% |
 | meaning + words | 50% | 62% | 56% | 56% |
+
+The canon, added later, is the most accurate group: 65% of its first 8 results fit.
 
 What mattered:
 
@@ -79,6 +105,6 @@ A label is a rough measure: a result can fit and have another label, or the othe
 
 ## Known limits
 
-- Polish rests on a handful of guides; most Polish lines are ours.
+- Polish rests on a handful of guides; most Polish lines are ours. They were proofread by agents, not yet by a native speaker.
 - No legal content: deadlines, consumer rights and contract law are out of scope.
 - Tests and judges use the same model family; treat the scores as a hint.

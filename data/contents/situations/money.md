@@ -14,6 +14,48 @@
 - **07.7** Answer a bad offer with a question, not with a counter-number. Otherwise you accept their starting point. Thank them, then ask one thing: what the figure is based on, or ... - `chapters/07-money-negotiation.md` lines 34-38
 - **07.13** Know your limit and your alternative; bluff about neither. Before drafting get three things from the user: the target, the walk-away point, and what he'll really do ... - `chapters/07-money-negotiation.md` lines 60-63
 
+## Canon (111 entries touch this situation; the most important)
+
+- **T08.049** Ask how they arrived at the number (core): When you get a bare figure, an inflated price, a wild opening number or an offer they call 'fair', ask how it was worked out. Name no figure of your own yet and don't call theirs absurd.
+- **T08.028** Rest your figure on an outside standard (core): Support a price, a demand or a refusal with something neither side controls: market price, contract, law, common practice, precedent, an independent report. Don't argue from what you want, ...
+- **T08.039** Say what they get, then the price (core): Before the amount, say what the reader gets and what it solves: scope, term, guarantee, the two or three extras that matter to them. Then the sum, stated plainly.
+- **T13.056** Put comparable things in the same shape (core): When you compare two things or list several, keep the order, the units and the sentence shape identical and change only what differs. Compare like with like: price with price, not price ...
+- **T08.029** Know the market? Open with your target, reasons first (core): If you are well prepared, open with the best figure you could justify to a neutral person. Give the basis before the number, and present it as one factor, not as an ultimatum.
+- **T08.050** Say what you can pay, don't judge their price (core): If something is too expensive, say so about your side: 'for us', 'our budget is', 'we can pay X'. Never say that their prices are high.
+- **T08.064** Trade what's cheap for you and valuable to them (core): When the price is stuck, stop pulling at the one number. Offer something that costs you little and helps them a lot, and ask for the reverse.
+- **T08.116** Make checks and safeguards simple routine (core): Ask for proof, a deposit, a clause or payment on delivery as a normal step. You can be trustworthy without being trusting.
+- **T08.051** Don't split the difference by reflex (core): Half is not automatically fair or useful. Before you offer the middle, check that it gives you the result you need; if not, propose an exchange or another solution.
+- **T08.065** Settle the open points as one package (core): Put price, date, scope and terms on the table together, and say that nothing is final until everything is agreed.
+- **T08.032** Give the exact worked-out figure, not a round one: When a number is final, or it is your ceiling, state the exact amount your calculation gives, with one line on how you got it.
+- **T08.035** Ask for a raise with what comes next: Start from the boss's goals and what you will deliver on them, use one or two past results as proof, then ask for the amount directly. Leave out what colleagues earn.
+- **T08.040** Far from what they hoped? Say so beside the number: When your price is much higher, or your offer much lower, than they named or expected, say that plainly in the same message as the figure. Then show what it covers, a smaller version, or ...
+- **T08.042** Leave the word 'fair' to the reader: Don't call your own offer fair or generous, and don't write 'we just want what's fair'. Give the number and the facts behind it and let the reader judge.
+- **T08.046** Name the cost by its true, least loaded word: For the key noun of a money message, pick the accurate name that carries the least negative history. Call something an 'investment' only if you can name the return.
+- **T08.030** Ask their budget first when you don't know the market: If you have little idea what the thing is worth to them, ask for their budget or range before you name a price.
+- **T08.044** Put the true alternative cost next to your price: Set your price or request beside an honest, relevant comparison: full replacement, the usual rate, the cost of doing nothing. If somebody puts a large, irrelevant number in front of their ...
+- **T08.045** Break a big sum down per person and month: Translate a large total into an amount per person, flat, week or month that the reader can relate to. Give the total as well when it matters.
+- **T08.052** Told you're too expensive, talk about the value: Don't answer 'too expensive' or 'others are cheaper' with a discount. Acknowledge the gap, bring the talk to what matters for the job, and improve the content of the deal before the number.
+- **T08.057** Put a price on every extra, given or taken: When you add something for free, say once what it is normally worth. When they offer you an extra instead of money, work out its value before you accept.
+- **T08.127** Can't pay on time? Ask before the day, with facts: If you can't meet an agreed payment or term, say so before the day and ask for another arrangement. Give cause, amount, new date and your record, without pleading.
+- **T08.034** Ask for a better price with facts in your favour: Ask a landlord or supplier for better terms with three prepared facts: your good record, comparable offers, and what losing you would cost them.
+- **T08.037** See the task first, then ask about the budget without suspicion: Don't open the money question with a hint that they may underpay, or before you know the task and they have seen any value.
+- **T08.041** Put the key number in the mail itself: Write the number the decision depends on in the text, already calculated for this reader's request, and say why the attached estimate is worth opening.
+
+## Cases
+
+- E0341 Steel girders traded for shallow foundations (A): When somebody offers you a swap on a matter that has a right answer, be modest about your figure and firm about the result it must secure. Then ask which norm, table or ... - `data/cases/T08.md` lines 151-174
+- E1502 19,762 dollars, after "you'll think I'm crazy" (A): Say the worst they may think in one sentence. Then give your limit as an exact sum with how you got it, say that you want to work with them, and ask what is possible for ... - `data/cases/T08.md` lines 199-222
+- E0493 The student who turned a rent increase into a cut (A): Ask for a better price with three true things: your record, what comparable offers cost, and what it would cost them to replace you. Admit openly what is better about ... - `data/cases/T08.md` lines 223-246
+- E0474 Voss offers 500 to people who earn 2,000 (A): When your figure is far below what they can expect, say so before the figure, and place the reason with you, not with their work. Then the number, how long it lasts, and ... - `data/cases/T08.md` lines 271-294
+- E0960 The million-dollar joke before a 75,000 fee (A): Put a true, larger figure from the same matter right before your price: the full replacement, the damage, the cost of doing nothing. Then say the total calmly once, and ... - `data/cases/T08.md` lines 319-342
+- E0292 The buyer who believed the seller's profit forecast (A): Ask what result the price is built on and accept their figure with respect. Then ask what happens to the price if that result doesn't come. - `data/cases/T08.md` lines 367-390
+- E0294 "You're not intending to threaten me, are you?" (A): When a sentence sounds like a threat, offer the harmless reading yourself and ask whether it's the right one. In writing, name the harmless reading in full, so that the ... - `data/cases/T08.md` lines 870-893
+- E0350 'A hundred percent certain?' Then add one clause (A): Don't argue about whether you trust them. Let them say how certain they are, take them at their word, and propose the sentence that says what happens if it fails, as ... - `data/cases/T08.md` lines 894-917
+- E0482 Kelly waits until the client needs her (A): When a debtor asks for something new, say yes to the work, name the open invoice with number, sum and date, and ask how the two fit together. Set the start of the new ... - `data/cases/T08.md` lines 966-989
+- E0461 Anna says the accusations before ABC can (A): Before you send bad news about money, list the three worst things they can say about you and put the truest in your opening, as their view. Ask what is missing, then ... - `data/cases/T08.md` lines 1014-1037
+- E0380 The award, the spending freeze and a grudging yes (A): If you grant something, write in this order: their occasion, the yes, the limits as figures, the paperwork last. Don't make them thank you for the exception. - `data/cases/T09.md` lines 563-586
+- E0077 Darla's second mail about the July invoice (A): In the second reminder keep the tone and add three facts: the amount, the last day, and the one thing you yourself will stop after it. Give each possible situation its ... - `data/cases/T06.md` lines 53-76
+
 ## Where in the books
 
 - *Never Split the Difference*, CHAPTER 6 - BEND THEIR REALITY: `data/books/never-split-the-difference.md` lines 1794-2209
@@ -41,7 +83,7 @@
 - *HBR Guide to Better Business Writing*, Ease into bad news: `data/books/hbr-better-business-writing.md` lines 2338-2404
   - Put a refusal between genuine positive elements: good note, reason, what you can do. (P0994, line 2340)
 
-## Examples
+## Short examples
 
 - E0113 (story; Complaint-letter guides) A passenger denied boarding for lack of a visa wrote to the cruise line's legal department, citing a decree that an AI tool had misapplied, and demanded over $16,000. Lesson: Confident accusations built on unchecked facts destroy credibility; verify before you claim.
 - E0307 (story; Getting Past No) A small Texas city wants a big oil company to pay more local tax. The company has refused, but a referendum now lets the city annex the refinery land. Lesson: A model rung 3 message: recognition, the fact behind the concern, the legal option stated once, and a clear preference for a better way out.
@@ -57,39 +99,6 @@
 - E0477 (before-after; Never Split the Difference) Jerry is asked for his salary expectations in an interview at a New York financial firm. Lesson: Quote a market range instead of valuing yourself, or let them name the number first when you do not know the market.
 - E0481 (before-after; Never Split the Difference) A small PR firm is owed more and more by a large corporate client, who keeps promising future work. The owner is afraid that a complaint will cost her the client. Lesson: A calm summary plus a request for help let the client see the problem and offer the fix. The accusation she feared stayed in her own head.
 - E0764 (before-after; Деловая переписка (Telegram), pictures) Collecting money from colleagues for a birthday present. Lesson: Write dates in words with the weekday and put the action with amount and account in its own paragraph; do not make people decode.
-
-## Principles
-
-- P0444 (Difficult Conversations) Distrust your own estimate of what is fair when you have a stake: each side honestly values things in its own favour.
-- P1208 (Magic Words) In messages about money, facts about the sum, its purpose and your payment record mark a reliable payer; pleading, hardship and promises mark a risky one.
-- P1285 (Never Split the Difference) People will refuse a deal that is good for them if it feels unfair or insulting.
-- P0106 (Business Writing with Heart) Make a refusal conditional: name exactly what must happen first and promise to act at once when it does.
-- P0129 (Business Writing with Heart) When asking for late payment, offer a choice between two convenient ways forward.
-- P0180 (Letters to His Son (letters on suaviter in modo)) Ask politely even for what is owed to you, so that your manner does not become their excuse to refuse.
-- P0541 (Difficult Conversations) Say both the appreciation and the concern, joined by "and".
-- P0680 (Getting Past No) Support a price or a demand with an independent standard, not with your own will.
-- P0723 (Getting Past No) Answer an unreasonable demand by assuming they have good reasons and asking for them.
-- P0844 (Getting to Yes) Settle a real conflict of interests by a standard independent of both sides: market price, precedent, cost, professional norm, law.
-- P0846 (Getting to Yes) When you get a bare number, ask how they arrived at it, as if they too were looking for a fair one.
-- P0898 (Getting to Yes) Meet an extreme figure with a request for its justification.
-- P0928 (Getting to Yes) Split the difference only between figures that each rest on a legitimate standard.
-- P1251 (Never Split the Difference) Write a payment reminder about the payer and their situation, not about you and your deadline.
-- P1295 (Never Split the Difference) Give exact figures, not round ones, when a number is final.
-- P1304 (Never Split the Difference) When someone expects you to carry on under impossible conditions, summarise the situation neutrally and ask how you are supposed to do that.
-- P1305 (Never Split the Difference) Raise an unpaid invoice at the moment the client asks for new work, showing willingness to help and asking how that can be done.
-- P1322 (Never Split the Difference) Never call your own offer 'very fair'.
-- P1337 (Never Split the Difference) Answer an extreme opening number with a calm question, not with anger or your own maximum.
-- P1346 (Never Split the Difference) Ask a landlord or supplier for a better price with prepared facts: your good record, comparable offers, and the cost to them of losing you.
-- P1723 (Новые правила деловой переписки) If a price is too high, say what you are ready to pay and do not judge theirs.
-- P2287 (The Power of a Positive No) Back a claim for payment with all the detailed data before naming the consequence of non-payment.
-- P2629 (Setting the Table) If you cannot meet an agreed payment or term, say so openly beforehand and ask the other side's permission for another arrangement.
-- P3202 (Thank You for Arguing (4th ed.)) Check the base of any percentage or 'cheaper' claim before you rely on it or accept it.
-- P3870 (The Black Swan Group (YouTube)) State your limit as an exact figure with the short reason behind it.
-- P4145 (Максим Ильяхов (YouTube): вебинар «Деловая переписка: базовые принципы») When a price is beyond you, state your budget as a neutral fact, do not judge their price, and say what you can offer.
-- P4273 (Think Fast, Talk Smart (podcast)) Do not rush to split the difference; trade what each side values differently.
-- P4310 (Think Fast, Talk Smart (podcast)) Fix three numbers before you negotiate: your alternative, your walk-away point and your optimistic target.
-- P4313 (Think Fast, Talk Smart (podcast)) Negotiate the open points as one package, not one by one.
-- P0210 (Complaint-letter guides) Ask for something proportionate: a corrected mistake or a documented loss, not a windfall.
 
 ## Lines
 

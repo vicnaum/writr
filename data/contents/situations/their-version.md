@@ -14,6 +14,48 @@
 - **03.11** Say why you ask when the question could sting. Without a tone of voice, even a neutral question about time, absence or money can sound like an inspection. Give the ... - `chapters/03-questions.md` lines 61-64
 - **05.4** Before any reminder, reread your own last message. Was there a plain ask with a date, or only a remark? Did it go to the right address? (One consultant complained to a ... - `chapters/05-deadlines-followups.md` lines 23-26
 
+## Canon (122 entries touch this situation; the most important)
+
+- **T04.044** Say there's probably a good reason, and ask for it (core): When something looks wrong, write that they probably have a reason, or that you may not know everything, and ask for it.
+- **T04.061** Give their point back in one line and ask if it's right (core): Before you answer a complaint, an order or a long, emotional message, sum up their point in one to three neutral lines and ask them to correct you. Put it as a check, never as a verdict on ...
+- **T04.003** Find the decent reason before you write (core): Before you write about something that annoys you, ask why a reasonable, decent person might have done or thought this. Look at the circumstances before you blame the character.
+- **T04.072** Two things don't fit? Put both side by side and ask (core): When two statements, or a statement and a fact, contradict each other, write both down neutrally and ask one question about how they fit together. Accuse nobody.
+- **T04.083** Name their concern with 'it seems', and let it stand (core): Put the other side's likely worry or priority into one neutral sentence that starts with 'It seems...' or 'It looks like...', and give them room to confirm or correct it.
+- **T04.042** Replace 'why did you' with 'what led to' (core): Don't ask 'Why did you...?' or 'How could you...?' about what someone did. Ask what led to it, what got in the way, or how they decided.
+- **T04.008** Say in half a line why you are asking (core): When a question is sensitive or blunt, or the exchange is tense, give the reason together with the question, best in terms of the work.
+- **T04.041** State the fact, drop the moral, ask what happened (core): Describe the gap between what was agreed and what you see, and end with one honest question such as 'What happened?'. Keep the verdict and the claim for later; a sermon at the end closes ...
+- **T04.007** Ask 'what problems does it have?' (core): If you need to hear the bad news, ask directly what problems there are or have been, and name the exact risk. General questions and 'everything is fine, right?' won't bring it out.
+- **T09.002** Take the harmless reading first (core): When a message stings, remember that you don't know the sender's intention. Treat the tone you hear as a guess and answer what the message literally says.
+- **T04.006** Start with 'what' or 'how', not with a yes/no question (core): When you need an explanation or a solution, start the question with 'what' or 'how'. Avoid yes/no questions and menus of your own guesses.
+- **T04.100** Meet a firm opinion with a curious question: When somebody is convinced of something or raises an objection, pick up one thing they wrote and ask about it: what it is based on, what they mean, what happened. Keep your counter-facts ...
+- **T04.086** Accused? Guess what they needed, as a question: Before you explain yourself to somebody who complains or accuses, offer your sincere guess at what they wanted or what worries them most, as a question they can fix in one line.
+- **T04.012** End by asking what you didn't ask: When you can't know what you are missing, let them fill the gap: close with one open invitation such as 'What should I know that I haven't asked about?'.
+- **T04.076** Unclear sentence? Ask about the exact words: When a message is unclear, suppose that the writer didn't notice it. Name the exact words you don't understand and ask about them, before you act on them or pass them on.
+- **T04.047** Wrong result? Ask what brief they worked from: When a piece of work isn't what you needed, ask about the task before you judge it: what were they working from, who is it for, who asked for it?
+- **T04.058** They act against sense? Ask how they understood it: When somebody seems stubborn or irrational, assume that they are answering sensibly to something they heard or know differently. Ask how they understood you and what they are working with.
+- **T04.087** Quote their vague word back as a question: When a reply contains a lukewarm, vague or surprising phrase, repeat one to three of their words as a question.
+- **T04.102** Say in words that you want to understand their view: Feeling curious isn't enough: write one line that the matter is complicated and you want to understand how they see it. Go in with something to learn, not something to prove.
+- **T07.002** Hear the other side before you judge: Treat every complaint, your own or one that was forwarded to you, as half the story. Ask the person who was involved, also when it is one of your own people, before you decide who caused it ...
+- **T08.020** Sum up until they say 'that's right': In a stuck or restarted talk, summarise their side so well, negatives included, that they confirm it themselves. Bring your own point only after that.
+- **T04.004** Ask only what you're ready to hear: Ask only questions whose answer you want, would act on, and can take calmly even if it is unwelcome.
+- **T04.080** Their account is wrong? Calmly ask once more: With an opponent, ask for their account in a calm, interested tone and don't argue inside the question. If the answer doesn't match your facts, repeat the question neutrally once and leave ...
+- **T04.103** Not certain? Ask instead of giving a verdict: Where the matter is open or disputed, put your view as a question, or ask about their situation before your verdict.
+
+## Cases
+
+- E0442 The iPod that froze twice (A): If the other side gains from keeping quiet, don't ask whether there are problems but which ones. Add the risk that matters most to you, and ask when it last happened. - `data/cases/T04.md` lines 29-52
+- E0456 'Are you Chris Watts?' 'No.' (A): State the checked fact and put no 'was it you?' behind it. If the answer doesn't fit, quote their own two statements next to each other and leave the explaining to them. - `data/cases/T04.md` lines 370-393
+- E1553 The Excel export nobody could show (A): Ask about the use before you judge the work: what for, for whom, what will they do with it? Correct the wrong assumption, then the piece. - `data/cases/T04.md` lines 394-417
+- E1256 Oleg finds the missing thirty-first himself (A): Put the brief and the result side by side and ask one factual question about the spot. When they have seen it, add the consequence as a plain fact and leave the next ... - `data/cases/T04.md` lines 418-441
+- E0338 The tenant who pleads the landlady's case (A): Put their case in their favour: the reason, the excuse, the kindness and the fear. Ask what you've missed, and let your own argument wait for the next message. - `data/cases/T04.md` lines 490-513
+- E0283 The broken answering machine and the insult (A): Repeat the facts, the need and the hurry, including what they have already tried. Leave out the insult and the threat in silence, let them confirm, and offer something ... - `data/cases/T04.md` lines 514-537
+- E0221 Ketanji closed the sale you gave up (A): Put their statement in their own sense, then the fact that doesn't fit, then 'how do you see that?'. Hunt through your sentence for words that already judge, such as ... - `data/cases/T04.md` lines 610-633
+- E0334 Four questions instead of 'you broke the law' (A): Lay out the facts with every number as points they may correct, the easy ones first. Use an impersonal form for the painful one, and say plainly what follows if the ... - `data/cases/T04.md` lines 634-657
+- E1488 The donor who said no to every project (A): After the second cool answer stop offering. Put the hesitation into one calm sentence and wait. If you can't solve it today, end with what matters to them, said in their ... - `data/cases/T04.md` lines 682-705
+- E1605 Four added sentences and the same argument (A): Leave your argument as firm as it is. Say before it that you want to know how they see it, and end with one real question about their view. - `data/cases/T04.md` lines 922-945
+- E0969 Whoever's face you see is the one to blame (A): Before you write that someone caused a problem, ask one person who saw it from the side, or ask the accused how it looked from their chair. Until then write only what ... - `data/cases/T07.md` lines 56-80
+- E0216 Brian didn't come for Lexi, again (A): Accept the one excuse in half a sentence and go back to the repetition. Say how each of you understood the arrangement, theirs as fairly as your own, and ask to settle ... - `data/cases/T07.md` lines 399-422
+
 ## Where in the books
 
 - *Difficult Conversations*, 9 - Learning: - Listen from the Inside Out: `data/books/difficult-conversations.md` lines 2487-2928
@@ -41,7 +83,7 @@
 - *Crucial Accountability (3rd ed.)*, 5 Describe the Gap: `data/books/crucial-accountability.md` lines 820-990
   - Do not ask a question whose answer you already know in order to catch the person out. (P0268, line 846)
 
-## Examples
+## Short examples
 
 - E0185 (story; Difficult Conversations) Ruby, a financial administrator, cannot get Trevor, a social worker, to hand in his paperwork on time. She has reminded him over and over and he gets annoyed. Lesson: First hear why, then show the concrete cost. A reminder repeats the rule; a described consequence gives a reason to follow it.
 - E0442 (story; Magic Words) Sellers of a used iPod knew it had frozen twice and lost all its music. Buyers asked about it in three different ways. Lesson: The assumption built into a question decides how honest the answer is: presume there are issues if you need to hear about them.
@@ -57,39 +99,6 @@
 - E0095 (story; Business Writing with Heart) On his first trip to India a tired facilitator hears an answer as 'Starved for attention', doubts it and writes it on the board. Lesson: Treat a strange answer as your own possible misunderstanding and ask, with humour.
 - E0132 (story; Crucial Accountability (3rd ed.)) An almond farm director learns that about 150 trees were damaged in his shift and sets off to 'deal with' the machine operator. Lesson: Checking for causes beyond carelessness before sending the angry message avoids blaming the wrong person.
 - E0136 (story; Crucial Accountability (3rd ed.)) Akira, an analyst, misses a noon deadline for a paper his boss needs for a presentation. Lesson: Ask first: here a reproach would have been unjust, and the useful reply is help with the obstacle.
-
-## Principles
-
-- P0347 (Crucial Conversations) Assuming a decent reason does not excuse the act; it lets you ask before you judge.
-- P0442 (Difficult Conversations) Assume there is important information you do not have yet, and say so.
-- P0784 (Getting to Yes) Treat your idea of their motive as a guess and ask for their explanation first.
-- P1182 (Magic Words) To get bad news out of someone, ask a question that assumes there are problems: "What problems does it have?"
-- P1216 (Magic Words) Asking a direct question that presumes there may be a problem does not make you look pushy.
-- P2374 (Pre-Suasion) A short question can make someone recall what they already know and correct themselves.
-- P3624 (Writing for Busy Readers) Do not assume that someone who failed to act decided not to; the message itself may have been hard to understand.
-- P4252 (Think Fast, Talk Smart (podcast)) Feeling curious is not enough: state in words that you want to understand their view.
-- P0268 (Crucial Accountability (3rd ed.)) Do not ask a question whose answer you already know in order to catch the person out.
-- P0289 (Crucial Accountability (3rd ed.)) When asking what others did or did not deliver, ask about the obstacle, not the culprit.
-- P0672 (Getting Past No) Let the other side reach the conclusion themselves instead of telling them what to do.
-- P0702 (Getting Past No) Sum up what they said in your own words, from their point of view, and ask whether you got it right.
-- P0717 (Getting Past No) Ask a question instead of making an assertion, so that the problem teaches them.
-- P0824 (Getting to Yes) Say what their interests are, ask whether you have them right, and treat them as part of the problem to solve.
-- P1104 (Living Nonviolent Communication) Avoid 'why' questions in a tense exchange: they are among the messages that people find most threatening.
-- P1201 (Magic Words) Avoid questions that assume a problem away when you want to hear about possible negative facts.
-- P1441 (The Next Conversation) Replace 'why' with 'what', 'when' or 'how' in questions about someone's actions.
-- P1484 (Nonviolent Communication (3rd ed.)) When repeated reminders of a duty do not work, find out what is in the way instead of sending another reminder.
-- P1489 (Nonviolent Communication (3rd ed.)) If you do ask an open question in a tense exchange, first say why you are asking.
-- P1641 (Новые правила деловой переписки) After a sensitive question, explain why you are asking in terms of the work.
-- P1872 (On Writing Well (30th anniversary ed.)) Treat the first answer as a start and follow it with short open questions such as 'Why not?' and 'What else?'.
-- P2982 (Канон Галиева по методике Тарасова (skill tarasov)) Lead the other side by questions to the conclusion, so that they say it themselves.
-- P3852 (The Black Swan Group (YouTube)) Ask 'how' and 'what' instead of 'why': 'why' accuses, 'how' invites them to solve the problem with you.
-- P4243 (Think Fast, Talk Smart (podcast)) To find out what really happened, go deeper on one subject with short factual questions instead of asking many shallow ones.
-- P2905 (Talking from 9 to 5) Do not ask again for information the person has already given you.
-- P0454 (Difficult Conversations) State the impact, say that you don't know the intention, and ask about it.
-- P0527 (Difficult Conversations) If the answer leaves a gap, grant the part that makes sense and name exactly what is still unclear.
-- P0693 (Getting Past No) Faced with a surprise demand, recap how you got here before saying yes or no.
-- P0723 (Getting Past No) Answer an unreasonable demand by assuming they have good reasons and asking for them.
-- P0846 (Getting to Yes) When you get a bare number, ask how they arrived at it, as if they too were looking for a fair one.
 
 ## Lines
 

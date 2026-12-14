@@ -12,6 +12,48 @@
 - **07.9** Keep the open terms in one package. The one topic of the mail is the whole deal: price, scope, date and payment terms, otherwise each is bargained down separately. Say ... - `chapters/07-money-negotiation.md` lines 42-46
 - **08.2** Build it as yes - no - yes. First what you protect or value, then the limit as a plain fact, then what you can offer. The no then isn't aimed at the person, and they ... - `chapters/08-no-and-boundaries.md` lines 13-16
 
+## Canon (149 entries touch this situation; the most important)
+
+- **T01.044** Test every draft twice: fist and glove (core): A gentle manner and a firm position belong in the same message, because each one fails without the other. Check the draft for both, separately.
+- **T08.087** Move for a reason, never for pressure (core): Don't shrink your ask because the reply was angry, pushy or tiring. Keep the tone warm, rest on something firm, and change your position only when a reason convinces you.
+- **T09.050** Don't say yes on the spot: name a day (core): Don't agree to anything important at once, under pressure or just to have peace. Thank them and name the day of your answer.
+- **T09.058** Don't stay silent just to stay nice (core): Being kind does not mean letting things pass. When a rule is broken or your kindness is being used, say calmly and plainly what you want and what you will not accept.
+- **T09.057** Put your limit into words before it's crossed (core): Tell people your limits and your non-negotiables in a plain sentence. A limit that only you know protects nobody.
+- **T09.049** Acknowledge, then repeat the same no (core): When they press after your no, neither give in nor attack. Say one fresh line about what they just told you, then repeat the limit in nearly the same words, without new reasons.
+- **T07.071** After silence, name your own next step and day (core): When reminders or a stated limit have not worked, stop saying what they must do. Say what you will do, from which day, and exactly which step it is.
+- **T05.002** Say openly what you need, without judging them (core): Put what you need or want into one plain sentence with a concrete object, close to the top. Leave out every criticism of the reader and every hint of a demand.
+- **T09.152** Pure bait? Give it no reaction at all (core): Treat an insult or a bait as a bid for your reaction, and do not supply it. Continue with the matter in the same even tone as before.
+- **T07.070** Climb one rung, announce only the next (core): Use the least pressure that brings them back to the matter. Put your possible steps in order from the smallest to the last one, and name only the next small one in the message.
+- **T08.100** Pressed for a quick yes? Get it in writing, answer later (core): Haste, charm and tiredness are used on purpose to get a quick yes. Ask for the offer by mail, name the day of your answer, and don't rush others this way yourself.
+- **T09.012** Build it as yes - no - yes (core): Build a refusal or a house rule in three moves: what you are protecting, the limit as a plain fact, a proposal that could work for both. Start from what you are for, not from what is wrong ...
+- **T08.063** Be firm on the need, flexible on the way (core): Put your firmest sentence on what must be secured, not on one particular solution. If your proposal is rejected, repeat the need and ask for a better way to meet it.
+- **T09.153** Name the crossed line once, then back to the matter (core): When a remark goes too far, or insults keep coming, say in one firm sentence what doesn't work for you. Then go straight back to the matter in neutral words.
+- **T03.050** State the limit flat, like a fact: Announce a limit in one plain, friendly sentence, as a matter of fact: no pleading, no irritation, no chain of apologies. If the point is closed, attach no alternative and no long ...
+- **T01.065** Stay off their private life in work mails: In work messages leave out remarks on health, looks, family and weekends, and wishes that touch something the person may lack.
+- **T08.082** Make the way you deal with each other its own topic: If the same pattern keeps spoiling one case after another, raise it separately from the case at hand: how things are being decided now, how they see it, and which concrete rule you propose.
+- **T09.059** Word the limit about yourself, not them: State a limit as a sentence about you ('that doesn't work for me', 'I work with...') or about the rule ('smoking is not allowed here'). Don't write it as an order or an accusation.
+- **T09.060** Doing too much? Step back openly, don't sulk: The first time something becomes too much, say what you can and cannot do. Don't agree and then sulk, go curt, or keep helping while you complain.
+- **T09.067** Name the pattern that keeps coming back: When listening hasn't helped, an unfair tactic returns, or only their goals ever count, describe the pattern openly and carefully. Then propose another way to go on.
+- **T01.005** Count the price of staying silent: When you decide whether to raise something, weigh the slow cost of silence as well as the quick cost of speaking.
+- **T03.048** No agreement yet? Say your own rule, ask for theirs: State rules about money, time or work openly and early, as your own rule, and ask how the other side sees it.
+- **T05.007** You see it differently? State your wish as your own: Say "this is what I would like" or "this doesn't work for me" as your own position, and allow openly that they may see it differently. Do not ask for permission, and do not argue about who ...
+- **T08.093** Give a concession its limit in the same sentence: When you grant something extra or offer to pay, write the ceiling, the reason or the end date right beside it, not as a correction later.
+
+## Cases
+
+- E0425 He stopped tapping on the book (A): Before you write 'please stop' or 'please don't', ask what you'd see if it went well. Ask for that, with its purpose. - `data/cases/T05.md` lines 128-151
+- E0179 Your eyes move from my eyes downward (A): Describe deniable behaviour so exactly that a film would show the same thing, leave the intention open, name the effect on you, and end with what should stop. Alone with ... - `data/cases/T07.md` lines 495-518
+- E0901 Joan stops nagging and doesn't give in (A): When reminders have become a habit, announce their end and rule out that your silence means consent. Say on which day you'll decide about your own next step, and that ... - `data/cases/T07.md` lines 566-589
+- E0426 Run into the street and you go to the yard (A): Announce one step that removes the damage and nothing else, with a clear trigger and your worry as the reason. When the trigger comes, do it the first time, without a ... - `data/cases/T07.md` lines 638-661
+- E0243 The partner who threatens to sell his half (A): When the same scene repeats itself, leave the topic and ask about the procedure. One neutral sentence for each position, then: how do we want to decide when we disagree? - `data/cases/T08.md` lines 680-703
+- E0083 Jude writes down what he will do without Darlene (A): If they won't talk, write what you will do from which day, point by point, starting from what is in your own hands. Mark the one decision only they can make, and for ... - `data/cases/T08.md` lines 704-727
+- E1206 'Live it up', until someone opens the wine list (A): When you offer something, put its limit into the same friendly sentence. If someone goes beyond a limit you didn't mention, that is your gap: grant it, or state the ... - `data/cases/T08.md` lines 800-821
+- E0001 The student who wanted a different first assignment (A): Keep the rule, but first find out what the person wanted behind the request, and give that wish its own place and time. Explain the rule by what it does for the others, ... - `data/cases/T09.md` lines 317-343
+- E0067 Three times no to Dave, and the door stays open (A): Let them change the argument as often as they like, and keep your condition word for word. Concede what is true in one line, repeat the condition and what happens once ... - `data/cases/T09.md` lines 344-367
+- E0519 "You're dead to me" - and the sister asks her to repeat it (A): Don't answer the insult, let it stand for a moment. Then say once where you stop and what the other can still accept today, and close with one warm sentence that is true. - `data/cases/T09.md` lines 442-465
+- E1174 The CEO is waiting, and nobody says so (A): If you have to stop, say it as a request with a reason and a next step. And if someone asks you directly what you want, never answer with another hint. - `data/cases/T09.md` lines 466-489
+- E1191 "I can't tell him to ask Mommy" (A): When the point is granted, ask the person in front of you to change his own step. Check who looks small in your request; if it's somebody who isn't there, rewrite it. - `data/cases/T09.md` lines 804-827
+
 ## Where in the books
 
 - *The Power of a Positive No*, UNDERSCORE YOUR NO: `data/books/power-of-a-positive-no.md` lines 2120-2397
@@ -39,7 +81,7 @@
 - *chesterfield-suaviter*, Lord Chesterfield, Letters to His Son: the 6 letters on suaviter in modo, fortiter in re: `data/books/chesterfield-suaviter.md` lines 1-802
   - Always join a gentle manner with a firm position, because each one fails without the other. (P0175, line 444)
 
-## Examples
+## Short examples
 
 - E0202 (before-after; Difficult Conversations) Brad's mother keeps asking about his job search although he asked her not to. The pattern fits any person who checks on you too often and means well. Lesson: The good version still says that the agreement was broken, and it grants the good motive too. That makes the boundary easier to accept.
 - E0337 (before-after; Getting to Yes) Mrs. Jones answers the question about the rent with: 'You don’t trust me? After all I’ve done for you?' Lesson: Gratitude and firmness come one after the other without 'but'. The question is about the payment and not her honesty, and it ends with an invitation to name the criteria.
@@ -55,39 +97,6 @@
 - E0162 (message; Crucial Conversations) You write to someone who seems to ignore your interests in your shared work. Lesson: Shared aim, their interests acknowledged, the pattern as your own impression, its effect, and a way out at the end: firm content with an easy reply.
 - E0179 (message; Crucial Conversations) Someone raises subtle, unwelcome behaviour with a colleague, privately and before going to HR. Lesson: Common purpose, two observable facts, an exit ('not aware'), the effect as 'I', a question. Firm because nothing is blurred; if it continues, the next step is HR.
 - E0235 (message; Difficult Conversations) A counterpart keeps talking over you in a meeting, after listening and reframing have not helped. Lesson: Count, benefit of the doubt, effect, openness, then the limit. Firm, with no insult.
-
-## Principles
-
-- P0107 (Business Writing with Heart) When pressed, repeat the same no with the same offer, a little shorter each time, and grant whatever is true in their objection.
-- P0583 (Difficult Conversations) Do not hand over what is demanded just to avoid the hassle.
-- P0733 (Getting Past No) When a new demand comes after the agreement, ask whether they want to reopen the negotiation; if they do, everything is open and extras are paid for.
-- P0736 (Getting Past No) If mentioning it is not enough, talk about how you work together, separately from the issue, and ask for a specific change.
-- P2275 (The Power of a Positive No) Against repeated pressure, acknowledge neutrally and repeat the same No, without fresh reasons.
-- P0023 (Business Writing with Heart) Do not bcc people secretly; send them a separate summary instead.
-- P0106 (Business Writing with Heart) Make a refusal conditional: name exactly what must happen first and promise to act at once when it does.
-- P0244 (Crucial Accountability (3rd ed.)) If you plan to hold people to a stricter standard than the one everyone is used to, announce the new expectation before enforcing it.
-- P0447 (Difficult Conversations) Put both versions side by side and join them with "and": you can accept that theirs makes sense without giving up yours.
-- P0889 (Getting to Yes) When a settled deal is reopened, treat it calmly as a joint draft that binds neither side.
-- P0895 (Getting to Yes) You may announce your own next step if it visibly protects your interests and is not meant to punish.
-- P1055 (Деловая переписка (Telegram)) Give uninvited advice only when it is competent and grounded, with an apology for stepping in and a real wish to help.
-- P1396 (The Next Conversation) Announce a next step only if you will take it, then take it.
-- P1458 (Nonviolent Communication (3rd ed.)) When you refuse or enforce something, own the decision and give your reason instead of hiding behind 'I have to' or 'it's the policy'.
-- P1710 (Новые правила деловой переписки) Answer rudeness with respect, which means three refusals: do not be rude back, do not lecture, do not coddle.
-- P2153 (Polish email and plain-language guides) Keep your own formal register even when the more senior person writes casually.
-- P2163 (The Power of a Positive No) Build a refusal as a sandwich of Yes - No - Yes: what you are protecting, the clear limit, then a proposal that could work for both.
-- P2181 (The Power of a Positive No) Explain a refused exception by the value the standard gives the other side too, not by 'policy'.
-- P2186 (The Power of a Positive No) Plan the next step as protection of your interest, never as punishment of the other side.
-- P2190 (The Power of a Positive No) Build the next steps as a sequence from the smallest intermediate step to the final one.
-- P2210 (The Power of a Positive No) Build a refusal in three steps: affirm what you are protecting (Yes!), state the limit (No), then propose an alternative (Yes?), with a respectful line before and after.
-- P2229 (The Power of a Positive No) Keep the explanation of a No short and never pad it with invented excuses.
-- P2242 (The Power of a Positive No) Answer insulting behaviour with 'this does not work for me', accept the criticism itself, and offer a professional way to discuss the issue.
-- P2278 (The Power of a Positive No) Prepare one short anchor phrase for your no and reuse it every time the pressure returns.
-- P2279 (The Power of a Positive No) Strip a refusal to its essentials, because every extra reason is something the other side can argue with.
-- P2983 (Канон Галиева по методике Тарасова (skill tarasov)) A concession once given becomes a habit and is hard to take back, so give it with a reason and a limit.
-- P0126 (Business Writing with Heart) End a reminder with the next step you yourself will take.
-- P0437 (Difficult Conversations) When you have to say no, do not let discomfort about your own image make you hint at a reconsideration that will not happen.
-- P0450 (Difficult Conversations) In bad news, show that you understand their view and say in the same breath that the decision is final.
-- P0891 (Getting to Yes) You may decline to reveal your thinking, as long as you say openly that you are not revealing it.
 
 ## Lines
 

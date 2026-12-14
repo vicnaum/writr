@@ -14,6 +14,48 @@
 - **05.5** A reminder must work without the old mail. Restate the whole ask in one or two lines, with the file attached again. No "see below", no "as I wrote". Open with the matter ... - `chapters/05-deadlines-followups.md` lines 27-30
 - **05.9** "OK", "we'll look into it" and "you're right" aren't answers yet. They can mean the reader just wants the conversation to end. Reply warmly with one question about the ... - `chapters/05-deadlines-followups.md` lines 51-54
 
+## Canon (99 entries touch this situation; the most important)
+
+- **T06.011** Replace 'urgent' with a time and a reason (core): Leave 'URGENT', 'ASAP', capitals and red flags out of the subject and the text. Give the exact time you need it and what depends on it. Keep the strong word for the one case it truly ...
+- **T06.001** Justify the deadline by what happens right after it (core): Never give a bare date. Say which real event comes next, when, and who is waiting for the result.
+- **T13.078** Name the exact day and hour, not 'soon' (core): Put a day, and if it matters an hour, into the sentence that holds the ask. Drop 'soon', 'promptly', 'quickly' and 'next week'.
+- **T06.019** Get an active yes, never count silence (core): When people have to turn up or deliver, end with a short question that needs a 'yes'. Don't write 'if I hear nothing, I'll assume you're coming'.
+- **T06.038** Promise the sure day; 'earlier' is only a hope (core): Give one exact date that you will surely keep, with some margin. If it may be sooner, say so as a hope, not a promise.
+- **T02.001** Subject line: the matter, the action, the day (core): Write the subject so that the reader knows from it alone which matter it is, what is needed from them and by when. If nothing is needed, let the subject show that too.
+- **T07.079** Say what will happen, not what you'll do to them (core): Where the consequence comes by itself, describe it and name what is at stake. Leave out the fight and the punishment.
+- **T05.039** One true "because"; the bigger the ask, the stronger (core): Attach one short, real reason to every request, in the same sentence, even when it seems obvious to you. The more the ask costs the reader, the stronger the reason has to be.
+- **T06.002** State what follows the deadline as a plain fact (core): Put the consequence of a late answer beside the date, once, in the tone of a timetable. First say what becomes possible if they act in time; later, what won't be possible.
+- **T07.077** Name only a step you can and will take (core): Announce a next step only if it is allowed, you are ready for it and you will take it on the day.
+- **T06.031** One line per task: who, what, by when, check (core): Close every agreement with one line per task: one named person, the result, the date, and when you will look at it together. If reminders haven't worked, send this line instead of another ...
+- **T06.003** Count back from the date they want: Show your deadline as a step towards the reader's own date: to have X on your day, we need Y by this day. It also works when they press you: their deadline becomes the reason for what you ...
+- **T13.079** Write dates with the weekday and the month in words: Write 'Monday, 16 October', not '16/10/2023'. For close days 'by tomorrow' or 'by Wednesday' is enough. Across borders add the time zone.
+- **T06.013** In a real emergency call, then write it down: If minutes or hours count, don't trust the matter to email. Call, go there, or find another person who can act. The mail only documents it.
+- **T05.072** Pressed by a date, name your own: Don't accept their deadline automatically or decide on the spot. Give a real reason for the pause and the time when they will have your answer.
+- **T05.177** What, where and when in one block on top: When the reader must do something at a place and time, put the action, place, date and the cost of missing it at the very top, together in one block. Reference details go below.
+- **T06.023** Tie actions to a trigger: when X, then Y: Agree on actions together with the moment that sets them off. If someone only 'plans to' or 'will try to', ask after what exactly they will do it.
+- **T06.041** Promise the next step, not 'never again': Leave out 'never', 'definitely', 'always at your service'. Promise what is in your power, limited and exact: what you will do and by when.
+- **T06.042** Trust is damaged? Make your promise easy to check: Don't write 'we promise'. Give a limited period with its end date, say what happens if you miss it, and hand the reader the means to check you.
+- **T09.039** Impossible date: one part now, the rest later: When only the timing is the problem, say what can't be ready by that day, what you can give now, and when the full thing comes. No irony and no verdict on how they plan.
+- **T06.005** Ask whether the time is enough: Put the deadline as a question: is Friday enough time for this? With something new to them, ask how long they need and allow more than feels right.
+- **T06.022** Doubt their promise? Ask for the certain day, add 'if not': If you doubt a promise, ask by which day they are certain, take them at their word, and write down what happens if it still slips.
+- **T06.033** Put what they must do where they can't miss it: In a summary, plan or long mail, the action or approval you need from this reader stands out, with its date, at the top or under its own label. Being formally right because 'it was in the ...
+- **T06.053** Nudge before the day: only with care or agreement: A reminder to one person before the deadline easily sounds like 'I don't trust you'. Announce it when you set the date, or give your honest reason for asking now.
+
+## Cases
+
+- E0837 The hot water notice that forgot the residents (A): Build a notice from the reader's day: what is off, on which weekdays, from what hour to what hour, what to do before or meanwhile. Put the legal basis last. Where you ... - `data/cases/T03.md` lines 657-684
+- E0430 Five pages and one "because" at the copier (A): Say how small the favour is and give one true reason in the same sentence as the ask. - `data/cases/T05.md` lines 326-349
+- E0638 A whole company discusses wall paint (A): End an open discussion by turning it into a choice: a few options, one place to answer, an hour when it closes, and what happens right after. Say who carries out the ... - `data/cases/T05.md` lines 1498-1522
+- E1548 The Monday deadline that everybody knew was Wednesday (A): Give the true date and the event that follows right after it. If you need a reserve, name it openly as the time you need for checking. - `data/cases/T06.md` lines 5-28
+- E0077 Darla's second mail about the July invoice (A): In the second reminder keep the tone and add three facts: the amount, the last day, and the one thing you yourself will stop after it. Give each possible situation its ... - `data/cases/T06.md` lines 53-76
+- E0581 Igor, what shall I tell the client? (A): Describe the person who is waiting, take it on yourself to speak with them, and ask the late one which day you may name. The date becomes theirs, and they give it to an ... - `data/cases/T06.md` lines 101-125
+- E0986 One 'okay?' and more people give blood (A): End an arrangement with a short question and wait for the yes before you thank them. Treat the matter as open until the answer is there. - `data/cases/T06.md` lines 222-245
+- E0140 They had stood up to leave already (A): When the other side agrees and everybody wants to go, stay for five more minutes. Take each point agreed and ask who does what by when, and on which day you will look at ... - `data/cases/T06.md` lines 270-293
+- E1063 Great idea, said the manager, and no spoons came (A): When someone says 'great idea', ask at once who does it, by which day, and when you will look at it together. If a reminder has already failed, send that line and not ... - `data/cases/T06.md` lines 294-318
+- E0024 Let me know when you're back in business (A): Answer the news before the work: thank them for telling you and say you are sorry. Then take the work off them, with a stand-in or with the day left to them, and keep ... - `data/cases/T10.md` lines 875-898
+- E1230 Fyodor gets a task from an unknown department (A): For a newcomer write two sentences on what is going on and why him, then a labelled request with a sample, then the day, its reason and what moves if it is missed. - `data/cases/T05.md` lines 228-253
+- E0426 Run into the street and you go to the yard (A): Announce one step that removes the damage and nothing else, with a clear trigger and your worry as the reason. When the trigger comes, do it the first time, without a ... - `data/cases/T07.md` lines 638-661
+
 ## Where in the books
 
 - *Business Writing with Heart*, 14 - Remind People Without Nagging or Whining: `data/books/business-writing-with-heart.md` lines 3687-3914
@@ -41,7 +83,7 @@
 - *yt-blackswan*, The BEST Types of Questions to WIN Every Negotiation: `data/books/yt-blackswan.md` lines 791-943
   - Combine the cost to them and your demand in one question: 'How much would it upset your week if we met on Thursday at 2?'. (P3869, line 805)
 
-## Examples
+## Short examples
 
 - E1001 (story; Pre-Suasion) British clinics wanted fewer missed appointments. They tried reminder calls the day before, and then having patients write the next appointment on the card themselves. Lesson: Let the other side write down the date; their own action holds better than your reminder.
 - E1232 (story; Текст по полочкам) A manager asked for a data export by 10:00 on Monday without saying why that hour mattered. Lesson: A bare deadline is read through the other person's assumptions. Naming the 10:00 meeting that needs the data would have prevented both the delay and the argument.
@@ -57,39 +99,6 @@
 - E1567 (before-after; Максим Ильяхов (YouTube): Деловая переписка) The presentation is for a talk on 22 May but is asked for a week earlier. Lesson: Without a reason a sensible person would argue for 21 May; the rehearsal makes the early date obvious.
 - E1593 (before-after; Think Fast, Talk Smart (podcast)) Someone is frustrated about a deadline that was already discussed, and you need the deadline to hold. Lesson: The deadline stays in both versions. Only the reproach is replaced with a joint question of how.
 - E0025 (message; Business Writing with Heart) A manager writes to a team member whose father entered hospice care, while the project has a short deadline. Lesson: A model of the velvet glove: person first, the constraint as a plain fact, a ready plan put as a courteous question, warm close.
-
-## Principles
-
-- P1586 (Новые правила деловой переписки) When you are going to miss something, replace the apology with an alternative plan.
-- P3954 (Exactly What to Say (YouTube)) Word the thing you expect as already given and ask only about the detail.
-- P2425 (Pre-Suasion) Have the other person write down the agreed date or task themselves.
-- P2427 (Pre-Suasion) A commitment lasts when it is active, takes some effort and is freely chosen.
-- P0125 (Business Writing with Heart) State the consequence in a matter-of-fact tone, preferably as what becomes possible if they act in time.
-- P0305 (Crucial Accountability (3rd ed.)) Give the exact day and hour you need something, not 'next week' or 'soon'.
-- P0743 (Getting Past No) Let the other side name the deadline they are certain of, then hold them to that date.
-- P0765 (Getting Past No) Tie deadlines to real outside events instead of setting an arbitrary date.
-- P0902 (Getting to Yes) Tie a deadline to an outside event instead of your own wish.
-- P1030 (Деловая переписка (Telegram)) Write dates in words and add the weekday when you expect action by that date.
-- P1547 (Новые правила деловой переписки) Write dates so that no decoding is needed: day, month as a word, and weekday.
-- P2926 (Talking from 9 to 5) Give an exact time with a request; otherwise a delay is likely.
-- P3007 (Текст по полочкам) State the consequence of a late answer as a plain scheduling fact beside the deadline.
-- P3066 (Текст по полочкам) Always justify a deadline: say what happens just after it passes.
-- P3635 (Writing for Busy Readers) Say why the matter counts now, not only why it counts.
-- P4101 (Максим Ильяхов (YouTube): Деловая переписка) Explain a deadline by what happens right after it, and never pad it secretly.
-- P2372 (Pre-Suasion) Agree on actions as 'when X happens, then I do Y', not as intentions.
-- P2373 (Pre-Suasion) 'I plan to' and 'I intend to' are weak commitments; ask when and after what it will be done.
-- P2496 (The Sense of Style) Look for sentences that can be read in two ways, because the reader may take the wrong one and never notice.
-- P3650 (Writing for Busy Readers) Follow up, because people forget and procrastinate, but only as often as the matter needs.
-- P3693 (Yes! 50 Scientifically Proven Ways to Be Persuasive) Ask for an active confirmation instead of treating silence as agreement when you need people to turn up or deliver.
-- P0349 (Crucial Conversations) Tell people yourself when you will miss a deadline or cannot keep a yes.
-- P0440 (Difficult Conversations) When reminders do not work, stop repeating the rule and explain the concrete extra work that the delay causes you.
-- P0622 (Difficult Conversations) If you cannot answer soon, send a short note saying why and when you will.
-- P1080 (Деловая переписка (Telegram)) Setting a task is work in itself: describe the situation, the task, what the result should look like, and the deadline with its reason.
-- P1283 (Never Split the Difference) A consequence is taken seriously only when it is specific: what, who, when and how.
-- P1558 (Новые правила деловой переписки) Make the subject line say what the letter is about, what action is needed and by when.
-- P1573 (Новые правила деловой переписки) Pick the channel by urgency: email for things that can wait a day, chat or phone for things needed within hours.
-- P1656 (Новые правила деловой переписки) To get a decision from a superior, give the conflict, the dates and the decision needed with a deadline and its reason.
-- P1941 (Деловая переписка (Telegram), pictures) Write the subject line so that the reader understands from it alone the project, the action needed and the deadline.
 
 ## Lines
 

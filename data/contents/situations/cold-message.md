@@ -14,6 +14,48 @@
 - **12.8** If they have said what they need, answer that, in their order. For a vacancy, tender or public request: one point, one proof. Name a gap once, calmly, with how you'll ... - `chapters/12-first-contact.md` lines 39-42
 - **12.9** Give something first. A small sample made for this reader, a useful fact or an exchange of know-how gives them a reason to answer. Say that it creates no obligation, and ... - `chapters/12-first-contact.md` lines 43-46
 
+## Canon (118 entries touch this situation; the most important)
+
+- **T12.011** Open with one detail true only of this reader (core): Put into the first lines one concrete detail that could only be about this person, and tie your own point to it.
+- **T12.009** Open with what they get, yourself in one line (core): Say at once what you offer or need and what use it is to this reader. About yourself give one line and the few facts that match their task.
+- **T05.135** Put one checkable proof beside every claim (core): Behind every claim the reader must believe put a fact, a number, a name or a two-line example. If they gave you a list of requirements, answer it point by point, each with its evidence.
+- **T12.010** Say why you write to exactly this person (core): In the first lines say how you came to this reader and why the matter is theirs: who gave you the contact, where you met, or what of their work or experience fits your question.
+- **T12.008** Let a first message ask for one small reply (core): The goal of a first message to a stranger is one small reply, not the deal. Outline the matter in one paragraph, end on one simple step, and keep the meeting, the contract and the details ...
+- **T12.031** Write to strangers calmly, as an equal (core): To someone you don't know, use the calm, respectful tone of a first conversation: by name, to the point, in the expected order. No show, no officialese, no familiarity.
+- **T13.105** Keep their terms, translate yours (core): A term is fine if this reader uses it himself. Replace all others with the thing itself, or explain the term in the same sentence. With a mixed audience write for the least specialised ...
+- **T02.027** Say which matter this is before the story (core): In the first line name the subject in plain words: which contract, which flat, what was agreed and when. Only then go into the matter.
+- **T02.028** Say at once what it means for them (core): Right beside the news or the number, say what it changes for this reader or which date of theirs it touches. If you can't say it, drop the detail.
+- **T05.041** Open with what the reader gets out of it: Start the message, and its subject line, with the part that matters to the reader; your own goal, background and deadline come after it.
+- **T01.022** Don't tell readers what they think or feel: Never state what the reader thinks, feels, wants or how easy something is for them. Say what you know or offer, and ask or suppose the rest.
+- **T02.050** Name one true thing you share: Near the opening or the ask, put one short true line that names what you both belong to or have in common: the building, the team, the town, the school, the same problem.
+- **T12.016** Offer a guess, not a diagnosis: When you do not know the reader's situation, say what you saw, say what you don't know, and offer your idea as a guess or a question.
+- **T12.015** Leave the yes open: offer with an 'if': When the reader owes you nothing, write as if their consent is still open. Make the offer conditional or ask whether it interests them; don't presume and don't persuade.
+- **T05.086** Get a short yes before the long letter: Before you send a big, unusual or tedious request to somebody who owes you nothing, ask in one short message whether they can take it on and how they would like to get the details.
+- **T12.018** Do a small piece of the work first: Instead of describing benefits, prepare a small sample for this one reader - a sketch, a calculation, one page - and say openly that it creates no obligation.
+- **T12.023** Let someone else speak for your skills: Have a third person name your merits - a recommendation, a client's line, an introduction - and do the same for a colleague when you hand somebody over.
+- **T05.031** Before the ask, one fact that shows you're reliable: Put a true, checkable fact about what you have done or kept to in front of the request. Delete "you can trust me" and titles you give yourself.
+- **T08.011** Get acquainted before you send the terms: Before a real negotiation by mail, exchange a few personal lines first. Send the terms afterwards.
+- **T12.014** Write the cold message in six steps: Build an offer to a stranger like this: why I write to you, what might be useful to you, that I may be wrong, something already done for you, one simple step, how to reach me.
+- **T12.017** Make the guest the hero of the invitation: Build an invitation around the person invited: what you want to do for them and what they get, then the practical facts, then one open question.
+- **T12.022** State your success as a fact, without adjectives: Use your merits, but let the fact show them: a result, a number, a date. No adjectives about yourself, and where it fits, call it good fortune.
+- **T12.027** Introduce people both ways and name the next step: When you connect two people or bring somebody into a thread, introduce each to the other: who this is, how they relate to the matter, what to settle with them. Then say who makes the next ...
+- **T13.114** Different readers, separate messages: Write for one person or one group, the one who has to act. Send the others their own message.
+
+## Cases
+
+- E1032 Nobody said that it was about laundry (A): Say in the first line, in everyday words, what the message is about. Then test it: would somebody who has been on holiday for two weeks know after that line which matter ... - `data/cases/T02.md` lines 104-127
+- E0269 The introduction that wasn't a phone number (A): Ask for a word on your behalf, not for the contact. Say that you don't need the number, and agree on the day when you'll ask how it went. - `data/cases/T05.md` lines 103-127
+- E1236 'It's dull, but important': a hundred pages by Thursday (A): Before you send a big tedious thing, ask for a yes in two lines: what it is, how big, how dull, by when. Send the material only after the yes, and at once. - `data/cases/T05.md` lines 519-542
+- E0649 The nephew who tells his uncle how to refuse (A): Name the connection as a fact, once. Then release them from it in plain words, and name the smaller thing you'd be glad of if the answer is no. - `data/cases/T05.md` lines 591-614
+- E1445 Franklin borrows a rare book from his enemy (A): Ask a cool person for one small, limited thing that only they have, outside the quarrel. Give it back on the day and say what it was good for. - `data/cases/T05.md` lines 615-638
+- E1558 'Write to me, so I don't forget' (A): Before the first mail to a colleague who doesn't know you, ring or send two lines in chat: who you are, that you haven't met, what it is about. Stop when they say 'write ... - `data/cases/T12.md` lines 29-52
+- E0030 'Why me?' - two words to a polite stranger (A): Before you ask a stranger for time, answer 'why me?' in the first lines: what you want to do, and what in their work makes them the one to ask. Replace 'no agenda' with ... - `data/cases/T12.md` lines 53-74
+- E1643 The fan letter written in the enemy's language (A): When you write to someone about their work, don't describe it to them and don't give it a mark. Tell them what you did, saw or understood after it: one concrete thing ... - `data/cases/T12.md` lines 102-125
+- E0670 Gennady needs 'Hands' and won't discuss pay (A): To a specialist who isn't looking for work, write as the one who is asking: which work of theirs you saw, what you are making, why they fit. Ask only for interest in ... - `data/cases/T12.md` lines 126-149
+- E0646 Two pages about us, then a contract to sign (A): Begin with what you saw at their place, say what you don't know about them, give one advantage with a number, and offer a small step that depends on their interest. Keep ... - `data/cases/T12.md` lines 150-173
+- E1581 Speaker, participant or simply a guest? (A): Invite one person into one role, and say what of theirs made you think of them. Set date, place and audience apart from the text, and end by asking on what terms it ... - `data/cases/T12.md` lines 174-201
+- E0647 Igor's name, one strength, a free estimate (A): Use the common contact for one line, to explain why you write, and then stand on your own facts. Say what you can't know about them, and make exactly that the reason for ... - `data/cases/T12.md` lines 228-251
+
 ## Where in the books
 
 - *Пиши, сокращай 2025*, Холодное письмо: `data/books/pishi-sokrashchay-2025.md` lines 5089-5244
@@ -41,7 +83,7 @@
 - *Пиши, сокращай 2025*, Полезное действие, цель и задачи текста: `data/books/pishi-sokrashchay-2025.md` lines 2708-2945
   - Before writing, answer why the reader himself would want to read this, and build the message on that answer. (P2036, line 2740)
 
-## Examples
+## Short examples
 
 - E1406 (before-after; Writing for Busy Readers) A Harvard professor emails 7,002 US school board members he does not know, asking them to fill in a short online survey. A 127-word and a 49-word version were tested. Lesson: Sympathetic padding before the ask costs replies: it hides the request at the end and makes the task look bigger than it is.
 - E0602 (story; Новые правила деловой переписки) A festival organiser invites Sergey Borisov to the jury, calls him "Boris" and claims to have long followed his work. Lesson: A wrong name makes every compliment false. Check the name and rewrite the template before flattering anyone.
@@ -57,39 +99,6 @@
 - E0653 (before-after; Новые правила деловой переписки) A conference organiser invites a lawyer to speak: a template with the name merged in and PDFs attached versus a personal message. Lesson: 'I' instead of 'the committee', a specific topic chosen for this person, facts in the text instead of PDFs, and thanks that do not depend on the answer.
 - E0670 (before-after; Новые правила деловой переписки) The head of a property site writes to an illustrator who has not said she is looking for work. Lesson: The bad version presumes consent, praises itself and dodges pay; the good one shows interest in her work and asks only for a yes in principle.
 - E0673 (before-after; Новые правила деловой переписки) The organisers of a marketing conference in Saratov invite a well-known speaker. Lesson: A named sender, a specific reason for choosing this person, plain facts and one open question beat regalia and officialese.
-
-## Principles
-
-- P2362 (Pre-Suasion) Mentioning something real you have in common makes the other person more cooperative.
-- P2376 (Pre-Suasion) An influence attempt that shows makes people correct against it.
-- P2408 (Pre-Suasion) If someone is hard to reach or persuade, let the request come through a person they already have a tie with.
-- P3669 (Yes! 50 Scientifically Proven Ways to Be Persuasive) Pick the precedent or reference closest to the reader's own circumstances, not the most impressive one.
-- P3700 (Yes! 50 Scientifically Proven Ways to Be Persuasive) Let someone else state your credentials, or introduce a colleague with theirs, instead of praising yourself.
-- P4316 (Think Fast, Talk Smart (podcast)) Mention a group you both really belong to.
-- P0039 (Business Writing with Heart) Keep playful decoration out of a message by which a stranger will judge your professionalism.
-- P0058 (Business Writing with Heart) When you connect two people by email, give the reason, one line about each, and who makes the next move; ask both for permission first.
-- P0059 (Business Writing with Heart) When you write to a stranger, say why you are writing to this person and not to just anyone.
-- P0060 (Business Writing with Heart) Decide exactly what you want from the reader before you write to a stranger, then ask for that one thing.
-- P0061 (Business Writing with Heart) In a first message, name what the two of you have in common and what the reader gets in return.
-- P0967 (HBR Guide to Better Business Writing) When offering something, name numbers and concrete tasks instead of promises.
-- P1019 (Деловая переписка (Telegram)) Do not decide for the reader what he thinks, has or feels, for example 'you surely have many questions'.
-- P1078 (Деловая переписка (Telegram)) In a first message say at once what you offer and why it may matter; do not make the reader call to find out.
-- P1593 (Новые правила деловой переписки) In a first message, say who you are in a few words and at once link it to the reader's own work.
-- P1662 (Новые правила деловой переписки) Write to a stranger in the same calm, respectful tone you would use when speaking to a stranger; do not try to stand out with a flashy style.
-- P1664 (Новые правила деловой переписки) Do not assert things about a reader you do not know; state only what you observed, admit what you do not know, and suppose or ask.
-- P1665 (Новые правила деловой переписки) Do not pile facts about yourself on the reader before finding out whether the subject concerns them at all.
-- P1666 (Новые правила деловой переписки) Do not persuade or plead; give the reader the right to want it.
-- P1668 (Новые правила деловой переписки) A stranger owes you nothing, not even a reply, so do not write closings that presume or demand an answer.
-- P1669 (Новые правила деловой переписки) End a first message with one simple action that costs the reader little time.
-- P1670 (Новые правила деловой переписки) The goal of a first message is to start a conversation, not to close the deal.
-- P1671 (Новые правила деловой переписки) Offer a small piece of work up front and say explicitly that it creates no obligation.
-- P1672 (Новые правила деловой переписки) Position yourself by one specific strength and the situation in which people turn to you, not by 'we are the best'.
-- P1673 (Новые правила деловой переписки) Warm up a message to a stranger by naming a true link: a common acquaintance, a conference, a phone call, a shared place or school.
-- P1675 (Новые правила деловой переписки) Refer to something the reader has said or published, so that your message is an answer to their request, not an intrusion.
-- P1678 (Новые правила деловой переписки) Make the message look and read as written by one person to one person, not as a mass mailing.
-- P1680 (Новые правила деловой переписки) When someone has stated what they need, answer exactly that, in their form and in their order, before adding anything.
-- P1690 (Новые правила деловой переписки) Back every claim with a fact, number, link or short example.
-- P1720 (Новые правила деловой переписки) In a first cold message, only open the door: ask for agreement in principle and leave details and pay for later messages.
 
 ## Lines
 

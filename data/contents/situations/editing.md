@@ -14,6 +14,48 @@
 - **13.6** Turn nouns back into people doing things. Officialese in all three languages is the same fault: the verb became a noun and the person vanished. Search for "-tion", ... - `chapters/13-editing.md` lines 32-36
 - **13.7** One thought per sentence, the main statement first. Long openings and clauses inside clauses make the reader hold everything in memory. Split at "and", "which", ... - `chapters/13-editing.md` lines 37-41
 
+## Canon (379 entries touch this situation; the most important)
+
+- **T13.087** Choose the everyday word over the impressive one (core): Use the short, common word you'd say aloud to this reader. If a word is there to impress, replace it. Keep a special term only where it is more exact or the reader speaks that way.
+- **T13.063** One thought per sentence, then a full stop (core): One sentence carries one fact or one ask. When a second thought or a new circumstance starts, put a full stop. Split every sentence you have to read twice.
+- **T13.075** Turn nouns back into people doing things (core): Find the verb hidden in the noun and the person who does it: 'inspect', not 'carry out an inspection'; 'clients refuse more often', not 'a growth of refusals'. It holds in English, Russian ...
+- **T13.043** Give a long message short, matching labels (core): If a message has to stay longer than four or five paragraphs, split it into blocks with plain labels of one kind, such as Situation, Proposal, Budget, Deadline.
+- **T13.155** Reread it as the reader on a bad day (core): When the content is right, read the draft once more as the person who gets it, tired or worried, with one question: how will my intention be read? Reword what could sound cold or be taken ...
+- **T13.001** Write your one point as one plain sentence first (core): Before you draft, finish the sentence 'I want them to know or do...' in under a dozen words. If you can't, the message isn't ready. Once you have the line, build everything around it.
+- **T03.025** Name the thing itself, not 'the issue' (core): Write 'water on the kitchen floor', not 'the issue'; 'the key doesn't turn', not 'an access problem'; 'retired', not 'is no longer available'.
+- **T13.044** Highlight one thing, at the start of its line (core): Mark only the most important item, usually the ask or the date, and put it at the start of its own line or paragraph. Every further highlight weakens the others.
+- **T13.074** Say who does what, above all yourself (core): Make the doer the subject: 'we have decided', not 'it has been decided'. Own your decisions, checks and bad news with 'I' and 'we', also in official letters.
+- **T13.129** Write as 'I' and 'we' to 'you' (core): Let people appear in the text: 'I' or 'we' who do something, 'you' who reads. Not 'the undersigned', 'the customer' or 'the form can be found by the applicant'. Keep this voice from the ...
+- **T13.150** Make one pass that only deletes (core): After drafting, go through the text once with a single job: taking things out. Expect to lose between a third and a half.
+- **T01.001** Finish the line: after reading this, they will... (core): Fix the result before you write: what the reader should understand, and what they should do or answer. Build the message around that one thing.
+- **T13.027** Cut true details that don't change their decision (core): Keep only what helps the reader understand, decide or act. Cut facts that are true and hard-won if the decision would be the same without them, and everything that is only your story.
+- **T13.105** Keep their terms, translate yours (core): A term is fine if this reader uses it himself. Replace all others with the thing itself, or explain the term in the same sentence. With a mixed audience write for the least specialised ...
+- **T13.156** Read it aloud, flat, before it goes (core): Read the message aloud once, exactly as written, without adding warmth in your voice. Rewrite every place where you stumble, run out of breath or hear blame you didn't intend.
+- **T01.002** Write for the result, not to win (core): Under pressure the motive goes bad before the wording does: you stop wanting the result and start wanting to win, save face or punish. Name what you want to have afterwards, for yourself, ...
+- **T13.040** Begin each paragraph with its point (core): Put the topic or the fact into the first words of every paragraph, in words that make sense without the paragraph before. Read alone, the openings should tell the whole story.
+- **T13.051** Bullets for short equal items, sentences for a story (core): Put three or more facts, questions or tasks of the same kind into short bullets. What happened, and why, belongs in ordinary sentences.
+- **T13.065** Show the link: but, so, because, instead (core): Make sure the reader sees why each sentence follows the one before. If an outsider could ask 'why are you telling me this?', write the short link word, at the start and with one meaning ...
+- **T13.089** Rebuild officialese into who does what, when (core): Don't swap one office phrase for another. Go back to the plain thought and write it with a verb: who does what, by when, and why it helps the reader.
+- **T01.012** Write what it means, not how angry you are (core): Treat your emotion as information for you, not as the author of the message. Leave the anger out even when it is justified, and write what the situation means for the reader or for both of ...
+- **T01.072** Write as if the person will read it (core): Write every message as if it will be forwarded to the person it talks about, to the client or to the group you would rather not have as readers. The text must stand up in front of them.
+- **T05.060** Delete "just", "small", "a bit": don't shrink it (core): Take out the words that make your ask, your step or your work look smaller than it is: just, a little, quick, sort of, maybe, I was wondering, threw together.
+- **T13.008** Put model phrases into your own words (core): Take the idea of a model sentence, not its wording. Use one such phrase at the place where it matters, and write the rest as you would to this person on an ordinary day.
+
+## Cases
+
+- E0485 The perfect payment script, lost on the phone (A): Keep a payment dispute to one question: which point of the agreement wasn't met? If they phone while you're angry, thank them and name a time later that day. Before ... - `data/cases/T01.md` lines 5-28
+- E0229 Lost Saturdays and the remark about housework (A): If you notice that you are raising a side issue, ask what you would want if you had a full right to it, and say that. If your annoyance has already shown, explain it in ... - `data/cases/T01.md` lines 135-160
+- E0828 The teacher who was looking forward to the end (A): For a goodbye or a thank-you, take one scene only the two of you know, one honest admission and one good thing you have said about them to others. Leave out every ... - `data/cases/T01.md` lines 161-187
+- E0628 The printers read what Vladimir called them (A): Write about the work, never about the people, also to your closest colleague. Give the faults, what they prevent and an open question. Before you add someone to a ... - `data/cases/T01.md` lines 265-291
+- E0602 Dear Boris, I have long admired your work (A): Copy the name from the person's own signature or site, and read the template once aloud as if you were the one who gets it. Write that you know their work only if you ... - `data/cases/T02.md` lines 5-29
+- E0436 Twenty minutes, with and without "uh" (A): Go through your facts one by one. What you know stands bare: number, day, name. What you only estimate gets one 'about', and nothing else in the message does. - `data/cases/T03.md` lines 345-368
+- E1155 The editor who couldn't say "cut it" (A): Allow yourself one softener: a true word about what works. The very next sentence names the change, the place and the reason. - `data/cases/T03.md` lines 369-392
+- E0201 Delia says "I feel" and means "you are" (A): Test each 'I feel that...' by asking who the sentence is about. If it's about them, look for the word that is true of you, hurt, unsure, disappointed, and say what you'd ... - `data/cases/T03.md` lines 537-560
+- E1406 7,002 school board members and a kind long email (A): To a stranger: who you are in one line, what you need, how long it takes, the link. Take out every kind sentence that would fit all the other recipients too. - `data/cases/T05.md` lines 278-301
+- E0170 Two morons want to hold Jade back (A): Write the furious version for yourself, then look for the one sentence in it that isn't about people. Say openly that you were against it, name that worry as yours, and ... - `data/cases/T07.md` lines 132-155
+- E0546 Six chores and then a No (A): Delete the proof that you deserve it. One short clause for the situation, one sentence for the need, and then the ask said to its end: what, who, from when. - `data/cases/T07.md` lines 228-251
+- E0069 The professor whose excuses the student kept solving (A): Before you send a refusal, read your reason as an eager person would: can it be solved? If so, and you would still say no, it is the wrong reason. Write the no itself ... - `data/cases/T09.md` lines 29-52
+
 ## Where in the books
 
 - *The Sense of Style*, Chapter 6 - Telling Right from Wrong: `data/books/sense-of-style.md` lines 1696-2756
@@ -41,7 +83,7 @@
 - *yt-gracelee*, How to Be More Articulate in Writing - 5 Smart Tips: `data/books/yt-gracelee.md` lines 161-201
   - Write the first draft without editing it, then edit in a separate pass. (P3976, line 177)
 
-## Examples
+## Short examples
 
 - E1467 (story; Author talks: Berger, Rogers, Ury) A political organisation sends a fundraising email to over 700,000 people. For a test every other paragraph is simply deleted. Lesson: Length itself costs replies, even when the cut is clumsy. A careful cut is safer than the writer fears.
 - E0111 (story; Complaint-letter guides) A traveller was downgraded and promised a refund of miles. For six months he wrote to the airline with a long list covering other flights, delays and partner airlines. Lesson: A valid claim fails when the reader cannot find it; one problem and one ask get it paid.
@@ -57,39 +99,6 @@
 - E0692 (before-after; On Writing Well (30th anniversary ed.)) A clear but ragged first draft about a man who thinks neighbours no longer help each other, with an editor's rewrite. Lesson: The rewrite puts the contrast word first, turns a flat statement into a question, removes repeats, flags the real point and ends the key sentence on the strongest word.
 - E0693 (before-after; On Writing Well (30th anniversary ed.)) Two correct sentences that mislead when read one after the other. Lesson: The reader attaches 'small and malevolent' to Othello, the last name he heard. Name the person before describing him.
 - E0701 (before-after; On Writing Well (30th anniversary ed.)) A principal tells parents how the school will check its results. In a workshop the principals rewrite the sentence. Lesson: A person, an active verb and a time replace four abstract nouns; the sentence becomes a commitment the reader can check.
-
-## Principles
-
-- P0965 (HBR Guide to Better Business Writing) Keep the average sentence at 20 words or fewer, mixing very short and longer ones.
-- P2488 (The Sense of Style) Do not cut so far that the reader stumbles: keep small words such as 'that', 'which', 'who' and 'the'.
-- P2490 (The Sense of Style) Do not begin with a long 'because / since / given that' clause before naming the subject.
-- P2492 (The Sense of Style) Never put a clause inside a clause inside a clause; take the inner ones out.
-- P2495 (The Sense of Style) Read the message aloud, or at least mumble it, before sending.
-- P2496 (The Sense of Style) Look for sentences that can be read in two ways, because the reader may take the wrong one and never notice.
-- P2516 (The Sense of Style) Call the same thing by the same name throughout; do not swap in synonyms for variety.
-- P3604 (Writing for Busy Readers) When editing, deliberately look for things to remove, because the natural habit is to add.
-- P3610 (Writing for Busy Readers) Cut also the details that are true and relevant but not necessary for the reader's next step.
-- P3614 (Writing for Busy Readers) Split sentences that carry two ideas into two sentences, even when the word count stays the same.
-- P3737 (Yes! 50 Scientifically Proven Ways to Be Persuasive) Before sending, pause and ask how the email could be read differently from what you meant.
-- P4196 (Think Fast, Talk Smart (podcast)) Cut hedges: be certain about a smaller claim rather than unsure about a large one.
-- P4212 (Think Fast, Talk Smart (podcast)) Cut not only needless words but also useful details and ideas that are not necessary for the core point.
-- P0011 (Business Writing with Heart) Read the draft aloud exactly as written, without adding warmth in your voice.
-- P0323 (Crucial Conversations) Before drafting, reduce the matter to one blunt sentence for yourself.
-- P0329 (Crucial Conversations) Under pressure the motive goes bad before the wording does: you stop wanting the result and start wanting to win, save face or punish.
-- P0341 (Crucial Conversations) Hunt for hot words: terms that look descriptive but carry a judgment.
-- P0386 (Crucial Conversations) The softer wording must be honest: use tentative language because your view may be incomplete, not as a tactic.
-- P0611 (Difficult Conversations) Polite wording cannot fix a blaming message: change the thinking before the phrasing.
-- P0689 (Getting Past No) Choose getting what you want over getting even.
-- P0804 (Getting to Yes) Expect that the reader will understand something different from what you wrote.
-- P0961 (HBR Guide to Better Business Writing) Revise first with whole-message questions: is it true, complete, diplomatic and fair, and does it open without a slow wind-up?
-- P1011 (HBR Guide to Better Business Writing) Before sending, check that everyone needed is addressed and every attachment mentioned is there.
-- P1068 (Деловая переписка (Telegram)) Reread in the morning anything you wrote after ten in the evening before sending it.
-- P1539 (Новые правила деловой переписки) Readers react to the attitude behind the words, so swapping polite words in or out does not fix a message written with contempt or blame-shifting.
-- P1753 (On Writing Well (30th anniversary ed.)) Expect to cut a first draft by about half without losing information or voice.
-- P1846 (On Writing Well (30th anniversary ed.)) If the real point turns up only in the third paragraph of your draft, that is where the message begins.
-- P1855 (On Writing Well (30th anniversary ed.)) Call the same person or thing by the same name throughout; do not vary names to avoid repetition.
-- P1892 (On Writing Well (30th anniversary ed.)) When you edit someone else's text, your additions should sound like them, and you should touch only what needs it.
-- P1995 (Пиши, сокращай 2025) Say who does what with a verb, instead of a noun with 'carry out', 'ensure' or 'implement'.
 
 ## Lines
 

@@ -53,3 +53,35 @@ To Pan Tomasz at a heating company. He serviced our boiler on 20 November, and s
 and 2 December. He answered "przyjrzymy się temu" and then "jesteśmy w kontakcie z producentem". No date, no visit. It is winter, we have a
 small child, at night it's 16 degrees at home. The service has a 12-month guarantee according to their own invoice. I want a visit by
 Tuesday, 15 December. I haven't decided what I'll do otherwise.
+
+## K. The group that decides nothing (Polish)
+To the other seven owners in a small building, by e-mail. The roof leaks above the staircase. Two offers are on the table since October: 18,400 zł (start
+in January, 5-year guarantee) and 15,900 zł (start in April, 2 years). Three owners wrote "I'll adapt", one wants "to think about it", three are silent. I'm
+for the first offer. The first firm holds its price and date until 18 December. By the house rules 5 of 8 votes are needed, in writing. Last
+week a light fitting in the staircase got wet.
+
+## L. Credit taken by a colleague (English)
+To Ryan, a colleague at the same level. At Friday's meeting with our director he presented the cost analysis as "what I put together". I made it in
+November; he added two slides. The director asked him to present it to the board on 18 December. I want my name on it and to present my part
+myself. We share a project until summer, and I don't know whether it was on purpose.
+
+## M. A friend who owes money (Russian)
+To Сергей, a friend for fifteen years. In June I lent him 2,000 EUR, "till September". In October he said "в ноябре точно", and since then
+he jokes in chat as usual and never mentions it. I need the money by 10 January for my daughter's course. I'm ready to take it in two parts. We write each other
+on «ты», in Telegram.
+
+## N. Feedback nobody asked for, upwards (English)
+To Claire, head of our department. She has introduced a daily 45-minute status call for 14 people. Since then (three weeks) two releases slipped by some
+days, and in the team many do other work during the call. She is proud of the idea and reacts badly to criticism in front of others. I'd like to try two calls a week
+plus a short written update for a month. She didn't ask for my opinion.
+
+## O. The school and the missed therapy hours (Polish)
+To Pani Dyrektor Malinowska at my son's primary school. By the official decision (orzeczenie) he is entitled to 2 hours of speech therapy a week.
+Since September he has had 9 of 28 hours: the therapist was ill, and there was no replacement. The class teacher says "we're doing
+what we can". I want a plan for the missing 19 hours and a replacement from January. I like this school, and he'll be there for four more years. I don't know
+what the law says exactly about making up the hours.
+
+## P. Leaving a supplier after eight years (Russian)
+To Виктор Павлович, owner of a small firm that has cleaned our office for eight years. Last year the quality fell: five complaints since May, each
+time he apologised and it was better for two weeks. We have signed with another firm from 1 February. The contract with him: one month's notice. He is 67, proud of his work,
+always fair. He doesn't expect it. The decision is final, and I'd like him to keep a good memory of us. I can give him a reference for the years before.

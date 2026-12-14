@@ -14,6 +14,48 @@
 - **05.6** Each reminder goes one step up in precision, never in temperature. Repeating a hint at the same level fails; repeating it louder fails too. (Tannen, Meyer, Chesterfield) ... - `chapters/05-deadlines-followups.md` lines 31-40
 - **06.5** Choose: the event or the pattern. Once is an incident, three times is a pattern. If "sorry, it won't happen again" wouldn't satisfy you, write about the pattern: list ... - `chapters/06-complaints-escalation.md` lines 28-32
 
+## Canon (127 entries touch this situation; the most important)
+
+- **T07.027** The harder the letter, the fuller the courtesy (core): When you oppose, refuse, warn or announce something serious, raise your courtesy above its usual level, from the greeting to the sign-off, even if they don't deserve it. Courtesy concedes ...
+- **T07.071** After silence, name your own next step and day (core): When reminders or a stated limit have not worked, stop saying what they must do. Say what you will do, from which day, and exactly which step it is.
+- **T07.078** Name the consequence once, with the way out (core): State the consequence once, concretely and at its real size. In the same message say what would make it unnecessary.
+- **T07.079** Say what will happen, not what you'll do to them (core): Where the consequence comes by itself, describe it and name what is at stake. Leave out the fight and the punishment.
+- **T06.002** State what follows the deadline as a plain fact (core): Put the consequence of a late answer beside the date, once, in the tone of a timetable. First say what becomes possible if they act in time; later, what won't be possible.
+- **T07.070** Climb one rung, announce only the next (core): Use the least pressure that brings them back to the matter. Put your possible steps in order from the smallest to the last one, and name only the next small one in the message.
+- **T07.077** Name only a step you can and will take (core): Announce a next step only if it is allowed, you are ready for it and you will take it on the day.
+- **T08.088** Mention your alternative with the door open (core): If you have a real alternative, name it once as a fact. Put beside it that you would rather stay, what you need, and that your earlier offer still stands.
+- **T07.039** From the third time, write about the pattern (core): First time, write about the event: facts and a question, no theory about motives. When it repeats, make the repetition itself the topic, with dates, and say what it means for how you work ...
+- **T05.195** Bring the boss a decision to make, not a problem (core): When you need a decision from above, put it all into one mail: the conflict in one line, the facts and dates, two or three worked-out options with their drawbacks, and by when you need the ...
+- **T03.053** Put a doable step beside every worry (core): Never state a risk without a clear, specific step that reduces it, in the next sentence.
+- **T07.081** Choose a step that protects, not punishes: Plan and word a firm step as protection of your own interest, and tie it to the same subject as the problem. Leave out unrelated penalties.
+- **T04.059** Explain and ask before you use pressure: Don't open with threats, rank or 'do this or else'. First say why the matter is important and ask what stands in the way.
+- **T05.071** Take hidden threats out of a first request: Check the ask for hints of punishment ('or else', 'I would hate to have to') and for dares ('go ahead', 'try it'). Take them out of a first request; keep consequences for the point where ...
+- **T07.082** Show what no agreement costs, let them conclude: If they still refuse, show them calmly what happens without an agreement, as an adviser who thinks they have miscalculated. Let them draw the conclusion.
+- **T07.049** Bad behaviour: privately first, then the responsible body: Raise unacceptable behaviour privately, respectfully and firmly first. If polite requests don't work, write to a neutral third party who can help.
+- **T07.050** Say why each person is in copy: Copy only people who need to know or act. If someone new joins, say in the text who they are and what they will do.
+- **T07.051** No secret copies; send a separate summary: Don't blind-copy people on a hard message. If someone else needs to know, tell them openly or in a separate note.
+- **T07.056** Never forward a bare thread: When you forward a thread, write on top what it is, the story so far in one paragraph, and what you want from the reader.
+- **T07.064** In a company, go up level by level: With a big company, start at the lowest level and go up one step at a time, in the same polite tone and with the earlier thread attached.
+- **T07.072** Keep lawyers out of the first letters: Don't mention lawyers, courts or legal steps in the first messages about a problem. Keep them for a later letter, when you will really go there.
+- **T07.073** Don't leave silently: say so while it can change: Tell them honestly and early what you may do if nothing changes, and that you would prefer to settle it before then.
+- **T07.074** Take the step, then confirm it in one line: On the announced day do what you announced, and write one line that it is done. Don't reopen the argument.
+- **T07.080** Set goodwill beside the firm line: State the firm line plainly. Next to it say what you want to preserve, or show that you know their situation and offer one concrete form of help.
+
+## Cases
+
+- E1014 The generator sticker that finally said 'kill' (A): Write a warning as a chain: if you do this, that happens, this fast. Then forbid the half-measure that a sensible reader would try, and say what to do instead. - `data/cases/T05.md` lines 1446-1469
+- E1580 Two holiday plans and a director without time (A): Take the conflict out of the attachment and write it in one line. Give two worked-out ways with the price of each, so that the answer can be 'the first one'. - `data/cases/T05.md` lines 1548-1574
+- E0077 Darla's second mail about the July invoice (A): In the second reminder keep the tone and add three facts: the amount, the last day, and the one thing you yourself will stop after it. Give each possible situation its ... - `data/cases/T06.md` lines 53-76
+- E0907 Churchill declares war as an obedient servant (A): Put the hard decision into one sentence that can't be misread, and leave greeting, thanks and closing in the full form you'd use with this person on a good day. - `data/cases/T07.md` lines 325-349
+- E0129 Sakura, the traffic and the friendship (A): When an excuse explains one case, don't argue with it. Go back to the count and say, as a thought they may correct, what the repetition makes you wonder. Then ask for ... - `data/cases/T07.md` lines 375-398
+- E0179 Your eyes move from my eyes downward (A): Describe deniable behaviour so exactly that a film would show the same thing, leave the intention open, name the effect on you, and end with what should stop. Alone with ... - `data/cases/T07.md` lines 495-518
+- E0901 Joan stops nagging and doesn't give in (A): When reminders have become a habit, announce their end and rule out that your silence means consent. Say on which day you'll decide about your own next step, and that ... - `data/cases/T07.md` lines 566-589
+- E0426 Run into the street and you go to the yard (A): Announce one step that removes the damage and nothing else, with a clear trigger and your worry as the reason. When the trigger comes, do it the first time, without a ... - `data/cases/T07.md` lines 638-661
+- E0243 The partner who threatens to sell his half (A): When the same scene repeats itself, leave the topic and ask about the procedure. One neutral sentence for each position, then: how do we want to decide when we disagree? - `data/cases/T08.md` lines 680-703
+- E0083 Jude writes down what he will do without Darlene (A): If they won't talk, write what you will do from which day, point by point, starting from what is in your own hands. Mark the one decision only they can make, and for ... - `data/cases/T08.md` lines 704-727
+- E0347 Turnbull tells the landlady what the examiner advised (A): First what happens as soon as they agree, then the alternative once, as a fact from whoever it comes from, then your wish to settle it together. Add something easy that ... - `data/cases/T08.md` lines 752-775
+- E0922 The last offer, said a second time (A): Say 'final' only when you mean it. When they ask for more, repeat the offer in nearly the same words, with no new reason and no extra, and name what they can do next to ... - `data/cases/T08.md` lines 776-799
+
 ## Where in the books
 
 - *Getting Past No*, USE POWER TO EDUCATE: `data/books/getting-past-no.md` lines 1384-1619
@@ -41,7 +83,7 @@
 - *Пиши, сокращай 2025*, Рабочие документы: отчеты, справки, записки и заключения: `data/books/pishi-sokrashchay-2025.md` lines 4697-4880
   - Duplicate the key points as a short list at the very top, then give the details. (P2083, line 4763)
 
-## Examples
+## Short examples
 
 - E0736 (before-after; Текст по полочкам; Пиши, сокращай 2025 (pictures)) An employee tells his manager in chat that a client refuses to sign the acceptance act. Lesson: Answer the obvious questions in advance and offer options; even wrong ones prompt a fast decision.
 - E0307 (story; Getting Past No) A small Texas city wants a big oil company to pay more local tax. The company has refused, but a referendum now lets the city annex the refinery land. Lesson: A model rung 3 message: recognition, the fact behind the concern, the legal option stated once, and a clear preference for a better way out.
@@ -57,39 +99,6 @@
 - E0015 (story; Business Writing with Heart) A friend regularly sends 'Joel' blind copies of internal information he should not see. Lesson: If others need to know, write them a separate open summary.
 - E0083 (message; Business Writing with Heart) Second step: the owner answered 'no time to meet, keep on keeping on'. Jude puts his plan on record. Lesson: When they will not talk, replace requests with statements of what you will do; they must now object or accept.
 - E0084 (message; Business Writing with Heart) Third step: nothing improved, the client calls from dawn till evening. Lesson: Urgency comes from facts and stronger verbs, not from anger; the ask is a specific intervention.
-
-## Principles
-
-- P0021 (Business Writing with Heart) Do not copy other people, least of all the person's boss, on a critical message to force action.
-- P0023 (Business Writing with Heart) Do not bcc people secretly; send them a separate summary instead.
-- P0223 (Complaint-letter guides) Start at the lowest level and climb one step at a time, keeping the same polite tone.
-- P0224 (Complaint-letter guides) When appealing to a higher person, do not retell the case: attach the earlier messages and politely ask for another review.
-- P0237 (Crucial Accountability (3rd ed.)) Choose the level of the message: content for a first event, pattern for repeats, relationship when trust, competence or respect is at stake.
-- P0299 (Crucial Accountability (3rd ed.)) Before a formal step, check the procedure and the people with authority, and treat similar cases alike.
-- P0319 (Crucial Conversations) Count before you escalate the level: once is an incident, twice may be coincidence, three times is a pattern.
-- P0759 (Getting Past No) The harder you press with threats, the harder it becomes for them to agree, because agreement now means defeat.
-- P0762 (Getting Past No) Warn, do not threaten: say what will happen if nothing changes, not what you will do to them.
-- P0763 (Getting Past No) The more serious the consequence, the more respectful the wording has to be.
-- P0767 (Getting Past No) Rest the firm step on something legitimate, such as a contract, rule, precedent or law.
-- P0769 (Getting Past No) Keep your best offer on the table, and keep saying so, while you raise the consequences.
-- P0895 (Getting to Yes) You may announce your own next step if it visibly protects your interests and is not meant to punish.
-- P0901 (Getting to Yes) If 'my boss won't allow it', get the contact's agreement to the principle in writing, then speak to the boss.
-- P0988 (HBR Guide to Better Business Writing) Copy only people who will at once see why they are on the thread.
-- P1283 (Never Split the Difference) A consequence is taken seriously only when it is specific: what, who, when and how.
-- P1396 (The Next Conversation) Announce a next step only if you will take it, then take it.
-- P1425 (The Next Conversation) Carry out the consequence and do not let the reaction pull you back into debate.
-- P1550 (Новые правила деловой переписки) Do not answer an accusation with regulations and bosses in copy; each such move makes the other side escalate too.
-- P1656 (Новые правила деловой переписки) To get a decision from a superior, give the conflict, the dates and the decision needed with a deadline and its reason.
-- P1657 (Новые правила деловой переписки) Urgent matters do not belong in email: call, go in person, or find another person who can act, and let email only document it.
-- P1910 (Текст по полочкам; Пиши, сокращай 2025 (pictures)) Bring a manager the facts and two or three ready options, not a bare 'we have a problem, what do we do?'.
-- P2147 (Polish email and plain-language guides) Do not copy in a superior without a reason just to lean on their authority or to harm someone.
-- P2186 (The Power of a Positive No) Plan the next step as protection of your interest, never as punishment of the other side.
-- P2190 (The Power of a Positive No) Build the next steps as a sequence from the smallest intermediate step to the final one.
-- P2286 (The Power of a Positive No) Choose a consequence that follows logically from the problem itself.
-- P2288 (The Power of a Positive No) Announce only a next step you will really take, and take it promptly when the time comes.
-- P2290 (The Power of a Positive No) The harder the step you take, the more respectful the wording must be.
-- P2599 (Setting the Table) Meet the first failure with a charitable assumption, start to wonder at the second, and draw a conclusion at the third.
-- P3046 (Текст по полочкам) Never forward a thread with only a plea for help; retell it in one paragraph and add options.
 
 ## Lines
 

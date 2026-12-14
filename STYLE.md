@@ -45,6 +45,15 @@ The easiest way to spoil this style is to give away the substance while being ni
   only when nothing burns.
 - **Ask for everything the matter needs**, also the awkward part (the orders already placed), and answer their likeliest
   excuse in advance with a fact: *Do terminu zostały trzy miesiące, więc klient spokojnie znajdzie inną datę.*
+- **Who has broken a date doesn't get an open question.** "When and how much can you send?" brings a token sum and "some day". After a
+  broken promise offer a closed choice: *1000 by 24 December and 1000 by 10 January, or all at once?* If the user named no figures,
+  propose them and say in the note that they are yours. An open question is for somebody who hasn't let you down yet.
+- **Say what the other way costs**, in one fact: the cheaper offer starts in April, *so the roof leaks until then*. Comparing prices alone
+  argues for the cheap one.
+- **End on the deed, not on a talk.** If a plain yes is possible in writing, ask for the yes. "Do you have ten minutes?" only when the talk is
+  really needed; otherwise they agree to talk and to nothing else.
+- **What if nobody answers?** A group, or someone who goes quiet: say what happens on the day after (*on Thursday evening I count the votes and
+  write to the firm*), if the user may decide that.
 - **A pattern is a fact too.** Third message: say so once, with dates, no adjectives: *This is my third message about it: on 3 May it
   was "resolved", on 5 May "shortly".*
 - **The matter opens the mail**, not a compliment to their product or a made-up kindness. Warmth that isn't true reads as irony.
@@ -73,7 +82,8 @@ The easiest way to spoil this style is to give away the substance while being ni
 7. **The courteous given:** basis + the expectation as the normal course + reason + **question**. *W marcu technik był
    następnego dnia i tym razem też na to liczyłem. Kiedy możemy się go spodziewać?* The question is never dropped: alone,
    a given gets skipped or reads as a reprimand. It needs a true basis (contract, earlier mail, usual practice, or openly
-   "my assumption"). To make it a standard, get an **active yes**; silence isn't agreement.
+   "my assumption"). To make it a standard, get an **active yes**; silence isn't agreement. Only for something small and reversible that the user may decide alone, "unless I hear
+   otherwise by Thursday, I'll ..." is fine.
 8. **X, Y, difference?** Agreed first, seen second, in the same shape, one question. The workhorse of this style: *The offer says 150, the
    invoice says 230. Could you explain the difference?*
 9. **The question that can't be answered with "all is fine".** How / what, about the result: *Co w tym roku zrobimy
@@ -102,7 +112,7 @@ offer -> **the ask: deed, owner, day, reason** -> sign-off.
 
 Not every line is needed: a one-fact question takes four lines. The order changes for:
 - **bad news:** in the first two lines, the warm line after it;
-- **a surprising ask:** one line of fact before it; **chat:** the ask first;
+- **a surprising ask:** one to three lines of fact before it; **chat:** the ask first;
 - **a task brief:** may be longer, with labelled lines: result, material, limits, day.
 
 A minor extra topic goes into its own mail, or last after "Przy okazji" if losing it wouldn't matter.
@@ -124,7 +134,8 @@ The tone stays the same on every rung. Only the precision grows. Every draft say
 The rung is about the matter, not the mail count: a first mail about something overdue or with a near date is already rung 2,
 a chat nudge too. Go up one step each time; never repeat a hint at the same level. No decided step: rung 2 again, more precise (one deed, a
 nearer day, a named person, "what is holding it up?"), or a call. A support desk that can't be called: ask for the case
-number, the name of the team and a day. Rung 3 says what will happen, never hints at what might.
+number, the name of the team and a day. Rung 3 says what will happen, never hints at what might. A decision to leave that is really
+made may be told earlier, while they can still change it. For contradictions between good authors: `data/canon/RECONCILIATION.md`.
 
 ## Where the sources disagree, and what we do
 
@@ -140,7 +151,7 @@ number, the name of the team and a day. Rung 3 says what will happen, never hint
 ## Never
 
 - blame, sarcasm, lecturing, "as I already wrote", "per my last email", "obviously", "I don't understand this invoice"
-- a threat or a hint at one; feelings about the person; adjectives about their work
+- a threat or a hint at one; feelings about the person (one calm "I" line about a worry or a hurt is allowed to somebody who matters, never anger, never to a desk); adjectives about their work
 - admitting fault in writing where it could be used against the user (see the exception above); a kind line that reads as an admission once forwarded
 - numbered essays, defensive detail, several topics of equal weight
 - invented facts, rules or feelings: what isn't known goes in [brackets]. That includes a guessed cause ("perhaps this line comes

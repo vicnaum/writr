@@ -37,8 +37,12 @@ corrections and your recipients in a private folder outside this repo.
 |---|---|---|
 | Style | one law, the "fist check", 15 moves, a three-rung escalation ladder, decisions where authors disagree | `STYLE.md` |
 | Chapters | 13 situations: rules with sources, lines in EN / RU / PL, avoid -> instead, worked messages | `chapters/` |
+| Canon | 1,497 entries in 13 topics, merged from 4,394 principles: rule, why, how, limits, situations, a model sentence in EN / RU / PL, where the authors differ | `data/canon/` |
+| Contradictions | 33 conflicts between good authors, what decides, test questions | `data/canon/RECONCILIATION.md` |
+| Cases | 480 scenes taken apart: who wanted what, what turned it, the same move in an everyday mail | `data/cases/` |
 | Archive | 4,394 principles, 4,923 lines, 1,653 examples | `data/archive/` |
-| Search | by situation, in any language: meaning (bge-m3 vectors) + words (BM25) over chapters, archive and books | `scripts/search.py` |
+| Search | by situation, in any language: meaning (bge-m3 vectors) + words (BM25) over chapters, canon, cases, archive and books | `scripts/search.py` |
+| Index | one page to read whole: main entries, strongest cases, contradictions; plus a complete list per topic | `data/contents/INDEX.md` |
 | Map | 33 situations and 49 texts: which rules, which book chapters, which lines | `data/contents/CONTENTS.md` |
 | Checker | length, missing dates, blame words, too many questions, dashes, Polish slips | `scripts/lint.py` |
 
@@ -139,7 +143,7 @@ original texts. Books are never committed. Two ways:
 
 3. Afterwards `uv run build/index.py` updates the index (the zip installer does it for you; the zip brings the finished index along).
 
-Search then shows a fifth group, `books`, and the line numbers in the map point into `data/books/`.
+Search then shows one more group, `books`, and the line numbers in the map point into `data/books/`.
 
 ## Licence
 

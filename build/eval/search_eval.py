@@ -63,22 +63,22 @@ for r in s.g["books"]:
     r["tags"] = [t for n, ts in inside[stem] if r["l0"] <= n <= r["l1"] for t in ts]
 qv = s.embed([q for _, q, _ in Q])
 WAYS = {"old": None, "words": (0, 1), "meaning": (1, 0), "both 1:0.3": (1, .3), "both 1:0.6": (1, .6), "both 1:1": (1, 1)}
-print(f"{'':12}" + "".join(f"{g:>12}" for g in ("lines", "examples", "principles", "books")) + "".join(f"{x:>8}" for x in ("EN", "RU", "PL", "all")))
+print(f"{'':12}" + "".join(f"{g:>12}" for g in ("canon", "lines", "examples", "principles", "books")) + "".join(f"{x:>8}" for x in ("EN", "RU", "PL", "all")))
 for name, w in WAYS.items():
     by_g, by_l = collections.defaultdict(list), collections.defaultdict(list)
     for j, (lang, q, want) in enumerate(Q):
         want = set(want.split())
-        for g in ("lines", "examples", "principles", "books"):
+        for g in ("canon", "lines", "examples", "principles", "books"):
             top = old_rank(s.g[g], q, 8) if w is None else s.rank(g, [q], qv[j:j + 1], k=8, w_vec=w[0], w_bm=w[1])
             hit = sum(bool(want & set(r["tags"])) for r in top) / 8
             by_g[g].append(hit)
             by_l[lang].append(hit)
             by_l["all"].append(hit)
     avg = lambda x: sum(x) / len(x)
-    print(f"{name:12}" + "".join(f"{avg(by_g[g]):12.0%}" for g in ("lines", "examples", "principles", "books")) + "".join(f"{avg(by_l[x]):8.0%}" for x in ("en", "ru", "pl", "all")))
+    print(f"{name:12}" + "".join(f"{avg(by_g[g]):12.0%}" for g in ("canon", "lines", "examples", "principles", "books")) + "".join(f"{avg(by_l[x]):8.0%}" for x in ("en", "ru", "pl", "all")))
 if "--show" in sys.argv:
     for j, (lang, q, want) in enumerate(Q):
         print(f"\n# {q}  [{want}]")
-        for g in ("lines", "books"):
+        for g in ("canon", "lines"):
             for r in s.rank(g, [q], qv[j:j + 1], k=4):
-                print(f"  {'+' if set(want.split()) & set(r['tags']) else '-'} {g[:4]} {(r.get('line') or r['book'] + ' > ' + r['chapter'] + ': ' + r['text'])[:150]!r}")
+                print(f"  {'+' if set(want.split()) & set(r['tags']) else '-'} {g[:4]} {(r.get('line') or r['title'] + ': ' + r['claim'])[:150]!r}")

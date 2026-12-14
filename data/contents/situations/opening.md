@@ -14,6 +14,48 @@
 - **13.2** Find the sentence the message exists for and move it up. A first draft is how the writer finds out what he thinks, so the point tends to land at the end. Write the point ... - `chapters/13-editing.md` lines 14-17
 - **11.1** Put the whole ask in the first message. A lone "hi" or "are you busy?" makes the reader commit before they know to what. Greeting, ask, reason, time and link go ... - `chapters/11-chat-and-meetings.md` lines 10-13
 
+## Canon (187 entries touch this situation; the most important)
+
+- **T02.026** Put the news or the ask first (core): Say the one thing the reader must know or do in the first sentence after the greeting. Background, reasons and figures come after it, in falling order of importance.
+- **T13.016** Open a long message with its conclusions and asks (core): When a report or mail can't be short, put two to four lines at the top: the conclusion, the key figures and everything you need from the reader. The grounds follow below, under labels.
+- **T02.035** Don't put yourself down before the ask (core): Cut openers that apologise for writing or belittle your own point: 'sorry to bother you', 'this may be a silly question', 'I could be wrong, but'. Begin with the point.
+- **T09.105** Open with the gap between two views, not with blame (core): In the first one or two lines describe the problem the way a neutral observer would: as a difference between two views. Then state your own view plainly in its own sentence.
+- **T13.039** Make topic, task and date findable at a glance (core): Assume that the reader will skim. At a glance he must see what this is about, what he has to do and by when, and when he can stop reading.
+- **T02.027** Say which matter this is before the story (core): In the first line name the subject in plain words: which contract, which flat, what was agreed and when. Only then go into the matter.
+- **T02.028** Say at once what it means for them (core): Right beside the news or the number, say what it changes for this reader or which date of theirs it touches. If you can't say it, drop the detail.
+- **T02.034** Cut 'I hope you are well' and other run-ups (core): Delete an opening that would fit any letter: the stock pleasantry, the truth everybody knows, the official formula. Open with the matter, or with a line that could only be written to this ...
+- **T02.046** One warm line first, then straight to the matter (core): Where warmth is expected, open with a single friendly sentence tied to this person and go to the matter in the next one. Don't skip it, and don't stay in it.
+- **T05.028** Give a newcomer the context before the ask (core): If the reader doesn't know the matter, say in one or two sentences what is going on and why they are involved, and then ask. If they are already in the loop, start with the ask.
+- **T02.039** When it's serious, issue first, warm line last (core): In a serious matter start directly with the issue and move your sincere warm line to the end.
+- **T03.002** Open with the gap, your worry, a question (core): Start a difficult message in three steps: what was expected and what you see, your careful reading of it, one sincere question. Then stop.
+- **T12.011** Open with one detail true only of this reader (core): Put into the first lines one concrete detail that could only be about this person, and tie your own point to it.
+- **T13.129** Write as 'I' and 'we' to 'you' (core): Let people appear in the text: 'I' or 'we' who do something, 'you' who reads. Not 'the undersigned', 'the customer' or 'the form can be found by the applicant'. Keep this voice from the ...
+- **T12.009** Open with what they get, yourself in one line (core): Say at once what you offer or need and what use it is to this reader. About yourself give one line and the few facts that match their task.
+- **T13.040** Begin each paragraph with its point (core): Put the topic or the fact into the first words of every paragraph, in words that make sense without the paragraph before. Read alone, the openings should tell the whole story.
+- **T13.015** Move the draft's real point to the top (core): A first draft usually reaches its point in the third paragraph or in the last line. Find that sentence, put it at the beginning and cut the route that led there.
+- **T11.025** Only a suggestion? Start from one good thing you really saw (core): When you suggest an improvement, first name one real, specific thing that already works. Then describe the version you would like by what it does for the shared goal, instead of listing ...
+- **T12.010** Say why you write to exactly this person (core): In the first lines say how you came to this reader and why the matter is theirs: who gave you the contact, where you met, or what of their work or experience fits your question.
+- **T01.057** Let one plain detail carry the warmth (core): Warmth comes from plain words and one concrete detail that fits only this reader, not from sweetness, lofty words or heavy praise.
+- **T06.056** Bring one new fact to the follow-up (core): Give the next message something that wasn't there before: a new fact, a real closing date, or something that makes acting easier. Put it in the first line, then the same ask.
+- **T12.031** Write to strangers calmly, as an equal (core): To someone you don't know, use the calm, respectful tone of a first conversation: by name, to the point, in the expected order. No show, no officialese, no familiarity.
+- **T12.038** No lone 'hi': greeting and request together (core): In chat put the greeting, the matter and the reason into one message. Don't send 'hi', 'how are you?' or 'are you there?' and wait.
+- **T05.026** Ask first, one reason after, extras last (core): Write the conclusion or the ask first and one reason after it. What you merely want to add, or what matters only to you or your boss, goes to the end or out.
+
+## Cases
+
+- E0828 The teacher who was looking forward to the end (A): For a goodbye or a thank-you, take one scene only the two of you know, one honest admission and one good thing you have said about them to others. Leave out every ... - `data/cases/T01.md` lines 161-187
+- E1032 Nobody said that it was about laundry (A): Say in the first line, in everyday words, what the message is about. Then test it: would somebody who has been on holiday for two weeks know after that line which matter ... - `data/cases/T02.md` lines 104-127
+- E0092 Frank, the pressure washer and the closed warehouse (A): In a matter of safety, put the fact and the absolute rule first, for everyone including yourself, and then the safe way to do the job. Put the sincere good word last, ... - `data/cases/T02.md` lines 178-204
+- E1411 Two kind sentences that cost some answers (A): Decide before writing which matters more this time, the answer or the relationship. For the answer, keep one line of thanks and go to the link. For the relationship, ... - `data/cases/T02.md` lines 307-332
+- E0273 'The house is a mess': a quarrel in nine lines (A): When you raise a shared problem, name your own part and your own next step in the same breath. If a counter-charge comes, look for the true fact in it, admit that one ... - `data/cases/T03.md` lines 561-584
+- E1230 Fyodor gets a task from an unknown department (A): For a newcomer write two sentences on what is going on and why him, then a labelled request with a sample, then the day, its reason and what moves if it is missed. - `data/cases/T05.md` lines 228-253
+- E0623 Vitya on holiday and the lost carpenter (A): Disturbing somebody at a bad moment? Say so first, give the reason and what you have already tried, then ask for the thing or for a hint that takes ten seconds. - `data/cases/T05.md` lines 471-494
+- E1236 'It's dull, but important': a hundred pages by Thursday (A): Before you send a big tedious thing, ask for a yes in two lines: what it is, how big, how dull, by when. Send the material only after the yes, and at once. - `data/cases/T05.md` lines 519-542
+- E0239 Jack starts again: what happened between us (A): Open an old conflict with what happened between you, say what you are worried about now, and ask for both stories. Expect a grumpy first answer and look for the concrete ... - `data/cases/T09.md` lines 756-779
+- E0030 'Why me?' - two words to a polite stranger (A): Before you ask a stranger for time, answer 'why me?' in the first lines: what you want to do, and what in their work makes them the one to ask. Replace 'no agenda' with ... - `data/cases/T12.md` lines 53-74
+- E1643 The fan letter written in the enemy's language (A): When you write to someone about their work, don't describe it to them and don't give it a mark. Tell them what you did, saw or understood after it: one concrete thing ... - `data/cases/T12.md` lines 102-125
+- E0661 Valery applies and Shura presses delete (A): In a first mail to a stranger use the name she uses, say in one line why you write to her, and show one piece of work. Talk about money when she has seen a reason to pay ... - `data/cases/T12.md` lines 349-372
+
 ## Where in the books
 
 - *Difficult Conversations*, 8 - Getting Started: - Begin from the Third Story: `data/books/difficult-conversations.md` lines 2247-2486
@@ -41,7 +83,7 @@
 - *Getting to Yes*, 2 Separate the People from the Problem: `data/books/getting-to-yes.md` lines 523-727
   - If they want something you are happy to give, say so clearly and early instead of calling it unimportant. (P0792, line 626)
 
-## Examples
+## Short examples
 
 - E1234 (before-after; Текст по полочкам) The head of training at a large bank writes to the author on WhatsApp from a number he has not saved, while he is negotiating some ten projects. Lesson: In chat, name yourself, the matter and the period in the first message.
 - E0159 (before-after; Crucial Conversations) Oba wants to talk with his overworked partner Mari about how they have grown apart. Lesson: Polite words and true facts still read as a charge if the intent is missing. State the good intent and invite their complaints too.
@@ -57,39 +99,6 @@
 - E0706 (before-after; On Writing Well (30th anniversary ed.)) A computer supplier writes a 'Dear Customer' letter about a change in how orders are placed. Lesson: Say what changes for the reader (a new number), not what changes in your internal process. An organization that is not clear and personal loses customers.
 - E0835 (before-after; Пиши, сокращай 2025) A press release announces new children's centres (the same order works for any announcement by email). Lesson: News first, then who, then where. Titles and background that do not serve the reader are left out.
 - E0865 (before-after; Пиши, сокращай 2025) A report section explains who carried out a project after the contractor failed. Lesson: Outcome, reason, then history. If the first sentence gives the essence, the order of the rest hardly matters.
-
-## Principles
-
-- P0912 (Getting to Yes) Start an email with a small personal connection before the substance.
-- P2370 (Pre-Suasion) The opener must be closely related to the ask; a loosely related nicety does little.
-- P2508 (The Sense of Style) Tell the reader the topic at the very start; explaining it afterwards does not repair the confusion.
-- P2759 (Smart Brevity) Cut throat-clearing openers such as 'sorry to bother you' or 'I know you are busy'.
-- P2957 (Talking from 9 to 5) Drop the self-protective disclaimer in front of an idea; just state the idea.
-- P1093 (Деловая переписка (Telegram)) Do not play down your own message as 'just a draft' or 'not serious'.
-- P1379 (The Next Conversation) Remove openers that apologise for writing or put down your own idea.
-- P1857 (On Writing Well (30th anniversary ed.)) Orient the reader at the start before you take them into the subject.
-- P3004 (Текст по полочкам) Start with the ask only if the reader already knows the matter; otherwise give the context first.
-- P3020 (Текст по полочкам) If your message lands in an awkward context, say so first: notice it, then name it.
-- P3608 (Writing for Busy Readers) Do not cut to the shortest possible text: keep a warm line when the relationship matters more than the speed of the answer, and know what it costs.
-- P3615 (Writing for Busy Readers) Put the key information where this reader expects to find it, which for most practical messages is the beginning.
-- P3616 (Writing for Busy Readers) When warmth is expected, open with one polite sentence and then go straight to the ask.
-- P4104 (Максим Ильяхов (YouTube): Деловая переписка) If the moment or the history is awkward, name it in the first line instead of pretending all is normal.
-- P4225 (Think Fast, Talk Smart (podcast)) When a message is awkward to write, admit it in a short opening line.
-- P0006 (Business Writing with Heart) Greet by name in a first email; drop the greeting once the exchange becomes quick back-and-forth.
-- P1152 (Magic Words) Attach a reason to a request with the word "because"; a request with a reason gets far more yeses than the bare request.
-- P2340 (Pre-Suasion) Say what has changed: a change takes the reader's attention before anything else.
-- P2362 (Pre-Suasion) Mentioning something real you have in common makes the other person more cooperative.
-- P2922 (Talking from 9 to 5) Use the same form of address they use for you; what shows power is the asymmetry, not the formality.
-- P3700 (Yes! 50 Scientifically Proven Ways to Be Persuasive) Let someone else state your credentials, or introduce a colleague with theirs, instead of praising yourself.
-- P3709 (Yes! 50 Scientifically Proven Ways to Be Persuasive) Give the other side's request, complaint or order back in their own words before you answer it.
-- P0059 (Business Writing with Heart) When you write to a stranger, say why you are writing to this person and not to just anyone.
-- P0207 (Complaint-letter guides) Start with the problem and end with the resolution you want.
-- P0359 (Crucial Conversations) Do not frame the topic as the other person's act; frame it as the thing you want to improve together.
-- P1040 (Деловая переписка (Telegram)) Skip 'how are you?' as an opener for a request; state the request, or ask something specific you really want to know.
-- P1078 (Деловая переписка (Telegram)) In a first message say at once what you offer and why it may matter; do not make the reader call to find out.
-- P1445 (The Next Conversation) Skip small talk before bad news and say at once what kind of message this is.
-- P1552 (Новые правила деловой переписки) If the news is bad, say so at the very start instead of dressing it as good news.
-- P1593 (Новые правила деловой переписки) In a first message, say who you are in a few words and at once link it to the reader's own work.
 
 ## Lines
 

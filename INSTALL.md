@@ -58,7 +58,7 @@ uv run scripts/search.py --k 2 "wynajmujący nie oddaje kaucji"
 printf 'Dzień dobry,\n\nnie rozumiem tej faktury.\n' | python3 scripts/lint.py --lang pl
 readlink ~/.claude/skills/writr
 ```
-Expected: groups `== rules ==`, `== lines ==`, `== examples ==`, `== principles ==` (plus `== books ==` with the book layer), with
+Expected: groups `== rules ==`, `== canon ==`, `== ready ==`, `== models ==`, `== cases ==`, `== lines ==` (plus `== books ==` with the book layer), with
 English and Russian results for this Polish question ("the landlord won't return the deposit"), and no note about searching by words only; the checker
 reports one ERROR for "nie rozumiem"; the link points at this repo, or at the copy the user chose to keep.
 
