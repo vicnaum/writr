@@ -56,7 +56,9 @@ Run once by the author, with the copyrighted inputs present locally.
 10. **Map:** `build/book_map.py` finds the chapters of each text; `build/contents.py` joins chapters, places and situation labels
     into `data/contents/`.
 11. **Index:** `build/index.py` embeds rules, archive and book passages with BAAI/bge-m3 (one vector space for all languages).
-    `scripts/searchlib.py` joins meaning and words by reciprocal rank.
+    `scripts/searchlib.py` joins meaning and words by reciprocal rank. Vectors are keyed by a hash of their text, so nothing is
+    embedded twice. The public part is a GitHub release (`uv run build/index.py --pack`, tag in `scripts/fetch_index.sh`); setup
+    downloads it and the books zip brings the rest, both merged through `data/index/import/`. Book vectors are never published.
 
 ## The canon
 

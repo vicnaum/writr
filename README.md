@@ -116,9 +116,11 @@ git clone https://github.com/vicnaum/writr.git ~/github/writr
 cd ~/github/writr && bash setup.sh
 export WRITR_HOME=~/somewhere/private   # optional; default ~/.writr
 ```
-`setup.sh` checks the tools, builds the search index, creates the private folder and links the repo to `~/.claude/skills/writr`.
+`setup.sh` checks the tools, downloads the prebuilt search index, creates the private folder and links the repo to `~/.claude/skills/writr`.
 
-The search by meaning needs [uv](https://docs.astral.sh/uv/) and downloads a 2.3 GB multilingual model once. Everything runs on your
+The search by meaning needs [uv](https://docs.astral.sh/uv/). The vectors of all public texts come prebuilt from the GitHub release
+([index-bge-m3-v1](https://github.com/vicnaum/writr/releases/tag/index-bge-m3-v1), 41 MB), so only texts changed since then are
+computed; the 2.3 GB multilingual model is downloaded once to read your queries. Everything runs on your
 machine. Without uv, or with `bash setup.sh --no-model`, Python 3 is enough and the search goes by words only.
 
 ## Your private folder
@@ -141,7 +143,7 @@ original texts. Books are never committed. Two ways:
    `python3 build/convert_books.py`. It needs pandoc, calibre and poppler, and skips what it can't find. This gives the search in the
    books, not the full sample letters of the archive.
 
-3. Afterwards `uv run build/index.py` updates the index (the zip installer does it for you; the zip brings the finished index along).
+3. Afterwards `uv run build/index.py` updates the index (the zip installer does it for you; the zip brings the finished index along, merged with the release vectors).
 
 Search then shows one more group, `books`, and the line numbers in the map point into `data/books/`.
 

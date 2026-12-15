@@ -1,6 +1,7 @@
 #!/bin/bash
 # writr setup: build the search index, link the skill into Claude Code, create the private folder. Safe to run again.
-#   bash setup.sh             with uv (https://docs.astral.sh/uv/): search by meaning, in any language. Downloads a 2.3 GB model once
+#   bash setup.sh             with uv (https://docs.astral.sh/uv/): search by meaning, in any language. Downloads the prebuilt vectors
+#                             from the GitHub release (41 MB) and a 2.3 GB model once; computes only texts changed since the release
 #   bash setup.sh --no-model  Python 3 only: search by words
 set -e
 cd "$(dirname "$0")"
@@ -18,7 +19,10 @@ else echo "    no books on this machine - the skill works without them (see READ
 echo "3/5 search by meaning..."
 if [ "${1:-}" = "--no-model" ]; then echo "    skipped (--no-model): search works by words"
 elif ! command -v uv >/dev/null; then echo "    uv is missing: search works by words only. Install uv (https://docs.astral.sh/uv/) and run this again"
-else uv run build/index.py; fi
+else
+  bash scripts/fetch_index.sh || echo "    no prebuilt vectors: all texts are embedded on this machine (slow on CPU)"
+  uv run build/index.py
+fi
 
 echo "4/5 private folder..."
 PRIV="${WRITR_HOME:-$HOME/.writr}"
