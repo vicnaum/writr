@@ -31,8 +31,9 @@ there yet) and set it in the current shell before the next command.
 ```bash
 cd ~/github/writr && bash setup.sh
 ```
-Building the index takes about 10 minutes on a laptop with a GPU (Apple M-series), longer on a plain CPU: run it in the background.
-If the user gave you the books zip, use `bash setup.sh --no-model` here and do step 3 next: the zip brings a finished index.
+It downloads the prebuilt index of the public texts from the GitHub release (41 MB) and the search model (2.3 GB, once), so nothing
+is computed except texts that changed since the release. Run it in the background. The books zip can come before or after this step:
+the vectors are merged, never overwritten.
 It ends with "Done.". Read its step 5 line:
 - `linked ...` or `skill link OK`: fine.
 - `NOTE: ... already exists -> <other path>`: another copy is installed and `/writr` keeps using it. Ask the user before you
@@ -44,7 +45,7 @@ The skill works fully without them. `writr-books.zip` is private and never commi
 ```bash
 cd ~/github/writr && bash scripts/install_books.sh /path/to/writr-books.zip
 ```
-It ends with "Book layer installed: ... texts". It reuses the index in the zip and computes only what is missing. It can be done at any time later.
+It ends with "Book layer installed: ... texts". It merges the index in the zip with the one there and computes only what is missing. It can be done at any time later.
 
 If the user has their own ebooks instead: put them into `books-src/`, named as in `build/books.tsv` (column `file`; change the
 extension there if needed), then run `python3 build/convert_books.py`. It needs pandoc, calibre and poppler (macOS:

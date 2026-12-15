@@ -68,11 +68,11 @@ def ready():
     return rows, models
 
 
-def records():
+def records(public=False):
     """All searchable records by group. `embed` is the text that gets a vector, `words` the text for BM25. `when` is a list of typical
-    situations: each gets its own vector, and the best of them counts."""
+    situations: each gets its own vector, and the best of them counts. public=True: only what a fresh clone has (no books, short archive)."""
     full = DATA / "archive-full"
-    arch = full if (full / "phrasings.jsonl").exists() else DATA / "archive"
+    arch = full if (full / "phrasings.jsonl").exists() and not public else DATA / "archive"
     g = {"rules": rules(), "canon": [], "cases": [], "lines": [], "examples": [], "principles": [], "books": []}
     g["ready"], g["models"] = ready()
     g = {k: g[k] for k in GROUPS}
@@ -111,7 +111,7 @@ def records():
         r["tags"] = r.get("moments") or []
         r["embed"] = " ".join(x for x in (r["claim"], r.get("mechanism"), r["how"]) if x)
         g["principles"].append(r)
-    if (DATA / "books").exists():
+    if (DATA / "books").exists() and not public:
         from book_map import passages
         used = defaultdict(list)  # places where the readers of the books found something useful
         if (DATA / "locations.json").exists():
