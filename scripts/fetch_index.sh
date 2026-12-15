@@ -8,7 +8,7 @@ cd "$(dirname "$0")/.."
 REL=index-bge-m3-v1   # the GitHub release with index-core.tar.gz
 missing=$(python3 -c 'import sys, json, pathlib; sys.path.insert(0, "scripts"); from searchlib import records
 k = pathlib.Path("data/index/keys.json"); have = set(json.loads(k.read_text())) if k.exists() else set()
-print(sum(h not in have for rows in records(public=True).values() for r in rows for h in r["h"]))')
+print(len({h for rows in records(public=True).values() for r in rows for h in r["h"]} - have))')
 [ "$missing" = 0 ] && { echo "    the index already holds all public texts"; exit 0; }
 OUT=data/index/import/release
 mkdir -p "$OUT"
